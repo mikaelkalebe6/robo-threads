@@ -32,7 +32,7 @@
    "17:46"
   ],
   "produtos_feitos": 0,
-  "respostas": 43,
+  "respostas": 44,
   "por_post": {
    "18099219389154598": 35,
    "18089878928333453": 2,
@@ -40,7 +40,8 @@
    "18511459831097298": 1,
    "17930149875441374": 2,
    "18084539432446599": 1,
-   "17883443532554004": 1
+   "17883443532554004": 1,
+   "18137395321684087": 1
   }
  },
  "posts": [
@@ -1016,7 +1017,6 @@
   }
  ],
  "respondidos": [
-  "18047145197817476",
   "17887468803619615",
   "17901221562602014",
   "17910373467519748",
@@ -4015,7 +4015,8 @@
   "17991636812878118",
   "18118662191146068",
   "17985045435126754",
-  "18095644637288699"
+  "18095644637288699",
+  "18114520424523050"
  ],
  "hashes": [
   "7ac75076ef08c8f35b983c73bf9d4de6",
@@ -4671,15 +4672,11 @@
   "2d457c714a": 1,
   "8b525af9f5": 1,
   "cc32f5ba2b": 1,
-  "1c39bf4360": 1
+  "1c39bf4360": 1,
+  "83ed5aa7ed": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "justo, quem precisa de ferro quando dá pra usar amassado com classe",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "alguém precisa avisar que o robô pelo menos não reclama da louça na pia",
    "p": "concorda",
@@ -4822,6 +4819,11 @@
   },
   {
    "t": "com esse calor todo nem coragem sobra pra brigar com o ferro kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "a avó no pronto socorro ganha fácil do gato abduzido kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6246,9 +6248,6 @@
   }
  ],
  "aberturas_post": {
-  "18034662515856285": [
-   "concordo regras genericas"
-  ],
   "18177224197403425": [
    "normal a logica"
   ],
@@ -6458,6 +6457,9 @@
   ],
   "17883443532554004": [
    "pelo menos no"
+  ],
+  "18137395321684087": [
+   "a avo no"
   ]
  },
  "shopee_checada": "2026-11-28|1",
