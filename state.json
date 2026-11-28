@@ -9,11 +9,11 @@
    "13:10",
    "14:38",
    "15:41",
-   "17:04",
    "17:46",
    "18:39",
    "19:32",
    "20:24",
+   "21:07",
    "21:52"
   ],
   "horarios_produto": [
@@ -27,12 +27,13 @@
    "11:10",
    "11:58",
    "13:10",
-   "14:38"
+   "14:38",
+   "15:41"
   ],
   "produtos_feitos": 0,
-  "respostas": 40,
+  "respostas": 41,
   "por_post": {
-   "18099219389154598": 32,
+   "18099219389154598": 33,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
@@ -42,38 +43,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18103135061561933",
-   "insp": "prod_22894551427",
-   "link": "",
-   "texto": "Abrir pacote de churrasco na hora do fim de semana dá um trabalhão, né? 😂\nDescobri esse canivete dobrável que corta tudo, de fruta a corda, na hora que preciso.\nOlha como funciona 👀",
-   "quando": "2026-11-23T10:37:13.987258-04:00",
-   "ia": "Groq openai/gpt-oss-120b",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "22894551427",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "22894551427",
-    "nome": "Canivete Dobrável Aço Inox com Trava para Camping Pesca Churrasco Multiuso",
-    "offerLink": "https://s.shopee.com.br/3g5TWLAenM",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mqvbo3ll08hv26",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 107,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   },
-   "link_coment": "https://s.shopee.com.br/3g5TWLAenM",
-   "link_em": "2026-11-24T07:07:08.662111-04:00",
-   "link_views": 0
-  },
   {
    "id": "18186605248443500",
    "insp": "f6d9ba8473",
@@ -1045,10 +1014,17 @@
    "texto": "OPINIÃO IMPOPULAR: carro automático tirou a graça de dirigir e transformou o trânsito num episódio de The Sims onde a gente só assiste o avatar sofrer. Meu ex jurava que trocar de marcha era terapia de casal até o câmbio travar na terceira faixa da marginal num dia de chuva. O carro virou um eletrod",
    "quando": "2026-11-28T15:37:08.251496-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17920842291264714",
+   "insp": "fb886a59a7",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: dar nome pra carro é o menor dos problemas perto de mim que chamo o meu Corsa de ex tóxico porque ele só me humilha na rua e ainda exige que eu gaste todo o meu salário com a terapia dele no mecânico. Quem aqui já terminou com o próprio veículo e voltou no dia seguinte porque tava",
+   "quando": "2026-11-28T18:37:10.232419-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18113156600030993",
   "18175760629448797",
   "17878365879630722",
   "18047145197817476",
@@ -4047,10 +4023,10 @@
   "17919997452548268",
   "18133176928845392",
   "17990430429108362",
-  "17991636812878118"
+  "17991636812878118",
+  "18118662191146068"
  ],
  "hashes": [
-  "d05958242bf10e70d8668f0b34f8922c",
   "9da9a7e5cc0f4cebc4a8efa8bc8fa2bb",
   "7ac75076ef08c8f35b983c73bf9d4de6",
   "852463e8258e0081dde97c08bb30c3f4",
@@ -4249,7 +4225,8 @@
   "f16b2a73cbbbf74d4e1e616b4a8c2a20",
   "b77c5905716c5a02190503c19b4bc768",
   "dea9d1a21c9295aa9672934464094b0f",
-  "9b412c9942d9b2b0bfb9f9192ec4d44d"
+  "9b412c9942d9b2b0bfb9f9192ec4d44d",
+  "3477a33f3ab04d5f3b88ccadb12ca651"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4292,7 +4269,6 @@
   "2832d4baf6": 1791247069.3264678,
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
-  "fb886a59a7": 1791315444.3711731,
   "07137399ea": 1791322646.4106162,
   "5a57ea2b34": 1791329841.1190572,
   "bf83cca91b": 1791383893.0639527,
@@ -4660,7 +4636,8 @@
   "f16c6c27c0": 1795880295.2420819,
   "2cd94859c5": 1795883849.6721392,
   "076d4def4f": 1795891086.1844144,
-  "654bef73ca": 1795894693.514106
+  "654bef73ca": 1795894693.514106,
+  "fb886a59a7": 1795905491.657833
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4700,15 +4677,11 @@
   "0ca3c4be85": 1,
   "5efc6070e3": 1,
   "cc5b5e5263": 1,
-  "2d457c714a": 1
+  "2d457c714a": 1,
+  "8b525af9f5": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "com essa idade já virou peça de museu ou lenda viva kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "lavanderia renomada é o esconderijo oficial dessa espécie",
    "p": "concorda",
@@ -4853,6 +4826,11 @@
    "t": "se a criação vem caprichada o resultado aparece na gola da camisa",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "home office e linho salvam qualquer um de brigar com o ferro kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6469,7 +6447,8 @@
    "parece que foi",
    "comecar cedo assim",
    "esse ai deve",
-   "se a criacao"
+   "se a criacao",
+   "home office e"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
