@@ -30,14 +30,15 @@
    "14:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 38,
+  "respostas": 40,
   "por_post": {
-   "18099219389154598": 31,
+   "18099219389154598": 32,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
    "17930149875441374": 2,
-   "18084539432446599": 1
+   "18084539432446599": 1,
+   "17883443532554004": 1
   }
  },
  "posts": [
@@ -1047,8 +1048,6 @@
   }
  ],
  "respondidos": [
-  "17913182142499029",
-  "17919135375243667",
   "18113156600030993",
   "18175760629448797",
   "17878365879630722",
@@ -4046,7 +4045,9 @@
   "18138414311498497",
   "17931418746431214",
   "17919997452548268",
-  "18133176928845392"
+  "18133176928845392",
+  "17990430429108362",
+  "17991636812878118"
  ],
  "hashes": [
   "d05958242bf10e70d8668f0b34f8922c",
@@ -4697,20 +4698,12 @@
   "ec1fa10178": 1,
   "173a78e65d": 1,
   "0ca3c4be85": 1,
-  "5efc6070e3": 1
+  "5efc6070e3": 1,
+  "cc5b5e5263": 1,
+  "2d457c714a": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "receita de fã de tecnologia para um problema milenar",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa é a pergunta que vale um milhão de dólares",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "com essa idade já virou peça de museu ou lenda viva kkkkkk",
    "p": "concorda",
@@ -4850,6 +4843,16 @@
    "t": "esse aí deve estar escondido junto com as meias que somem na lavagem kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "pelo menos no avião a turbulência vem com manual de instruções kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "se a criação vem caprichada o resultado aparece na gola da camisa",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6272,12 +6275,6 @@
   }
  ],
  "aberturas_post": {
-  "18136963183688312": [
-   "peixe com crosta",
-   "obrigada sua energia",
-   "cachaca entra na",
-   "verdade situacao digna"
-  ],
   "18034662515856285": [
    "concordo regras genericas"
   ],
@@ -6471,7 +6468,8 @@
    "praticidade em primeiro",
    "parece que foi",
    "comecar cedo assim",
-   "esse ai deve"
+   "esse ai deve",
+   "se a criacao"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
@@ -6483,6 +6481,9 @@
   ],
   "18084539432446599": [
    "economia de mensalidade"
+  ],
+  "17883443532554004": [
+   "pelo menos no"
   ]
  },
  "shopee_checada": "2026-11-28|1",
