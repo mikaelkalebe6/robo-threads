@@ -28,12 +28,13 @@
    "11:58",
    "13:10",
    "14:38",
-   "15:41"
+   "15:41",
+   "17:46"
   ],
   "produtos_feitos": 0,
-  "respostas": 41,
+  "respostas": 43,
   "por_post": {
-   "18099219389154598": 33,
+   "18099219389154598": 35,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
@@ -43,24 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18186605248443500",
-   "insp": "f6d9ba8473",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: a única vontade incontrolável que dá num domingo à tarde é de cometer um crime fiscal bem planejado, porque trair o namorado dá muito trabalho e eu não tenho energia nem pra lavar a airfryer, imagina carregar dois celulares na bolsa e inventar que fui pra Niterói visitar uma tia q",
-   "quando": "2026-11-23T13:07:09.908998-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 68,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   }
-  },
   {
    "id": "17982223043925126",
    "insp": "69d2f4ea0d",
@@ -1022,11 +1005,17 @@
    "texto": "OPINIÃO IMPOPULAR: dar nome pra carro é o menor dos problemas perto de mim que chamo o meu Corsa de ex tóxico porque ele só me humilha na rua e ainda exige que eu gaste todo o meu salário com a terapia dele no mecânico. Quem aqui já terminou com o próprio veículo e voltou no dia seguinte porque tava",
    "quando": "2026-11-28T18:37:10.232419-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18137395321684087",
+   "insp": "bc90ccda37",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: a pessoa me chama pro rolê às dez da noite e acha que eu vou descer do prédio de pijama rasgado só porque o Uber tá dando doze reais. Eu mandei no grupo que meu gato foi abduzido por um entregador do iFood e agora tô aqui comendo pão com gordura de bacon no escuro. Qual foi a mentira",
+   "quando": "2026-11-28T19:07:08.995164-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18175760629448797",
-  "17878365879630722",
   "18047145197817476",
   "17887468803619615",
   "17901221562602014",
@@ -4024,10 +4013,11 @@
   "18133176928845392",
   "17990430429108362",
   "17991636812878118",
-  "18118662191146068"
+  "18118662191146068",
+  "17985045435126754",
+  "18095644637288699"
  ],
  "hashes": [
-  "9da9a7e5cc0f4cebc4a8efa8bc8fa2bb",
   "7ac75076ef08c8f35b983c73bf9d4de6",
   "852463e8258e0081dde97c08bb30c3f4",
   "24feb212059ae3d0a7f77728aca34da1",
@@ -4226,7 +4216,8 @@
   "b77c5905716c5a02190503c19b4bc768",
   "dea9d1a21c9295aa9672934464094b0f",
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
-  "3477a33f3ab04d5f3b88ccadb12ca651"
+  "3477a33f3ab04d5f3b88ccadb12ca651",
+  "ad089710b046edab57a14eb5bc0eab77"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4502,7 +4493,6 @@
   "6e7858b93b": 1794595091.1607795,
   "4fcfb095d4": 1794596850.5791426,
   "c7f8b70e05": 1794602287.64719,
-  "bc90ccda37": 1794605892.9470575,
   "ff5db927b2": 1794611290.087744,
   "017f3ae860": 1794613040.9707444,
   "852685f1e2": 1794620260.9634366,
@@ -4637,7 +4627,8 @@
   "2cd94859c5": 1795883849.6721392,
   "076d4def4f": 1795891086.1844144,
   "654bef73ca": 1795894693.514106,
-  "fb886a59a7": 1795905491.657833
+  "fb886a59a7": 1795905491.657833,
+  "bc90ccda37": 1795907291.3106537
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4678,20 +4669,12 @@
   "5efc6070e3": 1,
   "cc5b5e5263": 1,
   "2d457c714a": 1,
-  "8b525af9f5": 1
+  "8b525af9f5": 1,
+  "cc32f5ba2b": 1,
+  "1c39bf4360": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "lavanderia renomada é o esconderijo oficial dessa espécie",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "passando as dela também já é bônus raro de achar",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "justo, quem precisa de ferro quando dá pra usar amassado com classe",
    "p": "concorda",
@@ -4829,6 +4812,16 @@
   },
   {
    "t": "home office e linho salvam qualquer um de brigar com o ferro kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "uma vez no mês já é lucro perto do que a gente costuma ver por aí",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "com esse calor todo nem coragem sobra pra brigar com o ferro kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6448,7 +6441,9 @@
    "comecar cedo assim",
    "esse ai deve",
    "se a criacao",
-   "home office e"
+   "home office e",
+   "uma vez no",
+   "com esse calor"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
