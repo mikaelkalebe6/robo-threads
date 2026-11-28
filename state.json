@@ -29,13 +29,13 @@
    "13:10"
   ],
   "produtos_feitos": 0,
-  "respostas": 32,
+  "respostas": 34,
   "por_post": {
-   "18099219389154598": 27,
+   "18099219389154598": 28,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
-   "17930149875441374": 1
+   "17930149875441374": 2
   }
  },
  "posts": [
@@ -1055,8 +1055,6 @@
   }
  ],
  "respondidos": [
-  "17987876709063537",
-  "18498979555099448",
   "17901507363670523",
   "18097161866426312",
   "17949581229312181",
@@ -4054,7 +4052,9 @@
   "17956069455046977",
   "17918120475553115",
   "18115400408139469",
-  "18134719900836719"
+  "18134719900836719",
+  "18122231329956418",
+  "18117477803614616"
  ],
  "hashes": [
   "1fe5cb407f1362ea7ead9c4abec7e30d",
@@ -4689,7 +4689,7 @@
   "cc95a00116": 1,
   "1b4bb672fb": 1,
   "f61a378742": 1,
-  "26b1e34154": 3,
+  "26b1e34154": 4,
   "6d46c1c964": 1,
   "98aa8d168a": 1,
   "5b496efc86": 1,
@@ -4700,20 +4700,11 @@
   "c63f23746e": 1,
   "e9175cfd43": 1,
   "96216a46d9": 1,
-  "dc8f0a3f5f": 1
+  "dc8f0a3f5f": 1,
+  "6d4bf9489a": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "pelo visto a lenda continua oficializada",
-   "p": "discorda",
-   "r": 0
-  },
-  {
-   "t": "justo demais, menos uma obrigação inventada pra ocupar nosso tempo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "perdendo as esperanças antes dos quarenta",
    "p": "ressalva",
@@ -4852,6 +4843,16 @@
   {
    "t": "sorte a sua por não precisar lidar com isso",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "esse aí vem com o histórico de busca limpo ou é caixa de surpresa kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "praticidade em primeiro lugar para economizar tempo precioso",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6483,14 +6484,16 @@
    "esse nivel de",
    "salvacao de quem",
    "esse exemplar raro",
-   "sorte a sua"
+   "sorte a sua",
+   "praticidade em primeiro"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
    "pelo menos o"
   ],
   "17930149875441374": [
-   "coragem nivel extremo"
+   "coragem nivel extremo",
+   "esse ai vem"
   ]
  },
  "shopee_checada": "2026-11-28|1",
