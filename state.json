@@ -26,37 +26,21 @@
    "10:19",
    "11:10",
    "11:58",
-   "13:10"
+   "13:10",
+   "14:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 34,
+  "respostas": 35,
   "por_post": {
    "18099219389154598": 28,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
-   "17930149875441374": 2
+   "17930149875441374": 2,
+   "18084539432446599": 1
   }
  },
  "posts": [
-  {
-   "id": "17997666804022075",
-   "insp": "7ba791c39f",
-   "link": "",
-   "texto": "PESSOAS QUE VIAJAM MUITO: o mano que vai pra praia passa o fDS inteiro lutando contra uma areia radioativa que entra até no boleto do cartão e o da serra gasta o PIB da família em fondue de queijo de R$ 800 pra fingir que tá na Europa enquanto dorme num chalé que tem uma aranha do tamanho de um Fiat",
-   "quando": "2026-11-23T10:07:09.278735-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 59,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   }
-  },
   {
    "id": "18103135061561933",
    "insp": "prod_22894551427",
@@ -1052,10 +1036,17 @@
    "texto": "DÚVIDA SINCERA: a gente já pode cancelar o boleto da academia desse ano e fingir que 2024 nem aconteceu ou vocês ainda têm esperança que aquela dieta de segunda-feira vai rolar em novembro?",
    "quando": "2026-11-28T14:37:08.756617-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17883443532554004",
+   "insp": "654bef73ca",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: carro automático tirou a graça de dirigir e transformou o trânsito num episódio de The Sims onde a gente só assiste o avatar sofrer. Meu ex jurava que trocar de marcha era terapia de casal até o câmbio travar na terceira faixa da marginal num dia de chuva. O carro virou um eletrod",
+   "quando": "2026-11-28T15:37:08.251496-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17901507363670523",
   "18097161866426312",
   "17949581229312181",
   "18172938739460376",
@@ -4054,10 +4045,10 @@
   "18115400408139469",
   "18134719900836719",
   "18122231329956418",
-  "18117477803614616"
+  "18117477803614616",
+  "18138414311498497"
  ],
  "hashes": [
-  "1fe5cb407f1362ea7ead9c4abec7e30d",
   "d05958242bf10e70d8668f0b34f8922c",
   "9da9a7e5cc0f4cebc4a8efa8bc8fa2bb",
   "7ac75076ef08c8f35b983c73bf9d4de6",
@@ -4256,7 +4247,8 @@
   "3df10252942ebbb7fc5a14a51fd06404",
   "f16b2a73cbbbf74d4e1e616b4a8c2a20",
   "b77c5905716c5a02190503c19b4bc768",
-  "dea9d1a21c9295aa9672934464094b0f"
+  "dea9d1a21c9295aa9672934464094b0f",
+  "9b412c9942d9b2b0bfb9f9192ec4d44d"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4325,7 +4317,6 @@
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
   "f0670ff0d7": 1791752839.976383,
-  "654bef73ca": 1791770867.2880807,
   "615229a3f1": 1791808651.8310485,
   "ff36dce57b": 1791812301.1103742,
   "e55cc2488b": 1791835650.942528,
@@ -4667,7 +4658,8 @@
   "ae0c3922a8": 1795876693.8406308,
   "f16c6c27c0": 1795880295.2420819,
   "2cd94859c5": 1795883849.6721392,
-  "076d4def4f": 1795891086.1844144
+  "076d4def4f": 1795891086.1844144,
+  "654bef73ca": 1795894693.514106
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4701,15 +4693,11 @@
   "e9175cfd43": 1,
   "96216a46d9": 1,
   "dc8f0a3f5f": 1,
-  "6d4bf9489a": 1
+  "6d4bf9489a": 1,
+  "ec1fa10178": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "perdendo as esperanças antes dos quarenta",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "então o mistério todo se resume à boa vontade mesmo",
    "p": "concorda",
@@ -4852,6 +4840,11 @@
   },
   {
    "t": "praticidade em primeiro lugar para economizar tempo precioso",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia de mensalidade e de paciência com aparelhos disputados",
    "p": "concorda",
    "r": 0
   }
@@ -6276,19 +6269,6 @@
   }
  ],
  "aberturas_post": {
-  "18122819762067033": [
-   "verdade mas o",
-   "entendo o salao",
-   "entao o salao",
-   "quase o valor",
-   "justo demais o",
-   "socorro a franja",
-   "vc ta certa",
-   "salao de bairro",
-   "verificar o preco",
-   "nossa vc investe",
-   "concordo tem que"
-  ],
   "18136963183688312": [
    "peixe com crosta",
    "obrigada sua energia",
@@ -6494,6 +6474,9 @@
   "17930149875441374": [
    "coragem nivel extremo",
    "esse ai vem"
+  ],
+  "18084539432446599": [
+   "economia de mensalidade"
   ]
  },
  "shopee_checada": "2026-11-28|1",
