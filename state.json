@@ -19,7 +19,8 @@
    "12:27",
    "14:35",
    "15:17",
-   "16:27"
+   "16:27",
+   "18:48"
   ],
   "produtos_feitos": 0,
   "respostas": 16,
@@ -35,23 +36,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17895434610685394",
-   "insp": "6e31bac1d7",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Tinder depois dos 40 parece seleção de elenco para remake de novela das oito onde todo mundo só quer falar de imposto de renda e dor na lombar. O boy me chama pra jantar e o papo rende tanto sobre o preço do quilo do tomate que eu já saio da mesa querendo pedir a pensão alimentíci",
-   "quando": "2026-11-24T08:37:09.606425-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 1585,
-    "likes": 33,
-    "replies": 27,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-29"
-   }
-  },
   {
    "id": "18193383811412366",
    "insp": "d7e44e025a",
@@ -1008,6 +992,14 @@
    "link": "",
    "texto": "SEM MENTIR: o IPVA do meu carro chegou tão caro que eu tô seriamente pensando em fingir um sumiço estilo Pablo Escobar e recomeçar a vida vendendo bolo de pote em Santa Catarina. Só de gasolina e estacionamento dava pra dar entrada num terreno na Lua, mas a gente prefere gastar o salário todo para o",
    "quando": "2026-11-29T16:37:08.129571-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18122323537771323",
+   "insp": "4c2ec95c55",
+   "link": "",
+   "texto": "O corno que sabe dançar forró ganha um desconto no juízo final, não é possível. O infeliz mete um dois pra lá e dois pra lá que a pessoa esquece que ele financiou um Celta em 72 vezes no nome da tia. A lábia corpórea vence qualquer boleto vencido. Vocês namorariam um pé de valsa caloteiro?",
+   "quando": "2026-11-29T19:07:15.248750-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4014,7 +4006,6 @@
   "17999505327111387"
  ],
  "hashes": [
-  "470d9ac1e463ea4681664d708c850a2e",
   "e3ebeb458d7e196ef9c3bfcc6f34a63b",
   "a7dc9cf986dd24cb1180682eb4dd9e4b",
   "886a5d53b71080c7c031b7788ddbc35b",
@@ -4213,7 +4204,8 @@
   "acba927986319277db67b8827af1a2f8",
   "37821643f45c8cf5ad2adf2083754f36",
   "8ec596fa2c6713855d2efcf0693302c2",
-  "c4dafcfafbe48665710fc89764907c56"
+  "c4dafcfafbe48665710fc89764907c56",
+  "eb0bcebda60edc5bfde91e10bc6ba0dc"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4424,7 +4416,6 @@
   "e5954341f1": 1794087491.8681405,
   "a6bd76aea8": 1794092891.9429147,
   "d0c13e0048": 1794096444.7129052,
-  "4c2ec95c55": 1794101891.4776964,
   "66f806d7b8": 1794141490.8668044,
   "01d9d1e7d7": 1794145037.9918373,
   "0c2c19145c": 1794152244.940416,
@@ -4624,7 +4615,8 @@
   "5f95698f56": 1795970252.0383604,
   "b6e8893db8": 1795977490.6694424,
   "75f882533b": 1795981052.3609529,
-  "f7a0caefa7": 1795984691.3717296
+  "f7a0caefa7": 1795984691.3717296,
+  "4c2ec95c55": 1795993663.736449
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
