@@ -22,14 +22,14 @@
    "16:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 15,
+  "respostas": 16,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 2,
    "18084539432446599": 1,
    "18129963307843637": 2,
    "18123445850519708": 2,
-   "18121728932087918": 1,
+   "18121728932087918": 2,
    "18095490707200642": 1,
    "17898984510427599": 1
   }
@@ -1012,7 +1012,6 @@
   }
  ],
  "respondidos": [
-  "18116683246815175",
   "18175097698444567",
   "17963483463207605",
   "18100388207265622",
@@ -4011,7 +4010,8 @@
   "18132478528857474",
   "17897831139615792",
   "18360150589174781",
-  "18069665873510624"
+  "18069665873510624",
+  "17999505327111387"
  ],
  "hashes": [
   "470d9ac1e463ea4681664d708c850a2e",
@@ -4642,15 +4642,11 @@
   "25ec1a544b": 1,
   "5a4f6559c6": 1,
   "094bfe709c": 1,
-  "8b13fde964": 1
+  "8b13fde964": 1,
+  "89e98b96b3": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "economia de mensalidade e de paciência com aparelhos disputados",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "parece que foi extinto antes da gente conseguir ver um ao vivo kkk",
    "p": "concorda",
@@ -4795,6 +4791,11 @@
    "t": "quatorze anos de acampamento raiz já dão direito a diploma de sobrevivência na selva",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "esse gerente merecia um aumento por dar o papo reto sem dó kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6419,7 +6420,8 @@
    "quatorze anos de"
   ],
   "18121728932087918": [
-   "bem vinda ao"
+   "bem vinda ao",
+   "esse gerente merecia"
   ],
   "18095490707200642": [
    "genio do mal"
