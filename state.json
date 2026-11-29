@@ -19,11 +19,12 @@
    "12:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 7,
+  "respostas": 8,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 1,
-   "18084539432446599": 1
+   "18084539432446599": 1,
+   "18129963307843637": 1
   }
  },
  "posts": [
@@ -1034,7 +1035,6 @@
   }
  ],
  "respondidos": [
-  "18102746978564379",
   "18170905426458220",
   "17994308300840165",
   "17919094767244283",
@@ -4033,7 +4033,8 @@
   "18137485588673301",
   "17934975003164233",
   "18419708386080977",
-  "17929896387430089"
+  "17929896387430089",
+  "18125312857987861"
  ],
  "hashes": [
   "547da0819a9f64855b77544143d959d2",
@@ -4657,15 +4658,11 @@
   "55a8823d8b": 1,
   "6f52e1b1ba": 1,
   "3be0664b19": 1,
-  "e39abac984": 1
+  "e39abac984": 1,
+  "bf126dc4fa": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "quem aprendeu cedo com mãe exigente hoje guarda esse dom como troféu kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "esse nível de detalhe aí já é quase engenharia civil aplicada à camisa kkkk",
    "p": "concorda",
@@ -4810,6 +4807,11 @@
    "t": "esse golpe do boleto mensal é o único que funciona perfeitamente kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "meia duzia de lugares seguros é quase um cofre forte particular kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6237,10 +6239,6 @@
   }
  ],
  "aberturas_post": {
-  "18105525359539634": [
-   "parece cena de",
-   "entao ta todo"
-  ],
   "18129549358925799": [
    "verdade parece que",
    "quem treina serio"
@@ -6458,6 +6456,9 @@
   ],
   "18067884689717094": [
    "setor de criatividade"
+  ],
+  "18129963307843637": [
+   "meia duzia de"
   ]
  },
  "shopee_checada": "2026-11-29|1",
