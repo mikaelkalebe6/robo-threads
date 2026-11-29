@@ -14,7 +14,9 @@
    "15:17",
    "18:48"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:01"
+  ],
   "produtos_feitos": 0,
   "respostas": 5,
   "por_post": {
@@ -22,24 +24,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18177224197403425",
-   "insp": "db79935195",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a galera que dorme cedo e acorda às cinco da manhã pra correr faz o que com todo o resto do dia, espiona a vida dos vizinhos por binóculo ou só finge produtividade no Excel até o boleto vencer?",
-   "quando": "2026-11-23T17:07:08.766985-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 236,
-    "likes": 3,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-29"
-   }
-  },
   {
    "id": "18110220422195891",
    "insp": "ff5027f0d8",
@@ -1046,6 +1030,14 @@
     "shares": 0,
     "em": "2026-11-29"
    }
+  },
+  {
+   "id": "18067884689717094",
+   "insp": "6447474ad3",
+   "link": "",
+   "texto": "SEM MENTIR: descobrir que o chefe que passa o dia palestrando sobre meritocracia e foco na empresa foi demitido porque foi pego no RH tentando reembolsar uma coxinha e um Corote como viagem de negócios internacional é o entretenimento que o pobre merece.",
+   "quando": "2026-11-29T09:07:08.905189-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4051,7 +4043,6 @@
   "17934975003164233"
  ],
  "hashes": [
-  "0b9227f7394841507ec01ef5b9d1d003",
   "277f9b3f956b07cc4812e9057e45a93c",
   "547da0819a9f64855b77544143d959d2",
   "e293b47f68ec7021001ddabce69e0d1a",
@@ -4250,7 +4241,8 @@
   "ad089710b046edab57a14eb5bc0eab77",
   "d9b16024a04353824d12b41e7ccbf808",
   "09c158fcc4be6cdedcbe4e6b239866b3",
-  "3d4d6fec32e708cb716f2255ae086d12"
+  "3d4d6fec32e708cb716f2255ae086d12",
+  "94aa8b87f0edd87603b554659c58f53f"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4258,7 +4250,6 @@
   "d12059d204": 1790636883.6793935,
   "4c34f415ce": 1790690916.9672582,
   "09e842892c": 1790726852.4957767,
-  "6447474ad3": 1790730448.4125926,
   "018fcf3621": 1790782693.9690814,
   "00c9530901": 1790798863.395636,
   "3ce988f7a6": 1790807853.3159423,
@@ -4661,7 +4652,8 @@
   "bc90ccda37": 1795907291.3106537,
   "bfb39abc85": 1795910885.8941896,
   "07137399ea": 1795912648.211848,
-  "fbedf7f149": 1795918090.6097612
+  "fbedf7f149": 1795918090.6097612,
+  "6447474ad3": 1795957650.0188103
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
