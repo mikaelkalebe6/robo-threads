@@ -20,12 +20,13 @@
    "14:35"
   ],
   "produtos_feitos": 0,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 2,
    "18084539432446599": 1,
-   "18129963307843637": 2
+   "18129963307843637": 2,
+   "18123445850519708": 1
   }
  },
  "posts": [
@@ -1026,7 +1027,6 @@
   }
  ],
  "respondidos": [
-  "17919094767244283",
   "18130543561703257",
   "17921979960225694",
   "18110456531607617",
@@ -4025,7 +4025,8 @@
   "17929896387430089",
   "18125312857987861",
   "18149589145603871",
-  "18049660397838801"
+  "18049660397838801",
+  "18027871502947143"
  ],
  "hashes": [
   "e293b47f68ec7021001ddabce69e0d1a",
@@ -4652,15 +4653,10 @@
   "e39abac984": 1,
   "bf126dc4fa": 1,
   "4829921e80": 1,
-  "cc5b5e5263": 1
+  "cc5b5e5263": 2
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "esse exemplar raro aí costuma vir acompanhado de manual de instruções em extinção",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "coragem nível extremo ligar o bicho sem formatar antes kkkk",
    "p": "concorda",
@@ -4805,6 +4801,11 @@
    "t": "economia de centavos para um prejuízo que não tem preço kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "vou ter que procurar o mapa secreto dessas aí",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6232,10 +6233,6 @@
   }
  ],
  "aberturas_post": {
-  "18129549358925799": [
-   "verdade parece que",
-   "quem treina serio"
-  ],
   "17895434610685394": [
    "tambem ja estou",
    "verdade merece jantar",
@@ -6454,6 +6451,9 @@
   "18129963307843637": [
    "meia duzia de",
    "lista inteligente e"
+  ],
+  "18123445850519708": [
+   "vou ter que"
   ]
  },
  "shopee_checada": "2026-11-29|1",
