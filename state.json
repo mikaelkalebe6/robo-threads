@@ -18,9 +18,10 @@
    "09:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
-   "18099219389154598": 5
+   "18099219389154598": 5,
+   "18067884689717094": 1
   }
  },
  "posts": [
@@ -1041,7 +1042,6 @@
   }
  ],
  "respondidos": [
-  "18074675657737553",
   "18118597397054393",
   "18102746978564379",
   "18170905426458220",
@@ -4040,7 +4040,8 @@
   "18345924727256975",
   "18222734278346122",
   "18137485588673301",
-  "17934975003164233"
+  "17934975003164233",
+  "18419708386080977"
  ],
  "hashes": [
   "277f9b3f956b07cc4812e9057e45a93c",
@@ -4662,15 +4663,11 @@
   "45e277c757": 1,
   "05b4061864": 1,
   "55a8823d8b": 1,
-  "6f52e1b1ba": 1
+  "6f52e1b1ba": 1,
+  "3be0664b19": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "português claro e direto só para quem já passou dos trinta e entendeu o recado",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "roupa social salva a honra do armário kkkk",
    "p": "concorda",
@@ -4814,6 +4811,11 @@
   {
    "t": "então quer dizer que o mito é real",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "setor de criatividade financeira extrema pelo visto",
+   "p": "neutra",
    "r": 0
   }
  ],
@@ -6242,9 +6244,6 @@
   }
  ],
  "aberturas_post": {
-  "17982223043925126": [
-   "essa dica e"
-  ],
   "18105525359539634": [
    "parece cena de",
    "entao ta todo"
@@ -6462,6 +6461,9 @@
   "17881898121632950": [
    "quem nao pode",
    "vr e auto"
+  ],
+  "18067884689717094": [
+   "setor de criatividade"
   ]
  },
  "shopee_checada": "2026-11-29|1",
