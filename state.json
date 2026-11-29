@@ -15,7 +15,8 @@
    "18:48"
   ],
   "feitos": [
-   "09:01"
+   "09:01",
+   "12:27"
   ],
   "produtos_feitos": 0,
   "respostas": 7,
@@ -26,24 +27,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18110220422195891",
-   "insp": "ff5027f0d8",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a pessoa que espera a Black Friday pra comprar um pote de margarina de três reais tem o meu total respeito ou precisa ser internada imediatamente?",
-   "quando": "2026-11-23T18:07:08.848029-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 80,
-    "likes": 2,
-    "replies": 3,
-    "reposts": 1,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-29"
-   }
-  },
   {
    "id": "18129549358925799",
    "insp": "e51c00ec33",
@@ -1039,6 +1022,14 @@
    "link": "",
    "texto": "SEM MENTIR: descobrir que o chefe que passa o dia palestrando sobre meritocracia e foco na empresa foi demitido porque foi pego no RH tentando reembolsar uma coxinha e um Corote como viagem de negócios internacional é o entretenimento que o pobre merece.",
    "quando": "2026-11-29T09:07:08.905189-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18129963307843637",
+   "insp": "5f95698f56",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só uma entrevista de emprego gourmet onde o RH te avalia pelo jeito que você come o risoto e no fim ainda te obriga a dividir o boleto do meu estresse.\n\nGarçom, traz um CV impresso e a carteira de trabalho por favor, porque pelo preço desse ",
+   "quando": "2026-11-29T12:37:13.043670-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4045,7 +4036,6 @@
   "17929896387430089"
  ],
  "hashes": [
-  "277f9b3f956b07cc4812e9057e45a93c",
   "547da0819a9f64855b77544143d959d2",
   "e293b47f68ec7021001ddabce69e0d1a",
   "7243006a446ad877bcd193a7734f0b06",
@@ -4244,7 +4234,8 @@
   "d9b16024a04353824d12b41e7ccbf808",
   "09c158fcc4be6cdedcbe4e6b239866b3",
   "3d4d6fec32e708cb716f2255ae086d12",
-  "94aa8b87f0edd87603b554659c58f53f"
+  "94aa8b87f0edd87603b554659c58f53f",
+  "acba927986319277db67b8827af1a2f8"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4616,7 +4607,6 @@
   "ae1c8a29b8": 1795628242.1192162,
   "0b1e634fcd": 1795639090.3691568,
   "7d0b87a61f": 1795642647.4314444,
-  "5f95698f56": 1795648047.0580792,
   "58ac2ae535": 1795653446.1286354,
   "7e236666a4": 1795657100.1514072,
   "23a8ecfd7a": 1795703858.524616,
@@ -4655,7 +4645,8 @@
   "bfb39abc85": 1795910885.8941896,
   "07137399ea": 1795912648.211848,
   "fbedf7f149": 1795918090.6097612,
-  "6447474ad3": 1795957650.0188103
+  "6447474ad3": 1795957650.0188103,
+  "5f95698f56": 1795970252.0383604
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
