@@ -30,12 +30,13 @@
    "14:38",
    "15:41",
    "17:46",
-   "18:39"
+   "18:39",
+   "19:32"
   ],
   "produtos_feitos": 0,
-  "respostas": 44,
+  "respostas": 45,
   "por_post": {
-   "18099219389154598": 35,
+   "18099219389154598": 36,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
@@ -46,24 +47,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17937764010148235",
-   "insp": "927cd87598",
-   "link": "",
-   "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que a minha ex-sogra me deu um vale-academia vencido e ainda teve a coragem de dizer que era para eu aproveitar o foco do ano novo.",
-   "quando": "2026-11-23T16:07:08.723938-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 184,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   }
-  },
   {
    "id": "18007073072846873",
    "insp": "prod_40878630024",
@@ -1005,10 +988,17 @@
    "texto": "OPINIÃO IMPOPULAR: Pagar a conta inteira no primeiro encontro não é gentileza e nem pressão, é investimento de alto risco. O maluco te leva pra comer sushi achando que vai fechar sociedade na minha alegria e sai de lá devendo no cheque especial e repensando as escolhas de vida porque eu pedi o hot r",
    "quando": "2026-11-28T20:07:08.498556-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17898984510427599",
+   "insp": "07137399ea",
+   "link": "",
+   "texto": "GENTE do céu, descobri que meu mecânico de confiança não é mecânico, é um sacerdote da caridade porque o homem me cobra um abraço e meio salário mínimo por cada parafuso solto. O pior é que ele jura por Deus que a junta da homocinética tá chorando e eu só consigo chorar junto vendo o boleto. O carro",
+   "quando": "2026-11-28T20:37:09.251370-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17887468803619615",
   "17901221562602014",
   "17910373467519748",
   "18125133149478031",
@@ -4007,10 +3997,10 @@
   "18118662191146068",
   "17985045435126754",
   "18095644637288699",
-  "18114520424523050"
+  "18114520424523050",
+  "18119784224103711"
  ],
  "hashes": [
-  "852463e8258e0081dde97c08bb30c3f4",
   "24feb212059ae3d0a7f77728aca34da1",
   "0b9227f7394841507ec01ef5b9d1d003",
   "277f9b3f956b07cc4812e9057e45a93c",
@@ -4209,7 +4199,8 @@
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
   "3477a33f3ab04d5f3b88ccadb12ca651",
   "ad089710b046edab57a14eb5bc0eab77",
-  "d9b16024a04353824d12b41e7ccbf808"
+  "d9b16024a04353824d12b41e7ccbf808",
+  "09c158fcc4be6cdedcbe4e6b239866b3"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4252,7 +4243,6 @@
   "2832d4baf6": 1791247069.3264678,
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
-  "07137399ea": 1791322646.4106162,
   "5a57ea2b34": 1791329841.1190572,
   "bf83cca91b": 1791383893.0639527,
   "0edf5745b6": 1791389239.8850503,
@@ -4620,7 +4610,8 @@
   "654bef73ca": 1795894693.514106,
   "fb886a59a7": 1795905491.657833,
   "bc90ccda37": 1795907291.3106537,
-  "bfb39abc85": 1795910885.8941896
+  "bfb39abc85": 1795910885.8941896,
+  "07137399ea": 1795912648.211848
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4664,15 +4655,11 @@
   "8b525af9f5": 1,
   "cc32f5ba2b": 1,
   "1c39bf4360": 1,
-  "83ed5aa7ed": 1
+  "83ed5aa7ed": 1,
+  "8d904a9c54": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "alguém precisa avisar que o robô pelo menos não reclama da louça na pia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "verdade, o tempo voa e a gente só quer paz mesmo",
    "p": "concorda",
@@ -4817,6 +4804,11 @@
    "t": "a avó no pronto socorro ganha fácil do gato abduzido kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "guarde bem esse exemplar porque está valendo ouro",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6433,7 +6425,8 @@
    "se a criacao",
    "home office e",
    "uma vez no",
-   "com esse calor"
+   "com esse calor",
+   "guarde bem esse"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
