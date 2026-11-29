@@ -18,7 +18,8 @@
    "09:01",
    "12:27",
    "14:35",
-   "15:17"
+   "15:17",
+   "16:27"
   ],
   "produtos_feitos": 0,
   "respostas": 12,
@@ -32,24 +33,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17922516261454597",
-   "insp": "239781c6f2",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual foi o jogo de celular que fez você passar raiva o suficiente para desinstalar e ainda ficar com vontade de jogar o celular na parede da cozinha? Juro que o meu limite foi aquele joguinho de administrar restaurante onde o cliente surta se o bife passa dez segundos no fogo e eu qu",
-   "quando": "2026-11-23T22:37:09.334798-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 150,
-    "likes": 2,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-29"
-   }
-  },
   {
    "id": "17895434610685394",
    "insp": "6e31bac1d7",
@@ -1015,6 +998,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: o único livro que realmente mudou minha cabeça e que eu indico pra todo mundo é o extrato do meu banco às vezes de manhã cedo. depois do capítulo do saldo negativo em plena terça-feira eu juro que curei até a minha vontade de comer fora de casa. quem precisa de autoajuda quando a ",
    "quando": "2026-11-29T15:37:09.595215-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18095490707200642",
+   "insp": "f7a0caefa7",
+   "link": "",
+   "texto": "SEM MENTIR: o IPVA do meu carro chegou tão caro que eu tô seriamente pensando em fingir um sumiço estilo Pablo Escobar e recomeçar a vida vendendo bolo de pote em Santa Catarina. Só de gasolina e estacionamento dava pra dar entrada num terreno na Lua, mas a gente prefere gastar o salário todo para o",
+   "quando": "2026-11-29T16:37:08.129571-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4021,7 +4012,6 @@
   "18132478528857474"
  ],
  "hashes": [
-  "7243006a446ad877bcd193a7734f0b06",
   "470d9ac1e463ea4681664d708c850a2e",
   "e3ebeb458d7e196ef9c3bfcc6f34a63b",
   "a7dc9cf986dd24cb1180682eb4dd9e4b",
@@ -4220,7 +4210,8 @@
   "94aa8b87f0edd87603b554659c58f53f",
   "acba927986319277db67b8827af1a2f8",
   "37821643f45c8cf5ad2adf2083754f36",
-  "8ec596fa2c6713855d2efcf0693302c2"
+  "8ec596fa2c6713855d2efcf0693302c2",
+  "c4dafcfafbe48665710fc89764907c56"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4347,7 +4338,6 @@
   "9511ce0bfa": 1792967893.077666,
   "9cb883fe04": 1792980455.4338508,
   "fc5634c543": 1793020059.729484,
-  "f7a0caefa7": 1793032692.7883136,
   "6a712ecbe9": 1793034538.0364904,
   "3473fe5200": 1793043451.7551863,
   "70192e2aab": 1793050646.2488854,
@@ -4631,7 +4621,8 @@
   "6447474ad3": 1795957650.0188103,
   "5f95698f56": 1795970252.0383604,
   "b6e8893db8": 1795977490.6694424,
-  "75f882533b": 1795981052.3609529
+  "75f882533b": 1795981052.3609529,
+  "f7a0caefa7": 1795984691.3717296
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
