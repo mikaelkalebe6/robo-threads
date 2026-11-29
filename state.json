@@ -22,14 +22,15 @@
    "16:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 12,
+  "respostas": 13,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 2,
    "18084539432446599": 1,
    "18129963307843637": 2,
    "18123445850519708": 1,
-   "18121728932087918": 1
+   "18121728932087918": 1,
+   "18095490707200642": 1
   }
  },
  "posts": [
@@ -1010,7 +1011,6 @@
   }
  ],
  "respondidos": [
-  "17921979960225694",
   "18110456531607617",
   "17895683259414911",
   "18116683246815175",
@@ -4009,7 +4009,8 @@
   "18149589145603871",
   "18049660397838801",
   "18027871502947143",
-  "18132478528857474"
+  "18132478528857474",
+  "17897831139615792"
  ],
  "hashes": [
   "470d9ac1e463ea4681664d708c850a2e",
@@ -4637,15 +4638,11 @@
   "bf126dc4fa": 1,
   "4829921e80": 1,
   "cc5b5e5263": 2,
-  "25ec1a544b": 1
+  "25ec1a544b": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "sorte a sua por não precisar lidar com isso",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "esse aí vem com o histórico de busca limpo ou é caixa de surpresa kkk",
    "p": "concorda",
@@ -4788,6 +4785,11 @@
   },
   {
    "t": "bem vinda ao clube dos que aprendem na marra",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "gênio do mal que inventou essa taxa merece prêmio de criatividade",
    "p": "concorda",
    "r": 0
   }
@@ -6217,22 +6219,6 @@
   }
  ],
  "aberturas_post": {
-  "18108595124318110": [
-   "concordo mae e",
-   "com essa idade",
-   "23 ja ta",
-   "28 cada um",
-   "17 anos voce",
-   "19 ainda tem",
-   "18 ano novo",
-   "24 ja e",
-   "nossa que historia",
-   "cada fase tem",
-   "17 anos e",
-   "22 ja da",
-   "entendo cada um",
-   "meus sentimentos que"
-  ],
   "18104256290059815": [
    "entao se a",
    "o pix da",
@@ -6429,6 +6415,9 @@
   ],
   "18121728932087918": [
    "bem vinda ao"
+  ],
+  "18095490707200642": [
+   "genio do mal"
   ]
  },
  "shopee_checada": "2026-11-29|1",
