@@ -34,16 +34,18 @@
    "19:32"
   ],
   "produtos_feitos": 0,
-  "respostas": 45,
+  "respostas": 49,
   "por_post": {
-   "18099219389154598": 36,
+   "18099219389154598": 37,
    "18089878928333453": 2,
    "18140343922570774": 1,
    "18511459831097298": 1,
    "17930149875441374": 2,
    "18084539432446599": 1,
    "17883443532554004": 1,
-   "18137395321684087": 1
+   "18137395321684087": 1,
+   "17898984510427599": 1,
+   "17881898121632950": 2
   }
  },
  "posts": [
@@ -999,10 +1001,6 @@
   }
  ],
  "respondidos": [
-  "17901221562602014",
-  "17910373467519748",
-  "18125133149478031",
-  "17922121014221767",
   "17888794665468625",
   "18122631436930057",
   "17933821515142474",
@@ -3998,7 +3996,11 @@
   "17985045435126754",
   "18095644637288699",
   "18114520424523050",
-  "18119784224103711"
+  "18119784224103711",
+  "17885559255627409",
+  "18194712421407605",
+  "18579540388078763",
+  "17964349500257374"
  ],
  "hashes": [
   "24feb212059ae3d0a7f77728aca34da1",
@@ -4650,36 +4652,19 @@
   "173a78e65d": 1,
   "0ca3c4be85": 1,
   "5efc6070e3": 1,
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "2d457c714a": 1,
   "8b525af9f5": 1,
   "cc32f5ba2b": 1,
   "1c39bf4360": 1,
   "83ed5aa7ed": 1,
-  "8d904a9c54": 1
+  "8d904a9c54": 1,
+  "99c9ffff7a": 1,
+  "408a0b7464": 1,
+  "753f564647": 1
  },
  "reservas_checadas": "2026-11-28",
  "ultimas_respostas": [
-  {
-   "t": "verdade, o tempo voa e a gente só quer paz mesmo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "idade de ouro do aprendizado doméstico kkkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "quatro e nove ainda dá tempo de aprender o truque",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "justo, roupa amassada em casa é abraço e fora é estilo kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "terceirizar o problema com certeza é a decisão mais adulta que alguém pode tomar",
    "p": "concorda",
@@ -4809,6 +4794,26 @@
    "t": "guarde bem esse exemplar porque está valendo ouro",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "pode preparar o bolso porque a paz dura pouco kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "quem não pode arcar com a escolha deveria avisar antes de inventar moda",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "vr e auto preservação financeira em dia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "spray salvando vidas enquanto o ferro junta poeira kkkk",
+   "p": "ressalva",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6231,12 +6236,6 @@
   }
  ],
  "aberturas_post": {
-  "18177224197403425": [
-   "normal a logica"
-  ],
-  "18110220422195891": [
-   "puro marketing pra"
-  ],
   "17982223043925126": [
    "essa dica e"
   ],
@@ -6426,7 +6425,8 @@
    "home office e",
    "uma vez no",
    "com esse calor",
-   "guarde bem esse"
+   "guarde bem esse",
+   "spray salvando vidas"
   ],
   "18089878928333453": [
    "alguem precisa avisar",
@@ -6444,6 +6444,13 @@
   ],
   "18137395321684087": [
    "a avo no"
+  ],
+  "17898984510427599": [
+   "pode preparar o"
+  ],
+  "17881898121632950": [
+   "quem nao pode",
+   "vr e auto"
   ]
  },
  "shopee_checada": "2026-11-28|1",
