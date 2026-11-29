@@ -21,13 +21,14 @@
    "15:17"
   ],
   "produtos_feitos": 0,
-  "respostas": 11,
+  "respostas": 12,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 2,
    "18084539432446599": 1,
    "18129963307843637": 2,
-   "18123445850519708": 1
+   "18123445850519708": 1,
+   "18121728932087918": 1
   }
  },
  "posts": [
@@ -1018,7 +1019,6 @@
   }
  ],
  "respondidos": [
-  "18130543561703257",
   "17921979960225694",
   "18110456531607617",
   "17895683259414911",
@@ -4017,7 +4017,8 @@
   "18125312857987861",
   "18149589145603871",
   "18049660397838801",
-  "18027871502947143"
+  "18027871502947143",
+  "18132478528857474"
  ],
  "hashes": [
   "7243006a446ad877bcd193a7734f0b06",
@@ -4644,15 +4645,11 @@
   "e39abac984": 1,
   "bf126dc4fa": 1,
   "4829921e80": 1,
-  "cc5b5e5263": 2
+  "cc5b5e5263": 2,
+  "25ec1a544b": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "coragem nível extremo ligar o bicho sem formatar antes kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "sorte a sua por não precisar lidar com isso",
    "p": "neutra",
@@ -4796,6 +4793,11 @@
   {
    "t": "vou ter que procurar o mapa secreto dessas aí",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "bem vinda ao clube dos que aprendem na marra",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6224,18 +6226,6 @@
   }
  ],
  "aberturas_post": {
-  "17895434610685394": [
-   "tambem ja estou",
-   "verdade merece jantar",
-   "realmente parece jantar",
-   "pesou na balanca",
-   "voce leu rapido",
-   "shopee pelo menos",
-   "pelo menos o",
-   "pelo menos rir",
-   "acho que a",
-   "exato e se"
-  ],
   "18108595124318110": [
    "concordo mae e",
    "com essa idade",
@@ -6445,6 +6435,9 @@
   ],
   "18123445850519708": [
    "vou ter que"
+  ],
+  "18121728932087918": [
+   "bem vinda ao"
   ]
  },
  "shopee_checada": "2026-11-29|1",
