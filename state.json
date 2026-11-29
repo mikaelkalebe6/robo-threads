@@ -29,7 +29,8 @@
    "13:10",
    "14:38",
    "15:41",
-   "17:46"
+   "17:46",
+   "18:39"
   ],
   "produtos_feitos": 0,
   "respostas": 44,
@@ -45,24 +46,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17982223043925126",
-   "insp": "69d2f4ea0d",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: o verdadeiro teste do churrasqueiro não é o ponto da carne nem a picanha marmorizada, é a habilidade olímpica de desviar da fumaça maldita que parece ter GPS instalado só pra perseguir o olho esquerdo de quem tá pilotando a brasa.",
-   "quando": "2026-11-23T15:37:09.470949-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 90,
-    "likes": 4,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   }
-  },
   {
    "id": "17937764010148235",
    "insp": "927cd87598",
@@ -1013,6 +996,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: a pessoa me chama pro rolê às dez da noite e acha que eu vou descer do prédio de pijama rasgado só porque o Uber tá dando doze reais. Eu mandei no grupo que meu gato foi abduzido por um entregador do iFood e agora tô aqui comendo pão com gordura de bacon no escuro. Qual foi a mentira",
    "quando": "2026-11-28T19:07:08.995164-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17881898121632950",
+   "insp": "bfb39abc85",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Pagar a conta inteira no primeiro encontro não é gentileza e nem pressão, é investimento de alto risco. O maluco te leva pra comer sushi achando que vai fechar sociedade na minha alegria e sai de lá devendo no cheque especial e repensando as escolhas de vida porque eu pedi o hot r",
+   "quando": "2026-11-28T20:07:08.498556-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4019,7 +4010,6 @@
   "18114520424523050"
  ],
  "hashes": [
-  "7ac75076ef08c8f35b983c73bf9d4de6",
   "852463e8258e0081dde97c08bb30c3f4",
   "24feb212059ae3d0a7f77728aca34da1",
   "0b9227f7394841507ec01ef5b9d1d003",
@@ -4218,7 +4208,8 @@
   "dea9d1a21c9295aa9672934464094b0f",
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
   "3477a33f3ab04d5f3b88ccadb12ca651",
-  "ad089710b046edab57a14eb5bc0eab77"
+  "ad089710b046edab57a14eb5bc0eab77",
+  "d9b16024a04353824d12b41e7ccbf808"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4323,7 +4314,6 @@
   "87c4f84770": 1792503448.3913825,
   "693cca0994": 1792526849.6093185,
   "179d442b7d": 1792541279.5371044,
-  "bfb39abc85": 1792584447.8136292,
   "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
   "05099d6606": 1792600645.28981,
@@ -4629,7 +4619,8 @@
   "076d4def4f": 1795891086.1844144,
   "654bef73ca": 1795894693.514106,
   "fb886a59a7": 1795905491.657833,
-  "bc90ccda37": 1795907291.3106537
+  "bc90ccda37": 1795907291.3106537,
+  "bfb39abc85": 1795910885.8941896
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
