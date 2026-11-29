@@ -31,7 +31,8 @@
    "15:41",
    "17:46",
    "18:39",
-   "19:32"
+   "19:32",
+   "20:24"
   ],
   "produtos_feitos": 0,
   "respostas": 49,
@@ -49,38 +50,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18007073072846873",
-   "insp": "prod_40878630024",
-   "link": "",
-   "texto": "Achar coisa no escuro sem a luz do celular é um teste para os nervos 😂 Descobri essa lanterna tática super potente que ilumina até o fundo do quintal, olha como funciona 👀",
-   "quando": "2026-11-23T16:37:09.488042-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "40878630024",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "40878630024",
-    "nome": "Lanterna mais poderosa forte luz táctica tocha  grande  luz recarregável tocha de longo alcance",
-    "offerLink": "https://s.shopee.com.br/5fqXu0lRbd",
-    "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mmvl941zp43qe6",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 141,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-28"
-   },
-   "link_coment": "https://s.shopee.com.br/5fqXu0lRbd",
-   "link_em": "2026-11-24T11:07:09.724799-04:00",
-   "link_views": 0
-  },
   {
    "id": "18177224197403425",
    "insp": "db79935195",
@@ -997,6 +966,14 @@
    "link": "",
    "texto": "GENTE do céu, descobri que meu mecânico de confiança não é mecânico, é um sacerdote da caridade porque o homem me cobra um abraço e meio salário mínimo por cada parafuso solto. O pior é que ele jura por Deus que a junta da homocinética tá chorando e eu só consigo chorar junto vendo o boleto. O carro",
    "quando": "2026-11-28T20:37:09.251370-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18110176661363529",
+   "insp": "fbedf7f149",
+   "link": "",
+   "texto": "PESSOAS QUE VIAJAM MUITO: qual o sentido de gastar o FGTS inteiro pra ir pra Europa passar frio se a ex do meu ex foi pra Bangu e voltou noivada de um agiotas com direito a ensaio fotográfico na laje com drone",
+   "quando": "2026-11-28T22:07:07.530762-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4003,7 +3980,6 @@
   "17964349500257374"
  ],
  "hashes": [
-  "24feb212059ae3d0a7f77728aca34da1",
   "0b9227f7394841507ec01ef5b9d1d003",
   "277f9b3f956b07cc4812e9057e45a93c",
   "547da0819a9f64855b77544143d959d2",
@@ -4202,7 +4178,8 @@
   "3477a33f3ab04d5f3b88ccadb12ca651",
   "ad089710b046edab57a14eb5bc0eab77",
   "d9b16024a04353824d12b41e7ccbf808",
-  "09c158fcc4be6cdedcbe4e6b239866b3"
+  "09c158fcc4be6cdedcbe4e6b239866b3",
+  "3d4d6fec32e708cb716f2255ae086d12"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4214,7 +4191,6 @@
   "018fcf3621": 1790782693.9690814,
   "00c9530901": 1790798863.395636,
   "3ce988f7a6": 1790807853.3159423,
-  "fbedf7f149": 1790813252.2096584,
   "559f0792a7": 1790820449.309396,
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
@@ -4613,7 +4589,8 @@
   "fb886a59a7": 1795905491.657833,
   "bc90ccda37": 1795907291.3106537,
   "bfb39abc85": 1795910885.8941896,
-  "07137399ea": 1795912648.211848
+  "07137399ea": 1795912648.211848,
+  "fbedf7f149": 1795918090.6097612
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
