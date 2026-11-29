@@ -19,12 +19,12 @@
    "12:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 8,
+  "respostas": 9,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 1,
    "18084539432446599": 1,
-   "18129963307843637": 1
+   "18129963307843637": 2
   }
  },
  "posts": [
@@ -1035,7 +1035,6 @@
   }
  ],
  "respondidos": [
-  "18170905426458220",
   "17994308300840165",
   "17919094767244283",
   "18130543561703257",
@@ -4034,7 +4033,8 @@
   "17934975003164233",
   "18419708386080977",
   "17929896387430089",
-  "18125312857987861"
+  "18125312857987861",
+  "18149589145603871"
  ],
  "hashes": [
   "547da0819a9f64855b77544143d959d2",
@@ -4659,15 +4659,11 @@
   "6f52e1b1ba": 1,
   "3be0664b19": 1,
   "e39abac984": 1,
-  "bf126dc4fa": 1
+  "bf126dc4fa": 1,
+  "4829921e80": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "esse nível de detalhe aí já é quase engenharia civil aplicada à camisa kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "salvação de quem tem preguiça de brigar com o ferro kkkk",
    "p": "concorda",
@@ -4812,6 +4808,11 @@
    "t": "meia duzia de lugares seguros é quase um cofre forte particular kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "lista inteligente e sem risco de surpresa na hora da conta",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6458,7 +6459,8 @@
    "setor de criatividade"
   ],
   "18129963307843637": [
-   "meia duzia de"
+   "meia duzia de",
+   "lista inteligente e"
   ]
  },
  "shopee_checada": "2026-11-29|1",
