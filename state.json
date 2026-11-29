@@ -22,15 +22,16 @@
    "16:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 15,
   "por_post": {
    "18099219389154598": 5,
    "18067884689717094": 2,
    "18084539432446599": 1,
    "18129963307843637": 2,
-   "18123445850519708": 1,
+   "18123445850519708": 2,
    "18121728932087918": 1,
-   "18095490707200642": 1
+   "18095490707200642": 1,
+   "17898984510427599": 1
   }
  },
  "posts": [
@@ -1011,8 +1012,6 @@
   }
  ],
  "respondidos": [
-  "18110456531607617",
-  "17895683259414911",
   "18116683246815175",
   "18175097698444567",
   "17963483463207605",
@@ -4010,7 +4009,9 @@
   "18049660397838801",
   "18027871502947143",
   "18132478528857474",
-  "17897831139615792"
+  "17897831139615792",
+  "18360150589174781",
+  "18069665873510624"
  ],
  "hashes": [
   "470d9ac1e463ea4681664d708c850a2e",
@@ -4639,20 +4640,12 @@
   "4829921e80": 1,
   "cc5b5e5263": 2,
   "25ec1a544b": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "094bfe709c": 1,
+  "8b13fde964": 1
  },
  "reservas_checadas": "2026-11-29",
  "ultimas_respostas": [
-  {
-   "t": "esse aí vem com o histórico de busca limpo ou é caixa de surpresa kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "praticidade em primeiro lugar para economizar tempo precioso",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "economia de mensalidade e de paciência com aparelhos disputados",
    "p": "concorda",
@@ -4790,6 +4783,16 @@
   },
   {
    "t": "gênio do mal que inventou essa taxa merece prêmio de criatividade",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "um modelo que exige alma como garantia e choro na hora da vistoria",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "quatorze anos de acampamento raiz já dão direito a diploma de sobrevivência na selva",
    "p": "concorda",
    "r": 0
   }
@@ -6396,7 +6399,8 @@
    "a avo no"
   ],
   "17898984510427599": [
-   "pode preparar o"
+   "pode preparar o",
+   "um modelo que"
   ],
   "17881898121632950": [
    "quem nao pode",
@@ -6411,7 +6415,8 @@
    "lista inteligente e"
   ],
   "18123445850519708": [
-   "vou ter que"
+   "vou ter que",
+   "quatorze anos de"
   ],
   "18121728932087918": [
    "bem vinda ao"
