@@ -16,7 +16,8 @@
   ],
   "feitos": [
    "09:01",
-   "12:27"
+   "12:27",
+   "14:35"
   ],
   "produtos_feitos": 0,
   "respostas": 10,
@@ -28,24 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18129549358925799",
-   "insp": "e51c00ec33",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: academia lotada às 18h é o pior lugar pra paquerar. \n\nO cara chega perto com aquela respiração de maratona de 1998, todo suado, cheirando a osteossíntese mal resolvida e whey superfaturado, pra me soltar: licença, falta muito pra você terminar? Irmão, falta eu terminar de ter vont",
-   "quando": "2026-11-23T18:37:08.405004-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-23T23:37:08.855337-04:00",
-   "metricas": {
-    "views": 200,
-    "likes": 2,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-29"
-   }
-  },
   {
    "id": "18105525359539634",
    "insp": "88bd5be843",
@@ -1031,6 +1014,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só uma entrevista de emprego gourmet onde o RH te avalia pelo jeito que você come o risoto e no fim ainda te obriga a dividir o boleto do meu estresse.\n\nGarçom, traz um CV impresso e a carteira de trabalho por favor, porque pelo preço desse ",
    "quando": "2026-11-29T12:37:13.043670-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18123445850519708",
+   "insp": "b6e8893db8",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: praia é superestimada e cachoeira é muito melhor porque eu não tenho paciência para pagar trinta reais num queijo coalho que tem a mesma consistência de uma borracha escolar e ainda vem com a brisa do mar temperada a farofa alheia. Na cachoeira a única humilhação gratuita é o peix",
+   "quando": "2026-11-29T14:37:08.622821-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4037,7 +4028,6 @@
   "18049660397838801"
  ],
  "hashes": [
-  "547da0819a9f64855b77544143d959d2",
   "e293b47f68ec7021001ddabce69e0d1a",
   "7243006a446ad877bcd193a7734f0b06",
   "470d9ac1e463ea4681664d708c850a2e",
@@ -4236,7 +4226,8 @@
   "09c158fcc4be6cdedcbe4e6b239866b3",
   "3d4d6fec32e708cb716f2255ae086d12",
   "94aa8b87f0edd87603b554659c58f53f",
-  "acba927986319277db67b8827af1a2f8"
+  "acba927986319277db67b8827af1a2f8",
+  "37821643f45c8cf5ad2adf2083754f36"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4296,7 +4287,6 @@
   "c23c34d690": 1791563875.9416332,
   "da2a07512c": 1791576445.2365634,
   "6ab249fcf7": 1791580080.9198704,
-  "b6e8893db8": 1791637653.5574567,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
@@ -4647,7 +4637,8 @@
   "07137399ea": 1795912648.211848,
   "fbedf7f149": 1795918090.6097612,
   "6447474ad3": 1795957650.0188103,
-  "5f95698f56": 1795970252.0383604
+  "5f95698f56": 1795970252.0383604,
+  "b6e8893db8": 1795977490.6694424
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
