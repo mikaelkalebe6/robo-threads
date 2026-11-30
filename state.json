@@ -23,9 +23,10 @@
   ],
   "feitos": [
    "08:17",
-   "09:08"
+   "09:08",
+   "10:09"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 2,
   "por_post": {
    "18095490707200642": 1,
@@ -33,23 +34,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18167919508496666",
-   "insp": "c312178704",
-   "link": "",
-   "texto": "SEM MENTIR: vc já chorou no banheiro do trabalho e depois teve que voltar pra reunião fingindo que a alma não tinha saído do corpo há cinco minutos? eu juro que tava só limpando uma lágrima tática de ódio enquanto pensava se dava tempo de fingir um desmaio técnico ou se era melhor só aceitar o bolet",
-   "quando": "2026-11-24T12:37:09.371211-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 97,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18108595124318110",
    "insp": "3546666699",
@@ -951,7 +935,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "18123445850519708",
@@ -969,7 +953,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "18121728932087918",
@@ -987,7 +971,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "18095490707200642",
@@ -1005,7 +989,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "18122323537771323",
@@ -1023,7 +1007,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "17986787375897560",
@@ -1032,7 +1016,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
   },
   {
    "id": "18102053255658833",
@@ -1041,7 +1025,27 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
+   "viral_chk": "2026-11-30T10:37:11.078177-04:00"
+  },
+  {
+   "id": "18205272469344677",
+   "insp": "prod_58252352902",
+   "link": "",
+   "texto": "Parafusar qualquer coisa em casa sem ferramenta certa é pedir pra passar raiva, né? Descobri esse kit de pontas magnéticas que encaixam na chave elétrica e salvam demais qualquer aperto rápido. Olha como funciona na foto.",
+   "quando": "2026-11-30T10:37:11.078177-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "58252352902",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "58252352902",
+    "nome": "Kit 6 Ponta Bits Magnéticas K5 Ph2 Philips Alta Dureza e RImpactos Para Chaves Elétricas",
+    "offerLink": "https://s.shopee.com.br/9zziECKPz9",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-ml7mqp1vun7q8b",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -6682,7 +6686,7 @@
   "19398319317": "2026-11-08T10:07:08.515790-04:00",
   "58217409342": "2026-11-08T07:07:08.627425-04:00",
   "22898397694": "2026-11-08T07:07:08.627425-04:00",
-  "58252352902": "2026-11-15T07:07:08.908196-04:00",
+  "58252352902": "2026-11-30T10:37:11.078177-04:00",
   "58219306819": "2026-11-15T07:07:08.908196-04:00",
   "58268112796": "2026-11-19T14:37:12.011394-04:00",
   "58262895607": "2026-11-20T07:07:08.271040-04:00",
