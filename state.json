@@ -22,7 +22,8 @@
    "18:58"
   ],
   "feitos": [
-   "08:17"
+   "08:17",
+   "09:08"
   ],
   "produtos_feitos": 0,
   "respostas": 1,
@@ -31,23 +32,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18001477658829260",
-   "insp": "55ca636ebf",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: o cara lembra que você comentou numa terça-feira chuvosa de 2022 que não gosta de coentro, mas esquece o próprio aniversário e jura que a ex era só uma amiga chamada Cleide que morava com ele. O algoritmo da memória seletiva masculina é fascinante. Qual foi o nível de loucura do ",
-   "quando": "2026-11-24T11:37:10.356229-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 96,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18167919508496666",
    "insp": "c312178704",
@@ -966,7 +950,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   },
   {
    "id": "18123445850519708",
@@ -984,7 +968,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   },
   {
    "id": "18121728932087918",
@@ -1002,7 +986,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   },
   {
    "id": "18095490707200642",
@@ -1020,7 +1004,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   },
   {
    "id": "18122323537771323",
@@ -1038,7 +1022,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   },
   {
    "id": "17986787375897560",
@@ -1047,7 +1031,16 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T09:07:14.114182-04:00"
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+  },
+  {
+   "id": "18102053255658833",
+   "insp": "875bf2eafc",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
+   "quando": "2026-11-30T09:37:09.434083-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
   }
  ],
  "respondidos": [
@@ -4053,7 +4046,6 @@
   "18120387686104504"
  ],
  "hashes": [
-  "a7dc9cf986dd24cb1180682eb4dd9e4b",
   "886a5d53b71080c7c031b7788ddbc35b",
   "f96b47c62257d888a31d31133d381397",
   "92bc2a2aff9278af8c3c1cd43bab090d",
@@ -4252,7 +4244,8 @@
   "8ec596fa2c6713855d2efcf0693302c2",
   "c4dafcfafbe48665710fc89764907c56",
   "eb0bcebda60edc5bfde91e10bc6ba0dc",
-  "45d120f94ca170fa6ec58882af1923a2"
+  "45d120f94ca170fa6ec58882af1923a2",
+  "43bbcdb44f7381384ad165db2e93040b"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4434,7 +4427,6 @@
   "db72a20743": 1793830093.6415808,
   "639172332f": 1793833650.1521714,
   "a31c102c39": 1793835454.8069456,
-  "875bf2eafc": 1793840853.2072334,
   "5a9e2b25eb": 1793844494.0635777,
   "9f951d595e": 1793884092.7530274,
   "69ff1de9c3": 1793896661.0702653,
@@ -4663,7 +4655,8 @@
   "75f882533b": 1795981052.3609529,
   "f7a0caefa7": 1795984691.3717296,
   "4c2ec95c55": 1795993663.736449,
-  "bf83cca91b": 1796042289.2018828
+  "bf83cca91b": 1796042289.2018828,
+  "875bf2eafc": 1796045847.5087123
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
