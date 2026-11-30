@@ -31,9 +31,10 @@
    "14:46",
    "15:29",
    "16:13",
-   "17:32"
+   "17:32",
+   "18:58"
   ],
-  "produtos_feitos": 2,
+  "produtos_feitos": 3,
   "respostas": 7,
   "por_post": {
    "18095490707200642": 1,
@@ -43,23 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18350454295249300",
-   "insp": "83111fe9a4",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a taxa de \"material de uso coletivo\" na lista da escola inclui o meu salário inteiro ou eu ainda preciso pagar o aluguel?",
-   "quando": "2026-11-25T11:07:12.450328-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 362,
-    "likes": 5,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18080062685773379",
    "insp": "ae1c8a29b8",
@@ -897,7 +881,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "17986787375897560",
@@ -906,7 +890,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18102053255658833",
@@ -915,7 +899,7 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18205272469344677",
@@ -944,7 +928,7 @@
    "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
    "quando": "2026-11-30T11:37:08.985880-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18121410472794580",
@@ -953,7 +937,7 @@
    "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qua",
    "quando": "2026-11-30T13:37:09.710428-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18091844141320147",
@@ -962,7 +946,7 @@
    "texto": "SEJAM SINCEROS: \n\nEle: aconteceu alguma coisa grave?\nEu: não, besteira, só um resumo rápido do meu dia.\n*áudio de 07:42*\n\nEle: você me mandou um episódio do Linha Direta? Tem introdução dramática, choro no minuto dois e você parando pra tossir e xingar a fatura do cartão.\nEu: pula pro 4:15 que é qua",
    "quando": "2026-11-30T14:07:09.732237-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18191505934418350",
@@ -991,7 +975,7 @@
    "texto": "DÚVIDA SINCERA: alguém aqui já teve coragem de criar perfil no meu patrocínio ou todo mundo só usa o app pra descobrir que o ex tá namorando uma universitária fã de Coldplay que chama ele de daddy?",
    "quando": "2026-11-30T15:37:09.135364-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "17993364939087428",
@@ -1000,7 +984,7 @@
    "texto": "Carro manual é tipo ex tóxico, você sofre, chora na ladeira, mas pelo menos tem total controle de quando vai dar a merda. Automático é a paz de espírito da terapia em dia. Escolhem qual lado do caos?",
    "quando": "2026-11-30T17:07:08.357980-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
   {
    "id": "18118797476155189",
@@ -1009,7 +993,27 @@
    "texto": "OPINIÃO IMPOPULAR: Fingir que tá ocupada respondendo boleto no meio da pista de dança só pro boy achar que você é CEO de startup é o ápice do marketing pessoal do desespero. O pior é que o infeliz acha chique, quando na verdade eu só tô ignorando a mensagem dele com elegância enquanto calculo se o m",
    "quando": "2026-11-30T17:37:09.015251-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T18:37:09.539884-04:00"
+   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
+  },
+  {
+   "id": "17958811131337778",
+   "insp": "prod_20299662924",
+   "link": "",
+   "texto": "Treinar abdominal em casa sem prender o pé em nenhum lugar é quase impossível, né? 😂 Descobri esse suporte com ventosa que gruda no chão de verdade e dá pra ajustar a altura pra não machucar o joelho. Olha como funciona na foto 👀",
+   "quando": "2026-11-30T19:07:08.296355-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "20299662924",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "20299662924",
+    "nome": "Portátil Abdominais Ventosas Fortes 3 Ajustes | Protege Barriga/Joelhos | Casa/Academia /Resistente V2",
+    "offerLink": "https://s.shopee.com.br/6fjGG5x6Qu",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg93czpmz30ld9",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -6664,7 +6668,8 @@
   "58262895607": "2026-11-20T07:07:08.271040-04:00",
   "22798433097": "2026-11-19T15:37:09.533239-04:00",
   "58202821764": "2026-11-23T11:37:11.482435-04:00",
-  "40878630024": "2026-11-24T11:07:09.724799-04:00"
+  "40878630024": "2026-11-24T11:07:09.724799-04:00",
+  "20299662924": "2026-11-30T19:07:08.296355-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
