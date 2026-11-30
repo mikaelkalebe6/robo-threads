@@ -25,7 +25,8 @@
    "08:17",
    "09:08",
    "10:09",
-   "11:25"
+   "11:25",
+   "12:35"
   ],
   "produtos_feitos": 1,
   "respostas": 4,
@@ -36,23 +37,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18477460000137963",
-   "insp": "1a4df9fa8d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual é a palavra da sua região que quem é de fora acha que é ofensa federal mas na verdade é só vírgula? \n\nMeu ex tentou me processar por danos morais porque eu chamei ele de desmantelado no meio de uma discussão sobre quem ia pagar a conta do drive-thru do McDonalds. O juiz deve ter",
-   "quando": "2026-11-24T14:37:08.645976-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 488,
-    "likes": 4,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18104256290059815",
    "insp": "112111ad3e",
@@ -938,7 +922,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "18121728932087918",
@@ -956,7 +940,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "18095490707200642",
@@ -974,7 +958,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "18122323537771323",
@@ -992,7 +976,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "17986787375897560",
@@ -1001,7 +985,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "18102053255658833",
@@ -1010,7 +994,7 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   },
   {
    "id": "18205272469344677",
@@ -1039,7 +1023,16 @@
    "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
    "quando": "2026-11-30T11:37:08.985880-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T13:07:10.388389-04:00"
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
+  },
+  {
+   "id": "18121410472794580",
+   "insp": "4322eb9d04",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qua",
+   "quando": "2026-11-30T13:37:09.710428-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-11-30T13:37:09.710428-04:00"
   }
  ],
  "respondidos": [
@@ -4045,7 +4038,6 @@
   "18156290908536992"
  ],
  "hashes": [
-  "f96b47c62257d888a31d31133d381397",
   "92bc2a2aff9278af8c3c1cd43bab090d",
   "b626f2b237fd143d8da1b89dcb6e05d0",
   "e37a8800614c5096bae2c63e0d2ce755",
@@ -4244,7 +4236,8 @@
   "eb0bcebda60edc5bfde91e10bc6ba0dc",
   "45d120f94ca170fa6ec58882af1923a2",
   "43bbcdb44f7381384ad165db2e93040b",
-  "3f0298a8726f940ff729714060808af2"
+  "3f0298a8726f940ff729714060808af2",
+  "2e871691e9ccdaed561c37c1d0b41f49"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4317,7 +4310,6 @@
   "e849a7e6a9": 1791985050.7143126,
   "89cdd01f02": 1792006647.4343123,
   "613abd5c08": 1792067892.1591535,
-  "4322eb9d04": 1792159645.6739976,
   "ee7378f2f0": 1792165044.1035805,
   "30e1771c4d": 1792172245.717424,
   "cbd68162a7": 1792260488.221213,
@@ -4655,7 +4647,8 @@
   "4c2ec95c55": 1795993663.736449,
   "bf83cca91b": 1796042289.2018828,
   "875bf2eafc": 1796045847.5087123,
-  "0127d41120": 1796053052.9437
+  "0127d41120": 1796053052.9437,
+  "4322eb9d04": 1796060251.868368
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
