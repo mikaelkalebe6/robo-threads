@@ -21,7 +21,9 @@
    "14:46",
    "18:58"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:17"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -29,23 +31,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18193383811412366",
-   "insp": "d7e44e025a",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: a minha honestidade sincericida já me fez perder a melhor amiga porque eu avisei que o boy dela parecia o boneco Olindo de Olinda depois de uma ressaca moral e a criatura achou ofensa pessoal, sendo que eu tava fazendo um favor pra humanidade. Quem aqui já perdeu amizade por fala",
-   "quando": "2026-11-24T09:37:09.945208-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 120,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18001477658829260",
    "insp": "55ca636ebf",
@@ -963,7 +948,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
   {
    "id": "18129963307843637",
@@ -981,7 +966,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
   {
    "id": "18123445850519708",
@@ -999,7 +984,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
   {
    "id": "18121728932087918",
@@ -1017,7 +1002,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
   {
    "id": "18095490707200642",
@@ -1035,7 +1020,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
   {
    "id": "18122323537771323",
@@ -1053,7 +1038,16 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T08:07:11.969163-04:00"
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
+  },
+  {
+   "id": "17986787375897560",
+   "insp": "bf83cca91b",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
+   "quando": "2026-11-30T08:37:09.002565-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   }
  ],
  "respondidos": [
@@ -4059,7 +4053,6 @@
   "18120387686104504"
  ],
  "hashes": [
-  "e3ebeb458d7e196ef9c3bfcc6f34a63b",
   "a7dc9cf986dd24cb1180682eb4dd9e4b",
   "886a5d53b71080c7c031b7788ddbc35b",
   "f96b47c62257d888a31d31133d381397",
@@ -4258,7 +4251,8 @@
   "37821643f45c8cf5ad2adf2083754f36",
   "8ec596fa2c6713855d2efcf0693302c2",
   "c4dafcfafbe48665710fc89764907c56",
-  "eb0bcebda60edc5bfde91e10bc6ba0dc"
+  "eb0bcebda60edc5bfde91e10bc6ba0dc",
+  "45d120f94ca170fa6ec58882af1923a2"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4299,7 +4293,6 @@
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
-  "bf83cca91b": 1791383893.0639527,
   "0edf5745b6": 1791389239.8850503,
   "e9173b96df": 1791394644.6266675,
   "59c16f2082": 1791403651.236615,
@@ -4669,7 +4662,8 @@
   "b6e8893db8": 1795977490.6694424,
   "75f882533b": 1795981052.3609529,
   "f7a0caefa7": 1795984691.3717296,
-  "4c2ec95c55": 1795993663.736449
+  "4c2ec95c55": 1795993663.736449,
+  "bf83cca91b": 1796042289.2018828
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
