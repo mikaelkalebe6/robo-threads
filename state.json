@@ -28,7 +28,8 @@
    "11:25",
    "12:35",
    "13:54",
-   "14:46"
+   "14:46",
+   "15:29"
   ],
   "produtos_feitos": 2,
   "respostas": 4,
@@ -39,23 +40,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18649654579060705",
-   "insp": "90498c5f32",
-   "link": "",
-   "texto": "ME CONTA: qual foi o encontro mais desastroso que vocês já tiveram? O meu achou que era boa ideia me levar para comer pastel de feira e na hora de pagar disse que esqueceu a carteira, o pix e a dignidade, mas pelo menos sobrou o caldinho de cana pra lavar a alma. Qual o nível de humilhação que vocês",
-   "quando": "2026-11-24T20:07:16.298913-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 213,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "17872733940660048",
    "insp": "7fff0e06da",
@@ -908,7 +892,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18095490707200642",
@@ -926,7 +910,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18122323537771323",
@@ -944,7 +928,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "17986787375897560",
@@ -953,7 +937,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18102053255658833",
@@ -962,7 +946,7 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18205272469344677",
@@ -991,7 +975,7 @@
    "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
    "quando": "2026-11-30T11:37:08.985880-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18121410472794580",
@@ -1000,7 +984,7 @@
    "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qua",
    "quando": "2026-11-30T13:37:09.710428-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18091844141320147",
@@ -1009,7 +993,7 @@
    "texto": "SEJAM SINCEROS: \n\nEle: aconteceu alguma coisa grave?\nEu: não, besteira, só um resumo rápido do meu dia.\n*áudio de 07:42*\n\nEle: você me mandou um episódio do Linha Direta? Tem introdução dramática, choro no minuto dois e você parando pra tossir e xingar a fatura do cartão.\nEu: pula pro 4:15 que é qua",
    "quando": "2026-11-30T14:07:09.732237-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-11-30T15:07:09.390065-04:00"
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
   {
    "id": "18191505934418350",
@@ -1030,6 +1014,15 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mot67lu3i1og8d",
     "campanha": ""
    }
+  },
+  {
+   "id": "18396974464231504",
+   "insp": "34b48535d3",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: alguém aqui já teve coragem de criar perfil no meu patrocínio ou todo mundo só usa o app pra descobrir que o ex tá namorando uma universitária fã de Coldplay que chama ele de daddy?",
+   "quando": "2026-11-30T15:37:09.135364-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   }
  ],
  "respondidos": [
@@ -4035,7 +4028,6 @@
   "18156290908536992"
  ],
  "hashes": [
-  "b626f2b237fd143d8da1b89dcb6e05d0",
   "e37a8800614c5096bae2c63e0d2ce755",
   "911a680118913ef6a7c8b291ed9fdd92",
   "564f8ff3c2e789286aa9119c2f273e06",
@@ -4234,7 +4226,8 @@
   "43bbcdb44f7381384ad165db2e93040b",
   "3f0298a8726f940ff729714060808af2",
   "2e871691e9ccdaed561c37c1d0b41f49",
-  "9a92cbf3c29a21f2dc04665a7d8682bd"
+  "9a92cbf3c29a21f2dc04665a7d8682bd",
+  "4b3ad024d77036debbc9f4de90688ad2"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4410,7 +4403,6 @@
   "b8bafc8bd6": 1793797665.4475825,
   "db1e9eddc7": 1793803052.0079184,
   "35da4326cb": 1793812060.853649,
-  "34b48535d3": 1793817501.0267892,
   "db72a20743": 1793830093.6415808,
   "639172332f": 1793833650.1521714,
   "a31c102c39": 1793835454.8069456,
@@ -4645,7 +4637,8 @@
   "875bf2eafc": 1796045847.5087123,
   "0127d41120": 1796053052.9437,
   "4322eb9d04": 1796060251.868368,
-  "095d3d6cd4": 1796062058.5304782
+  "095d3d6cd4": 1796062058.5304782,
+  "34b48535d3": 1796067468.586944
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
