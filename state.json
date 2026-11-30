@@ -26,9 +26,10 @@
    "09:08"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18095490707200642": 1
+   "18095490707200642": 1,
+   "18102053255658833": 1
   }
  },
  "posts": [
@@ -950,7 +951,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "18123445850519708",
@@ -968,7 +969,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "18121728932087918",
@@ -986,7 +987,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "18095490707200642",
@@ -1004,7 +1005,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "18122323537771323",
@@ -1022,7 +1023,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "17986787375897560",
@@ -1031,7 +1032,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   },
   {
    "id": "18102053255658833",
@@ -1040,11 +1041,10 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T09:37:09.434083-04:00"
+   "viral_chk": "2026-11-30T10:07:14.905085-04:00"
   }
  ],
  "respondidos": [
-  "17963483463207605",
   "18100388207265622",
   "18066577313788002",
   "17957195217252874",
@@ -4043,7 +4043,8 @@
   "18360150589174781",
   "18069665873510624",
   "17999505327111387",
-  "18120387686104504"
+  "18120387686104504",
+  "18030970109864102"
  ],
  "hashes": [
   "886a5d53b71080c7c031b7788ddbc35b",
@@ -4661,15 +4662,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-11-30",
-  "fa7c217d9e": 1
+  "fa7c217d9e": 1,
+  "581f204f65": 1
  },
  "reservas_checadas": "2026-11-30",
  "ultimas_respostas": [
-  {
-   "t": "começar cedo assim é garantia de virar mestre na arte do ferro kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "esse aí deve estar escondido junto com as meias que somem na lavagem kkk",
    "p": "concorda",
@@ -4814,6 +4811,11 @@
    "t": "inflation update em formato equino",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "anteciparam o prazo de validade em dez anos kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6246,12 +6248,6 @@
   }
  ],
  "aberturas_post": {
-  "18104256290059815": [
-   "entao se a",
-   "o pix da",
-   "saindo entao mas",
-   "vassoura na mao"
-  ],
   "17922516261454597": [
    "entendo essas baterias"
   ],
@@ -6449,6 +6445,9 @@
   "18095490707200642": [
    "genio do mal",
    "inflation update em"
+  ],
+  "18102053255658833": [
+   "anteciparam o prazo"
   ]
  },
  "shopee_checada": "2026-11-30|1",
