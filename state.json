@@ -29,7 +29,8 @@
    "12:35",
    "13:54",
    "14:46",
-   "15:29"
+   "15:29",
+   "16:13"
   ],
   "produtos_feitos": 2,
   "respostas": 4,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17872733940660048",
-   "insp": "7fff0e06da",
-   "link": "",
-   "texto": "SEM MENTIR: o que te faz perder a vontade de trabalhar num lugar? \n\nPara mim é quando o chefe manda mensagem meia-noite falando que \"somos uma família\" e no dia seguinte esquece de pagar o vale-refeição porque a família dele foi viajar para Miami. O pior nem é o calote, é ter que fingir que acha o g",
-   "quando": "2026-11-24T21:07:08.078642-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 149,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-11-30"
-   }
-  },
   {
    "id": "18170033248489408",
    "insp": "f1481a1658",
@@ -928,7 +912,7 @@
     "shares": 0,
     "em": "2026-11-30"
    },
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "17986787375897560",
@@ -937,7 +921,7 @@
    "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
    "quando": "2026-11-30T08:37:09.002565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "18102053255658833",
@@ -946,7 +930,7 @@
    "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
    "quando": "2026-11-30T09:37:09.434083-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "18205272469344677",
@@ -975,7 +959,7 @@
    "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
    "quando": "2026-11-30T11:37:08.985880-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "18121410472794580",
@@ -984,7 +968,7 @@
    "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qua",
    "quando": "2026-11-30T13:37:09.710428-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "18091844141320147",
@@ -993,7 +977,7 @@
    "texto": "SEJAM SINCEROS: \n\nEle: aconteceu alguma coisa grave?\nEu: não, besteira, só um resumo rápido do meu dia.\n*áudio de 07:42*\n\nEle: você me mandou um episódio do Linha Direta? Tem introdução dramática, choro no minuto dois e você parando pra tossir e xingar a fatura do cartão.\nEu: pula pro 4:15 que é qua",
    "quando": "2026-11-30T14:07:09.732237-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   },
   {
    "id": "18191505934418350",
@@ -1022,7 +1006,16 @@
    "texto": "DÚVIDA SINCERA: alguém aqui já teve coragem de criar perfil no meu patrocínio ou todo mundo só usa o app pra descobrir que o ex tá namorando uma universitária fã de Coldplay que chama ele de daddy?",
    "quando": "2026-11-30T15:37:09.135364-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T16:37:10.951603-04:00"
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
+  },
+  {
+   "id": "17993364939087428",
+   "insp": "311cd408b3",
+   "link": "",
+   "texto": "Carro manual é tipo ex tóxico, você sofre, chora na ladeira, mas pelo menos tem total controle de quando vai dar a merda. Automático é a paz de espírito da terapia em dia. Escolhem qual lado do caos?",
+   "quando": "2026-11-30T17:07:08.357980-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-11-30T17:07:08.357980-04:00"
   }
  ],
  "respondidos": [
@@ -4028,7 +4021,6 @@
   "18156290908536992"
  ],
  "hashes": [
-  "e37a8800614c5096bae2c63e0d2ce755",
   "911a680118913ef6a7c8b291ed9fdd92",
   "564f8ff3c2e789286aa9119c2f273e06",
   "a9af82aab64156013a0958dc497d3817",
@@ -4227,7 +4219,8 @@
   "3f0298a8726f940ff729714060808af2",
   "2e871691e9ccdaed561c37c1d0b41f49",
   "9a92cbf3c29a21f2dc04665a7d8682bd",
-  "4b3ad024d77036debbc9f4de90688ad2"
+  "4b3ad024d77036debbc9f4de90688ad2",
+  "4c3b606f6d29f63f9aabad0f72077d49"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4369,7 +4362,6 @@
   "1fd8d1a0a2": 1793284700.7855046,
   "6fc3351715": 1793365691.5429385,
   "ff37b68cb2": 1793376490.7384787,
-  "311cd408b3": 1793383691.4343736,
   "3d3928277d": 1793385489.4548943,
   "7ef1d6fca0": 1793394450.0635054,
   "a323f41843": 1793398044.5965128,
@@ -4638,7 +4630,8 @@
   "0127d41120": 1796053052.9437,
   "4322eb9d04": 1796060251.868368,
   "095d3d6cd4": 1796062058.5304782,
-  "34b48535d3": 1796067468.586944
+  "34b48535d3": 1796067468.586944,
+  "311cd408b3": 1796072855.9405034
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
