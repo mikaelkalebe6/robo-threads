@@ -23,8 +23,10 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "17993364939087428": 1
+  }
  },
  "posts": [
   {
@@ -1104,7 +1106,6 @@
   }
  ],
  "respondidos": [
-  "17904588165577260",
   "17965355264980504",
   "17990423526061273",
   "18113988581111639",
@@ -4103,7 +4104,8 @@
   "18080012924474011",
   "18112000415249221",
   "18656245252019523",
-  "18041486699896392"
+  "18041486699896392",
+  "18122265428017779"
  ],
  "hashes": [
   "cea5931d51d05082eccd97f38186fa33",
@@ -4720,15 +4722,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-01"
+  "_data": "2026-12-01",
+  "ecfaac4930": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "guarde bem esse exemplar porque está valendo ouro",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "pode preparar o bolso porque a paz dura pouco kkkkk",
    "p": "concorda",
@@ -4873,6 +4871,11 @@
    "t": "dois anos de atraso prolongado é muita dedicação à causa kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "joelho não aguenta esse tipo de desgaste diário",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6469,7 +6472,8 @@
    "saude mental agradece",
    "ate pegar o",
    "esse paralelo com",
-   "coragem pura de"
+   "coragem pura de",
+   "joelho nao aguenta"
   ],
   "18511422604097892": [
    "dois anos de"
