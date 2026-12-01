@@ -24,33 +24,17 @@
   "feitos": [
    "08:04",
    "08:57",
-   "09:48"
+   "09:48",
+   "10:48"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
    "17993364939087428": 1,
-   "18110190863203837": 1
+   "18110190863203837": 2
   }
  },
  "posts": [
-  {
-   "id": "18097375628171262",
-   "insp": "7e236666a4",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: vocês preferem ganhar dez mil por mês tendo que aturar um chefe que parece o capeta em dia de TPM ou ganhar um salário mínimo trabalhando num lugar onde o único problema é que a cafeteira tem espírito de porco?",
-   "quando": "2026-11-25T21:37:13.173679-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 80,
-    "likes": 0,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18154923289555134",
    "insp": "8afd53c3f1",
@@ -1084,10 +1068,17 @@
    "texto": "OPINIÃO IMPOPULAR: Receber ligação do mozão sem aviso prévio deveria ser considerado tentativa de homicídio culposo por susto. O coração já vai parar achando que é IA clonando voz pra aplicar golpe no Pix ou que a vizinha fofoqueira mandou a foto da nossa briga na feira pro grupo da família. Quer fa",
    "quando": "2026-12-01T10:07:11.108648-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18124116131073992",
+   "insp": "f9515d2675",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: quem toma café puro amargo de manhã cedo não é forte, é uma pessoa ferida pela vida que desconta no paladar e precisa de terapia urgente. O café tem que virar uma sobremesa aceitável perante a lei, com tanto açúcar que a colher quase trava em pé. Afinal, a vida já é um boleto venc",
+   "quando": "2026-12-01T11:07:11.570595-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17990423526061273",
   "18113988581111639",
   "17865406308679787",
   "18102853253213857",
@@ -4086,10 +4077,10 @@
   "18656245252019523",
   "18041486699896392",
   "18122265428017779",
-  "18377768314210048"
+  "18377768314210048",
+  "18112625990110385"
  ],
  "hashes": [
-  "caa8a288d92f15b09e53d9600da934f9",
   "1ab8dfb5aa92f53340fe0cfdc0f6ca4e",
   "af61da327e90caa5e9d542a22aaaee51",
   "2c1a24d88e35b2274d943159e207c783",
@@ -4288,7 +4279,8 @@
   "f1e4579e46e6f08e3962bd7b470594a9",
   "86368620cb104ab1d95056ae97e68d27",
   "01af28d4b91b26245efa8b984fed2138",
-  "7c73577205433cca43ac7b62e402c103"
+  "7c73577205433cca43ac7b62e402c103",
+  "eccbc1cb6f5c8d5d4304f0a91c575ed5"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4306,7 +4298,6 @@
   "f31593e501": 1790897845.9699235,
   "a43cbb8320": 1790901451.134189,
   "02a5d6ab73": 1790905052.903709,
-  "f9515d2675": 1790942852.9562535,
   "0de75da121": 1790953680.934701,
   "ff377f4a44": 1790960890.434097,
   "e66fb581d1": 1790964490.8074522,
@@ -4699,21 +4690,18 @@
   "b8bafc8bd6": 1796087267.2396386,
   "3b58803009": 1796130481.6138184,
   "927cd87598": 1796132249.5768049,
-  "615229a3f1": 1796134076.180244
+  "615229a3f1": 1796134076.180244,
+  "f9515d2675": 1796137650.613674
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-01",
   "ecfaac4930": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "050637a8c0": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "quem não pode arcar com a escolha deveria avisar antes de inventar moda",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "vr e auto preservação financeira em dia",
    "p": "concorda",
@@ -4858,6 +4846,11 @@
    "t": "o frete da desfeita saiu mais caro que o CD kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "financiamento próprio disfarçado de presente é o ápice do empreendedorismo kkkkkkkkkkk",
+   "p": "concorda",
+   "r": 3
   }
  ],
  "minhas_respostas": {
@@ -6463,7 +6456,8 @@
    "dois anos de"
   ],
   "18110190863203837": [
-   "o frete da"
+   "o frete da",
+   "financiamento proprio disfarcado"
   ]
  },
  "shopee_checada": "2026-12-01|1",
