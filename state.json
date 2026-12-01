@@ -30,7 +30,8 @@
    "13:35",
    "14:33",
    "15:38",
-   "16:25"
+   "16:25",
+   "17:28"
   ],
   "produtos_feitos": 0,
   "respostas": 6,
@@ -41,23 +42,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18355495063280659",
-   "insp": "dd26d54eba",
-   "link": "",
-   "texto": "GENTE SOCORRO o corno contemporâneo evoluiu de nível\n\ndescobri que a vizinha cancelou o bloco de notas do celular e voltou a usar caderninho de brochura com capa da Tilibra pra anotar a escala dupla dos dois namorados \n\na desculpa da infiel é que o analógico tem mais charme e não deixa histórico no ",
-   "quando": "2026-11-26T15:07:09.747360-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 162,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "17888648265510957",
    "insp": "7bb5b555f8",
@@ -1039,6 +1023,14 @@
    "link": "",
    "texto": "A pior traição que existe no Brasil não é nem descobrir mensagem no direct, é você morder uma suposta bergamota e descobrir que ela é seca, fedida, tem trinta caroços e o gosto exato de uma borracha escolar derretida. O pior é que a vizinha ainda jurou que era mexerica doce. Quem inventou de dar trê",
    "quando": "2026-12-01T18:07:15.977251-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18090670157686844",
+   "insp": "e5954341f1",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Nenhuma mulher flerta tão bem quanto uma mulher casada que resolveu testar o limite do universo no mercado sabendo que o marido esqueceu a lista no carro. O nível de elegância é tanto que ela consegue comprar três abobrinhas e trocar a chave do meu apartamento mentalmente usando s",
+   "quando": "2026-12-01T18:37:10.001277-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4045,7 +4037,6 @@
   "17905478190378648"
  ],
  "hashes": [
-  "18e7b17b8f4af3de8e2a7b3029e1f684",
   "8e371784e78406ddcfe0e07ddb8837a2",
   "baa4b1ff73c6f7ca5f8ab1d8e397c0b6",
   "fa481f9534b5a57187b0e347239f1f5f",
@@ -4244,7 +4235,8 @@
   "8ae571e5ca782e92574330fd197a9428",
   "7c0df9556a2d5349b1fef47a9d2ed343",
   "b77eca805ab19f693515d6b12a4fd75f",
-  "8c78c946bb2e0324b3387f74dafa41ff"
+  "8c78c946bb2e0324b3387f74dafa41ff",
+  "11b62404b47c83c7aefdac8e03885844"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4436,7 +4428,6 @@
   "16918d1a30": 1794065843.5841568,
   "a6880f3186": 1794071293.8193247,
   "da0bcb8dad": 1794082048.1856525,
-  "e5954341f1": 1794087491.8681405,
   "a6bd76aea8": 1794092891.9429147,
   "d0c13e0048": 1794096444.7129052,
   "66f806d7b8": 1794141490.8668044,
@@ -4655,7 +4646,8 @@
   "40d9bc7aa4": 1796146648.967229,
   "cbd68162a7": 1796152045.7227929,
   "d97c7d9c44": 1796161086.249099,
-  "9251fb6a0d": 1796162898.0412755
+  "9251fb6a0d": 1796162898.0412755,
+  "e5954341f1": 1796164688.6254919
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
