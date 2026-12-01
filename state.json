@@ -28,10 +28,11 @@
    "10:48"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "17993364939087428": 1,
-   "18110190863203837": 2
+   "18110190863203837": 2,
+   "18124116131073992": 1
   }
  },
  "posts": [
@@ -1079,7 +1080,6 @@
   }
  ],
  "respondidos": [
-  "18113988581111639",
   "17865406308679787",
   "18102853253213857",
   "17930305920409981",
@@ -4078,7 +4078,8 @@
   "18041486699896392",
   "18122265428017779",
   "18377768314210048",
-  "18112625990110385"
+  "18112625990110385",
+  "18041203268656110"
  ],
  "hashes": [
   "1ab8dfb5aa92f53340fe0cfdc0f6ca4e",
@@ -4698,15 +4699,11 @@
   "_data": "2026-12-01",
   "ecfaac4930": 1,
   "5a4f6559c6": 1,
-  "050637a8c0": 1
+  "050637a8c0": 1,
+  "7b72767158": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "vr e auto preservação financeira em dia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "spray salvando vidas enquanto o ferro junta poeira kkkk",
    "p": "ressalva",
@@ -4851,6 +4848,11 @@
    "t": "financiamento próprio disfarçado de presente é o ápice do empreendedorismo kkkkkkkkkkk",
    "p": "concorda",
    "r": 3
+  },
+  {
+   "t": "sobrevivente de guerra do paladar",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6298,12 +6300,6 @@
   }
  ],
  "aberturas_post": {
-  "18170033248489408": [
-   "verdade o almoco",
-   "vinagre pelo menos",
-   "nossa que choque",
-   "obrigado pela drible"
-  ],
   "18080062685773379": [
    "esse meio tempo"
   ],
@@ -6458,6 +6454,9 @@
   "18110190863203837": [
    "o frete da",
    "financiamento proprio disfarcado"
+  ],
+  "18124116131073992": [
+   "sobrevivente de guerra"
   ]
  },
  "shopee_checada": "2026-12-01|1",
