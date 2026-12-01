@@ -31,7 +31,8 @@
    "14:33",
    "15:38",
    "16:25",
-   "17:28"
+   "17:28",
+   "19:02"
   ],
   "produtos_feitos": 0,
   "respostas": 7,
@@ -43,23 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17888648265510957",
-   "insp": "7bb5b555f8",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: o único som alto que deveria sair de um carro rebaixado depois dos 25 anos é o choro do motorista lembrando que o alvará da quiropraxia não cobre vértebra estourada na lombada.",
-   "quando": "2026-11-26T16:37:08.834284-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 69,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18399863665164338",
    "insp": "c312178704",
@@ -1032,6 +1016,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Nenhuma mulher flerta tão bem quanto uma mulher casada que resolveu testar o limite do universo no mercado sabendo que o marido esqueceu a lista no carro. O nível de elegância é tanto que ela consegue comprar três abobrinhas e trocar a chave do meu apartamento mentalmente usando s",
    "quando": "2026-12-01T18:37:10.001277-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18227622634340640",
+   "insp": "2b14999174",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Ser a boazinha só me rende boleto emocional e figurinha de bom dia às sete da manhã. Se eu acordar virando a própria encarnação do caos com taxa de juros alta, será que o universo respeita mais ou só me manda direto pra delegacia?",
+   "quando": "2026-12-01T19:37:08.739498-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4038,7 +4030,6 @@
   "18404414137203139"
  ],
  "hashes": [
-  "8e371784e78406ddcfe0e07ddb8837a2",
   "baa4b1ff73c6f7ca5f8ab1d8e397c0b6",
   "fa481f9534b5a57187b0e347239f1f5f",
   "a37daedf54dd7ecea2fe4fe68e3c7edd",
@@ -4237,7 +4228,8 @@
   "7c0df9556a2d5349b1fef47a9d2ed343",
   "b77eca805ab19f693515d6b12a4fd75f",
   "8c78c946bb2e0324b3387f74dafa41ff",
-  "11b62404b47c83c7aefdac8e03885844"
+  "11b62404b47c83c7aefdac8e03885844",
+  "d8023fd54305723e18cec124d5c49439"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4548,7 +4540,6 @@
   "962dfe5354": 1795219701.7446613,
   "c638d9ff81": 1795228697.980564,
   "31ea134865": 1795271891.685933,
-  "2b14999174": 1795273657.4840953,
   "8126542588": 1795277294.7807105,
   "fb0beb9a45": 1795286286.8641663,
   "607a9f8d64": 1795291650.2599416,
@@ -4648,7 +4639,8 @@
   "cbd68162a7": 1796152045.7227929,
   "d97c7d9c44": 1796161086.249099,
   "9251fb6a0d": 1796162898.0412755,
-  "e5954341f1": 1796164688.6254919
+  "e5954341f1": 1796164688.6254919,
+  "2b14999174": 1796168288.3289776
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
