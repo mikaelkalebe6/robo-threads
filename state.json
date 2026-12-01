@@ -34,11 +34,12 @@
    "17:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "17993364939087428": 2,
    "18110190863203837": 2,
-   "18124116131073992": 2
+   "18124116131073992": 2,
+   "18135532781495365": 1
   }
  },
  "posts": [
@@ -1035,7 +1036,6 @@
   }
  ],
  "respondidos": [
-  "17930305920409981",
   "18101850629049361",
   "18384554995224037",
   "18077103323437376",
@@ -4034,7 +4034,8 @@
   "18112625990110385",
   "18041203268656110",
   "17966274066246874",
-  "17905478190378648"
+  "17905478190378648",
+  "18404414137203139"
  ],
  "hashes": [
   "8e371784e78406ddcfe0e07ddb8837a2",
@@ -4657,15 +4658,11 @@
   "050637a8c0": 1,
   "7b72767158": 1,
   "cc5b5e5263": 1,
-  "7d8771b110": 1
+  "7d8771b110": 1,
+  "135da262b3": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "atalho inteligente para fugir da briga com o ferro kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "aquela de tecido misterioso que desafia a gravidade e qualquer tentativa de alinhamento",
    "p": "concorda",
@@ -4810,6 +4807,11 @@
    "t": "alguém tinha que trazer dados técnicos para a discussão da terapia",
    "p": "ressalva",
    "r": 0
+  },
+  {
+   "t": "essa categoria merece um processo coletivo kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6262,9 +6264,6 @@
   }
  ],
  "aberturas_post": {
-  "18080062685773379": [
-   "esse meio tempo"
-  ],
   "18030039716934185": [
    "pergunta sobre o"
   ],
@@ -6421,6 +6420,9 @@
   "18124116131073992": [
    "sobrevivente de guerra",
    "o cafe brasileiro"
+  ],
+  "18135532781495365": [
+   "essa categoria merece"
   ]
  },
  "shopee_checada": "2026-12-01|1",
