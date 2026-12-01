@@ -26,7 +26,8 @@
    "08:57",
    "09:48",
    "10:48",
-   "12:15"
+   "12:15",
+   "13:35"
   ],
   "produtos_feitos": 0,
   "respostas": 5,
@@ -37,23 +38,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18403208182200780",
-   "insp": "23a8ecfd7a",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: a vizinha bateu pedindo um punhado de sal e acabou fazendo uma palestra de duas horas sobre a harmonização facial que o ex-marido traidor fez com a amante. eu fiquei lá fingindo interesse só para não gastar meu pacote de internet móvel. vocês abrem a porta ou fingem que viraram es",
-   "quando": "2026-11-26T10:37:08.874615-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 85,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18156816310551692",
    "insp": "dded827567",
@@ -1071,6 +1055,14 @@
    "link": "",
    "texto": "Abri o app do banco hoje e achei que era perfil de ex stalkeando porque só veio rejeição e cobrança de empréstimo antigo. A minha conta tá tão magrinha que se bobear o gerente me liga só pra perguntar se eu tô comendo direito. Alguém mais coleciona notificação de boleto vencido como se fossem figuri",
    "quando": "2026-12-01T12:37:11.351984-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18138013594775533",
+   "insp": "40d9bc7aa4",
+   "link": "",
+   "texto": "PESSOAS QUE casam acham que a maior crise vai ser traição ou quem lava a louça mas a verdade é que o primeiro divórcio quase sai porque um comprou requeijão de marca e o outro comprou a versão industrializada que tem gosto de cal virgem e emulsificante. Quem foi o visionário na sua casa que consegui",
+   "quando": "2026-12-01T13:37:09.480328-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4077,7 +4069,6 @@
   "17966274066246874"
  ],
  "hashes": [
-  "af61da327e90caa5e9d542a22aaaee51",
   "2c1a24d88e35b2274d943159e207c783",
   "cf11503ff14b3d504b47d72076f422f8",
   "29b7e526f1c57da8e202935c46a407d5",
@@ -4276,7 +4267,8 @@
   "01af28d4b91b26245efa8b984fed2138",
   "7c73577205433cca43ac7b62e402c103",
   "eccbc1cb6f5c8d5d4304f0a91c575ed5",
-  "88c94240d94a6b2dd9953b4105068474"
+  "88c94240d94a6b2dd9953b4105068474",
+  "8ae571e5ca782e92574330fd197a9428"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4290,7 +4282,6 @@
   "559f0792a7": 1790820449.309396,
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
-  "40d9bc7aa4": 1790890644.6638198,
   "f31593e501": 1790897845.9699235,
   "a43cbb8320": 1790901451.134189,
   "02a5d6ab73": 1790905052.903709,
@@ -4687,7 +4678,8 @@
   "927cd87598": 1796132249.5768049,
   "615229a3f1": 1796134076.180244,
   "f9515d2675": 1796137650.613674,
-  "d4f6b1be43": 1796143048.468014
+  "d4f6b1be43": 1796143048.468014,
+  "40d9bc7aa4": 1796146648.967229
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
