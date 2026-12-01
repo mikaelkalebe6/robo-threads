@@ -29,7 +29,8 @@
    "12:15",
    "13:35",
    "14:33",
-   "15:38"
+   "15:38",
+   "16:25"
   ],
   "produtos_feitos": 0,
   "respostas": 6,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18131619088855105",
-   "insp": "5efa674a14",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: o boy gastou o FGTS inteiro num perfume importado de dozentos conto pra provar amor e a namorada levou o infeliz pra passar o domingo inteiro no sol quente da represa fingindo que entende de tilápia, sem 4G e comendo salgadinho murcho. Adivinha do que ele lembra chorando no banho",
-   "quando": "2026-11-26T14:37:08.585475-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 92,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18355495063280659",
    "insp": "dd26d54eba",
@@ -1047,6 +1031,14 @@
    "link": "",
    "texto": "VAMOS SER HONESTOS: minha avó jurava que quem guarda tem, mas hoje em dia a única coisa que eu consigo guardar com esforço é o ranço da fatura do cartão vencendo enquanto eu finjo demência olhando pro teto e pensando se pix retroativo desconta da alma.",
    "quando": "2026-12-01T17:37:08.835230-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18135532781495365",
+   "insp": "9251fb6a0d",
+   "link": "",
+   "texto": "A pior traição que existe no Brasil não é nem descobrir mensagem no direct, é você morder uma suposta bergamota e descobrir que ela é seca, fedida, tem trinta caroços e o gosto exato de uma borracha escolar derretida. O pior é que a vizinha ainda jurou que era mexerica doce. Quem inventou de dar trê",
+   "quando": "2026-12-01T18:07:15.977251-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4053,7 +4045,6 @@
   "17905478190378648"
  ],
  "hashes": [
-  "29b7e526f1c57da8e202935c46a407d5",
   "18e7b17b8f4af3de8e2a7b3029e1f684",
   "8e371784e78406ddcfe0e07ddb8837a2",
   "baa4b1ff73c6f7ca5f8ab1d8e397c0b6",
@@ -4252,7 +4243,8 @@
   "88c94240d94a6b2dd9953b4105068474",
   "8ae571e5ca782e92574330fd197a9428",
   "7c0df9556a2d5349b1fef47a9d2ed343",
-  "b77eca805ab19f693515d6b12a4fd75f"
+  "b77eca805ab19f693515d6b12a4fd75f",
+  "8c78c946bb2e0324b3387f74dafa41ff"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4297,7 +4289,6 @@
   "0c6e3aa2e9": 1791418053.3214092,
   "6d05f48de0": 1791421663.0746691,
   "ab0f309ba0": 1791423493.1508825,
-  "9251fb6a0d": 1791468449.4808562,
   "bcc0c20424": 1791495460.9115326,
   "29649aab34": 1791497253.2238147,
   "c8a0ab9dff": 1791549494.5057452,
@@ -4663,7 +4654,8 @@
   "d4f6b1be43": 1796143048.468014,
   "40d9bc7aa4": 1796146648.967229,
   "cbd68162a7": 1796152045.7227929,
-  "d97c7d9c44": 1796161086.249099
+  "d97c7d9c44": 1796161086.249099,
+  "9251fb6a0d": 1796162898.0412755
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
