@@ -31,9 +31,9 @@
    "14:33"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
-   "17993364939087428": 1,
+   "17993364939087428": 2,
    "18110190863203837": 2,
    "18124116131073992": 2
   }
@@ -1059,7 +1059,6 @@
   }
  ],
  "respondidos": [
-  "18102853253213857",
   "17930305920409981",
   "18101850629049361",
   "18384554995224037",
@@ -4058,7 +4057,8 @@
   "18377768314210048",
   "18112625990110385",
   "18041203268656110",
-  "17966274066246874"
+  "17966274066246874",
+  "17905478190378648"
  ],
  "hashes": [
   "cf11503ff14b3d504b47d72076f422f8",
@@ -4680,15 +4680,11 @@
   "5a4f6559c6": 1,
   "050637a8c0": 1,
   "7b72767158": 1,
-  "cc5b5e5263": 1
+  "cc5b5e5263": 1,
+  "7d8771b110": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "salvar a humanidade é muita pressão para uma camisa passada",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "atalho inteligente para fugir da briga com o ferro kkkk",
    "p": "concorda",
@@ -4831,6 +4827,11 @@
   },
   {
    "t": "o café brasileiro raiz realmente pede um pouco de ajuda",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "alguém tinha que trazer dados técnicos para a discussão da terapia",
    "p": "ressalva",
    "r": 0
   }
@@ -6431,7 +6432,8 @@
    "ate pegar o",
    "esse paralelo com",
    "coragem pura de",
-   "joelho nao aguenta"
+   "joelho nao aguenta",
+   "alguem tinha que"
   ],
   "18511422604097892": [
    "dois anos de"
