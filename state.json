@@ -21,7 +21,9 @@
    "14:33",
    "19:02"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:04"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -29,23 +31,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18120917234095229",
-   "insp": "7d0b87a61f",
-   "link": "",
-   "texto": "ACABEI DE PERCEBER: faz anos que não recebo nada escrito à mão a não ser intimação do juizado especial e carta do banco ameaçando pendurar meu nome no SPC. O romantismo morreu e foi substituído por boleto em PDF. Qual foi a última declaração de amor escrita que vcs ganharam, um bilhetinho no para-br",
-   "quando": "2026-11-25T17:37:08.464310-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 46,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18030039716934185",
    "insp": "5f95698f56",
@@ -967,7 +952,7 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "58261620022",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "58261620022",
     "nome": "Afiador De Faca Profissional Amolador 4 Em 1 Tesoura Cozinha Churrasco Ergonomico Rapido Antiderrapante Premium",
@@ -983,7 +968,10 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-01"
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/9AQbEgVzFS",
+   "link_em": "2026-12-01T09:07:10.948565-04:00",
+   "link_views": 0
   },
   {
    "id": "18396974464231504",
@@ -1103,6 +1091,14 @@
     "shares": 0,
     "em": "2026-12-01"
    }
+  },
+  {
+   "id": "18042304487847913",
+   "insp": "3b58803009",
+   "link": "",
+   "texto": "queria ter amnésia pra assistir o extrato da minha conta bancária zerada pela primeira vez de novo, aquela sensação de puro suspense e morte súbita é incomparável. qual foi a última vez que um filme de terror te deu tanta taquicardia quanto abrir o app do banco no dia dez?",
+   "quando": "2026-12-01T09:07:10.948565-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4108,7 +4104,6 @@
   "18122265428017779"
  ],
  "hashes": [
-  "cea5931d51d05082eccd97f38186fa33",
   "15d876db2b9ac9511fdb71bef2e10436",
   "8588410cdf4204e34ef668e60c8fbdac",
   "caa8a288d92f15b09e53d9600da934f9",
@@ -4307,7 +4302,8 @@
   "4c3b606f6d29f63f9aabad0f72077d49",
   "6a11acdc07af189d5953c4f70d0e1942",
   "3209c89fc6a39373b0c1a671ff82b067",
-  "f1e4579e46e6f08e3962bd7b470594a9"
+  "f1e4579e46e6f08e3962bd7b470594a9",
+  "86368620cb104ab1d95056ae97e68d27"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4407,7 +4403,6 @@
   "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
   "05099d6606": 1792600645.28981,
-  "3b58803009": 1792606043.924864,
   "07943be66b": 1792609666.9940557,
   "546540780d": 1792616895.2913206,
   "041d158196": 1792618645.1492493,
@@ -4718,7 +4713,8 @@
   "311cd408b3": 1796072855.9405034,
   "bcecb54c92": 1796074654.6551828,
   "69415b36aa": 1796085442.4333951,
-  "b8bafc8bd6": 1796087267.2396386
+  "b8bafc8bd6": 1796087267.2396386,
+  "3b58803009": 1796130481.6138184
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -5618,6 +5614,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-01T07:07:10.902691-04:00"
+  },
+  "17942916027401749": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-01T09:07:10.948565-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6524,7 +6525,7 @@
  "shopee_produtos_data": "2026-12-01",
  "shopee_usados": {
   "29588922747": "2026-10-09T22:37:10.488190-04:00",
-  "58261620022": "2026-11-30T15:07:09.390065-04:00",
+  "58261620022": "2026-12-01T09:07:10.948565-04:00",
   "19999249755": "2026-10-10T21:07:08.531577-04:00",
   "45754796089": "2026-11-09T07:07:09.846710-04:00",
   "18599696115": "2026-11-05T11:37:09.706712-04:00",
