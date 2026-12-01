@@ -22,7 +22,8 @@
    "19:02"
   ],
   "feitos": [
-   "08:04"
+   "08:04",
+   "08:57"
   ],
   "produtos_feitos": 0,
   "respostas": 1,
@@ -31,23 +32,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18030039716934185",
-   "insp": "5f95698f56",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só um processo seletivo gourmet onde o RH te obriga a comer carpaccio fingindo que gosta de rir de piada sem graça pra não ser demitida do mercado de namorados antes do período de experiência. Falta só o cara pedir pra eu desenhar meus defei",
-   "quando": "2026-11-25T19:07:09.532136-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 133,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18489011929118336",
    "insp": "58ac2ae535",
@@ -1098,6 +1082,14 @@
    "link": "",
    "texto": "queria ter amnésia pra assistir o extrato da minha conta bancária zerada pela primeira vez de novo, aquela sensação de puro suspense e morte súbita é incomparável. qual foi a última vez que um filme de terror te deu tanta taquicardia quanto abrir o app do banco no dia dez?",
    "quando": "2026-12-01T09:07:10.948565-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18110190863203837",
+   "insp": "927cd87598",
+   "link": "",
+   "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que o meu foi um boleto de IPVA vencido com um lacinho de fita vermelha, o romântico moderno tá muito ousado.",
+   "quando": "2026-12-01T09:37:11.217951-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4104,7 +4096,6 @@
   "18122265428017779"
  ],
  "hashes": [
-  "15d876db2b9ac9511fdb71bef2e10436",
   "8588410cdf4204e34ef668e60c8fbdac",
   "caa8a288d92f15b09e53d9600da934f9",
   "1ab8dfb5aa92f53340fe0cfdc0f6ca4e",
@@ -4303,7 +4294,8 @@
   "6a11acdc07af189d5953c4f70d0e1942",
   "3209c89fc6a39373b0c1a671ff82b067",
   "f1e4579e46e6f08e3962bd7b470594a9",
-  "86368620cb104ab1d95056ae97e68d27"
+  "86368620cb104ab1d95056ae97e68d27",
+  "01af28d4b91b26245efa8b984fed2138"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4640,7 +4632,6 @@
   "7ba791c39f": 1795442848.8761885,
   "f6d9ba8473": 1795453643.966384,
   "69d2f4ea0d": 1795462650.330198,
-  "927cd87598": 1795464468.9797704,
   "db79935195": 1795468051.1417189,
   "ff5027f0d8": 1795471646.386982,
   "e51c00ec33": 1795473455.1786914,
@@ -4714,7 +4705,8 @@
   "bcecb54c92": 1796074654.6551828,
   "69415b36aa": 1796085442.4333951,
   "b8bafc8bd6": 1796087267.2396386,
-  "3b58803009": 1796130481.6138184
+  "3b58803009": 1796130481.6138184,
+  "927cd87598": 1796132249.5768049
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
