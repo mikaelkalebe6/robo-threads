@@ -23,32 +23,17 @@
   ],
   "feitos": [
    "08:04",
-   "08:57"
+   "08:57",
+   "09:48"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "17993364939087428": 1
+   "17993364939087428": 1,
+   "18110190863203837": 1
   }
  },
  "posts": [
-  {
-   "id": "18489011929118336",
-   "insp": "58ac2ae535",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a gaveta de sacola plástica que engole os próprios sacos e o carregador que só funciona se colar com durex e rezar em aramaico são os únicos bens materiais que a gente herda da nossa versão de dez anos atrás ou vocês também guardam boleto pago de 2018?",
-   "quando": "2026-11-25T20:37:08.728132-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 178,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18097375628171262",
    "insp": "7e236666a4",
@@ -1091,10 +1076,17 @@
    "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que o meu foi um boleto de IPVA vencido com um lacinho de fita vermelha, o romântico moderno tá muito ousado.",
    "quando": "2026-12-01T09:37:11.217951-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18116411486520711",
+   "insp": "615229a3f1",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Receber ligação do mozão sem aviso prévio deveria ser considerado tentativa de homicídio culposo por susto. O coração já vai parar achando que é IA clonando voz pra aplicar golpe no Pix ou que a vizinha fofoqueira mandou a foto da nossa briga na feira pro grupo da família. Quer fa",
+   "quando": "2026-12-01T10:07:11.108648-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17965355264980504",
   "17990423526061273",
   "18113988581111639",
   "17865406308679787",
@@ -4093,10 +4085,10 @@
   "18112000415249221",
   "18656245252019523",
   "18041486699896392",
-  "18122265428017779"
+  "18122265428017779",
+  "18377768314210048"
  ],
  "hashes": [
-  "8588410cdf4204e34ef668e60c8fbdac",
   "caa8a288d92f15b09e53d9600da934f9",
   "1ab8dfb5aa92f53340fe0cfdc0f6ca4e",
   "af61da327e90caa5e9d542a22aaaee51",
@@ -4295,7 +4287,8 @@
   "3209c89fc6a39373b0c1a671ff82b067",
   "f1e4579e46e6f08e3962bd7b470594a9",
   "86368620cb104ab1d95056ae97e68d27",
-  "01af28d4b91b26245efa8b984fed2138"
+  "01af28d4b91b26245efa8b984fed2138",
+  "7c73577205433cca43ac7b62e402c103"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4356,7 +4349,6 @@
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
   "f0670ff0d7": 1791752839.976383,
-  "615229a3f1": 1791808651.8310485,
   "ff36dce57b": 1791812301.1103742,
   "e55cc2488b": 1791835650.942528,
   "834ef38ad5": 1791839248.1884155,
@@ -4706,20 +4698,17 @@
   "69415b36aa": 1796085442.4333951,
   "b8bafc8bd6": 1796087267.2396386,
   "3b58803009": 1796130481.6138184,
-  "927cd87598": 1796132249.5768049
+  "927cd87598": 1796132249.5768049,
+  "615229a3f1": 1796134076.180244
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-01",
-  "ecfaac4930": 1
+  "ecfaac4930": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "pode preparar o bolso porque a paz dura pouco kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "quem não pode arcar com a escolha deveria avisar antes de inventar moda",
    "p": "concorda",
@@ -4864,6 +4853,11 @@
    "t": "joelho não aguenta esse tipo de desgaste diário",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o frete da desfeita saiu mais caro que o CD kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6311,9 +6305,6 @@
   }
  ],
  "aberturas_post": {
-  "18649654579060705": [
-   "piratas do caribe"
-  ],
   "18170033248489408": [
    "verdade o almoco",
    "vinagre pelo menos",
@@ -6470,6 +6461,9 @@
   ],
   "18511422604097892": [
    "dois anos de"
+  ],
+  "18110190863203837": [
+   "o frete da"
   ]
  },
  "shopee_checada": "2026-12-01|1",
