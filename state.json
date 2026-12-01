@@ -28,7 +28,8 @@
    "10:48",
    "12:15",
    "13:35",
-   "14:33"
+   "14:33",
+   "15:38"
   ],
   "produtos_feitos": 0,
   "respostas": 6,
@@ -39,23 +40,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18244514149316611",
-   "insp": "fc172f6e0c",
-   "link": "",
-   "texto": "Chega o boy falando que o maior sofrimento da vida dele foi o rebaixamento do time em 2004 e eu já respondo que pior que isso só o meu ex dizendo que a traição foi um investimento de longo prazo. A ilusão com futebol pelo menos acaba no fim do campeonato, mas acreditar em homem romântico é torcer pr",
-   "quando": "2026-11-26T12:37:09.063835-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 64,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18131619088855105",
    "insp": "5efa674a14",
@@ -1055,6 +1039,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Churrasco bom de verdade não depende da carne, depende de você gastar quatro horas da sua vida soprando um saco de carvão úmido que comprou no posto enquanto finge que entende de brasa para impressionar os parentes que só vieram para reclamar do sal. O segredo é 90 porcento pulmão",
    "quando": "2026-12-01T15:07:10.035839-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18130841188959176",
+   "insp": "d97c7d9c44",
+   "link": "",
+   "texto": "VAMOS SER HONESTOS: minha avó jurava que quem guarda tem, mas hoje em dia a única coisa que eu consigo guardar com esforço é o ranço da fatura do cartão vencendo enquanto eu finjo demência olhando pro teto e pensando se pix retroativo desconta da alma.",
+   "quando": "2026-12-01T17:37:08.835230-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4061,7 +4053,6 @@
   "17905478190378648"
  ],
  "hashes": [
-  "cf11503ff14b3d504b47d72076f422f8",
   "29b7e526f1c57da8e202935c46a407d5",
   "18e7b17b8f4af3de8e2a7b3029e1f684",
   "8e371784e78406ddcfe0e07ddb8837a2",
@@ -4260,7 +4251,8 @@
   "eccbc1cb6f5c8d5d4304f0a91c575ed5",
   "88c94240d94a6b2dd9953b4105068474",
   "8ae571e5ca782e92574330fd197a9428",
-  "7c0df9556a2d5349b1fef47a9d2ed343"
+  "7c0df9556a2d5349b1fef47a9d2ed343",
+  "b77eca805ab19f693515d6b12a4fd75f"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4440,7 +4432,6 @@
   "7aa473ea47": 1793927284.681846,
   "1414707c5c": 1793970458.87282,
   "6868d7247a": 1793972287.1141653,
-  "d97c7d9c44": 1793975887.3116262,
   "2ff9f40b12": 1793983094.37553,
   "9c1aee7436": 1793986696.720882,
   "74e3ec90e5": 1793990289.2466378,
@@ -4671,7 +4662,8 @@
   "f9515d2675": 1796137650.613674,
   "d4f6b1be43": 1796143048.468014,
   "40d9bc7aa4": 1796146648.967229,
-  "cbd68162a7": 1796152045.7227929
+  "cbd68162a7": 1796152045.7227929,
+  "d97c7d9c44": 1796161086.249099
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
