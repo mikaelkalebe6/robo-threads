@@ -27,7 +27,8 @@
    "09:48",
    "10:48",
    "12:15",
-   "13:35"
+   "13:35",
+   "14:33"
   ],
   "produtos_feitos": 0,
   "respostas": 5,
@@ -38,23 +39,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18156816310551692",
-   "insp": "dded827567",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: qual comida de boteco vocês pediriam até o fim da vida sabendo que a única alternativa é comer a lasanha congelada que o boy que não assume fez no primeiro encontro para tentar impressionar",
-   "quando": "2026-11-26T11:07:09.806459-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 206,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18244514149316611",
    "insp": "fc172f6e0c",
@@ -1063,6 +1047,14 @@
    "link": "",
    "texto": "PESSOAS QUE casam acham que a maior crise vai ser traição ou quem lava a louça mas a verdade é que o primeiro divórcio quase sai porque um comprou requeijão de marca e o outro comprou a versão industrializada que tem gosto de cal virgem e emulsificante. Quem foi o visionário na sua casa que consegui",
    "quando": "2026-12-01T13:37:09.480328-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18021778364950222",
+   "insp": "cbd68162a7",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Churrasco bom de verdade não depende da carne, depende de você gastar quatro horas da sua vida soprando um saco de carvão úmido que comprou no posto enquanto finge que entende de brasa para impressionar os parentes que só vieram para reclamar do sal. O segredo é 90 porcento pulmão",
+   "quando": "2026-12-01T15:07:10.035839-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4069,7 +4061,6 @@
   "17966274066246874"
  ],
  "hashes": [
-  "2c1a24d88e35b2274d943159e207c783",
   "cf11503ff14b3d504b47d72076f422f8",
   "29b7e526f1c57da8e202935c46a407d5",
   "18e7b17b8f4af3de8e2a7b3029e1f684",
@@ -4268,7 +4259,8 @@
   "7c73577205433cca43ac7b62e402c103",
   "eccbc1cb6f5c8d5d4304f0a91c575ed5",
   "88c94240d94a6b2dd9953b4105068474",
-  "8ae571e5ca782e92574330fd197a9428"
+  "8ae571e5ca782e92574330fd197a9428",
+  "7c0df9556a2d5349b1fef47a9d2ed343"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4339,7 +4331,6 @@
   "613abd5c08": 1792067892.1591535,
   "ee7378f2f0": 1792165044.1035805,
   "30e1771c4d": 1792172245.717424,
-  "cbd68162a7": 1792260488.221213,
   "993899e22c": 1792264088.3358436,
   "36557e440f": 1792273052.9622602,
   "2c97391d6e": 1792274863.0839956,
@@ -4679,7 +4670,8 @@
   "615229a3f1": 1796134076.180244,
   "f9515d2675": 1796137650.613674,
   "d4f6b1be43": 1796143048.468014,
-  "40d9bc7aa4": 1796146648.967229
+  "40d9bc7aa4": 1796146648.967229,
+  "cbd68162a7": 1796152045.7227929
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
