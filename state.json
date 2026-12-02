@@ -29,33 +29,18 @@
    "09:03",
    "10:00",
    "10:40",
-   "11:52"
+   "11:52",
+   "12:43"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "18131549215853002": 2,
-   "18041160593850275": 1
+   "18041160593850275": 1,
+   "18102730655395664": 1
   }
  },
  "posts": [
-  {
-   "id": "18112408772218176",
-   "insp": "63b1ece74f",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: qual comida da sua região você jura que é a melhor do Brasil só porque sua avó ameaçava excomungar quem criticasse",
-   "quando": "2026-11-27T10:07:08.636237-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 240,
-    "likes": 1,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18511459831097298",
    "insp": "54dc948734",
@@ -1074,10 +1059,17 @@
    "texto": "DÚVIDA SINCERA: qual professor de vocês virou lenda urbana na cidade por causa de um plot twist digno de novela das nove? O meu de matemática sumiu no meio da chamada, largou o diário na mesa e a gente descobriu três meses depois que ele tava morando em Cabo Frio vendendo biquíni de fita com a ex-mu",
    "quando": "2026-12-02T12:07:11.407707-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18078578132751687",
+   "insp": "f29b190cb8",
+   "link": "",
+   "texto": "O carro começa a andar sozinho e a primeira coisa que eu penso é se o GPS vai julgar meu histórico de rotas indo comprar coxinha às três da manhã. Se for pra ser abduzida por inteligência artificial, que pelo menos o bluetooth toque minhas braba dos anos 2000. Vocês confiariam a vida de vocês a um r",
+   "quando": "2026-12-02T13:07:12.833642-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18067047911781815",
   "18157516510505808",
   "18127538399491521",
   "18128639959697752",
@@ -4076,10 +4068,10 @@
   "17886037800535202",
   "17901343821405307",
   "17992349778093175",
-  "18124136449996740"
+  "18124136449996740",
+  "18110971250257856"
  ],
  "hashes": [
-  "140809c3404f08c935103f32fd3b039d",
   "e53d808900759466849c2bc7d362de4b",
   "8e062cc8100fbdf13465ec53420cad1b",
   "3f15a8d651b56690e493904dcd0a5be9",
@@ -4278,7 +4270,8 @@
   "f0eadfc8783226b90ac2d42c0f1b501d",
   "cbdee3870de4f799d7e427c17d567bb9",
   "2c570126524dffe94212491e259065aa",
-  "d7fe9341016cb59f296a8b6aa3ea4856"
+  "d7fe9341016cb59f296a8b6aa3ea4856",
+  "5f0fa5e3a9177a47643d495fb52faab1"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4457,7 +4450,6 @@
   "9c1aee7436": 1793986696.720882,
   "74e3ec90e5": 1793990289.2466378,
   "7245fe690e": 1793993847.487118,
-  "f29b190cb8": 1793997445.7555845,
   "9c493df816": 1794004693.5780976,
   "6fb64f3b74": 1794010070.2160158,
   "fc00b47dce": 1794011894.5493534,
@@ -4689,21 +4681,18 @@
   "7d5fd436ee": 1796216851.050989,
   "179d442b7d": 1796222266.5664022,
   "16918d1a30": 1796225884.5784135,
-  "546540780d": 1796227645.7111697
+  "546540780d": 1796227645.7111697,
+  "f29b190cb8": 1796231264.885214
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-02",
   "37641fbfa2": 2,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "f435f009b5": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "esse golpe do boleto mensal é o único que funciona perfeitamente kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "meia duzia de lugares seguros é quase um cofre forte particular kkkk",
    "p": "concorda",
@@ -4846,6 +4835,11 @@
   },
   {
    "t": "700 reais pra sair com fome é um golpe com certificado de garantia kkkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "o nível de dedicação desse professor assusta um pouco kkkkkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6305,9 +6299,6 @@
   }
  ],
  "aberturas_post": {
-  "18399863665164338": [
-   "parece roteiro pronto"
-  ],
   "18511459831097298": [
    "ta tudo bem",
    "trocar o agito"
@@ -6458,6 +6449,9 @@
   ],
   "18041160593850275": [
    "700 reais pra"
+  ],
+  "18102730655395664": [
+   "o nivel de"
   ]
  },
  "shopee_checada": "2026-12-02|1",
