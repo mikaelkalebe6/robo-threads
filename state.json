@@ -33,11 +33,12 @@
    "12:43"
   ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
-   "18102730655395664": 1
+   "18102730655395664": 1,
+   "18078578132751687": 1
   }
  },
  "posts": [
@@ -1070,7 +1071,6 @@
   }
  ],
  "respondidos": [
-  "18157516510505808",
   "18127538399491521",
   "18128639959697752",
   "18130057454478887",
@@ -4069,7 +4069,8 @@
   "17901343821405307",
   "17992349778093175",
   "18124136449996740",
-  "18110971250257856"
+  "18110971250257856",
+  "18113189378366538"
  ],
  "hashes": [
   "e53d808900759466849c2bc7d362de4b",
@@ -4689,15 +4690,11 @@
   "_data": "2026-12-02",
   "37641fbfa2": 2,
   "5a4f6559c6": 1,
-  "f435f009b5": 1
+  "f435f009b5": 1,
+  "f6fef20187": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "meia duzia de lugares seguros é quase um cofre forte particular kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "lista inteligente e sem risco de surpresa na hora da conta",
    "p": "concorda",
@@ -4842,6 +4839,11 @@
    "t": "o nível de dedicação desse professor assusta um pouco kkkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "a tecnologia que decide funcionar baseada na fé e na nostalgia é perigosa",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6299,10 +6301,6 @@
   }
  ],
  "aberturas_post": {
-  "18511459831097298": [
-   "ta tudo bem",
-   "trocar o agito"
-  ],
   "18140343922570774": [
    "essa aposentadoria precoce",
    "medo de depender",
@@ -6452,6 +6450,9 @@
   ],
   "18102730655395664": [
    "o nivel de"
+  ],
+  "18078578132751687": [
+   "a tecnologia que"
   ]
  },
  "shopee_checada": "2026-12-02|1",
