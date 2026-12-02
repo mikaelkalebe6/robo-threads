@@ -1,49 +1,34 @@
 {
  "plano": {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "horarios": [
-   "08:04",
-   "08:57",
-   "09:48",
-   "10:48",
-   "12:15",
-   "13:35",
-   "14:33",
-   "15:38",
-   "16:25",
-   "17:28",
-   "19:02",
-   "21:04",
-   "21:59"
+   "08:17",
+   "09:03",
+   "10:00",
+   "10:40",
+   "11:52",
+   "12:43",
+   "13:58",
+   "14:57",
+   "15:50",
+   "16:46",
+   "17:38",
+   "18:36",
+   "19:27",
+   "20:15",
+   "21:16",
+   "21:58"
   ],
   "horarios_produto": [
-   "09:48",
-   "14:33",
-   "19:02"
+   "10:00",
+   "15:50",
+   "20:15"
   ],
-  "feitos": [
-   "08:04",
-   "08:57",
-   "09:48",
-   "10:48",
-   "12:15",
-   "13:35",
-   "14:33",
-   "15:38",
-   "16:25",
-   "17:28",
-   "19:02",
-   "21:04",
-   "21:59"
-  ],
+  "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 8,
+  "respostas": 2,
   "por_post": {
-   "17993364939087428": 2,
-   "18110190863203837": 2,
-   "18124116131073992": 2,
-   "18135532781495365": 1,
-   "18138013594775533": 1
+   "18131549215853002": 2
   }
  },
  "posts": [
@@ -61,7 +46,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -78,7 +63,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -95,7 +80,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -112,7 +97,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -129,7 +114,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -146,7 +131,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -163,7 +148,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -180,7 +165,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -197,7 +182,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -214,7 +199,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -231,7 +216,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -248,7 +233,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -265,7 +250,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -276,13 +261,13 @@
    "quando": "2026-11-27T19:07:07.510760-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 140,
+    "views": 141,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -299,7 +284,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -310,13 +295,13 @@
    "quando": "2026-11-27T21:07:09.554034-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 43,
+    "views": 44,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -333,7 +318,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -350,7 +335,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -361,13 +346,13 @@
    "quando": "2026-11-28T09:07:11.898160-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 1586,
+    "views": 1588,
     "likes": 27,
     "replies": 107,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -384,7 +369,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -401,7 +386,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -412,13 +397,13 @@
    "quando": "2026-11-28T12:37:09.458100-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 71,
+    "views": 73,
     "likes": 3,
     "replies": 7,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -435,7 +420,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -452,7 +437,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -469,7 +454,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -486,7 +471,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -503,7 +488,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -520,7 +505,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -537,7 +522,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -554,7 +539,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
@@ -572,7 +557,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T12:07:08.961771-04:00"
   },
@@ -590,7 +575,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T14:37:08.523055-04:00"
   },
@@ -608,7 +593,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
@@ -620,13 +605,13 @@
    "quando": "2026-11-29T16:37:08.129571-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 129,
+    "views": 133,
     "likes": 5,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T16:07:09.809478-04:00"
   },
@@ -638,13 +623,13 @@
    "quando": "2026-11-29T19:07:15.248750-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 10,
+    "views": 11,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
@@ -657,13 +642,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 19,
+    "views": 21,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -675,13 +660,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 100,
+    "views": 104,
     "likes": 2,
     "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -704,13 +689,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 23,
+    "views": 25,
     "likes": 0,
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "link_coment": "https://s.shopee.com.br/9zziECKPz9",
    "link_em": "2026-12-01T07:07:10.902691-04:00",
@@ -725,13 +710,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 368,
+    "views": 373,
     "likes": 2,
     "replies": 5,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -743,13 +728,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -767,7 +752,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -790,13 +775,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "link_coment": "https://s.shopee.com.br/9AQbEgVzFS",
    "link_em": "2026-12-01T09:07:10.948565-04:00",
@@ -811,13 +796,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 10,
+    "views": 12,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -829,13 +814,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 90,
-    "likes": 2,
-    "replies": 9,
+    "views": 114,
+    "likes": 3,
+    "replies": 14,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -853,7 +838,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -876,13 +861,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 28,
+    "views": 31,
     "likes": 0,
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    },
    "link_coment": "https://s.shopee.com.br/6fjGG5x6Qu",
    "link_em": "2026-12-01T13:07:10.346957-04:00",
@@ -897,13 +882,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 33,
-    "likes": 1,
+    "views": 37,
+    "likes": 2,
     "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -915,13 +900,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 19,
+    "views": 22,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-01"
+    "em": "2026-12-02"
    }
   },
   {
@@ -930,7 +915,16 @@
    "link": "",
    "texto": "queria ter amnésia pra assistir o extrato da minha conta bancária zerada pela primeira vez de novo, aquela sensação de puro suspense e morte súbita é incomparável. qual foi a última vez que um filme de terror te deu tanta taquicardia quanto abrir o app do banco no dia dez?",
    "quando": "2026-12-01T09:07:10.948565-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 167,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18110190863203837",
@@ -938,7 +932,16 @@
    "link": "",
    "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que o meu foi um boleto de IPVA vencido com um lacinho de fita vermelha, o romântico moderno tá muito ousado.",
    "quando": "2026-12-01T09:37:11.217951-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 359,
+    "likes": 3,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18116411486520711",
@@ -946,7 +949,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Receber ligação do mozão sem aviso prévio deveria ser considerado tentativa de homicídio culposo por susto. O coração já vai parar achando que é IA clonando voz pra aplicar golpe no Pix ou que a vizinha fofoqueira mandou a foto da nossa briga na feira pro grupo da família. Quer fa",
    "quando": "2026-12-01T10:07:11.108648-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 61,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18124116131073992",
@@ -954,7 +966,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: quem toma café puro amargo de manhã cedo não é forte, é uma pessoa ferida pela vida que desconta no paladar e precisa de terapia urgente. O café tem que virar uma sobremesa aceitável perante a lei, com tanto açúcar que a colher quase trava em pé. Afinal, a vida já é um boleto venc",
    "quando": "2026-12-01T11:07:11.570595-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 478,
+    "likes": 2,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "17970540015241388",
@@ -962,7 +983,16 @@
    "link": "",
    "texto": "Abri o app do banco hoje e achei que era perfil de ex stalkeando porque só veio rejeição e cobrança de empréstimo antigo. A minha conta tá tão magrinha que se bobear o gerente me liga só pra perguntar se eu tô comendo direito. Alguém mais coleciona notificação de boleto vencido como se fossem figuri",
    "quando": "2026-12-01T12:37:11.351984-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 71,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18138013594775533",
@@ -970,7 +1000,16 @@
    "link": "",
    "texto": "PESSOAS QUE casam acham que a maior crise vai ser traição ou quem lava a louça mas a verdade é que o primeiro divórcio quase sai porque um comprou requeijão de marca e o outro comprou a versão industrializada que tem gosto de cal virgem e emulsificante. Quem foi o visionário na sua casa que consegui",
    "quando": "2026-12-01T13:37:09.480328-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 339,
+    "likes": 1,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18021778364950222",
@@ -978,7 +1017,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Churrasco bom de verdade não depende da carne, depende de você gastar quatro horas da sua vida soprando um saco de carvão úmido que comprou no posto enquanto finge que entende de brasa para impressionar os parentes que só vieram para reclamar do sal. O segredo é 90 porcento pulmão",
    "quando": "2026-12-01T15:07:10.035839-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 41,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18130841188959176",
@@ -986,7 +1034,16 @@
    "link": "",
    "texto": "VAMOS SER HONESTOS: minha avó jurava que quem guarda tem, mas hoje em dia a única coisa que eu consigo guardar com esforço é o ranço da fatura do cartão vencendo enquanto eu finjo demência olhando pro teto e pensando se pix retroativo desconta da alma.",
    "quando": "2026-12-01T17:37:08.835230-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 14,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18135532781495365",
@@ -994,7 +1051,16 @@
    "link": "",
    "texto": "A pior traição que existe no Brasil não é nem descobrir mensagem no direct, é você morder uma suposta bergamota e descobrir que ela é seca, fedida, tem trinta caroços e o gosto exato de uma borracha escolar derretida. O pior é que a vizinha ainda jurou que era mexerica doce. Quem inventou de dar trê",
    "quando": "2026-12-01T18:07:15.977251-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 95,
+    "likes": 4,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18090670157686844",
@@ -1002,7 +1068,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Nenhuma mulher flerta tão bem quanto uma mulher casada que resolveu testar o limite do universo no mercado sabendo que o marido esqueceu a lista no carro. O nível de elegância é tanto que ela consegue comprar três abobrinhas e trocar a chave do meu apartamento mentalmente usando s",
    "quando": "2026-12-01T18:37:10.001277-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 17,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18227622634340640",
@@ -1010,7 +1085,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Ser a boazinha só me rende boleto emocional e figurinha de bom dia às sete da manhã. Se eu acordar virando a própria encarnação do caos com taxa de juros alta, será que o universo respeita mais ou só me manda direto pra delegacia?",
    "quando": "2026-12-01T19:37:08.739498-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   },
   {
    "id": "18131549215853002",
@@ -1018,12 +1102,19 @@
    "link": "",
    "texto": "SEJAM SINCEROS: a pessoa manda oi sumido e a gente trava um debate interno de três dias fingindo que tá ocupado salvando o mundo só pra responder depois de quatro minutos parecendo indiferente. O pior é que do outro lado tem alguém cronometrando no cronômetro da ansiedade com o print aberto no grupo",
    "quando": "2026-12-01T22:37:09.354497-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 58,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-02"
+   }
   }
  ],
  "respondidos": [
-  "18384554995224037",
-  "18077103323437376",
   "18105292187261500",
   "18067047911781815",
   "18157516510505808",
@@ -4021,7 +4112,9 @@
   "17966274066246874",
   "17905478190378648",
   "18404414137203139",
-  "17886037800535202"
+  "17886037800535202",
+  "17901343821405307",
+  "17992349778093175"
  ],
  "hashes": [
   "fa481f9534b5a57187b0e347239f1f5f",
@@ -4638,27 +4731,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-01",
-  "ecfaac4930": 1,
-  "5a4f6559c6": 1,
-  "050637a8c0": 1,
-  "7b72767158": 1,
-  "cc5b5e5263": 2,
-  "7d8771b110": 1,
-  "135da262b3": 1
+  "_data": "2026-12-02",
+  "37641fbfa2": 2
  },
- "reservas_checadas": "2026-12-01",
+ "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "tarefa que ganha o prêmio de menos querida da casa toda",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "então quer dizer que o mito é real",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "setor de criatividade financeira extrema pelo visto",
    "p": "neutra",
@@ -4798,6 +4875,16 @@
    "t": "o mopy virou prova material no tribunal do divórcio kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "quem tem paciência para esse tipo de cálculo matemático hoje em dia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "diagnóstico fechado com sucesso",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5554,306 +5641,306 @@
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
  "exemplos_vistos": [
-  "17981892192134994",
-  "18096383045161820",
-  "17968579425228118",
-  "18070816793685719",
-  "18136219423666575",
-  "18656317819021234",
-  "18108509777255691",
-  "18117073550165037",
-  "17875995441649105",
-  "18115840589614373",
-  "18120145460277665",
-  "17940044733127269",
-  "18409983670204222",
-  "17953588434359479",
-  "18660226921006049",
-  "18088110392709060",
-  "18201553405380707",
-  "17964380822998199",
-  "18013885221005838",
-  "18396796465231454",
-  "18141410848618838",
-  "18118548725468302",
-  "17951163066071913",
-  "18017745887967828",
-  "18225030748351680",
-  "18350572687264558",
-  "18111524570589741",
-  "18030997244696511",
-  "18017705390777103",
-  "18629579566024327",
-  "18122917549989493",
-  "18167780782510373",
-  "18024287675937336",
-  "18148057576574616",
-  "18141056251630912",
-  "18127763485926312",
-  "18035068454906328",
-  "18647897434045387",
-  "18019839464954058",
-  "18577829116077787",
-  "18128220871856044",
-  "17999980377019495",
-  "18075871466775246",
-  "18133698686487872",
-  "18148762252571661",
-  "18149320306587639",
-  "17969607138220312",
-  "17888002836624141",
-  "17961244998234979",
-  "17979327075168486",
-  "18012143231989019",
-  "17886289506689417",
-  "18112303388580311",
+  "18109942370629108",
+  "18094379438229644",
   "18139592758646918",
-  "18138854315507528",
+  "17897010639614713",
+  "18077562518759313",
+  "18119471116802403",
+  "18112303388580311",
+  "18396796465231454",
+  "18016655111763056",
+  "18132855130691332",
+  "18155088898521551",
+  "18134739229828280",
+  "18141410848618838",
   "18139483201563820",
-  "17907486189599745",
-  "18120500872956948",
+  "18131129038632111",
+  "18107155157007096",
+  "18003101904006837",
+  "18123118393766827",
+  "18107993795347174",
+  "18146873998723211",
+  "17969607138220312",
+  "18024186894444761",
+  "18096383045161820",
+  "18091587272254790",
+  "18422264758152894",
+  "18350572687264558",
+  "18133080274840570",
+  "17894565147456617",
+  "18024287675937336",
+  "18130677173486217",
+  "17991065396877450",
+  "18453579835131053",
+  "18114857234110382",
+  "18136789777777035",
+  "18125735341938885",
+  "17959813026276657",
+  "18031921154863444",
+  "18061181699569159",
+  "18203010913390112",
+  "18001837656033527",
+  "18053840666822397",
+  "18204490507384762",
+  "18197301343395440",
+  "18239210734320618",
+  "17964380822998199",
+  "17953588434359479",
+  "18133973494746418",
+  "18118683487816749",
+  "18579721807076754",
+  "18103216610639963",
+  "17898747009612848",
+  "18127763485926312",
+  "17918750442532721",
+  "18647897434045387",
+  "18181283593393437",
+  "18141349726633352",
+  "18650364589052234",
+  "18096819041666550",
+  "18650695951057034",
+  "18113988664906345",
+  "17954330898323985",
+  "17921918502454962",
+  "18119694626044985",
+  "17995704390061026",
+  "18111177941357920",
+  "18095452958214716",
+  "18032095964919247",
+  "18660226921006049",
+  "18107524508221239",
+  "18498948448108378",
+  "17951163066071913",
+  "18124028605961848",
+  "18149320306587639",
+  "18113757881525669",
+  "18231928003326433",
+  "18111440726337835",
+  "17902575561398983",
+  "18136219423666575",
+  "18161303986525838",
+  "17981892192134994",
+  "18445858036178370",
+  "17917420953541943",
+  "18080076386418938",
+  "18145842790610476",
+  "18663002671055125",
+  "18151211212569114",
+  "17918871600536739",
+  "17918346615469576",
+  "18129364285919504",
+  "18346863541254451",
+  "18094895189672753",
+  "18164651446509541",
+  "18120483316821281",
+  "17917183266515595",
+  "18346615357286682",
+  "17881403232554352",
+  "18163573501502210",
+  "18120999100975948",
   "17918308047538470",
-  "18008607866793652",
   "18100030649649880",
+  "17992072019864499",
+  "18082402268390117",
+  "18147923197586762",
+  "18159950851454681",
   "17916983043552296",
   "18122046994981351",
-  "18346863541254451",
-  "18079016357585367",
-  "17869328922679938",
-  "18130677173486217",
-  "17914802838578291",
-  "18094379438229644",
-  "18107993795347174",
-  "18115352144037603",
-  "18501647023107206",
-  "18022865513944351",
-  "18137296903668030",
-  "18223258627358505",
-  "17995704390061026",
-  "18114857234110382",
-  "18101150240419688",
-  "18129364285919504",
-  "18001837656033527",
-  "18159929425502471",
-  "18155088898521551",
-  "18121524118797015",
-  "17930516133442121",
   "18644245393048980",
-  "18131763763846694",
-  "18642734314038679",
-  "18141062968635424",
-  "18401988658162478",
-  "17921803398463530",
-  "17968228277978959",
-  "18110308853641426",
-  "17917183266515595",
-  "18120483316821281",
-  "18143232634713453",
-  "18128083957830097",
-  "17918871600536739",
-  "18430017166148034",
-  "17866308648693195",
-  "17948010777085936",
-  "18131129038632111",
-  "18103216610639963",
-  "17992072019864499",
-  "17976553731171265",
-  "18081964004436070",
-  "18346615357286682",
-  "18154019134542532",
-  "18118200869025789",
-  "17961748341017186",
-  "17980092272935935",
-  "18158737744474879",
-  "18119694626044985",
-  "18109074854360394",
-  "18121110914019262",
-  "17971290978230483",
-  "18045953141837447",
-  "18124860383078577",
-  "18091587272254790",
-  "18124940842968649",
-  "18003101904006837",
-  "18119948222039744",
-  "18061181699569159",
-  "18096819041666550",
-  "17918346615469576",
-  "18118683487816749",
-  "18087131645339089",
-  "18275877349310005",
-  "18074724326556172",
-  "18077636273459499",
-  "18443919676176371",
-  "18216447088364202",
-  "18645938191048548",
-  "18113757881525669",
-  "17915292099588628",
-  "18024186894444761",
-  "18033314837890166",
-  "18346031257281162",
-  "18033163793857097",
-  "17897010639614713",
-  "17906966877605195",
-  "17881403232554352",
-  "17917797159547875",
-  "17920531692263281",
-  "18027806762696717",
-  "18136323262756408",
-  "18133080274840570",
-  "18236653516324545",
-  "18032095964919247",
-  "18419034634093069",
-  "17937525321127717",
-  "18145842790610476",
-  "18184152091447589",
-  "18140101939654869",
-  "18141320746718511",
-  "18131633588490731",
-  "18203010913390112",
-  "18116742410125230",
-  "17947065156092398",
-  "18159950851454681",
-  "17917420953541943",
-  "18109338287620384",
-  "17894565147456617",
-  "18075985214729945",
-  "18233386840331750",
-  "18122982617063216",
-  "18122988394963553",
-  "18021655574739820",
-  "18109942370629108",
-  "18579721807076754",
-  "18132641074813849",
-  "17902323159612934",
-  "18181283593393437",
-  "18120999100975948",
-  "18231928003326433",
-  "18035170262681094",
-  "18321789994304703",
-  "18472175944190302",
-  "18197301343395440",
-  "18124028605961848",
   "18141103258629108",
-  "18112022710946587",
-  "18135103654759608",
-  "18121153375959963",
-  "18136789777777035",
-  "18147923197586762",
-  "17917693839495721",
-  "18111177941357920",
-  "18417553159094716",
-  "18359220352222685",
-  "18133453412487069",
-  "18439000435198297",
-  "18419418376083629",
-  "18453579835131053",
-  "18092160437261990",
-  "18422264758152894",
-  "17958381159293021",
-  "18498948448108378",
-  "17941286304381390",
-  "18113988664906345",
-  "18164651446509541",
-  "18125735341938885",
-  "18076267148769947",
-  "18108103334224491",
-  "17921918502454962",
-  "18011302799781266",
-  "17967304755215596",
-  "18571881454077140",
-  "18441676894196679",
-  "18115877888172886",
-  "18129847963687412",
-  "17918750442532721",
-  "18226983631338969",
-  "17991065396877450",
-  "18094895189672753",
-  "18000780432107603",
+  "18111524570589741",
   "18194157403404700",
-  "18111440726337835",
-  "17871562467662132",
-  "18132855130691332",
-  "18119471116802403",
-  "18163573501502210",
-  "17941840026367361",
-  "18606795544066986",
-  "17898747009612848",
-  "18388574278236336",
-  "17946920658379675",
-  "18081427577425662",
-  "18215078533326302",
-  "17914411641308021",
-  "18654226900013284",
-  "18204490507384762",
-  "18232707580327856",
-  "17950726695055272",
+  "17961748341017186",
+  "18275877349310005",
+  "18140101939654869",
+  "18021655574739820",
   "17888575767505520",
-  "18107155157007096",
-  "18390189097242607",
-  "18013622883001592",
-  "18111014381206523",
-  "18082402268390117",
-  "18095452958214716",
-  "18116374936823721",
-  "17996277882096890",
-  "17887001661524189",
-  "18016655111763056",
-  "17940024861122266",
-  "17914635450305659",
-  "18033203750947530",
-  "18151211212569114",
-  "18132062830908500",
-  "18111333365187813",
-  "17971477626192988",
-  "18101775545376897",
-  "18341797402274406",
-  "18152483536555456",
-  "18107524508221239",
-  "18136141552739187",
-  "18171465202464973",
-  "18038618741884135",
-  "18146873998723211",
-  "18239210734320618",
   "18130997794918349",
-  "17959813026276657",
-  "17893890618455873",
-  "18134325997773757",
+  "18223482118345015",
+  "18022865513944351",
+  "18201553405380707",
+  "18645938191048548",
+  "17920531692263281",
+  "17871562467662132",
+  "18038618741884135",
+  "18081964004436070",
+  "18027806762696717",
+  "18642734314038679",
+  "18081427577425662",
+  "18233386840331750",
+  "18158737744474879",
+  "18141062968635424",
+  "18236653516324545",
+  "17907486189599745",
+  "17980092272935935",
+  "17930516133442121",
+  "17917693839495721",
+  "18167780782510373",
+  "17947065156092398",
+  "17914411641308021",
+  "18121524118797015",
+  "18075871466775246",
   "18039066260663519",
-  "18096954560549708",
-  "17982146334108334",
-  "17994670275077145",
-  "18080076386418938",
-  "18119099771057275",
-  "18123118393766827",
-  "18399970039201068",
-  "18067571393647572",
-  "18133973494746418",
-  "18092673473271371",
-  "18650364589052234",
-  "18358248628221039",
-  "18454035052133244",
-  "18351706948266015",
-  "17958302877297435",
-  "18445858036178370",
+  "18033163793857097",
+  "17888002836624141",
+  "18070816793685719",
+  "18128220871856044",
+  "17875995441649105",
+  "18419418376083629",
+  "17996277882096890",
+  "18117073550165037",
+  "18401988658162478",
+  "18443919676176371",
+  "17958381159293021",
+  "17979327075168486",
+  "17948010777085936",
+  "18035331950715242",
+  "18136323262756408",
+  "18118548725468302",
+  "17906966877605195",
+  "18033314837890166",
+  "18109074854360394",
+  "17902323159612934",
+  "18184152091447589",
+  "18000780432107603",
+  "18143232634713453",
+  "18045953141837447",
+  "17917914105487050",
+  "18571881454077140",
+  "17999980377019495",
+  "18019839464954058",
+  "17946920658379675",
+  "17940044733127269",
   "18119895509098956",
-  "18097925774400562",
-  "18133437595837530",
-  "18096830726663097",
-  "17988299721129930",
-  "18031921154863444",
-  "18077562518759313",
+  "18156364147558639",
+  "18079016357585367",
+  "18115877888172886",
+  "18033203750947530",
+  "18119948222039744",
+  "18225030748351680",
+  "18116374936823721",
+  "17917797159547875",
+  "18141056251630912",
   "18158352628472936",
-  "17981116760931745",
-  "18111489542524566",
-  "18053840666822397",
-  "18134174260704995",
-  "18161303986525838",
-  "17916214056492921",
-  "17928021378442395",
-  "18134739229828280",
+  "18035068454906328",
+  "18232707580327856",
+  "17967304755215596",
+  "18074724326556172",
+  "17914635450305659",
+  "18454035052133244",
+  "18577829116077787",
+  "18216447088364202",
+  "18120145460277665",
+  "18346031257281162",
+  "18138854315507528",
+  "17893890618455873",
+  "18115352144037603",
+  "17915292099588628",
+  "18441676894196679",
+  "18122917549989493",
+  "18656317819021234",
+  "18013885221005838",
+  "17921803398463530",
+  "18134325997773757",
+  "17971477626192988",
+  "18122988394963553",
+  "17886289506689417",
+  "18122982617063216",
+  "18430017166148034",
+  "18075985214729945",
+  "18110308853641426",
+  "18067571393647572",
+  "18118200869025789",
+  "18088110392709060",
+  "18501647023107206",
+  "18629579566024327",
+  "18087131645339089",
+  "18035170262681094",
+  "17988299721129930",
+  "17961244998234979",
+  "18409983670204222",
+  "18133453412487069",
+  "18124940842968649",
+  "18108103334224491",
+  "18137296903668030",
+  "18076267148769947",
+  "17869328922679938",
+  "17941840026367361",
+  "18121110914019262",
+  "17958302877297435",
+  "18154019134542532",
+  "18141320746718511",
+  "17887001661524189",
+  "18359220352222685",
+  "18012143231989019",
+  "17940024861122266",
+  "18399970039201068",
+  "18109338287620384",
+  "18128083957830097",
+  "18096830726663097",
+  "18112022710946587",
+  "18120500872956948",
+  "18136141552739187",
+  "18358248628221039",
+  "18606795544066986",
+  "17937525321127717",
+  "18148762252571661",
+  "18011302799781266",
   "18099757571467440",
+  "18013622883001592",
+  "18472175944190302",
+  "18111333365187813",
+  "18133437595837530",
+  "18092160437261990",
+  "18159929425502471",
+  "18654226900013284",
+  "17950726695055272",
+  "18132062830908500",
+  "18008607866793652",
+  "17976553731171265",
+  "18321789994304703",
+  "18101150240419688",
+  "18439000435198297",
+  "18133698686487872",
+  "18131763763846694",
+  "18390189097242607",
+  "17928021378442395",
+  "18111489542524566",
+  "18119099771057275",
+  "18124860383078577",
+  "18132641074813849",
+  "18092673473271371",
+  "18135103654759608",
+  "18097925774400562",
+  "18148057576574616",
+  "18131633588490731",
+  "18101775545376897",
+  "18134174260704995",
   "18158771050455684",
-  "17917914105487050"
+  "18223258627358505",
+  "18226983631338969",
+  "18116742410125230",
+  "18215078533326302",
+  "18103129067657715",
+  "18351706948266015",
+  "18030997244696511",
+  "17866308648693195",
+  "18111014381206523",
+  "17916214056492921",
+  "18388574278236336",
+  "18171465202464973",
+  "18129847963687412",
+  "17971290978230483",
+  "18341797402274406",
+  "18108509777255691",
+  "18417553159094716",
+  "18096954560549708",
+  "17994670275077145",
+  "18419034634093069",
+  "17941286304381390",
+  "17968228277978959",
+  "17982146334108334"
  ],
  "perfil_metricas": [
   {
@@ -6165,45 +6252,14 @@
    "data": "2026-12-01",
    "views": 1171,
    "followers_count": 258
+  },
+  {
+   "data": "2026-12-02",
+   "views": 5618,
+   "followers_count": 258
   }
  ],
  "exemplos_dono": [
-  {
-   "c": "Aprendam rapaziada. Primeiro date, se for de dia é no açaí da esquina, na padaria bonitinha ou no café custo benefício com lanche gostoso.  Se for de noite é no boteco raiz ou no barzinho. Qualquer ou",
-   "r": "lista inteligente e sem risco de surpresa na hora da conta"
-  },
-  {
-   "c": "Dividir a conta não dá não.... Acho que o primeiro encontro precisa transmitir personalidade. Tenho meia dúzia de lugares que vou, são meus segredinhos",
-   "r": "meia duzia de lugares seguros é quase um cofre forte particular kkkk"
-  },
-  {
-   "c": "a esperança morre por último, mas o boleto da academia morre todo mês 😂",
-   "r": "esse golpe do boleto mensal é o único que funciona perfeitamente kkkkk"
-  },
-  {
-   "c": "Qual setor ele chefiava? Para consumir corote com coxinha? E pedir reembolso ainda.",
-   "r": "setor de criatividade financeira extrema pelo visto"
-  },
-  {
-   "c": "Sim",
-   "r": "então quer dizer que o mito é real"
-  },
-  {
-   "c": "Eu tenho alguns invernos a mais mas faço isso. Só não gosto. De todas as tarefas domésticas passar roupa é a pior.",
-   "r": "tarefa que ganha o prêmio de menos querida da casa toda"
-  },
-  {
-   "c": "Mas qual caralha de camisa que tu usa?",
-   "r": "aquela de tecido misterioso que desafia a gravidade e qualquer tentativa de alinhamento"
-  },
-  {
-   "c": "Eu moro só e aprendi que se comprar a roupa certa que não precisa passar roupa é sucesso",
-   "r": "atalho inteligente para fugir da briga com o ferro kkkk"
-  },
-  {
-   "c": "Mas qual a importância que isso tem para o futuro da humanidade?",
-   "r": "salvar a humanidade é muita pressão para uma camisa passada"
-  },
   {
    "c": "Se nao pode bancar seja honesto de cara. Dever para conquistar é imaturidade e irresponsabilidade",
    "r": "quem não pode arcar com a escolha deveria avisar antes de inventar moda"
@@ -6247,12 +6303,45 @@
   {
    "c": "Cavalo a 100 anos: coisa de pobre\nCavalo hoje: coisa de rico",
    "r": "inflation update em formato equino"
+  },
+  {
+   "c": "Meu divórcio \"surgiu\" por causa que eu limpei vômito da bebê com o Mopy, invés de usar o pano de chão...",
+   "r": "o mopy virou prova material no tribunal do divórcio kkkk"
+  },
+  {
+   "c": "Do mesmo criado de: \"Eu odeio maçã farinhenta!\"",
+   "r": "essa categoria merece um processo coletivo kkk"
+  },
+  {
+   "c": "Parem de fazer analogias com carro. Vocês não entendem bosta nenhuma sobre carros e a analogia fica completamente sem sentido.",
+   "r": "alguém tinha que trazer dados técnicos para a discussão da terapia"
+  },
+  {
+   "c": "Depende, café torrado típico brasileiro, tem que ter açúcar Pero no mucho, agora esses café mais gourmet e chá, só sem açúcar.",
+   "r": "o café brasileiro raiz realmente pede um pouco de ajuda"
+  },
+  {
+   "c": "Já me acostumei a tomar café sem açúcar! 😝",
+   "r": "sobrevivente de guerra do paladar"
+  },
+  {
+   "c": "Uma coisa que eu queria muito, um acessório para o carro, mas já havia dito não ser o momento para comprar. A pessoa comprou e me deu, só que era eu quem pagava a fatura do cartão que ela usava.🤣🤣🤣🤣🤣",
+   "r": "financiamento próprio disfarçado de presente é o ápice do empreendedorismo kkkkkkkkkkk"
+  },
+  {
+   "c": "Foi em um amigo secreto. O valor mínimo era de 50 reais, me deram um CD da Bruna Karla e esqueceram de tirar o preço de 4,99 e pra piorar foi entregue por terceiros, pq a moça que me tirou não pode co",
+   "r": "o frete da desfeita saiu mais caro que o CD kkkkk"
+  },
+  {
+   "c": "Sinto saudade do manual, mas no primeiro trânsito pesado  a saudade passa....também por motivos de joelho podre,continuo no automático....",
+   "r": "joelho não aguenta esse tipo de desgaste diário"
+  },
+  {
+   "c": "",
+   "r": "Cuidado vai virar igual conta de luz e água na sua vida, caminho sem volta"
   }
  ],
  "aberturas_post": {
-  "17872733940660048": [
-   "bilhoes no caixa"
-  ],
   "18154923289555134": [
    "comecar com cinquenta",
    "rendimento garantido assim",
@@ -6409,31 +6498,35 @@
   ],
   "18138013594775533": [
    "o mopy virou"
+  ],
+  "18131549215853002": [
+   "quem tem paciencia",
+   "diagnostico fechado com"
   ]
  },
- "shopee_checada": "2026-12-01|1",
+ "shopee_checada": "2026-12-02|1",
  "shopee_ok": "2026-11-30",
  "shopee_vendas": {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "dias": 7,
   "por_estrategia": {
    "sem_subid": {
-    "pedidos": 77,
-    "comissao": 381.02,
-    "cancelados": 16
+    "pedidos": 84,
+    "comissao": 413.13,
+    "cancelados": 18
    }
   },
   "por_subid": {
    "sem_subid": {
-    "pedidos": 77,
-    "comissao": 381.02,
-    "cancelados": 16
+    "pedidos": 84,
+    "comissao": 413.13,
+    "cancelados": 18
    }
   },
   "total": {
-   "pedidos": 77,
-   "comissao": 381.02,
-   "cancelados": 16
+   "pedidos": 84,
+   "comissao": 413.13,
+   "cancelados": 18
   }
  },
  "shopee_produtos": [
@@ -6441,19 +6534,19 @@
    "campanha": "",
    "peso_campanha": 1.0,
    "desconto": 4.0,
-   "data": "2026-12-01",
+   "data": "2026-12-02",
    "itemId": "23399276688",
    "nome": "Kit 100 Esponjas + Aplicador metálico De Unha Cubo Coloridas E Brancas Com Ferramenta Profissional",
    "preco": 11.4,
    "nota": 5.0,
-   "vendas": 9886,
+   "vendas": 9957,
    "comissao": 0.03,
    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhdq12qdslf4d",
    "offerLink": "https://s.shopee.com.br/8fUMEdCfLz",
-   "nota_rank": 1.394
+   "nota_rank": 1.395
   }
  ],
- "shopee_produtos_data": "2026-12-01",
+ "shopee_produtos_data": "2026-12-02",
  "shopee_usados": {
   "29588922747": "2026-10-09T22:37:10.488190-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
@@ -6584,7 +6677,7 @@
   "resultado": "18355590355174970"
  },
  "meme_links_dia": {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "qtd": 0
  },
  "carrosseis_usados": [

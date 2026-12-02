@@ -1,0 +1,1364 @@
+{
+ "data": "2026-12-02",
+ "gerado_em": "2026-12-02T07:07-04:00",
+ "perfil": {
+  "1_dia": {
+   "views": 5618,
+   "likes": 4,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "7_dias": {
+   "views": 69243,
+   "likes": 268,
+   "replies": 332,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "followers": 258
+ },
+ "publico": {
+  "age": {
+   "18-24": 22,
+   "25-34": 84,
+   "35-44": 86,
+   "45-54": 34,
+   "55-64": 26,
+   "65+": 11
+  },
+  "gender": {
+   "F": 39,
+   "M": 188,
+   "U": 36
+  },
+  "country": {
+   "EG": 1,
+   "TW": 1,
+   "PT": 10,
+   "UZ": 1,
+   "HN": 1,
+   "JP": 5,
+   "MT": 1,
+   "IT": 1,
+   "FR": 1,
+   "BR": 224,
+   "TH": 2,
+   "VN": 1,
+   "NG": 1,
+   "GA": 1,
+   "GB": 1,
+   "US": 11
+  },
+  "city": {
+   "São Caetano do Sul, São Paulo (state)": 2,
+   "São Paulo, São Paulo (state)": 25,
+   "Figueira da Foz, Coimbra District": 2,
+   "Sapucaia do Sul, Rio Grande do Sul": 1,
+   "Banabuiú, Ceará": 1,
+   "Rio de Janeiro, Rio de Janeiro (state)": 11,
+   "São José dos Campos, São Paulo (state)": 3,
+   "Ivoti, Rio Grande do Sul": 1,
+   "Passa Tempo, Minas Gerais": 1,
+   "Guarapuava, Paraná": 1,
+   "Núcleo Bandeirante, Federal District": 2,
+   "Porto Alegre, Rio Grande do Sul": 4,
+   "Victoria, Gozo": 1,
+   "Knightdale, North Carolina": 1,
+   "Duque de Caxias, Rio de Janeiro (state)": 4,
+   "Telêmaco Borba, Paraná": 1,
+   "Kure-shi, Hiroshima Prefecture": 1,
+   "João Pessoa, Paraíba": 1,
+   "Londrina, Paraná": 3,
+   "Póvoa de Varzim, Porto District": 1,
+   "Jaraguá do Sul, Santa Catarina": 2,
+   "Teresina, Piauí": 2,
+   "Caràzinho, Rio Grande do Sul": 1,
+   "Foz do Iguaçu, Paraná": 1,
+   "Sorocaba, São Paulo (state)": 2,
+   "Palmas, Tocantins": 2,
+   "São Bernardo do Campo, São Paulo (state)": 3,
+   "Salvador, Bahia": 2,
+   "Sinop, Mato Grosso": 1,
+   "São José, Santa Catarina": 2,
+   "Bauru, São Paulo (state)": 2,
+   "Goiânia, Goiás": 3,
+   "Mongaguá, São Paulo (state)": 1,
+   "Manaus, Amazonas": 2,
+   "Alvorada, Rio Grande do Sul": 1,
+   "Ubatuba, São Paulo (state)": 2,
+   "Freeport, Illinois": 1,
+   "Campina Grande, Paraíba": 2,
+   "Embu das Artes, São Paulo (state)": 2,
+   "Juiz de Fora, Minas Gerais": 2,
+   "Belo Horizonte, Minas Gerais": 5,
+   "Santo André, São Paulo (state)": 6,
+   "Curitiba, Paraná": 8,
+   "Campinas, São Paulo (state)": 2,
+   "São Gonçalo, Rio de Janeiro (state)": 1
+  }
+ },
+ "posts": [
+  {
+   "id": "18131549215853002",
+   "quando": "2026-12-02T02:37:30+0000",
+   "texto": "SEJAM SINCEROS: a pessoa manda oi sumido e a gente trava um debate interno de três dias fingindo que tá ocupado salvando o mundo só pra responder depois de quatro minutos parecendo indiferente. O pior é que do outro lado tem alguém cronometrando no cronômetro da ansiedade com o print aberto no grupo das amigas analisando a falta de pontuação. Vocês também criam roteiro de novela mexicana na cabeça antes de mandar um simples emoji ou meu nível de paranóia tá muito acima da média?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dgbf4mblIqm",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 58,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18227622634340640",
+   "quando": "2026-12-01T23:38:05+0000",
+   "texto": "OPINIÃO IMPOPULAR: Ser a boazinha só me rende boleto emocional e figurinha de bom dia às sete da manhã. Se eu acordar virando a própria encarnação do caos com taxa de juros alta, será que o universo respeita mais ou só me manda direto pra delegacia?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgbLWiJoHVg",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18090670157686844",
+   "quando": "2026-12-01T22:38:05+0000",
+   "texto": "OPINIÃO IMPOPULAR: Nenhuma mulher flerta tão bem quanto uma mulher casada que resolveu testar o limite do universo no mercado sabendo que o marido esqueceu a lista no carro. O nível de elegância é tanto que ela consegue comprar três abobrinhas e trocar a chave do meu apartamento mentalmente usando só o olhar enquanto pede o troco em moedas. Vocês acham que é golpe mas é só a pura administração de caos. Qual foi a última vez que alguém flertou com você usando exclusivamente desespero e tédio?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgbEfA9lYt2",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 17,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18135532781495365",
+   "quando": "2026-12-01T22:08:14+0000",
+   "texto": "A pior traição que existe no Brasil não é nem descobrir mensagem no direct, é você morder uma suposta bergamota e descobrir que ela é seca, fedida, tem trinta caroços e o gosto exato de uma borracha escolar derretida. O pior é que a vizinha ainda jurou que era mexerica doce. Quem inventou de dar três nomes diferentes pra mesma desgraça cítrica só queria ver o circo p pegar fogo na feira de sábado. Vocês chamam essa decepção em forma de fruta de que aí?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgbBEeoFr2X",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 95,
+    "likes": 4,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18130841188959176",
+   "quando": "2026-12-01T21:38:03+0000",
+   "texto": "VAMOS SER HONESTOS: minha avó jurava que quem guarda tem, mas hoje em dia a única coisa que eu consigo guardar com esforço é o ranço da fatura do cartão vencendo enquanto eu finjo demência olhando pro teto e pensando se pix retroativo desconta da alma.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dga9nQHnYlQ",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 14,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18021778364950222",
+   "quando": "2026-12-01T19:07:23+0000",
+   "texto": "OPINIÃO IMPOPULAR: Churrasco bom de verdade não depende da carne, depende de você gastar quatro horas da sua vida soprando um saco de carvão úmido que comprou no posto enquanto finge que entende de brasa para impressionar os parentes que só vieram para reclamar do sal. O segredo é 90 porcento pulmão de fumante e 10 porcento aquela linguiça barata que ninguém tem coragem de comer. Qual foi a pior desgraça culinária que já te obrigaram a elogiar na casa dos outros?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgasXxAGn0G",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 41,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18138013594775533",
+   "quando": "2026-12-01T17:37:26+0000",
+   "texto": "PESSOAS QUE casam acham que a maior crise vai ser traição ou quem lava a louça mas a verdade é que o primeiro divórcio quase sai porque um comprou requeijão de marca e o outro comprou a versão industrializada que tem gosto de cal virgem e emulsificante. Quem foi o visionário na sua casa que conseguiu transformar a primeira compra do mês em um processo de descaracterização conjugal?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgaiE7sm3Lk",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 339,
+    "likes": 1,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17970540015241388",
+   "quando": "2026-12-01T16:37:21+0000",
+   "texto": "Abri o app do banco hoje e achei que era perfil de ex stalkeando porque só veio rejeição e cobrança de empréstimo antigo. A minha conta tá tão magrinha que se bobear o gerente me liga só pra perguntar se eu tô comendo direito. Alguém mais coleciona notificação de boleto vencido como se fossem figurinhas premiadas da copa?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgabM3UCd_R",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 71,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18124116131073992",
+   "quando": "2026-12-01T15:07:28+0000",
+   "texto": "OPINIÃO IMPOPULAR: quem toma café puro amargo de manhã cedo não é forte, é uma pessoa ferida pela vida que desconta no paladar e precisa de terapia urgente. O café tem que virar uma sobremesa aceitável perante a lei, com tanto açúcar que a colher quase trava em pé. Afinal, a vida já é um boleto vencido, para que sofrer logo na primeira refeição? Vocês tomam o café de vocês parecendo um abraço de vó ou um castigo medieval?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgaQ6mhFM-K",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 478,
+    "likes": 2,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18116411486520711",
+   "quando": "2026-12-01T14:07:53+0000",
+   "texto": "OPINIÃO IMPOPULAR: Receber ligação do mozão sem aviso prévio deveria ser considerado tentativa de homicídio culposo por susto. O coração já vai parar achando que é IA clonando voz pra aplicar golpe no Pix ou que a vizinha fofoqueira mandou a foto da nossa briga na feira pro grupo da família. Quer falar comigo? Manda áudio de sete minutos igual gente normal, pelo amor de Deus. Vocês também entram em pânico ou só eu que prefiro enfrentar um boletosauro rex a atender o celular tocando fora de hora?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgaKGNSketz",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 61,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18110190863203837",
+   "quando": "2026-12-01T13:37:26+0000",
+   "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que o meu foi um boleto de IPVA vencido com um lacinho de fita vermelha, o romântico moderno tá muito ousado.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgaGnKQlGO2",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 359,
+    "likes": 3,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18042304487847913",
+   "quando": "2026-12-01T13:07:58+0000",
+   "texto": "queria ter amnésia pra assistir o extrato da minha conta bancária zerada pela primeira vez de novo, aquela sensação de puro suspense e morte súbita é incomparável. qual foi a última vez que um filme de terror te deu tanta taquicardia quanto abrir o app do banco no dia dez?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgaDPa-lgdt",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 167,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18657420016049819",
+   "quando": "2026-12-01T01:07:44+0000",
+   "texto": "SEM MENTIR: você prefere ganhar um salário mínimo fazendo o que ama ou ganhar trinta mil por mês num escritório onde a única distração é a briga da xerox com o capacho? A minha alma já foi vendida por boleto vencido faz tempo, mas o boleto atual tá exigindo até os meus órgãos vitais em bom estado de conservação. Vocês escolhem a paz de espírito ou o luxo de comprar um tomate sem chorar no caixa do mercado?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYw0O6IOl5",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 22,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18511422604097892",
+   "quando": "2026-12-01T00:37:19+0000",
+   "texto": "VAMOS SER HONESTOS: dá pra ser amiga de ex ou a amizade só resiste até o dia em que o infeliz compra um carro melhor que o seu e você precisa fingir que achou o painel de led bonitinho",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYtVf_kcFQ",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 37,
+    "likes": 2,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17958811131337778",
+   "quando": "2026-11-30T23:07:32+0000",
+   "texto": "Treinar abdominal em casa sem prender o pé em nenhum lugar é quase impossível, né? 😂 Descobri esse suporte com ventosa que gruda no chão de verdade e dá pra ajustar a altura pra não machucar o joelho. Olha como funciona na foto 👀",
+   "midia": "IMAGE",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYjDHhkccS",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 31,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18118797476155189",
+   "quando": "2026-11-30T21:37:31+0000",
+   "texto": "OPINIÃO IMPOPULAR: Fingir que tá ocupada respondendo boleto no meio da pista de dança só pro boy achar que você é CEO de startup é o ápice do marketing pessoal do desespero. O pior é que o infeliz acha chique, quando na verdade eu só tô ignorando a mensagem dele com elegância enquanto calculo se o meu limite do cartão cobre um X-Tudo depois da festa. Quem mais aqui já inventou uma reunião em pleno sábado às três da manhã pra não responder um \"sumida\"?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYYwm_CS3d",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 25,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17993364939087428",
+   "quando": "2026-11-30T21:07:32+0000",
+   "texto": "Carro manual é tipo ex tóxico, você sofre, chora na ladeira, mas pelo menos tem total controle de quando vai dar a merda. Automático é a paz de espírito da terapia em dia. Escolhem qual lado do caos?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYVVERCW7j",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 114,
+    "likes": 3,
+    "replies": 14,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18396974464231504",
+   "quando": "2026-11-30T19:37:45+0000",
+   "texto": "DÚVIDA SINCERA: alguém aqui já teve coragem de criar perfil no meu patrocínio ou todo mundo só usa o app pra descobrir que o ex tá namorando uma universitária fã de Coldplay que chama ele de daddy?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYLDP6I5dl",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 12,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18191505934418350",
+   "quando": "2026-11-30T19:07:31+0000",
+   "texto": "Cego de faca é tenso na hora do churrasco, né? Descobri esse amolador 4 em 1 que deixa tudo cortando de primeira em segundos. Olha como funciona 👀",
+   "midia": "IMAGE",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYHlEymE67",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 15,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18091844141320147",
+   "quando": "2026-11-30T18:07:36+0000",
+   "texto": "SEJAM SINCEROS: \n\nEle: aconteceu alguma coisa grave?\nEu: não, besteira, só um resumo rápido do meu dia.\n*áudio de 07:42*\n\nEle: você me mandou um episódio do Linha Direta? Tem introdução dramática, choro no minuto dois e você parando pra tossir e xingar a fatura do cartão.\nEu: pula pro 4:15 que é quando a esposa do síndico descobre a traição com o personal e a história engrena.\n\nA partir de quantos minutos de áudio a pessoa ganha o direito legal de nem ouvir e só responder \"nossa, complicado né\"?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgYAvJqGIDx",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 13,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18121410472794580",
+   "quando": "2026-11-30T17:37:29+0000",
+   "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qual palavra da cidade de vocês devia ser proibida por lei pra evitar vergonha alheia?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgX9SholoOk",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 37,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18139246753648497",
+   "quando": "2026-11-30T15:37:30+0000",
+   "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgXvjuGFkPk",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 373,
+    "likes": 2,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18205272469344677",
+   "quando": "2026-11-30T14:37:36+0000",
+   "texto": "Parafusar qualquer coisa em casa sem ferramenta certa é pedir pra passar raiva, né? Descobri esse kit de pontas magnéticas que encaixam na chave elétrica e salvam demais qualquer aperto rápido. Olha como funciona na foto.",
+   "midia": "IMAGE",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgXosIHFkTK",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 25,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18102053255658833",
+   "quando": "2026-11-30T13:37:25+0000",
+   "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgXh0J9m4CA",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 104,
+    "likes": 2,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17986787375897560",
+   "quando": "2026-11-30T12:38:06+0000",
+   "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgXbBtaEWny",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18122323537771323",
+   "quando": "2026-11-29T23:07:41+0000",
+   "texto": "O corno que sabe dançar forró ganha um desconto no juízo final, não é possível. O infeliz mete um dois pra lá e dois pra lá que a pessoa esquece que ele financiou um Celta em 72 vezes no nome da tia. A lábia corpórea vence qualquer boleto vencido. Vocês namorariam um pé de valsa caloteiro?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgV-SBQDypO",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 11,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18095490707200642",
+   "quando": "2026-11-29T20:38:08+0000",
+   "texto": "SEM MENTIR: o IPVA do meu carro chegou tão caro que eu tô seriamente pensando em fingir um sumiço estilo Pablo Escobar e recomeçar a vida vendendo bolo de pote em Santa Catarina. Só de gasolina e estacionamento dava pra dar entrada num terreno na Lua, mas a gente prefere gastar o salário todo para o mecânico olhar feio pro painel e falar que é a injeção. Quem foi o gênio que inventou que adulto precisa ter automóvel próprio.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgVtKw0GP3Y",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 133,
+    "likes": 5,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18121728932087918",
+   "quando": "2026-11-29T19:37:28+0000",
+   "texto": "OPINIÃO IMPOPULAR: o único livro que realmente mudou minha cabeça e que eu indico pra todo mundo é o extrato do meu banco às vezes de manhã cedo. depois do capítulo do saldo negativo em plena terça-feira eu juro que curei até a minha vontade de comer fora de casa. quem precisa de autoajuda quando a própria conta corrente te xinga em 12x sem juros? qual foi a leitura mais traumática que vocês já fizeram na vida real?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgVmOWAI77U",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 120,
+    "likes": 3,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18123445850519708",
+   "quando": "2026-11-29T18:38:07+0000",
+   "texto": "OPINIÃO IMPOPULAR: praia é superestimada e cachoeira é muito melhor porque eu não tenho paciência para pagar trinta reais num queijo coalho que tem a mesma consistência de uma borracha escolar e ainda vem com a brisa do mar temperada a farofa alheia. Na cachoeira a única humilhação gratuita é o peixinho beliscando sua canela e a água gelada que reinicializa seu boleto vencido. Vocês preferem comer areia com farinha ou fingir que gostam de trilha na lama?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgVfbzNII8p",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 111,
+    "likes": 3,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18129963307843637",
+   "quando": "2026-11-29T16:37:29+0000",
+   "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só uma entrevista de emprego gourmet onde o RH te avalia pelo jeito que você come o risoto e no fim ainda te obriga a dividir o boleto do meu estresse.\n\nGarçom, traz um CV impresso e a carteira de trabalho por favor, porque pelo preço desse nhoque eu mereço pelo menos 13º salário e vale-refeição. \n\nAlguém aqui já tankou sair com alguém que só fala de *networking* comendo massa de trufa ou eu sou a única azarada?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgVRoN5HHGS",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 104,
+    "likes": 2,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18067884689717094",
+   "quando": "2026-11-29T13:07:27+0000",
+   "texto": "SEM MENTIR: descobrir que o chefe que passa o dia palestrando sobre meritocracia e foco na empresa foi demitido porque foi pego no RH tentando reembolsar uma coxinha e um Corote como viagem de negócios internacional é o entretenimento que o pobre merece.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgU5l5HG-x7",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 476,
+    "likes": 6,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18110176661363529",
+   "quando": "2026-11-29T02:08:07+0000",
+   "texto": "PESSOAS QUE VIAJAM MUITO: qual o sentido de gastar o FGTS inteiro pra ir pra Europa passar frio se a ex do meu ex foi pra Bangu e voltou noivada de um agiotas com direito a ensaio fotográfico na laje com drone",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTuIt7lc8t",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 174,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17898984510427599",
+   "quando": "2026-11-29T00:37:25+0000",
+   "texto": "GENTE do céu, descobri que meu mecânico de confiança não é mecânico, é um sacerdote da caridade porque o homem me cobra um abraço e meio salário mínimo por cada parafuso solto. O pior é que ele jura por Deus que a junta da homocinética tá chorando e eu só consigo chorar junto vendo o boleto. O carro de vocês também faz um barulho que parece que vai desmanchar na rotatória ou é só o meu que tá pedindo um exorcismo?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTjwbpINTq",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 199,
+    "likes": 3,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17881898121632950",
+   "quando": "2026-11-29T00:08:03+0000",
+   "texto": "OPINIÃO IMPOPULAR: Pagar a conta inteira no primeiro encontro não é gentileza e nem pressão, é investimento de alto risco. O maluco te leva pra comer sushi achando que vai fechar sociedade na minha alegria e sai de lá devendo no cheque especial e repensando as escolhas de vida porque eu pedi o hot roll de salmão trufado. No fim das contas a gente sai para procurar o amor da vida e volta com auditoria fiscal gratuita. Vocês preferem rachar o prejuízo ou fingir desmaio na hora da maquininha?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTgZSHCcL_",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 253,
+    "likes": 2,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18137395321684087",
+   "quando": "2026-11-28T23:08:08+0000",
+   "texto": "DÚVIDA SINCERA: a pessoa me chama pro rolê às dez da noite e acha que eu vou descer do prédio de pijama rasgado só porque o Uber tá dando doze reais. Eu mandei no grupo que meu gato foi abduzido por um entregador do iFood e agora tô aqui comendo pão com gordura de bacon no escuro. Qual foi a mentira mais absurda que vocês inventaram só pra não ver gente chata hoje?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTZieNlBmf",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 125,
+    "likes": 2,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17920842291264714",
+   "quando": "2026-11-28T22:38:08+0000",
+   "texto": "OPINIÃO IMPOPULAR: dar nome pra carro é o menor dos problemas perto de mim que chamo o meu Corsa de ex tóxico porque ele só me humilha na rua e ainda exige que eu gaste todo o meu salário com a terapia dele no mecânico. Quem aqui já terminou com o próprio veículo e voltou no dia seguinte porque tava a pé?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTWGqWGeE7",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 69,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17883443532554004",
+   "quando": "2026-11-28T19:38:09+0000",
+   "texto": "OPINIÃO IMPOPULAR: carro automático tirou a graça de dirigir e transformou o trânsito num episódio de The Sims onde a gente só assiste o avatar sofrer. Meu ex jurava que trocar de marcha era terapia de casal até o câmbio travar na terceira faixa da marginal num dia de chuva. O carro virou um eletrodoméstico com rodas que julga nossa paciência. Vocês preferem fingir que estão pilotando um Boeing ou aceitar que o único esporte nacional real é desviar de buraco?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgTBgeCI4au",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 75,
+    "likes": 2,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18084539432446599",
+   "quando": "2026-11-28T18:38:03+0000",
+   "texto": "DÚVIDA SINCERA: a gente já pode cancelar o boleto da academia desse ano e fingir que 2024 nem aconteceu ou vocês ainda têm esperança que aquela dieta de segunda-feira vai rolar em novembro?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgS6oWsmnmo",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 72,
+    "likes": 1,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17930149875441374",
+   "quando": "2026-11-28T16:37:25+0000",
+   "texto": "comprar notebook recondicionado é basicamente assinar um contrato de namoro com um ex que jura que mudou mas a tela apaga bem na hora do PIX. Aí você abre o bicho e tem foto de uma excursão pra Beto Carrero em 2018 e histórico de busca no Google de como rastrear ex no Tinder.\n\nvocês tivessem que escolher entre confiar num eletrônico recondicionado por trezentos reais ou aceitar carona de motoqueiro de touca ninja sem capacete, qual levava menos tempo pra te matar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgSs0sbIDbR",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 73,
+    "likes": 3,
+    "replies": 7,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18126620800915006",
+   "quando": "2026-11-28T15:38:12+0000",
+   "texto": "SEM MENTIR: o meu pior emprego foi ser ouvinte oficial de áudio de trinta minutos de ex que manda \"precisamos conversar\" mas só reclama que o Uber cancelou. Meu chefe era um boleto vencido e o salário era em migalhas de afeto. Alguém aqui já trabalhou de graça pro caos emocional dos outros ou fui só eu a trouxa premiada do mês?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgSmDEOkWWS",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 238,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18089878928333453",
+   "quando": "2026-11-28T14:38:11+0000",
+   "texto": "OPINIÃO IMPOPULAR: a inteligência artificial manda um bom dia tão perfeito, com figurinha de gatinho brilhando e solzinho animado, que eu tô a dois passos de terminar com o boy e namorar o chatgpt. o robô nunca esquece meu aniversário, não visualiza e não responde, e ainda calcula os juros do meu boleto chorando enquanto me elogia. sinceramente, qual foi a última vez que um ser humano vivo superou um algoritmo que não te pede dinheiro emprestado na sexta-feira?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgSfLcCFInF",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 77,
+    "likes": 0,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18099219389154598",
+   "quando": "2026-11-28T13:07:24+0000",
+   "texto": "DÚVIDA SINCERA: homem de 35 que mora sozinho e sabe passar roupa sem criar um vinco extra na camisa que mais parece um origami de Chernobyl ainda existe ou é lenda urbana criada pelas mães pra gente não desistir da humanidade?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgSUyjAEa-u",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 1588,
+    "likes": 27,
+    "replies": 107,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18096000038208137",
+   "quando": "2026-11-28T02:38:03+0000",
+   "texto": "PESSOAS QUE JÁ FIZERAM MOCHILÃO: qual foi o momento exato em que o espírito aventureiro morreu e você só quis saber se o Uber Black aceitava Pix parcelado para te tirar daquele matagal europeu?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgRMxE-jG3K",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 353,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18115233875218140",
+   "quando": "2026-11-28T02:08:13+0000",
+   "texto": "Feriado no Nordeste sem forró é que nem ex mandando \"sumiu por quê?\": um evento canônico de pura tortura psicológica que ninguém pediu. Aqui o programa obrigatório é fingir que gosta de pular forró debaixo de um sol de 40 graus enquanto o vizinho toca o mesmo CD estourado do Dorgival Dantas desde 2012. Qual é a humilhação cultural que a sua cidade te obriga a passar todo feriado?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgRJWewl6w7",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 169,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18116850986137836",
+   "quando": "2026-11-28T01:07:19+0000",
+   "texto": "OPINIÃO IMPOPULAR: mandar áudio de três minutos logo no começo da paquera deveria ser considerado crime hediondo com direito a tornozeleira eletrônica. O cidadão começa a falar do signo, passa pelo trauma do ex, respira fundo quatro vezes e ainda manda um e, enfim, é isso no final. Alguém aguenta ouvir podcast gratuito de desconhecido em horário comercial?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgRCYj6jewp",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 44,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18650126470012578",
+   "quando": "2026-11-28T00:08:15+0000",
+   "texto": "OPINIÃO IMPOPULAR: o professor de matemática que me deu recuperação merecia cadeia por ensinar a calcular juros de cartão e me dar o superpoder de chorar olhando o aplicativo do banco em quatro dimensões diferentes.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQ7n7tm2rm",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 31,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18085394804367161",
+   "quando": "2026-11-27T23:08:03+0000",
+   "texto": "Passei três dias colando EVA, glitter e papelão pra ir na festa fantasiada de inflação de dois dígitos e o povo achando que eu era só um abacate deprimido. \n\nO boy olhou pra mim e soltou: nossa, que criativo, tá de imposto atrasado. \n\nAlguém aqui já teve a dignidade destruída por falta de interpretação alheia ou só eu?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQ0vCWmwNa",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 141,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17937732591143313",
+   "quando": "2026-11-27T22:38:05+0000",
+   "texto": "DÚVIDA SINCERA: a linha de crédito da família de vocês também é tratada como fundo perdido do BNDES ou só o meu limite que virou patrimônio público da parentada?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQxThKFkne",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 142,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18091188479522365",
+   "quando": "2026-11-27T20:07:21+0000",
+   "texto": "Encontro bom é aquele que a química tá tão forte que você esquece de olhar a hora e quando finalmente olha, já passou o horário do rodízio, o metrô fechou, o motorista de aplicativo cancelou três vezes e você tá cogitando pedir abrigo num posto de gasolina às quatro da manhã. \n\nVocês já passaram por isso ou só eu que tenho o dom de escolher dates que viram um cativeiro voluntario?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQgDeuGUZm",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 87,
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18139515046647844",
+   "quando": "2026-11-27T19:38:05+0000",
+   "texto": "DÚVIDA SINCERA: se o VMA rolasse no Brasil com o orçamento de um churrasco de fim de ano da firma, a briga generalizada por causa de playback ia acontecer antes ou depois da coxinha congelada acabar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQctBsGZaW",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 73,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18079732655779642",
+   "quando": "2026-11-27T18:07:22+0000",
+   "texto": "Eu: amor, esse barulho de batedeira misturada com grilo agonizando no motor é normal?\nEle: total, relaxa, é só o alternador conversando com a correia.\nA correia: socorro me tira daqui a qualquer momento vou estourar na sua cara numa segunda-feira chovendo na marginal.\n\nVocês também confiam cegamente na mecânica quântica do barulho estranho do carro ou já aceitaram que vão explodir na rodovia?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQSUqmD5YH",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 89,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18123939902084382",
+   "quando": "2026-11-27T17:07:27+0000",
+   "texto": "VAMOS SER HONESTOS: a única função real de ir a aniversário de criança de três anos é disputar tapa na traquei com os tios no raio gourmet de coxinha e tentar embolsar um tupperware inteiro de brigadeiro pra disfarçar o IPVA atrasado. Qual foi a maior atrocidade que você já cometeu por um salgadinho de buffet infantil?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQLd0nIMnS",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 112,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18140343922570774",
+   "quando": "2026-11-27T16:08:11+0000",
+   "texto": "DÚVIDA SINCERA: a conta bancária de vocês também tem aquela função de passar vergonha no débito ou é defeito só na minha? Eu juro que tentei guardar dinheiro esse mês, mas aí a inflação olhou pra mim, deu risada, comprou um terreno na lua e ainda me cobrou IPTU. A única reserva que eu tenho é de ódio guardado. Vocês guardam alguma parte do salário todo mês ou vivem de bbrisa e fé igual eu?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgQEr1IkfTs",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 302,
+    "likes": 2,
+    "replies": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18511459831097298",
+   "quando": "2026-11-27T15:07:23+0000",
+   "texto": "PESSOAS QUE MUDARAM DE CIDADE: do que vocês mais sentem falta além da ex vizinha fofoqueira que sabia exatamente a que horas o seu boy da traição pulava o muro usando a calça do pijama de flanela do Garfield?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgP9ucQkV6A",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 374,
+    "likes": 1,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18112408772218176",
+   "quando": "2026-11-27T14:08:09+0000",
+   "texto": "VAMOS SER HONESTOS: qual comida da sua região você jura que é a melhor do Brasil só porque sua avó ameaçava excomungar quem criticasse",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgP28pXEfQV",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 240,
+    "likes": 1,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18048622565835448",
+   "quando": "2026-11-27T12:38:06+0000",
+   "texto": "DÚVIDA SINCERA: a pessoa que vai de moto trabalhar na chuva tá juntando pontos pra qual divindade do caos? porque olha, entre virar recheio de caminhão de lixo ou chegar no escritório fedendo a cachorro molhado e com a alma em 3x sem juros, eu prefiro ir morar na rua e pedir PIX no semáforo. Vocês realmente acham que a economia de gasolina compensa o exorcismo diário?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgPspGploHs",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 288,
+    "likes": 2,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18099804107480263",
+   "quando": "2026-11-27T02:37:24+0000",
+   "texto": "DÚVIDA SINCERA: deixar o carona escolher a música na viagem de carro é grounds for divorce imediato ou vocês ainda tentam dialogar com quem bota sertanejo universitário às três da manhã na Dutra?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgOn5fqlPiL",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 293,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18110593766630758",
+   "quando": "2026-11-27T01:07:28+0000",
+   "texto": "VAMOS CONCORDAR: o meu extrato bancário chegou no estágio de aceitar Pix em troca de um abraço e um vale-oração. Quero saber se vocês também financiam a aposentadoria do motoboy do iFood todo mês ou se só eu que pareço sócia oculta da rede de fast food.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgOdm4oiYDN",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 170,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18132694267935898",
+   "quando": "2026-11-27T00:08:10+0000",
+   "texto": "OPINIÃO IMPOPULAR: o jogo que marcou minha infância foi o The Sims, mas eu só jogava para criar o ex que me traiu, colocar ele numa piscina sem escada e esperar o trágico fim enquanto eu comia trakinas. Quem nunca fez terapia econômica e psicológica assim aos dez anos?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgOW0dvjd8W",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 80,
+    "likes": 4,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18133142113924481",
+   "quando": "2026-11-26T22:07:30+0000",
+   "texto": "SEJAM SINCEROS: vocês respondem a mensagem na hora ou deixam o crush mofando no vácuo só para fingir que são uma celebridade internacional com a agenda lotada? Sendo que o único compromisso real do dia foi decidir se o miojo vai com dois ou três sachês de pozinho mágico. Depois reclamam que a carência bate forte no domingo à noite. Quem aqui é a mente criminosa que demora três horas para mandar um \"oi sumido\" e quem é a otária que visualiza na notificação e já digita a biografia completa?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgOJApBFO6N",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 94,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18399863665164338",
+   "quando": "2026-11-26T21:37:32+0000",
+   "texto": "SEM MENTIR: vc já chorou no banheiro do trabalho enquanto comia um pão de queijo gelado e pensava em largar tudo pra virar tiktoker de ASMR de capivara?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgOFlNZiRxq",
+   "robo": false,
+   "metricas": {
+    "views": 122,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17888648265510957",
+   "quando": "2026-11-26T20:38:03+0000",
+   "texto": "OPINIÃO IMPOPULAR: o único som alto que deveria sair de um carro rebaixado depois dos 25 anos é o choro do motorista lembrando que o alvará da quiropraxia não cobre vértebra estourada na lombada.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgN-xXiIw6n",
+   "robo": false,
+   "metricas": {
+    "views": 69,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18355495063280659",
+   "quando": "2026-11-26T19:07:31+0000",
+   "texto": "GENTE SOCORRO o corno contemporâneo evoluiu de nível\n\ndescobri que a vizinha cancelou o bloco de notas do celular e voltou a usar caderninho de brochura com capa da Tilibra pra anotar a escala dupla dos dois namorados \n\na desculpa da infiel é que o analógico tem mais charme e não deixa histórico no iCloud\n\nquem de vocês ainda tem coragem de confiar em prova física nesse nível de maldade",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgN0aF4I1q_",
+   "robo": false,
+   "metricas": {
+    "views": 162,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18131619088855105",
+   "quando": "2026-11-26T18:37:31+0000",
+   "texto": "VAMOS SER HONESTOS: o boy gastou o FGTS inteiro num perfume importado de dozentos conto pra provar amor e a namorada levou o infeliz pra passar o domingo inteiro no sol quente da represa fingindo que entende de tilápia, sem 4G e comendo salgadinho murcho. Adivinha do que ele lembra chorando no banho hoje? Do cheiro da bosta da minhoca ou do Pix que ele podia ter feito pra pagar a fatura do cartão?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgNw-rwlPC0",
+   "robo": false,
+   "metricas": {
+    "views": 92,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18244514149316611",
+   "quando": "2026-11-26T16:37:33+0000",
+   "texto": "Chega o boy falando que o maior sofrimento da vida dele foi o rebaixamento do time em 2004 e eu já respondo que pior que isso só o meu ex dizendo que a traição foi um investimento de longo prazo. A ilusão com futebol pelo menos acaba no fim do campeonato, mas acreditar em homem romântico é torcer pra seleção da Arábia Saudita ganhar a Copa jogando com um pé amarrado. Qual foi o tombo pior: o gol contra no último minuto ou o boy mandando \"sumida\" depois de três anos?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgNjP_LlqNy",
+   "robo": false,
+   "metricas": {
+    "views": 64,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18156816310551692",
+   "quando": "2026-11-26T15:07:24+0000",
+   "texto": "VAMOS SER HONESTOS: qual comida de boteco vocês pediriam até o fim da vida sabendo que a única alternativa é comer a lasanha congelada que o boy que não assume fez no primeiro encontro para tentar impressionar",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgNY7r5Dha2",
+   "robo": false,
+   "metricas": {
+    "views": 206,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18403208182200780",
+   "quando": "2026-11-26T14:37:36+0000",
+   "texto": "OPINIÃO IMPOPULAR: a vizinha bateu pedindo um punhado de sal e acabou fazendo uma palestra de duas horas sobre a harmonização facial que o ex-marido traidor fez com a amante. eu fiquei lá fingindo interesse só para não gastar meu pacote de internet móvel. vocês abrem a porta ou fingem que viraram estátua de sal?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgNVhe8kU50",
+   "robo": false,
+   "metricas": {
+    "views": 85,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18154923289555134",
+   "quando": "2026-11-26T12:07:27+0000",
+   "texto": "DÚVIDA SINCERA: a galera que consegue guardar dinheiro todo mês investe em que? No jogo do bicho, em rinha de galo ou tem pacto com alguma entidade secreta que eu ainda não fui convidada pra participar",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgNEVlkoK_r",
+   "robo": false,
+   "metricas": {
+    "views": 728,
+    "likes": 4,
+    "replies": 24,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18097375628171262",
+   "quando": "2026-11-26T01:38:18+0000",
+   "texto": "VAMOS SER HONESTOS: vocês preferem ganhar dez mil por mês tendo que aturar um chefe que parece o capeta em dia de TPM ou ganhar um salário mínimo trabalhando num lugar onde o único problema é que a cafeteira tem espírito de porco?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgL8Vw6lBOg",
+   "robo": false,
+   "metricas": {
+    "views": 80,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18489011929118336",
+   "quando": "2026-11-26T00:37:23+0000",
+   "texto": "DÚVIDA SINCERA: a gaveta de sacola plástica que engole os próprios sacos e o carregador que só funciona se colar com durex e rezar em aramaico são os únicos bens materiais que a gente herda da nossa versão de dez anos atrás ou vocês também guardam boleto pago de 2018?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgL1XmrDgBT",
+   "robo": false,
+   "metricas": {
+    "views": 178,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18030039716934185",
+   "quando": "2026-11-25T23:07:24+0000",
+   "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só um processo seletivo gourmet onde o RH te obriga a comer carpaccio fingindo que gosta de rir de piada sem graça pra não ser demitida do mercado de namorados antes do período de experiência. Falta só o cara pedir pra eu desenhar meus defeitos num guardanapo e perguntar onde eu me vejo daqui a cinco anos. Alguém aqui já teve a pachorra de passar por isso e ainda pagar o Uber?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgLrEhsFbGS",
+   "robo": false,
+   "metricas": {
+    "views": 133,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18120917234095229",
+   "quando": "2026-11-25T21:37:24+0000",
+   "texto": "ACABEI DE PERCEBER: faz anos que não recebo nada escrito à mão a não ser intimação do juizado especial e carta do banco ameaçando pendurar meu nome no SPC. O romantismo morreu e foi substituído por boleto em PDF. Qual foi a última declaração de amor escrita que vcs ganharam, um bilhetinho no para-brisa ou um processo por danos morais?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgLgxYKliGe",
+   "robo": false,
+   "metricas": {
+    "views": 46,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18124051987974170",
+   "quando": "2026-11-25T20:38:07+0000",
+   "texto": "DÚVIDA SINCERA: qual foi o primeiro emprego de vocês e quanto ganhavam? \n\nPorque eu começo: meu ex me contratou como gerente de investigação de rede social e o único salário era descobrir se ele tava online às 3h da manhã. O pior é que fui demitida por justa causa porque descobri que ele tava mandando print pro meu chefe, e ainda saí devendo terapia.\n\nQuanto foi o primeiro calote profissional de vocês?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgLZ_NImiad",
+   "robo": false,
+   "metricas": {
+    "views": 144,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18080062685773379",
+   "quando": "2026-11-25T17:37:19+0000",
+   "texto": "DÚVIDA SINCERA: a gente acorda cedo pra trabalhar ou pra financiar a carreira de coach de quem vende curso de como ficar rico dormindo?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgLFS4dFhxG",
+   "robo": false,
+   "metricas": {
+    "views": 217,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18350454295249300",
+   "quando": "2026-11-25T15:08:04+0000",
+   "texto": "DÚVIDA SINCERA: a taxa de \"material de uso coletivo\" na lista da escola inclui o meu salário inteiro ou eu ainda preciso pagar o aluguel?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DgK0N0uIDLP",
+   "robo": false,
+   "metricas": {
+    "views": 362,
+    "likes": 5,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  }
+ ],
+ "falhas": []
+}
