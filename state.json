@@ -25,7 +25,8 @@
    "20:15"
   ],
   "feitos": [
-   "08:17"
+   "08:17",
+   "09:03"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -34,23 +35,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18132694267935898",
-   "insp": "d74ec1b0c0",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: o jogo que marcou minha infância foi o The Sims, mas eu só jogava para criar o ex que me traiu, colocar ele numa piscina sem escada e esperar o trágico fim enquanto eu comia trakinas. Quem nunca fez terapia econômica e psicológica assim aos dez anos?",
-   "quando": "2026-11-26T20:07:09.301935-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 80,
-    "likes": 4,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18110593766630758",
    "insp": "a1c2ae306e",
@@ -1104,6 +1088,14 @@
    "link": "",
    "texto": "Eu: amor, pedi o rango do imperador. \nMeu cérebro 50 minutos depois: poxa, e aquela couve-flor crua na geladeira que vai estragar amanhã? \nA campainha toca. \nEu aceito a derrota e finjo que a minha fome era só um grito de socorro emocional. \nQuem mais sabota o próprio Pix desse jeito?",
    "quando": "2026-12-02T08:37:11.806346-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18041160593850275",
+   "insp": "7d5fd436ee",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: pedir prato novo em restaurante é só um atalho gourmet pra gastar quarenta reais em depressão com gosto de mato. eu não tenho essa resiliência emocional pra arriscar a janta e acabar comendo uma telha com emulsão de vento. o parmegiana de sempre nunca me traiu, nunca veio com text",
+   "quando": "2026-12-02T09:07:10.637673-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4110,7 +4102,6 @@
   "17992349778093175"
  ],
  "hashes": [
-  "a37daedf54dd7ecea2fe4fe68e3c7edd",
   "64e727adc66ccd92001d6307c1ecf7d9",
   "b1438e3720169ed5444178a609a64663",
   "7b774ffabddb25c168851f696cae66e5",
@@ -4309,7 +4300,8 @@
   "11b62404b47c83c7aefdac8e03885844",
   "d8023fd54305723e18cec124d5c49439",
   "a57db29bba61fea4eb19209c7d66c031",
-  "b0a6841e33bf3504c2244c5bf55cfbf0"
+  "b0a6841e33bf3504c2244c5bf55cfbf0",
+  "f0eadfc8783226b90ac2d42c0f1b501d"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4393,7 +4385,6 @@
   "a998017f2f": 1792413453.4373097,
   "1918758b46": 1792420653.077342,
   "5a11d3ea8d": 1792438695.5831506,
-  "7d5fd436ee": 1792444041.6296065,
   "17f68f2d68": 1792449450.006739,
   "bf80c2c0a0": 1792458487.7854679,
   "87c4f84770": 1792503448.3913825,
@@ -4720,7 +4711,8 @@
   "e5954341f1": 1796164688.6254919,
   "2b14999174": 1796168288.3289776,
   "dce953f387": 1796179052.7240818,
-  "a43cbb8320": 1796215053.9015675
+  "a43cbb8320": 1796215053.9015675,
+  "7d5fd436ee": 1796216851.050989
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
