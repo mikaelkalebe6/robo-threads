@@ -29,9 +29,10 @@
    "09:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
-   "18131549215853002": 2
+   "18131549215853002": 2,
+   "18041160593850275": 1
   }
  },
  "posts": [
@@ -1100,7 +1101,6 @@
   }
  ],
  "respondidos": [
-  "18105292187261500",
   "18067047911781815",
   "18157516510505808",
   "18127538399491521",
@@ -4099,7 +4099,8 @@
   "18404414137203139",
   "17886037800535202",
   "17901343821405307",
-  "17992349778093175"
+  "17992349778093175",
+  "18124136449996740"
  ],
  "hashes": [
   "64e727adc66ccd92001d6307c1ecf7d9",
@@ -4717,15 +4718,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-02",
-  "37641fbfa2": 2
+  "37641fbfa2": 2,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "setor de criatividade financeira extrema pelo visto",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "esse golpe do boleto mensal é o único que funciona perfeitamente kkkkk",
    "p": "concorda",
@@ -4870,6 +4867,11 @@
    "t": "diagnóstico fechado com sucesso",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "700 reais pra sair com fome é um golpe com certificado de garantia kkkkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6327,16 +6329,6 @@
   }
  ],
  "aberturas_post": {
-  "18154923289555134": [
-   "comecar com cinquenta",
-   "rendimento garantido assim",
-   "investir no futuro",
-   "essa opcao exige",
-   "tem investimento para",
-   "dar o primeiro",
-   "entao o pacto",
-   "comprando acoes reais"
-  ],
   "18399863665164338": [
    "parece roteiro pronto"
   ],
@@ -6487,6 +6479,9 @@
   "18131549215853002": [
    "quem tem paciencia",
    "diagnostico fechado com"
+  ],
+  "18041160593850275": [
+   "700 reais pra"
   ]
  },
  "shopee_checada": "2026-12-02|1",
