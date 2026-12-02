@@ -32,36 +32,20 @@
    "11:52",
    "12:43",
    "13:58",
-   "14:57"
+   "14:57",
+   "15:50"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 11,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
    "18078578132751687": 1,
-   "18103654568435492": 1
+   "18103654568435492": 6
   }
  },
  "posts": [
-  {
-   "id": "18123939902084382",
-   "insp": "fb3aa2715c",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: a única função real de ir a aniversário de criança de três anos é disputar tapa na traquei com os tios no raio gourmet de coxinha e tentar embolsar um tupperware inteiro de brigadeiro pra disfarçar o IPVA atrasado. Qual foi a maior atrocidade que você já cometeu por um salgadinho",
-   "quando": "2026-11-27T13:07:08.591908-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 112,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18079732655779642",
    "insp": "911dee6995",
@@ -1053,14 +1037,17 @@
    "texto": "ME CONTA: qual hábito pequeno mudou sua vida de verdade? Porque o meu foi começar a ignorar boleto fingindo que sou herdeira de uma tia rica na Suíça. Ontem mesmo o banco ligou e eu jurei em alemão que a titular faleceu em um acidente de iate. O pior é que o atendente pediu os comprovantes em luto. ",
    "quando": "2026-12-02T16:07:11.280405-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18139899748637189",
+   "insp": "1fa67b78db",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: Meu cérebro de trinta anos acha que negocia com o boleto do aluguel igualzinho eu negociava com a minha mãe pra jogar mais dez minutinhos de videogame. Só que agora o monstro final é a fatura do cartão vencendo às 23h59 e eu tô sem poção de mana nenhuma. Alguém mais presa nessa fa",
+   "quando": "2026-12-02T16:37:17.113899-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18128639959697752",
-  "18130057454478887",
-  "18435155791182243",
-  "18016575551943073",
-  "17910211998309581",
   "17866160364675034",
   "18108545063499230",
   "18460640491184321",
@@ -4055,10 +4042,14 @@
   "18124136449996740",
   "18110971250257856",
   "18113189378366538",
-  "18475880386143192"
+  "18475880386143192",
+  "18026877068944960",
+  "17974472115191502",
+  "17902292712398444",
+  "18120079702835858",
+  "17885113374630234"
  ],
  "hashes": [
-  "3f15a8d651b56690e493904dcd0a5be9",
   "acd364038e1a9256f06002815616a2b1",
   "d441a1da941954349b7986f081dbd7df",
   "4ec9a2f7cc2103e7315bff8e6b0e974b",
@@ -4257,7 +4248,8 @@
   "d7fe9341016cb59f296a8b6aa3ea4856",
   "5f0fa5e3a9177a47643d495fb52faab1",
   "a3d01b57507b7c38e2b264ba344b87f6",
-  "18e9f9d348deb6c4bb74af34289cb548"
+  "18e9f9d348deb6c4bb74af34289cb548",
+  "dadb49d936cb584c1bc54e1342add262"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4397,7 +4389,6 @@
   "2096a4fb50": 1793471856.3255594,
   "00e682aa73": 1793479087.9723935,
   "1e650f09c7": 1793482688.9461372,
-  "1fa67b78db": 1793484448.2494302,
   "3a51bc27e7": 1793493489.3505154,
   "4bd21fcc8d": 1793497046.4816182,
   "4176f68ac7": 1793554670.193656,
@@ -4668,7 +4659,8 @@
   "546540780d": 1796227645.7111697,
   "f29b190cb8": 1796231264.885214,
   "bcc0c20424": 1796240288.9648256,
-  "880c48c090": 1796242093.462295
+  "880c48c090": 1796242093.462295,
+  "1fa67b78db": 1796243876.4962466
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4677,35 +4669,15 @@
   "5a4f6559c6": 1,
   "f435f009b5": 1,
   "f6fef20187": 1,
-  "f808effe15": 1
+  "f808effe15": 1,
+  "8d0f0a909e": 1,
+  "295225e879": 1,
+  "b759385f22": 1,
+  "b350438be2": 1,
+  "41e686034f": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "economia de centavos para um prejuízo que não tem preço kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "vou ter que procurar o mapa secreto dessas aí",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "bem vinda ao clube dos que aprendem na marra",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "gênio do mal que inventou essa taxa merece prêmio de criatividade",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "um modelo que exige alma como garantia e choro na hora da vistoria",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "quatorze anos de acampamento raiz já dão direito a diploma de sobrevivência na selva",
    "p": "concorda",
@@ -4828,6 +4800,31 @@
   },
   {
    "t": "trocou o trauma de quatro rodas pelo de duas kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "motor 1.6 já muda de figura mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "daqui a pouco vira patrimônio histórico e a gente paga taxa ao invés de IPVA kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "uma semana foi o tempo de ficha cair kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "presente de grego em formato compacto kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "mais um detalhe para o bombeiro apagar kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6436,7 +6433,12 @@
    "a tecnologia que"
   ],
   "18103654568435492": [
-   "trocou o trauma"
+   "trocou o trauma",
+   "motor 1 6",
+   "daqui a pouco",
+   "uma semana foi",
+   "presente de grego",
+   "mais um detalhe"
   ]
  },
  "shopee_checada": "2026-12-02|1",
