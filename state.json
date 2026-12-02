@@ -32,7 +32,8 @@
    "15:38",
    "16:25",
    "17:28",
-   "19:02"
+   "19:02",
+   "21:04"
   ],
   "produtos_feitos": 0,
   "respostas": 8,
@@ -45,23 +46,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18399863665164338",
-   "insp": "c312178704",
-   "link": "",
-   "texto": "SEM MENTIR: vc já chorou no banheiro do trabalho enquanto comia um pão de queijo gelado e pensava em largar tudo pra virar tiktoker de ASMR de capivara?",
-   "quando": "2026-11-26T17:37:09.465385-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 122,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-01"
-   }
-  },
   {
    "id": "18133142113924481",
    "insp": "dce953f387",
@@ -1025,6 +1009,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Ser a boazinha só me rende boleto emocional e figurinha de bom dia às sete da manhã. Se eu acordar virando a própria encarnação do caos com taxa de juros alta, será que o universo respeita mais ou só me manda direto pra delegacia?",
    "quando": "2026-12-01T19:37:08.739498-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18131549215853002",
+   "insp": "dce953f387",
+   "link": "",
+   "texto": "SEJAM SINCEROS: a pessoa manda oi sumido e a gente trava um debate interno de três dias fingindo que tá ocupado salvando o mundo só pra responder depois de quatro minutos parecendo indiferente. O pior é que do outro lado tem alguém cronometrando no cronômetro da ansiedade com o print aberto no grupo",
+   "quando": "2026-12-01T22:37:09.354497-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4031,7 +4023,6 @@
   "17886037800535202"
  ],
  "hashes": [
-  "baa4b1ff73c6f7ca5f8ab1d8e397c0b6",
   "fa481f9534b5a57187b0e347239f1f5f",
   "a37daedf54dd7ecea2fe4fe68e3c7edd",
   "64e727adc66ccd92001d6307c1ecf7d9",
@@ -4230,7 +4221,8 @@
   "b77eca805ab19f693515d6b12a4fd75f",
   "8c78c946bb2e0324b3387f74dafa41ff",
   "11b62404b47c83c7aefdac8e03885844",
-  "d8023fd54305723e18cec124d5c49439"
+  "d8023fd54305723e18cec124d5c49439",
+  "a57db29bba61fea4eb19209c7d66c031"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4586,7 +4578,6 @@
   "dd26d54eba": 1795720056.2372952,
   "7bb5b555f8": 1795725486.3098347,
   "c312178704": 1795729055.0832002,
-  "dce953f387": 1795730852.277333,
   "d74ec1b0c0": 1795738094.1215944,
   "a1c2ae306e": 1795741651.2250817,
   "3ef9800d4d": 1795747047.3618524,
@@ -4641,7 +4632,8 @@
   "d97c7d9c44": 1796161086.249099,
   "9251fb6a0d": 1796162898.0412755,
   "e5954341f1": 1796164688.6254919,
-  "2b14999174": 1796168288.3289776
+  "2b14999174": 1796168288.3289776,
+  "dce953f387": 1796179052.7240818
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
