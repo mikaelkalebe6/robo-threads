@@ -35,12 +35,13 @@
    "19:02"
   ],
   "produtos_feitos": 0,
-  "respostas": 7,
+  "respostas": 8,
   "por_post": {
    "17993364939087428": 2,
    "18110190863203837": 2,
    "18124116131073992": 2,
-   "18135532781495365": 1
+   "18135532781495365": 1,
+   "18138013594775533": 1
   }
  },
  "posts": [
@@ -1028,7 +1029,6 @@
   }
  ],
  "respondidos": [
-  "18101850629049361",
   "18384554995224037",
   "18077103323437376",
   "18105292187261500",
@@ -4027,7 +4027,8 @@
   "18041203268656110",
   "17966274066246874",
   "17905478190378648",
-  "18404414137203139"
+  "18404414137203139",
+  "17886037800535202"
  ],
  "hashes": [
   "baa4b1ff73c6f7ca5f8ab1d8e397c0b6",
@@ -4649,17 +4650,12 @@
   "5a4f6559c6": 1,
   "050637a8c0": 1,
   "7b72767158": 1,
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "7d8771b110": 1,
   "135da262b3": 1
  },
  "reservas_checadas": "2026-12-01",
  "ultimas_respostas": [
-  {
-   "t": "aquela de tecido misterioso que desafia a gravidade e qualquer tentativa de alinhamento",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "tarefa que ganha o prêmio de menos querida da casa toda",
    "p": "concorda",
@@ -4804,6 +4800,11 @@
    "t": "essa categoria merece um processo coletivo kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "o mopy virou prova material no tribunal do divórcio kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6256,9 +6257,6 @@
   }
  ],
  "aberturas_post": {
-  "18030039716934185": [
-   "pergunta sobre o"
-  ],
   "17872733940660048": [
    "bilhoes no caixa"
   ],
@@ -6415,6 +6413,9 @@
   ],
   "18135532781495365": [
    "essa categoria merece"
+  ],
+  "18138013594775533": [
+   "o mopy virou"
   ]
  },
  "shopee_checada": "2026-12-01|1",
