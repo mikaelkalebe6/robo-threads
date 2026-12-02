@@ -24,7 +24,9 @@
    "15:50",
    "20:15"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:17"
+  ],
   "produtos_feitos": 0,
   "respostas": 2,
   "por_post": {
@@ -32,23 +34,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18133142113924481",
-   "insp": "dce953f387",
-   "link": "",
-   "texto": "SEJAM SINCEROS: vocês respondem a mensagem na hora ou deixam o crush mofando no vácuo só para fingir que são uma celebridade internacional com a agenda lotada? Sendo que o único compromisso real do dia foi decidir se o miojo vai com dois ou três sachês de pozinho mágico. Depois reclamam que a carênc",
-   "quando": "2026-11-26T18:07:09.726326-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 94,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18132694267935898",
    "insp": "d74ec1b0c0",
@@ -1112,6 +1097,14 @@
     "shares": 0,
     "em": "2026-12-02"
    }
+  },
+  {
+   "id": "18206999557372595",
+   "insp": "a43cbb8320",
+   "link": "",
+   "texto": "Eu: amor, pedi o rango do imperador. \nMeu cérebro 50 minutos depois: poxa, e aquela couve-flor crua na geladeira que vai estragar amanhã? \nA campainha toca. \nEu aceito a derrota e finjo que a minha fome era só um grito de socorro emocional. \nQuem mais sabota o próprio Pix desse jeito?",
+   "quando": "2026-12-02T08:37:11.806346-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4117,7 +4110,6 @@
   "17992349778093175"
  ],
  "hashes": [
-  "fa481f9534b5a57187b0e347239f1f5f",
   "a37daedf54dd7ecea2fe4fe68e3c7edd",
   "64e727adc66ccd92001d6307c1ecf7d9",
   "b1438e3720169ed5444178a609a64663",
@@ -4316,7 +4308,8 @@
   "8c78c946bb2e0324b3387f74dafa41ff",
   "11b62404b47c83c7aefdac8e03885844",
   "d8023fd54305723e18cec124d5c49439",
-  "a57db29bba61fea4eb19209c7d66c031"
+  "a57db29bba61fea4eb19209c7d66c031",
+  "b0a6841e33bf3504c2244c5bf55cfbf0"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4331,7 +4324,6 @@
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
   "f31593e501": 1790897845.9699235,
-  "a43cbb8320": 1790901451.134189,
   "02a5d6ab73": 1790905052.903709,
   "0de75da121": 1790953680.934701,
   "ff377f4a44": 1790960890.434097,
@@ -4727,7 +4719,8 @@
   "9251fb6a0d": 1796162898.0412755,
   "e5954341f1": 1796164688.6254919,
   "2b14999174": 1796168288.3289776,
-  "dce953f387": 1796179052.7240818
+  "dce953f387": 1796179052.7240818,
+  "a43cbb8320": 1796215053.9015675
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
