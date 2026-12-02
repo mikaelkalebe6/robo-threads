@@ -39,14 +39,15 @@
    "18:36"
   ],
   "produtos_feitos": 0,
-  "respostas": 16,
+  "respostas": 18,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
    "18078578132751687": 1,
    "18103654568435492": 10,
-   "18050497580835081": 1
+   "18050497580835081": 1,
+   "18218079538362510": 2
   }
  },
  "posts": [
@@ -1025,8 +1026,6 @@
   }
  ],
  "respondidos": [
-  "18473484478119022",
-  "17913727278533125",
   "17962349898212456",
   "18414523123089115",
   "18177643666452656",
@@ -4024,7 +4023,9 @@
   "18399896938224546",
   "18176086558461989",
   "17919787365507153",
-  "17998136688049255"
+  "17998136688049255",
+  "18133768783872587",
+  "18026745320933843"
  ],
  "hashes": [
   "00fd9461f8e1154106dd744e9467fa4d",
@@ -4653,22 +4654,13 @@
   "b350438be2": 1,
   "41e686034f": 1,
   "9f2f8c10f1": 1,
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "4a3ac93149": 1,
-  "b64970afb0": 1
+  "b64970afb0": 1,
+  "544cbd753a": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "perdeu qualquer vestígio de código de conduta faz tempo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "saúde mental agradece essa escolha",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "até pegar o jeito e parar de buscar a embreagem fantasma é uma luta kkk",
    "p": "concorda",
@@ -4806,6 +4798,16 @@
   },
   {
    "t": "recusar ir a igreja por falta de confianca no automovel é teste de fe muito forte kkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "o banco cobra pressa mas o retorno vem a passos lentos kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "a cobranca de luz já vem com laudo pericial anexado kkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6265,10 +6267,6 @@
   }
  ],
  "aberturas_post": {
-  "18112408772218176": [
-   "perdeu as broncas",
-   "zerou a competicao"
-  ],
   "18079732655779642": [
    "exatamente no fim"
   ],
@@ -6424,6 +6422,10 @@
   ],
   "18050497580835081": [
    "palio antigo e"
+  ],
+  "18218079538362510": [
+   "o banco cobra",
+   "a cobranca de"
   ]
  },
  "shopee_checada": "2026-12-02|1",
