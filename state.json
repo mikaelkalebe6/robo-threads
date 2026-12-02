@@ -33,36 +33,20 @@
    "12:43",
    "13:58",
    "14:57",
-   "15:50"
+   "15:50",
+   "16:46"
   ],
   "produtos_feitos": 0,
-  "respostas": 11,
+  "respostas": 12,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
    "18078578132751687": 1,
-   "18103654568435492": 6
+   "18103654568435492": 7
   }
  },
  "posts": [
-  {
-   "id": "18079732655779642",
-   "insp": "911dee6995",
-   "link": "",
-   "texto": "Eu: amor, esse barulho de batedeira misturada com grilo agonizando no motor é normal?\nEle: total, relaxa, é só o alternador conversando com a correia.\nA correia: socorro me tira daqui a qualquer momento vou estourar na sua cara numa segunda-feira chovendo na marginal.\n\nVocês também confiam cegamente",
-   "quando": "2026-11-27T14:07:08.702155-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 89,
-    "likes": 0,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18139515046647844",
    "insp": "573ba90908",
@@ -1045,10 +1029,17 @@
    "texto": "OPINIÃO IMPOPULAR: Meu cérebro de trinta anos acha que negocia com o boleto do aluguel igualzinho eu negociava com a minha mãe pra jogar mais dez minutinhos de videogame. Só que agora o monstro final é a fatura do cartão vencendo às 23h59 e eu tô sem poção de mana nenhuma. Alguém mais presa nessa fa",
    "quando": "2026-12-02T16:37:17.113899-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18275303338305372",
+   "insp": "6d7d2f32e2",
+   "link": "",
+   "texto": "SEJAM SINCEROS: eu tentei ver aquela série que todo mundo jurava que era a oitava maravilha do mundo e fiquei dez minutos olhando pra TV pensando se o boleto do IPVA já venceu. Meu namorado ainda soltou o clássico amor, você só não entendeu a profundidade, e eu quase cancelei o PIX dele da pizza. Qu",
+   "quando": "2026-12-02T17:37:14.889599-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17866160364675034",
   "18108545063499230",
   "18460640491184321",
   "18080612156714295",
@@ -4047,10 +4038,10 @@
   "17974472115191502",
   "17902292712398444",
   "18120079702835858",
-  "17885113374630234"
+  "17885113374630234",
+  "17894967027686576"
  ],
  "hashes": [
-  "acd364038e1a9256f06002815616a2b1",
   "d441a1da941954349b7986f081dbd7df",
   "4ec9a2f7cc2103e7315bff8e6b0e974b",
   "00fd9461f8e1154106dd744e9467fa4d",
@@ -4249,7 +4240,8 @@
   "5f0fa5e3a9177a47643d495fb52faab1",
   "a3d01b57507b7c38e2b264ba344b87f6",
   "18e9f9d348deb6c4bb74af34289cb548",
-  "dadb49d936cb584c1bc54e1342add262"
+  "dadb49d936cb584c1bc54e1342add262",
+  "1da8895981f9559b7d665aa20b670ece"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4275,7 +4267,6 @@
   "9c1e78bb9a": 1791038248.3376563,
   "143d9cb236": 1791045474.23247,
   "120d39bc61": 1791052643.211581,
-  "6d7d2f32e2": 1791079643.0164294,
   "3d41eeda62": 1791117448.2717893,
   "4e6f1fb18b": 1791122845.40371,
   "5d46bb3702": 1791131871.1175742,
@@ -4660,7 +4651,8 @@
   "f29b190cb8": 1796231264.885214,
   "bcc0c20424": 1796240288.9648256,
   "880c48c090": 1796242093.462295,
-  "1fa67b78db": 1796243876.4962466
+  "1fa67b78db": 1796243876.4962466,
+  "6d7d2f32e2": 1796247492.0678916
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4674,15 +4666,11 @@
   "295225e879": 1,
   "b759385f22": 1,
   "b350438be2": 1,
-  "41e686034f": 1
+  "41e686034f": 1,
+  "9f2f8c10f1": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "quatorze anos de acampamento raiz já dão direito a diploma de sobrevivência na selva",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "esse gerente merecia um aumento por dar o papo reto sem dó kkkk",
    "p": "concorda",
@@ -4825,6 +4813,11 @@
   },
   {
    "t": "mais um detalhe para o bombeiro apagar kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "dinheiro resolve metade dos problemas e a outra metade a gente chora no acostamento kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6438,7 +6431,8 @@
    "daqui a pouco",
    "uma semana foi",
    "presente de grego",
-   "mais um detalhe"
+   "mais um detalhe",
+   "dinheiro resolve metade"
   ]
  },
  "shopee_checada": "2026-12-02|1",
