@@ -28,7 +28,8 @@
    "08:17",
    "09:03",
    "10:00",
-   "10:40"
+   "10:40",
+   "11:52"
   ],
   "produtos_feitos": 0,
   "respostas": 3,
@@ -38,23 +39,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18048622565835448",
-   "insp": "5b9cf279c9",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a pessoa que vai de moto trabalhar na chuva tá juntando pontos pra qual divindade do caos? porque olha, entre virar recheio de caminhão de lixo ou chegar no escritório fedendo a cachorro molhado e com a alma em 3x sem juros, eu prefiro ir morar na rua e pedir PIX no semáforo. Vocês r",
-   "quando": "2026-11-27T08:37:08.182087-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 288,
-    "likes": 2,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18112408772218176",
    "insp": "63b1ece74f",
@@ -1081,6 +1065,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: imagine acordar cedo com áudio de bom dia da voz do Cid Moreira narrando que o boleto do IPVA venceu ontem e que a pessoa que você tá trocando ideia foi vista no motel com a vizinha. Vocês continuavam o date ou só jogavam o celular no micro-ondas?",
    "quando": "2026-12-02T11:37:10.895087-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18102730655395664",
+   "insp": "546540780d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual professor de vocês virou lenda urbana na cidade por causa de um plot twist digno de novela das nove? O meu de matemática sumiu no meio da chamada, largou o diário na mesa e a gente descobriu três meses depois que ele tava morando em Cabo Frio vendendo biquíni de fita com a ex-mu",
+   "quando": "2026-12-02T12:07:11.407707-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4087,7 +4079,6 @@
   "18124136449996740"
  ],
  "hashes": [
-  "7b774ffabddb25c168851f696cae66e5",
   "140809c3404f08c935103f32fd3b039d",
   "e53d808900759466849c2bc7d362de4b",
   "8e062cc8100fbdf13465ec53420cad1b",
@@ -4286,7 +4277,8 @@
   "b0a6841e33bf3504c2244c5bf55cfbf0",
   "f0eadfc8783226b90ac2d42c0f1b501d",
   "cbdee3870de4f799d7e427c17d567bb9",
-  "2c570126524dffe94212491e259065aa"
+  "2c570126524dffe94212491e259065aa",
+  "d7fe9341016cb59f296a8b6aa3ea4856"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4378,7 +4370,6 @@
   "211ca1e405": 1792597051.3653948,
   "05099d6606": 1792600645.28981,
   "07943be66b": 1792609666.9940557,
-  "546540780d": 1792616895.2913206,
   "041d158196": 1792618645.1492493,
   "304d0a9ace": 1792631296.153229,
   "d25c82e639": 1792633048.3753517,
@@ -4697,7 +4688,8 @@
   "a43cbb8320": 1796215053.9015675,
   "7d5fd436ee": 1796216851.050989,
   "179d442b7d": 1796222266.5664022,
-  "16918d1a30": 1796225884.5784135
+  "16918d1a30": 1796225884.5784135,
+  "546540780d": 1796227645.7111697
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
