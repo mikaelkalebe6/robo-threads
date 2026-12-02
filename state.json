@@ -34,36 +34,20 @@
    "13:58",
    "14:57",
    "15:50",
-   "16:46"
+   "16:46",
+   "17:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 12,
+  "respostas": 14,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
    "18078578132751687": 1,
-   "18103654568435492": 7
+   "18103654568435492": 9
   }
  },
  "posts": [
-  {
-   "id": "18139515046647844",
-   "insp": "573ba90908",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: se o VMA rolasse no Brasil com o orçamento de um churrasco de fim de ano da firma, a briga generalizada por causa de playback ia acontecer antes ou depois da coxinha congelada acabar?",
-   "quando": "2026-11-27T15:37:09.314246-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 73,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18091188479522365",
    "insp": "ef980ef49f",
@@ -1037,11 +1021,17 @@
    "texto": "SEJAM SINCEROS: eu tentei ver aquela série que todo mundo jurava que era a oitava maravilha do mundo e fiquei dez minutos olhando pra TV pensando se o boleto do IPVA já venceu. Meu namorado ainda soltou o clássico amor, você só não entendeu a profundidade, e eu quase cancelei o PIX dele da pizza. Qu",
    "quando": "2026-12-02T17:37:14.889599-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18050497580835081",
+   "insp": "30cb84bf04",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi o dia exato em que vocês decidiram que pagar financiamento de carro popular com cheiro de plástico novo era uma boa ideia e não um sequestro consentido pelo DETRAN?",
+   "quando": "2026-12-02T18:37:12.414108-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18108545063499230",
-  "18460640491184321",
   "18080612156714295",
   "18129889534702906",
   "18473484478119022",
@@ -4039,10 +4029,11 @@
   "17902292712398444",
   "18120079702835858",
   "17885113374630234",
-  "17894967027686576"
+  "17894967027686576",
+  "18399896938224546",
+  "18176086558461989"
  ],
  "hashes": [
-  "d441a1da941954349b7986f081dbd7df",
   "4ec9a2f7cc2103e7315bff8e6b0e974b",
   "00fd9461f8e1154106dd744e9467fa4d",
   "307404186cdefa13354ab254c7608ea4",
@@ -4241,7 +4232,8 @@
   "a3d01b57507b7c38e2b264ba344b87f6",
   "18e9f9d348deb6c4bb74af34289cb548",
   "dadb49d936cb584c1bc54e1342add262",
-  "1da8895981f9559b7d665aa20b670ece"
+  "1da8895981f9559b7d665aa20b670ece",
+  "b3c9ebf5f4e279aa70ba56eb6ea6e9f6"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4348,7 +4340,6 @@
   "31631bee08": 1792861687.3606534,
   "23052490c4": 1792872469.8408012,
   "60aee01b67": 1792939046.8483899,
-  "30cb84bf04": 1792958842.2132401,
   "9511ce0bfa": 1792967893.077666,
   "9cb883fe04": 1792980455.4338508,
   "fc5634c543": 1793020059.729484,
@@ -4652,13 +4643,14 @@
   "bcc0c20424": 1796240288.9648256,
   "880c48c090": 1796242093.462295,
   "1fa67b78db": 1796243876.4962466,
-  "6d7d2f32e2": 1796247492.0678916
+  "6d7d2f32e2": 1796247492.0678916,
+  "30cb84bf04": 1796251050.0782018
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-02",
   "37641fbfa2": 2,
-  "5a4f6559c6": 1,
+  "5a4f6559c6": 2,
   "f435f009b5": 1,
   "f6fef20187": 1,
   "f808effe15": 1,
@@ -4667,20 +4659,11 @@
   "b759385f22": 1,
   "b350438be2": 1,
   "41e686034f": 1,
-  "9f2f8c10f1": 1
+  "9f2f8c10f1": 1,
+  "cc5b5e5263": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "esse gerente merecia um aumento por dar o papo reto sem dó kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "inflation update em formato equino",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "anteciparam o prazo de validade em dez anos kkkk",
    "p": "concorda",
@@ -4818,6 +4801,16 @@
   },
   {
    "t": "dinheiro resolve metade dos problemas e a outra metade a gente chora no acostamento kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "perder metade do valor e ainda sobrar pouco pro aluguel foi um golpe certeiro do destino",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "trabalho pesado com a kombi ainda conta como prova de amor kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6432,7 +6425,9 @@
    "uma semana foi",
    "presente de grego",
    "mais um detalhe",
-   "dinheiro resolve metade"
+   "dinheiro resolve metade",
+   "perder metade do",
+   "trabalho pesado com"
   ]
  },
  "shopee_checada": "2026-12-02|1",
