@@ -31,35 +31,20 @@
    "10:40",
    "11:52",
    "12:43",
-   "13:58"
+   "13:58",
+   "14:57"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
-   "18078578132751687": 1
+   "18078578132751687": 1,
+   "18103654568435492": 1
   }
  },
  "posts": [
-  {
-   "id": "18140343922570774",
-   "insp": "8afd53c3f1",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a conta bancária de vocês também tem aquela função de passar vergonha no débito ou é defeito só na minha? Eu juro que tentei guardar dinheiro esse mês, mas aí a inflação olhou pra mim, deu risada, comprou um terreno na lua e ainda me cobrou IPTU. A única reserva que eu tenho é de ódi",
-   "quando": "2026-11-27T12:07:09.164740-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 302,
-    "likes": 2,
-    "replies": 8,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18123939902084382",
    "insp": "fb3aa2715c",
@@ -1060,10 +1045,17 @@
    "texto": "OPINIÃO IMPOPULAR: o ser humano aceita qualquer humilhação por amor a uma bomba sobre rodas. Eu tive um Corsa Hatch 98 verde musgo que parecia um sapo engasgado com boleto, a porta só abria com reza braba e o escapamento fazia barulho de liquidificador queimado. O ex achava chique chamar de clássico",
    "quando": "2026-12-02T15:37:11.519069-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18119865959081400",
+   "insp": "880c48c090",
+   "link": "",
+   "texto": "ME CONTA: qual hábito pequeno mudou sua vida de verdade? Porque o meu foi começar a ignorar boleto fingindo que sou herdeira de uma tia rica na Suíça. Ontem mesmo o banco ligou e eu jurei em alemão que a titular faleceu em um acidente de iate. O pior é que o atendente pediu os comprovantes em luto. ",
+   "quando": "2026-12-02T16:07:11.280405-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18127538399491521",
   "18128639959697752",
   "18130057454478887",
   "18435155791182243",
@@ -4062,10 +4054,10 @@
   "17992349778093175",
   "18124136449996740",
   "18110971250257856",
-  "18113189378366538"
+  "18113189378366538",
+  "18475880386143192"
  ],
  "hashes": [
-  "8e062cc8100fbdf13465ec53420cad1b",
   "3f15a8d651b56690e493904dcd0a5be9",
   "acd364038e1a9256f06002815616a2b1",
   "d441a1da941954349b7986f081dbd7df",
@@ -4264,7 +4256,8 @@
   "2c570126524dffe94212491e259065aa",
   "d7fe9341016cb59f296a8b6aa3ea4856",
   "5f0fa5e3a9177a47643d495fb52faab1",
-  "a3d01b57507b7c38e2b264ba344b87f6"
+  "a3d01b57507b7c38e2b264ba344b87f6",
+  "18e9f9d348deb6c4bb74af34289cb548"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4519,7 +4512,6 @@
   "3b094b119a": 1794690487.6192758,
   "7a1c42a5d7": 1794695885.2995505,
   "f9f379c8bc": 1794697691.6906765,
-  "880c48c090": 1794701284.1197793,
   "9dfc1777fa": 1794755287.134633,
   "b7ff902af0": 1794757090.2990987,
   "c73aca2192": 1794758886.6755836,
@@ -4675,7 +4667,8 @@
   "16918d1a30": 1796225884.5784135,
   "546540780d": 1796227645.7111697,
   "f29b190cb8": 1796231264.885214,
-  "bcc0c20424": 1796240288.9648256
+  "bcc0c20424": 1796240288.9648256,
+  "880c48c090": 1796242093.462295
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4683,15 +4676,11 @@
   "37641fbfa2": 2,
   "5a4f6559c6": 1,
   "f435f009b5": 1,
-  "f6fef20187": 1
+  "f6fef20187": 1,
+  "f808effe15": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "lista inteligente e sem risco de surpresa na hora da conta",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "economia de centavos para um prejuízo que não tem preço kkkkk",
    "p": "concorda",
@@ -4834,6 +4823,11 @@
   },
   {
    "t": "a tecnologia que decide funcionar baseada na fé e na nostalgia é perigosa",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "trocou o trauma de quatro rodas pelo de duas kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6293,11 +6287,6 @@
   }
  ],
  "aberturas_post": {
-  "18140343922570774": [
-   "essa aposentadoria precoce",
-   "medo de depender",
-   "complicado e chegar"
-  ],
   "18132694267935898": [
    "psicopatia nao terapia"
   ],
@@ -6445,6 +6434,9 @@
   ],
   "18078578132751687": [
    "a tecnologia que"
+  ],
+  "18103654568435492": [
+   "trocou o trauma"
   ]
  },
  "shopee_checada": "2026-12-02|1",
