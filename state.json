@@ -19,7 +19,8 @@
    "09:04",
    "10:30",
    "13:53",
-   "16:10"
+   "16:10",
+   "17:49"
   ],
   "produtos_feitos": 0,
   "respostas": 10,
@@ -35,23 +36,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18126620800915006",
-   "insp": "f16c6c27c0",
-   "link": "",
-   "texto": "SEM MENTIR: o meu pior emprego foi ser ouvinte oficial de áudio de trinta minutos de ex que manda \"precisamos conversar\" mas só reclama que o Uber cancelou. Meu chefe era um boleto vencido e o salário era em migalhas de afeto. Alguém aqui já trabalhou de graça pro caos emocional dos outros ou fui só",
-   "quando": "2026-11-28T11:37:10.663277-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 238,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "17930149875441374",
    "insp": "2cd94859c5",
@@ -1078,6 +1062,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: qual apresentador de TV te marcou tanto na infância que hoje em dia qualquer probleminha no relacionamento você já quer resolver chamando o João Klebe gritando para o boy revelar com quem foi a traição no motel",
    "quando": "2026-12-03T17:37:10.211233-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18014305499779009",
+   "insp": "a05db3f0dd",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem inventou que acordar às cinco da manhã é o segredo da felicidade nunca teve que trabalhar até tarde, né?",
+   "quando": "2026-12-03T18:37:08.767139-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4084,7 +4076,6 @@
   "18104748986417571"
  ],
  "hashes": [
-  "90c987373e566c3ee41ccf8a7af39f21",
   "c08165e4629f14ba29bf1272f2561f14",
   "78238ccd5c7ab5c2a46464bb5f3c2a17",
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
@@ -4283,7 +4274,8 @@
   "70ea77f3450537275a3f1eccb048dd68",
   "ac4f81e6daa3a465c09fb7a1eb21bbc6",
   "2b0c1aea1f17474cd00ccf6fa4045321",
-  "50d24d57e3d3937787609cc076ee7e03"
+  "50d24d57e3d3937787609cc076ee7e03",
+  "d0f658d0c2726b0b97e4f963c4f96b80"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4394,7 +4386,6 @@
   "2605ac3685": 1793106470.5231354,
   "1c1d414be8": 1793119065.6566234,
   "4b99e3a872": 1793124470.8923373,
-  "a05db3f0dd": 1793137092.3311388,
   "5760d94547": 1793144294.4001164,
   "3125348bad": 1793153250.330989,
   "a46755f7b9": 1793207258.8348277,
@@ -4694,7 +4685,8 @@
   "927cd87598": 1796306847.8725917,
   "b7ff902af0": 1796314064.2160563,
   "e9173b96df": 1796321249.567089,
-  "02a5d6ab73": 1796333897.5071898
+  "02a5d6ab73": 1796333897.5071898,
+  "a05db3f0dd": 1796337450.9081037
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
