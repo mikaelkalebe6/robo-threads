@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "09:04",
-   "10:30"
+   "10:30",
+   "13:53"
   ],
   "produtos_feitos": 0,
   "respostas": 9,
@@ -33,23 +34,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18099219389154598",
-   "insp": "8b93fbf051",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: homem de 35 que mora sozinho e sabe passar roupa sem criar um vinco extra na camisa que mais parece um origami de Chernobyl ainda existe ou é lenda urbana criada pelas mães pra gente não desistir da humanidade?",
-   "quando": "2026-11-28T09:07:11.898160-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 1591,
-    "likes": 27,
-    "replies": 107,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "18089878928333453",
    "insp": "ae0c3922a8",
@@ -1095,6 +1079,14 @@
    "texto": "VAMOS SER HONESTOS: a pessoa que prefere viajar em grupo de dez pessoas com cronograma de excursão às sete da manhã merece terapia de casal ou já tá internada em regime fechado",
    "quando": "2026-12-03T12:07:12.785915-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18035286182915136",
+   "insp": "e9173b96df",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Quanto tempo de papo até marcar o primeiro encontro? Já troquei 32 memes de gato, 5 figurinhas de “bom dia” e 2 boletos atrasados, e ainda não sei se ele tem mais contas pra pagar ou mais emojis pra usar. Enquanto a IA do app me sugere jantar à luz de vela, eu ainda estou decidindo s",
+   "quando": "2026-12-03T14:07:09.604228-04:00",
+   "ia": "Groq openai/gpt-oss-120b"
   }
  ],
  "respondidos": [
@@ -4100,7 +4092,6 @@
   "18039340505886176"
  ],
  "hashes": [
-  "bca99ff098d1730e6c05c64695702ff0",
   "576bfd5b5af003bfa285f0ff0ab14287",
   "90c987373e566c3ee41ccf8a7af39f21",
   "c08165e4629f14ba29bf1272f2561f14",
@@ -4299,7 +4290,8 @@
   "18799ffec618db416e82afbb9a7373ec",
   "63f3b3ee303338dd6f0c7040bcf1baf6",
   "70ea77f3450537275a3f1eccb048dd68",
-  "ac4f81e6daa3a465c09fb7a1eb21bbc6"
+  "ac4f81e6daa3a465c09fb7a1eb21bbc6",
+  "2b0c1aea1f17474cd00ccf6fa4045321"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4335,7 +4327,6 @@
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
   "0edf5745b6": 1791389239.8850503,
-  "e9173b96df": 1791394644.6266675,
   "59c16f2082": 1791403651.236615,
   "0c6e3aa2e9": 1791418053.3214092,
   "6d05f48de0": 1791421663.0746691,
@@ -4710,7 +4701,8 @@
   "e55cc2488b": 1796261849.1702938,
   "613abd5c08": 1796263687.9748113,
   "927cd87598": 1796306847.8725917,
-  "b7ff902af0": 1796314064.2160563
+  "b7ff902af0": 1796314064.2160563,
+  "e9173b96df": 1796321249.567089
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
