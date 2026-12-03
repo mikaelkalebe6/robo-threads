@@ -17,9 +17,9 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
-   "18508709272100091": 1,
+   "18508709272100091": 2,
    "18103654568435492": 1
   }
  },
@@ -1107,7 +1107,6 @@
   }
  ],
  "respondidos": [
-  "18117306040957746",
   "18145254373589694",
   "18122138548838897",
   "17995736064012337",
@@ -4106,7 +4105,8 @@
   "18112272614276115",
   "18367048471223761",
   "17958999405318324",
-  "18116375378597379"
+  "18116375378597379",
+  "18219035776369179"
  ],
  "hashes": [
   "b65a351fcb21697ded6b264bf4d30ae5",
@@ -4724,16 +4724,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-03",
-  "5a4f6559c6": 1,
+  "5a4f6559c6": 2,
   "1fdd94a055": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "o frete da desfeita saiu mais caro que o CD kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "financiamento próprio disfarçado de presente é o ápice do empreendedorismo kkkkkkkkkkk",
    "p": "concorda",
@@ -4878,6 +4873,11 @@
    "t": "perder a roda no meio do caminho é teste de sobrevivência automotiva kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Vixe, condomínio de segunda residência dói mais que academia, né?",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6502,7 +6502,8 @@
   ],
   "18508709272100091": [
    "tecnologia avancada so",
-   "esse vem todo"
+   "esse vem todo",
+   "vixe condominio de"
   ]
  },
  "shopee_checada": "2026-12-03|1",
