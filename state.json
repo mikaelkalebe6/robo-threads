@@ -21,13 +21,13 @@
    "13:53"
   ],
   "produtos_feitos": 0,
-  "respostas": 9,
+  "respostas": 10,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
    "18120160832015600": 1,
    "18218079538362510": 1,
-   "18050497580835081": 1,
+   "18050497580835081": 2,
    "18198390040396421": 1,
    "18117330523871059": 1,
    "18000438321114087": 1
@@ -1090,7 +1090,6 @@
   }
  ],
  "respondidos": [
-  "17875308231582081",
   "18048745946819194",
   "18098377163647657",
   "17991177996058150",
@@ -4089,7 +4088,8 @@
   "18135940687889906",
   "18350713771251311",
   "18132020042491624",
-  "18039340505886176"
+  "18039340505886176",
+  "18104748986417571"
  ],
  "hashes": [
   "576bfd5b5af003bfa285f0ff0ab14287",
@@ -4712,15 +4712,11 @@
   "cc6d1c46c8": 1,
   "44f4860f07": 1,
   "05ca0aed59": 1,
-  "cc5b5e5263": 1
+  "cc5b5e5263": 1,
+  "3bc5ab0c6b": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "quem tem paciência para esse tipo de cálculo matemático hoje em dia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "diagnóstico fechado com sucesso",
    "p": "concorda",
@@ -4863,6 +4859,11 @@
   },
   {
    "t": "apagou todas as pistas do mapa e foi viver em sigilo total",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "investimento em acabamento que pelo menos não derrete na chuva",
    "p": "concorda",
    "r": 0
   }
@@ -6427,7 +6428,8 @@
   ],
   "18050497580835081": [
    "palio antigo e",
-   "a gente aceita"
+   "a gente aceita",
+   "investimento em acabamento"
   ],
   "18218079538362510": [
    "o banco cobra",
