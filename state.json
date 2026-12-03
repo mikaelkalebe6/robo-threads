@@ -23,7 +23,7 @@
    "17:49"
   ],
   "produtos_feitos": 0,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
@@ -32,7 +32,8 @@
    "18050497580835081": 2,
    "18198390040396421": 1,
    "18117330523871059": 1,
-   "18000438321114087": 1
+   "18000438321114087": 1,
+   "18014305499779009": 1
   }
  },
  "posts": [
@@ -1074,7 +1075,6 @@
   }
  ],
  "respondidos": [
-  "18048745946819194",
   "18098377163647657",
   "17991177996058150",
   "18420614569155758",
@@ -4073,7 +4073,8 @@
   "18350713771251311",
   "18132020042491624",
   "18039340505886176",
-  "18104748986417571"
+  "18104748986417571",
+  "17979520203175076"
  ],
  "hashes": [
   "c08165e4629f14ba29bf1272f2561f14",
@@ -4691,7 +4692,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-03",
-  "5a4f6559c6": 4,
+  "5a4f6559c6": 5,
   "1fdd94a055": 1,
   "cc6d1c46c8": 1,
   "44f4860f07": 1,
@@ -4701,11 +4702,6 @@
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "diagnóstico fechado com sucesso",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "700 reais pra sair com fome é um golpe com certificado de garantia kkkkkkk",
    "p": "concorda",
@@ -4848,6 +4844,11 @@
   },
   {
    "t": "investimento em acabamento que pelo menos não derrete na chuva",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "sua rotina é um testamento de resistência, o descanso virou luxo proibido",
    "p": "concorda",
    "r": 0
   }
@@ -6312,10 +6313,6 @@
   }
  ],
  "aberturas_post": {
-  "18084539432446599": [
-   "economia de mensalidade",
-   "esse golpe do"
-  ],
   "17883443532554004": [
    "pelo menos no"
   ],
@@ -6436,6 +6433,9 @@
   ],
   "18000438321114087": [
    "apagou todas as"
+  ],
+  "18014305499779009": [
+   "sua rotina e"
   ]
  },
  "shopee_checada": "2026-12-03|1",
