@@ -17,8 +17,11 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 2,
+  "por_post": {
+   "18508709272100091": 1,
+   "18103654568435492": 1
+  }
  },
  "posts": [
   {
@@ -1104,8 +1107,6 @@
   }
  ],
  "respondidos": [
-  "18635760046030933",
-  "18119856649988920",
   "18117306040957746",
   "18145254373589694",
   "18122138548838897",
@@ -4103,7 +4104,9 @@
   "18026745320933843",
   "18124160222522510",
   "18112272614276115",
-  "18367048471223761"
+  "18367048471223761",
+  "17958999405318324",
+  "18116375378597379"
  ],
  "hashes": [
   "b65a351fcb21697ded6b264bf4d30ae5",
@@ -4720,20 +4723,12 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-03"
+  "_data": "2026-12-03",
+  "5a4f6559c6": 1,
+  "1fdd94a055": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "dois anos de atraso prolongado é muita dedicação à causa kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "joelho não aguenta esse tipo de desgaste diário",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "o frete da desfeita saiu mais caro que o CD kkkkk",
    "p": "concorda",
@@ -4873,6 +4868,16 @@
    "t": "tecnologia avançada só para chorar de boleto kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "esse vem todo mês para testar nossa resiliência financeira",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "perder a roda no meio do caminho é teste de sobrevivência automotiva kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6485,7 +6490,8 @@
    "trabalho pesado com",
    "recusar ir a",
    "olhando por esse",
-   "o status mudou"
+   "o status mudou",
+   "perder a roda"
   ],
   "18050497580835081": [
    "palio antigo e"
@@ -6495,7 +6501,8 @@
    "a cobranca de"
   ],
   "18508709272100091": [
-   "tecnologia avancada so"
+   "tecnologia avancada so",
+   "esse vem todo"
   ]
  },
  "shopee_checada": "2026-12-03|1",
