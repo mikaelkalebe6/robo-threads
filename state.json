@@ -20,14 +20,16 @@
    "10:30"
   ],
   "produtos_feitos": 0,
-  "respostas": 7,
+  "respostas": 9,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
    "18120160832015600": 1,
    "18218079538362510": 1,
    "18050497580835081": 1,
-   "18198390040396421": 1
+   "18198390040396421": 1,
+   "18117330523871059": 1,
+   "18000438321114087": 1
   }
  },
  "posts": [
@@ -1096,8 +1098,6 @@
   }
  ],
  "respondidos": [
-  "18149374399525215",
-  "18126452705513503",
   "17875308231582081",
   "18048745946819194",
   "18098377163647657",
@@ -4095,7 +4095,9 @@
   "18655436641011625",
   "18114149552268148",
   "18135940687889906",
-  "18350713771251311"
+  "18350713771251311",
+  "18132020042491624",
+  "18039340505886176"
  ],
  "hashes": [
   "bca99ff098d1730e6c05c64695702ff0",
@@ -4713,7 +4715,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-03",
-  "5a4f6559c6": 2,
+  "5a4f6559c6": 4,
   "1fdd94a055": 1,
   "cc6d1c46c8": 1,
   "44f4860f07": 1,
@@ -4722,16 +4724,6 @@
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "essa categoria merece um processo coletivo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "o mopy virou prova material no tribunal do divórcio kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "quem tem paciência para esse tipo de cálculo matemático hoje em dia",
    "p": "concorda",
@@ -4869,6 +4861,16 @@
   },
   {
    "t": "se a capivara aceitar pix a viagem esta garantida",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "divisão de conta em dez pessoas deveria vir com consultoria jurídica inclusa kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "apagou todas as pistas do mapa e foi viver em sigilo total",
    "p": "concorda",
    "r": 0
   }
@@ -6333,14 +6335,6 @@
   }
  ],
  "aberturas_post": {
-  "18089878928333453": [
-   "alguem precisa avisar",
-   "pelo menos o"
-  ],
-  "17930149875441374": [
-   "coragem nivel extremo",
-   "esse ai vem"
-  ],
   "18084539432446599": [
    "economia de mensalidade",
    "esse golpe do"
@@ -6458,6 +6452,12 @@
   ],
   "18198390040396421": [
    "se a capivara"
+  ],
+  "18117330523871059": [
+   "divisao de conta"
+  ],
+  "18000438321114087": [
+   "apagou todas as"
   ]
  },
  "shopee_checada": "2026-12-03|1",
