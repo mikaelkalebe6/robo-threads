@@ -15,7 +15,9 @@
    "16:10",
    "19:36"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:04"
+  ],
   "produtos_feitos": 0,
   "respostas": 3,
   "por_post": {
@@ -24,23 +26,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18115233875218140",
-   "insp": "5d187cad11",
-   "link": "",
-   "texto": "Feriado no Nordeste sem forró é que nem ex mandando \"sumiu por quê?\": um evento canônico de pura tortura psicológica que ninguém pediu. Aqui o programa obrigatório é fingir que gosta de pular forró debaixo de um sol de 40 graus enquanto o vizinho toca o mesmo CD estourado do Dorgival Dantas desde 20",
-   "quando": "2026-11-27T22:07:09.401889-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 169,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "18096000038208137",
    "insp": "c5b66c6c5b",
@@ -1104,6 +1089,14 @@
     "shares": 0,
     "em": "2026-12-03"
    }
+  },
+  {
+   "id": "18120160832015600",
+   "insp": "927cd87598",
+   "link": "",
+   "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que teve ex que me deu um desodorante vencido ainda com metade usada e jurou que era kit importado, o brasileiro precisa ser estudado na NASA urgente",
+   "quando": "2026-12-03T10:07:10.964885-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4109,7 +4102,6 @@
   "18219035776369179"
  ],
  "hashes": [
-  "b65a351fcb21697ded6b264bf4d30ae5",
   "241aac904f79d79306f4a23eaa75ee40",
   "bca99ff098d1730e6c05c64695702ff0",
   "576bfd5b5af003bfa285f0ff0ab14287",
@@ -4308,7 +4300,8 @@
   "031df6bef20f90fdd4426e83a7edb4de",
   "4eadc496c8a8608d98f49e8142d70455",
   "18799ffec618db416e82afbb9a7373ec",
-  "63f3b3ee303338dd6f0c7040bcf1baf6"
+  "63f3b3ee303338dd6f0c7040bcf1baf6",
+  "70ea77f3450537275a3f1eccb048dd68"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4693,7 +4686,6 @@
   "69415b36aa": 1796085442.4333951,
   "b8bafc8bd6": 1796087267.2396386,
   "3b58803009": 1796130481.6138184,
-  "927cd87598": 1796132249.5768049,
   "615229a3f1": 1796134076.180244,
   "f9515d2675": 1796137650.613674,
   "d4f6b1be43": 1796143048.468014,
@@ -4719,7 +4711,8 @@
   "642c97cc3a": 1796258246.4688792,
   "120d39bc61": 1796260045.6626022,
   "e55cc2488b": 1796261849.1702938,
-  "613abd5c08": 1796263687.9748113
+  "613abd5c08": 1796263687.9748113,
+  "927cd87598": 1796306847.8725917
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
