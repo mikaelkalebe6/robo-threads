@@ -20,13 +20,14 @@
    "10:30"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
    "18120160832015600": 1,
    "18218079538362510": 1,
-   "18050497580835081": 1
+   "18050497580835081": 1,
+   "18198390040396421": 1
   }
  },
  "posts": [
@@ -1095,7 +1096,6 @@
   }
  ],
  "respondidos": [
-  "17993163275846857",
   "18149374399525215",
   "18126452705513503",
   "17875308231582081",
@@ -4094,7 +4094,8 @@
   "18219035776369179",
   "18655436641011625",
   "18114149552268148",
-  "18135940687889906"
+  "18135940687889906",
+  "18350713771251311"
  ],
  "hashes": [
   "bca99ff098d1730e6c05c64695702ff0",
@@ -4716,15 +4717,11 @@
   "1fdd94a055": 1,
   "cc6d1c46c8": 1,
   "44f4860f07": 1,
-  "05ca0aed59": 1
+  "05ca0aed59": 1,
+  "cc5b5e5263": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "alguém tinha que trazer dados técnicos para a discussão da terapia",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "essa categoria merece um processo coletivo kkk",
    "p": "concorda",
@@ -4867,6 +4864,11 @@
   },
   {
    "t": "a gente aceita tanto imposto e taxa que quando assina o contrato já acha que é parte do acordo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "se a capivara aceitar pix a viagem esta garantida",
    "p": "concorda",
    "r": 0
   }
@@ -6331,50 +6333,6 @@
   }
  ],
  "aberturas_post": {
-  "18099219389154598": [
-   "pelo menos a",
-   "queria ter essa",
-   "pelo visto a",
-   "justo demais menos",
-   "perdendo as esperancas",
-   "entao o misterio",
-   "vinco ja e",
-   "dezesseis anos de",
-   "receita de fa",
-   "essa e a",
-   "com essa idade",
-   "lavanderia renomada e",
-   "passando as dela",
-   "justo quem precisa",
-   "verdade o tempo",
-   "idade de ouro",
-   "quatro e nove",
-   "justo roupa amassada",
-   "terceirizar o problema",
-   "liberdade e jogar",
-   "portugues claro e",
-   "roupa social salva",
-   "quem aprendeu cedo",
-   "esse nivel de",
-   "salvacao de quem",
-   "esse exemplar raro",
-   "sorte a sua",
-   "praticidade em primeiro",
-   "parece que foi",
-   "comecar cedo assim",
-   "esse ai deve",
-   "se a criacao",
-   "home office e",
-   "uma vez no",
-   "com esse calor",
-   "guarde bem esse",
-   "spray salvando vidas",
-   "salvar a humanidade",
-   "atalho inteligente para",
-   "aquela de tecido",
-   "tarefa que ganha",
-   "entao quer dizer"
-  ],
   "18089878928333453": [
    "alguem precisa avisar",
    "pelo menos o"
@@ -6497,6 +6455,9 @@
   ],
   "18120160832015600": [
    "caneca de 1"
+  ],
+  "18198390040396421": [
+   "se a capivara"
   ]
  },
  "shopee_checada": "2026-12-03|1",
