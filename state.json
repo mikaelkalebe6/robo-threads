@@ -36,7 +36,8 @@
    "15:50",
    "16:46",
    "17:38",
-   "18:36"
+   "18:36",
+   "19:27"
   ],
   "produtos_feitos": 0,
   "respostas": 19,
@@ -51,23 +52,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17937732591143313",
-   "insp": "0046da4da8",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a linha de crédito da família de vocês também é tratada como fundo perdido do BNDES ou só o meu limite que virou patrimônio público da parentada?",
-   "quando": "2026-11-27T18:37:11.020964-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 142,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18085394804367161",
    "insp": "aa28edd6a1",
@@ -1023,6 +1007,14 @@
    "texto": "Coach financeiro: \"O segredo é investir e deixar o dinheiro trabalhar por você.\"\n\nEu: apliquei R$ 25 no CDI semana passada.\n\nO dinheiro trabalhando por mim: rendeu R$ 0,04 e agora entrou de atestado médico.\n\nEnquanto isso, a conta de luz de R$ 380 chegando na velocidade da luz para me humilhar. \n\nQu",
    "quando": "2026-12-02T19:07:11.870545-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18508709272100091",
+   "insp": "642c97cc3a",
+   "link": "",
+   "texto": "SEJAM SINCEROS: qual conta chega todo mês e ainda dói pagar além do boleto da academia que você frequenta exclusivamente através do pensamento?",
+   "quando": "2026-12-02T20:37:16.618186-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4028,7 +4020,6 @@
   "18124160222522510"
  ],
  "hashes": [
-  "00fd9461f8e1154106dd744e9467fa4d",
   "307404186cdefa13354ab254c7608ea4",
   "858cc10d8f15255ed4379721da28ac65",
   "d213121e21ec63de55afd7a282e35bb3",
@@ -4227,7 +4218,8 @@
   "dadb49d936cb584c1bc54e1342add262",
   "1da8895981f9559b7d665aa20b670ece",
   "b3c9ebf5f4e279aa70ba56eb6ea6e9f6",
-  "dcc7b2cfbf55daa434e6918ed69af2b7"
+  "dcc7b2cfbf55daa434e6918ed69af2b7",
+  "031df6bef20f90fdd4426e83a7edb4de"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4359,7 +4351,6 @@
   "35fc27c176": 1793399891.0611634,
   "7ba592d22e": 1793403484.6466517,
   "da475bd113": 1793408851.1002078,
-  "642c97cc3a": 1793452048.4490342,
   "74bdceb463": 1793468270.5694325,
   "2096a4fb50": 1793471856.3255594,
   "00e682aa73": 1793479087.9723935,
@@ -4638,7 +4629,8 @@
   "1fa67b78db": 1796243876.4962466,
   "6d7d2f32e2": 1796247492.0678916,
   "30cb84bf04": 1796251050.0782018,
-  "09e842892c": 1796252860.2942176
+  "09e842892c": 1796252860.2942176,
+  "642c97cc3a": 1796258246.4688792
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
