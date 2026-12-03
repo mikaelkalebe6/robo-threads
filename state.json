@@ -1,59 +1,24 @@
 {
  "plano": {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "horarios": [
-   "08:17",
-   "09:03",
-   "10:00",
-   "10:40",
-   "11:52",
-   "12:43",
-   "13:58",
-   "14:57",
-   "15:50",
-   "16:46",
-   "17:38",
-   "18:36",
-   "19:27",
-   "20:15",
-   "21:16",
-   "21:58"
+   "09:04",
+   "10:30",
+   "13:53",
+   "16:10",
+   "17:49",
+   "19:36",
+   "20:21"
   ],
   "horarios_produto": [
-   "10:00",
-   "15:50",
-   "20:15"
+   "10:30",
+   "16:10",
+   "19:36"
   ],
-  "feitos": [
-   "08:17",
-   "09:03",
-   "10:00",
-   "10:40",
-   "11:52",
-   "12:43",
-   "13:58",
-   "14:57",
-   "15:50",
-   "16:46",
-   "17:38",
-   "18:36",
-   "19:27",
-   "20:15",
-   "21:16",
-   "21:58"
-  ],
+  "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 21,
-  "por_post": {
-   "18131549215853002": 2,
-   "18041160593850275": 1,
-   "18102730655395664": 1,
-   "18078578132751687": 1,
-   "18103654568435492": 12,
-   "18050497580835081": 1,
-   "18218079538362510": 2,
-   "18508709272100091": 1
-  }
+  "respostas": 0,
+  "por_post": {}
  },
  "posts": [
   {
@@ -70,7 +35,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -87,7 +52,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -98,13 +63,13 @@
    "quando": "2026-11-28T09:07:11.898160-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 1588,
+    "views": 1591,
     "likes": 27,
     "replies": 107,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -121,7 +86,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -138,7 +103,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -149,13 +114,13 @@
    "quando": "2026-11-28T12:37:09.458100-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 73,
+    "views": 76,
     "likes": 3,
     "replies": 7,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -166,13 +131,13 @@
    "quando": "2026-11-28T14:37:08.756617-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 72,
+    "views": 73,
     "likes": 1,
     "replies": 6,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -189,7 +154,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -206,7 +171,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -223,7 +188,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -240,7 +205,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -257,7 +222,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -274,7 +239,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -291,7 +256,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T08:37:09.002565-04:00"
   },
@@ -303,13 +268,13 @@
    "quando": "2026-11-29T12:37:13.043670-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 104,
+    "views": 105,
     "likes": 2,
     "replies": 6,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T12:07:08.961771-04:00"
   },
@@ -327,7 +292,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T14:37:08.523055-04:00"
   },
@@ -345,7 +310,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T15:37:09.135364-04:00"
   },
@@ -363,7 +328,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T16:07:09.809478-04:00"
   },
@@ -381,7 +346,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "viral_chk": "2026-11-30T19:07:08.296355-04:00"
   },
@@ -400,7 +365,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -418,7 +383,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -441,13 +406,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 25,
+    "views": 28,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "link_coment": "https://s.shopee.com.br/9zziECKPz9",
    "link_em": "2026-12-01T07:07:10.902691-04:00",
@@ -468,7 +433,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -486,7 +451,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -504,7 +469,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -527,13 +492,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 15,
+    "views": 19,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "link_coment": "https://s.shopee.com.br/9AQbEgVzFS",
    "link_em": "2026-12-01T09:07:10.948565-04:00",
@@ -554,7 +519,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -566,13 +531,13 @@
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-11-30T23:37:09.296337-04:00",
    "metricas": {
-    "views": 114,
+    "views": 115,
     "likes": 3,
     "replies": 14,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -590,7 +555,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -613,13 +578,13 @@
     "campanha": ""
    },
    "metricas": {
-    "views": 31,
+    "views": 36,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    },
    "link_coment": "https://s.shopee.com.br/6fjGG5x6Qu",
    "link_em": "2026-12-01T13:07:10.346957-04:00",
@@ -640,7 +605,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -658,7 +623,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -669,13 +634,13 @@
    "quando": "2026-12-01T09:07:10.948565-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 167,
+    "views": 168,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -686,13 +651,13 @@
    "quando": "2026-12-01T09:37:11.217951-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 359,
+    "views": 376,
     "likes": 3,
     "replies": 5,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -709,7 +674,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -720,13 +685,13 @@
    "quando": "2026-12-01T11:07:11.570595-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 478,
+    "views": 485,
     "likes": 2,
     "replies": 4,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -737,13 +702,13 @@
    "quando": "2026-12-01T12:37:11.351984-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -754,13 +719,13 @@
    "quando": "2026-12-01T13:37:09.480328-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 339,
+    "views": 343,
     "likes": 1,
     "replies": 3,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -771,13 +736,13 @@
    "quando": "2026-12-01T15:07:10.035839-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 41,
+    "views": 42,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -788,13 +753,13 @@
    "quando": "2026-12-01T17:37:08.835230-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -805,13 +770,13 @@
    "quando": "2026-12-01T18:07:15.977251-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 95,
+    "views": 100,
     "likes": 4,
     "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -822,13 +787,13 @@
    "quando": "2026-12-01T18:37:10.001277-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -839,13 +804,13 @@
    "quando": "2026-12-01T19:37:08.739498-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 31,
+    "views": 34,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -856,13 +821,13 @@
    "quando": "2026-12-01T22:37:09.354497-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "metricas": {
-    "views": 58,
+    "views": 71,
     "likes": 1,
-    "replies": 2,
+    "replies": 4,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "em": "2026-12-02"
+    "em": "2026-12-03"
    }
   },
   {
@@ -871,7 +836,16 @@
    "link": "",
    "texto": "Eu: amor, pedi o rango do imperador. \nMeu cérebro 50 minutos depois: poxa, e aquela couve-flor crua na geladeira que vai estragar amanhã? \nA campainha toca. \nEu aceito a derrota e finjo que a minha fome era só um grito de socorro emocional. \nQuem mais sabota o próprio Pix desse jeito?",
    "quando": "2026-12-02T08:37:11.806346-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 40,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18041160593850275",
@@ -879,7 +853,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: pedir prato novo em restaurante é só um atalho gourmet pra gastar quarenta reais em depressão com gosto de mato. eu não tenho essa resiliência emocional pra arriscar a janta e acabar comendo uma telha com emulsão de vento. o parmegiana de sempre nunca me traiu, nunca veio com text",
    "quando": "2026-12-02T09:07:10.637673-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 234,
+    "likes": 3,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18098753996161876",
@@ -887,7 +870,16 @@
    "link": "",
    "texto": "Consertei a torneira da pia com um Silver Tape, um grampo de cabelo e muita fé, e agora estou andando pela casa em câmera lenta esperando alguém me contratar pra NASA. O pior é que o único espectador foi o meu gato e ele me olhou com uma cara de julgamento profundo, como se soubesse que a qualquer m",
    "quando": "2026-12-02T10:37:24.178283-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 12,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "17902485411393338",
@@ -895,7 +887,16 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: imagine acordar cedo com áudio de bom dia da voz do Cid Moreira narrando que o boleto do IPVA venceu ontem e que a pessoa que você tá trocando ideia foi vista no motel com a vizinha. Vocês continuavam o date ou só jogavam o celular no micro-ondas?",
    "quando": "2026-12-02T11:37:10.895087-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 28,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18102730655395664",
@@ -903,7 +904,16 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual professor de vocês virou lenda urbana na cidade por causa de um plot twist digno de novela das nove? O meu de matemática sumiu no meio da chamada, largou o diário na mesa e a gente descobriu três meses depois que ele tava morando em Cabo Frio vendendo biquíni de fita com a ex-mu",
    "quando": "2026-12-02T12:07:11.407707-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 1843,
+    "likes": 2,
+    "replies": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18078578132751687",
@@ -911,7 +921,16 @@
    "link": "",
    "texto": "O carro começa a andar sozinho e a primeira coisa que eu penso é se o GPS vai julgar meu histórico de rotas indo comprar coxinha às três da manhã. Se for pra ser abduzida por inteligência artificial, que pelo menos o bluetooth toque minhas braba dos anos 2000. Vocês confiariam a vida de vocês a um r",
    "quando": "2026-12-02T13:07:12.833642-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 60,
+    "likes": 1,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18103654568435492",
@@ -919,7 +938,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: o ser humano aceita qualquer humilhação por amor a uma bomba sobre rodas. Eu tive um Corsa Hatch 98 verde musgo que parecia um sapo engasgado com boleto, a porta só abria com reza braba e o escapamento fazia barulho de liquidificador queimado. O ex achava chique chamar de clássico",
    "quando": "2026-12-02T15:37:11.519069-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 558,
+    "likes": 10,
+    "replies": 28,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18119865959081400",
@@ -927,7 +955,16 @@
    "link": "",
    "texto": "ME CONTA: qual hábito pequeno mudou sua vida de verdade? Porque o meu foi começar a ignorar boleto fingindo que sou herdeira de uma tia rica na Suíça. Ontem mesmo o banco ligou e eu jurei em alemão que a titular faleceu em um acidente de iate. O pior é que o atendente pediu os comprovantes em luto. ",
    "quando": "2026-12-02T16:07:11.280405-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 49,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18139899748637189",
@@ -935,7 +972,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: Meu cérebro de trinta anos acha que negocia com o boleto do aluguel igualzinho eu negociava com a minha mãe pra jogar mais dez minutinhos de videogame. Só que agora o monstro final é a fatura do cartão vencendo às 23h59 e eu tô sem poção de mana nenhuma. Alguém mais presa nessa fa",
    "quando": "2026-12-02T16:37:17.113899-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 28,
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18275303338305372",
@@ -943,7 +989,16 @@
    "link": "",
    "texto": "SEJAM SINCEROS: eu tentei ver aquela série que todo mundo jurava que era a oitava maravilha do mundo e fiquei dez minutos olhando pra TV pensando se o boleto do IPVA já venceu. Meu namorado ainda soltou o clássico amor, você só não entendeu a profundidade, e eu quase cancelei o PIX dele da pizza. Qu",
    "quando": "2026-12-02T17:37:14.889599-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 54,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18050497580835081",
@@ -951,7 +1006,16 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual foi o dia exato em que vocês decidiram que pagar financiamento de carro popular com cheiro de plástico novo era uma boa ideia e não um sequestro consentido pelo DETRAN?",
    "quando": "2026-12-02T18:37:12.414108-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 717,
+    "likes": 1,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18218079538362510",
@@ -959,7 +1023,16 @@
    "link": "",
    "texto": "Coach financeiro: \"O segredo é investir e deixar o dinheiro trabalhar por você.\"\n\nEu: apliquei R$ 25 no CDI semana passada.\n\nO dinheiro trabalhando por mim: rendeu R$ 0,04 e agora entrou de atestado médico.\n\nEnquanto isso, a conta de luz de R$ 380 chegando na velocidade da luz para me humilhar. \n\nQu",
    "quando": "2026-12-02T19:07:11.870545-04:00",
-   "ia": "Gemini gemini-flash-latest"
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 60,
+    "likes": 1,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18508709272100091",
@@ -967,7 +1040,16 @@
    "link": "",
    "texto": "SEJAM SINCEROS: qual conta chega todo mês e ainda dói pagar além do boleto da academia que você frequenta exclusivamente através do pensamento?",
    "quando": "2026-12-02T20:37:16.618186-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 229,
+    "likes": 0,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18000438321114087",
@@ -975,7 +1057,16 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual foi a amizade que evaporou da sua vida do nada e até hoje a única explicação plausível é abdução alienígena? O ser sumiu e o último vestígio foi um story de açaí em 2019. Alguém avisa se foi o Pix que não caiu ou se virou planta?",
    "quando": "2026-12-02T21:07:09.045379-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 415,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18198390040396421",
@@ -983,7 +1074,16 @@
    "link": "",
    "texto": "ME CONTA: Qual era a sua bet favorita antes de perder o dinheiro da prestação do Corsa e ter que fugir pra Colônia do Sacramento fingindo ser caçador de capivara?",
    "quando": "2026-12-02T21:37:08.865568-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 114,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   },
   {
    "id": "18131210338895283",
@@ -991,7 +1091,16 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: barzinho com mesa na calçada ganha de qualquer balada porque na balada você gasta duzentos reais pra beijar um ser humano que soa igual a uma batedeira industrial velha, enquanto na calçada você gasta vinte e cinco reais de litrão e ainda assiste de camarote a briga da vizinha que",
    "quando": "2026-12-02T22:07:10.677404-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 39,
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "em": "2026-12-03"
+   }
   }
  ],
  "respondidos": [
@@ -4611,27 +4720,9 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-02",
-  "37641fbfa2": 2,
-  "5a4f6559c6": 2,
-  "f435f009b5": 1,
-  "f6fef20187": 1,
-  "f808effe15": 1,
-  "8d0f0a909e": 1,
-  "295225e879": 1,
-  "b759385f22": 1,
-  "b350438be2": 1,
-  "41e686034f": 1,
-  "9f2f8c10f1": 1,
-  "cc5b5e5263": 2,
-  "4a3ac93149": 1,
-  "b64970afb0": 1,
-  "544cbd753a": 1,
-  "ead9db069b": 1,
-  "859426691a": 1,
-  "597ab37f21": 1
+  "_data": "2026-12-03"
  },
- "reservas_checadas": "2026-12-02",
+ "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
   {
    "t": "dois anos de atraso prolongado é muita dedicação à causa kkkk",
@@ -5538,306 +5629,306 @@
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
  "exemplos_vistos": [
-  "18109942370629108",
-  "18094379438229644",
-  "18139592758646918",
-  "17897010639614713",
-  "18077562518759313",
-  "18119471116802403",
-  "18112303388580311",
-  "18396796465231454",
-  "18016655111763056",
-  "18132855130691332",
+  "18121524118797015",
+  "18154019134542532",
+  "17917797159547875",
+  "18201553405380707",
+  "18223258627358505",
   "18155088898521551",
-  "18134739229828280",
-  "18141410848618838",
-  "18139483201563820",
-  "18131129038632111",
-  "18107155157007096",
-  "18003101904006837",
-  "18123118393766827",
-  "18107993795347174",
-  "18146873998723211",
-  "17969607138220312",
-  "18024186894444761",
-  "18096383045161820",
-  "18091587272254790",
-  "18422264758152894",
-  "18350572687264558",
-  "18133080274840570",
-  "17894565147456617",
-  "18024287675937336",
-  "18130677173486217",
-  "17991065396877450",
-  "18453579835131053",
-  "18114857234110382",
-  "18136789777777035",
-  "18125735341938885",
-  "17959813026276657",
-  "18031921154863444",
-  "18061181699569159",
-  "18203010913390112",
-  "18001837656033527",
-  "18053840666822397",
-  "18204490507384762",
-  "18197301343395440",
-  "18239210734320618",
+  "18430017166148034",
   "17964380822998199",
-  "17953588434359479",
-  "18133973494746418",
-  "18118683487816749",
-  "18579721807076754",
-  "18103216610639963",
-  "17898747009612848",
-  "18127763485926312",
-  "17918750442532721",
-  "18647897434045387",
-  "18181283593393437",
-  "18141349726633352",
-  "18650364589052234",
-  "18096819041666550",
+  "18142577569724115",
+  "18137296903668030",
+  "18204490507384762",
+  "18606795544066986",
+  "18236653516324545",
+  "18100030649649880",
+  "18396796465231454",
+  "18346031257281162",
+  "17916214056492921",
+  "18642734314038679",
+  "18133080274840570",
   "18650695951057034",
-  "18113988664906345",
-  "17954330898323985",
-  "17921918502454962",
-  "18119694626044985",
-  "17995704390061026",
-  "18111177941357920",
-  "18095452958214716",
-  "18032095964919247",
+  "18248767633315673",
+  "18109338287620384",
   "18660226921006049",
+  "17916983043552296",
+  "18030997244696511",
+  "17980092272935935",
+  "18131763763846694",
+  "18129847963687412",
+  "18409983670204222",
+  "18119895509098956",
+  "17995704390061026",
+  "18226983631338969",
+  "18115352144037603",
+  "18013622883001592",
+  "17961748341017186",
+  "18399970039201068",
+  "17869328922679938",
+  "18184152091447589",
+  "18130997794918349",
+  "18095452958214716",
+  "17946920658379675",
+  "17914635450305659",
+  "18094379438229644",
+  "18141349726633352",
+  "18136789777777035",
+  "18118683487816749",
+  "18650364589052234",
+  "17971477626192988",
+  "18022865513944351",
   "18107524508221239",
-  "18498948448108378",
-  "17951163066071913",
-  "18124028605961848",
-  "18149320306587639",
-  "18113757881525669",
-  "18231928003326433",
   "18111440726337835",
-  "17902575561398983",
+  "18027806762696717",
+  "18239210734320618",
+  "18146873998723211",
+  "18035331950715242",
+  "18067571393647572",
   "18136219423666575",
+  "18134739229828280",
+  "17875995441649105",
+  "18124940842968649",
+  "17917914105487050",
+  "17967304755215596",
+  "18035170262681094",
+  "18132062830908500",
+  "18111014381206523",
+  "18346863541254451",
+  "17907486189599745",
+  "17959813026276657",
+  "17954330898323985",
+  "18053840666822397",
+  "17958381159293021",
+  "18107155157007096",
+  "18136141552739187",
+  "18141410848618838",
+  "18123118393766827",
+  "18118200869025789",
+  "17940024861122266",
+  "18341797402274406",
+  "18082402268390117",
+  "18120500872956948",
+  "17914411641308021",
+  "18275877349310005",
+  "18113757881525669",
+  "18419418376083629",
+  "18577829116077787",
+  "18091587272254790",
+  "17928021378442395",
+  "18231928003326433",
+  "18129364285919504",
+  "18141103258629108",
+  "18127763485926312",
+  "18031921154863444",
+  "18476159551138927",
+  "17930516133442121",
+  "18081427577425662",
+  "18119471116802403",
+  "18012143231989019",
+  "18351706948266015",
+  "18346615357286682",
+  "18128083957830097",
+  "18350572687264558",
+  "18125735341938885",
+  "18181283593393437",
+  "18232707580327856",
+  "17947065156092398",
+  "17906966877605195",
+  "18197301343395440",
+  "18076267148769947",
+  "18116434349340313",
+  "17941286304381390",
+  "18158352628472936",
+  "18038618741884135",
+  "17888002836624141",
+  "18155583928475619",
+  "18134325997773757",
+  "18094895189672753",
+  "18163573501502210",
+  "18645938191048548",
+  "18171465202464973",
+  "17976553731171265",
+  "18075985214729945",
+  "17937525321127717",
+  "18108108923012185",
+  "17941840026367361",
+  "17968228277978959",
+  "18139483201563820",
+  "18124388912047695",
+  "17893890618455873",
+  "18088110392709060",
+  "18122988394963553",
+  "18147923197586762",
+  "17921803398463530",
+  "18033314837890166",
+  "18070816793685719",
+  "18422264758152894",
+  "17969607138220312",
+  "18133698686487872",
+  "17961244998234979",
+  "18139592758646918",
+  "17994670275077145",
+  "17916857076472922",
+  "18075871466775246",
+  "17991809183882611",
+  "18117837713123807",
+  "18116742410125230",
+  "18119694626044985",
+  "18453579835131053",
+  "17923579227246098",
+  "17888575767505520",
+  "18143232634713453",
+  "18148762252571661",
+  "17894565147456617",
+  "18579721807076754",
+  "18096819041666550",
   "18161303986525838",
-  "17981892192134994",
-  "18445858036178370",
-  "17917420953541943",
+  "18136323262756408",
+  "18081964004436070",
   "18080076386418938",
   "18145842790610476",
-  "18663002671055125",
-  "18151211212569114",
-  "17918871600536739",
-  "17918346615469576",
-  "18129364285919504",
-  "18346863541254451",
-  "18094895189672753",
-  "18164651446509541",
-  "18120483316821281",
-  "17917183266515595",
-  "18346615357286682",
-  "17881403232554352",
-  "18163573501502210",
-  "18120999100975948",
-  "17918308047538470",
-  "18100030649649880",
-  "17992072019864499",
-  "18082402268390117",
-  "18147923197586762",
-  "18159950851454681",
-  "17916983043552296",
-  "18122046994981351",
-  "18644245393048980",
-  "18141103258629108",
-  "18111524570589741",
-  "18194157403404700",
-  "17961748341017186",
-  "18275877349310005",
-  "18140101939654869",
-  "18021655574739820",
-  "17888575767505520",
-  "18130997794918349",
-  "18223482118345015",
-  "18022865513944351",
-  "18201553405380707",
-  "18645938191048548",
-  "17920531692263281",
-  "17871562467662132",
-  "18038618741884135",
-  "18081964004436070",
-  "18027806762696717",
-  "18642734314038679",
-  "18081427577425662",
-  "18233386840331750",
-  "18158737744474879",
-  "18141062968635424",
-  "18236653516324545",
-  "17907486189599745",
-  "17980092272935935",
-  "17930516133442121",
-  "17917693839495721",
-  "18167780782510373",
-  "17947065156092398",
-  "17914411641308021",
-  "18121524118797015",
-  "18075871466775246",
-  "18039066260663519",
-  "18033163793857097",
-  "17888002836624141",
-  "18070816793685719",
-  "18128220871856044",
-  "17875995441649105",
-  "18419418376083629",
-  "17996277882096890",
-  "18117073550165037",
-  "18401988658162478",
-  "18443919676176371",
-  "17958381159293021",
-  "17979327075168486",
-  "17948010777085936",
-  "18035331950715242",
-  "18136323262756408",
-  "18118548725468302",
-  "17906966877605195",
-  "18033314837890166",
-  "18109074854360394",
-  "17902323159612934",
-  "18184152091447589",
-  "18000780432107603",
-  "18143232634713453",
-  "18045953141837447",
-  "17917914105487050",
-  "18571881454077140",
-  "17999980377019495",
-  "18019839464954058",
-  "17946920658379675",
-  "17940044733127269",
-  "18119895509098956",
-  "18156364147558639",
-  "18079016357585367",
-  "18115877888172886",
-  "18033203750947530",
-  "18119948222039744",
-  "18225030748351680",
-  "18116374936823721",
-  "17917797159547875",
-  "18141056251630912",
-  "18158352628472936",
-  "18035068454906328",
-  "18232707580327856",
-  "17967304755215596",
+  "18112303388580311",
   "18074724326556172",
-  "17914635450305659",
-  "18454035052133244",
-  "18577829116077787",
-  "18216447088364202",
-  "18120145460277665",
-  "18346031257281162",
-  "18138854315507528",
-  "17893890618455873",
-  "18115352144037603",
-  "17915292099588628",
-  "18441676894196679",
-  "18122917549989493",
-  "18656317819021234",
-  "18013885221005838",
-  "17921803398463530",
-  "18134325997773757",
-  "17971477626192988",
-  "18122988394963553",
-  "17886289506689417",
+  "17918750442532721",
+  "18035068454906328",
+  "18110907470218243",
+  "18121110914019262",
+  "18644245393048980",
   "18122982617063216",
-  "18430017166148034",
-  "18075985214729945",
-  "18110308853641426",
-  "18067571393647572",
-  "18118200869025789",
-  "18088110392709060",
+  "17935100214163312",
+  "18164651446509541",
+  "17958302877297435",
+  "18019839464954058",
+  "17917420953541943",
   "18501647023107206",
+  "18138854315507528",
+  "18110308853641426",
+  "18101775545376897",
+  "18133973494746418",
+  "18472175944190302",
+  "18097925774400562",
+  "18021655574739820",
+  "17981892192134994",
+  "17918308047538470",
+  "17999980377019495",
+  "17919727362548872",
+  "18388574278236336",
+  "18122046994981351",
+  "18039066260663519",
+  "18159929425502471",
+  "18134174260704995",
+  "18092673473271371",
+  "18096383045161820",
+  "18359220352222685",
+  "18096830726663097",
+  "18118548725468302",
+  "18077562518759313",
+  "18498948448108378",
+  "18141062968635424",
+  "17902323159612934",
+  "18045953141837447",
+  "18111333365187813",
+  "18439000435198297",
+  "18133437595837530",
+  "17871562467662132",
+  "18663002671055125",
+  "18158737744474879",
+  "18119948222039744",
+  "18132641074813849",
+  "18001837656033527",
+  "18148057576574616",
+  "18159950851454681",
+  "18131129038632111",
+  "17971290978230483",
+  "18116374936823721",
+  "18133453412487069",
+  "18417553159094716",
+  "18132855130691332",
+  "18156364147558639",
+  "17897010639614713",
+  "18141056251630912",
+  "18321789994304703",
+  "18016655111763056",
+  "17953588434359479",
+  "18128220871856044",
+  "17920531692263281",
+  "18216447088364202",
+  "17898747009612848",
+  "17902575561398983",
+  "18103216610639963",
+  "18033163793857097",
+  "18122917549989493",
+  "18141320746718511",
+  "17921918502454962",
+  "18401393923167530",
+  "17918346615469576",
+  "17917183266515595",
+  "18441676894196679",
+  "18003101904006837",
+  "18647897434045387",
+  "18120145460277665",
+  "17991065396877450",
+  "18135103654759608",
+  "17886577167630203",
+  "18011302799781266",
+  "18024287675937336",
+  "18223482118345015",
+  "18092160437261990",
+  "18443919676176371",
+  "18079016357585367",
+  "18654226900013284",
+  "18124028605961848",
+  "17917693839495721",
+  "18140101939654869",
+  "17988299721129930",
+  "18646462666012436",
+  "17886289506689417",
+  "17881403232554352",
+  "18099757571467440",
+  "18119099771057275",
+  "18107993795347174",
+  "18111177941357920",
+  "18225030748351680",
+  "17992072019864499",
+  "18111524570589741",
+  "18113988664906345",
+  "18000780432107603",
+  "18419034634093069",
+  "18173281597473074",
+  "18176884621493376",
+  "18233386840331750",
+  "18032095964919247",
+  "17950726695055272",
+  "17982146334108334",
+  "18167780782510373",
+  "18008607866793652",
+  "17918871600536739",
+  "17915292099588628",
+  "18358248628221039",
+  "18000644157020794",
+  "18215078533326302",
+  "18096954560549708",
+  "18115877888172886",
+  "18158771050455684",
+  "18401988658162478",
+  "18131633588490731",
+  "18033203750947530",
+  "18108103334224491",
+  "18111489542524566",
+  "18571881454077140",
+  "17951163066071913",
+  "18390189097242607",
+  "17887001661524189",
+  "18114857234110382",
   "18629579566024327",
   "18087131645339089",
-  "18035170262681094",
-  "17988299721129930",
-  "17961244998234979",
-  "18409983670204222",
-  "18133453412487069",
-  "18124940842968649",
-  "18108103334224491",
-  "18137296903668030",
-  "18076267148769947",
-  "17869328922679938",
-  "17941840026367361",
-  "18121110914019262",
-  "17958302877297435",
-  "18154019134542532",
-  "18141320746718511",
-  "17887001661524189",
-  "18359220352222685",
-  "18012143231989019",
-  "17940024861122266",
-  "18399970039201068",
-  "18109338287620384",
-  "18128083957830097",
-  "18096830726663097",
+  "18109942370629108",
+  "18454035052133244",
   "18112022710946587",
-  "18120500872956948",
-  "18136141552739187",
-  "18358248628221039",
-  "18606795544066986",
-  "17937525321127717",
-  "18148762252571661",
-  "18011302799781266",
-  "18099757571467440",
-  "18013622883001592",
-  "18472175944190302",
-  "18111333365187813",
-  "18133437595837530",
-  "18092160437261990",
-  "18159929425502471",
-  "18654226900013284",
-  "17950726695055272",
-  "18132062830908500",
-  "18008607866793652",
-  "17976553731171265",
-  "18321789994304703",
-  "18101150240419688",
-  "18439000435198297",
-  "18133698686487872",
-  "18131763763846694",
-  "18390189097242607",
-  "17928021378442395",
-  "18111489542524566",
-  "18119099771057275",
-  "18124860383078577",
-  "18132641074813849",
-  "18092673473271371",
-  "18135103654759608",
-  "18097925774400562",
-  "18148057576574616",
-  "18131633588490731",
-  "18101775545376897",
-  "18134174260704995",
-  "18158771050455684",
-  "18223258627358505",
-  "18226983631338969",
-  "18116742410125230",
-  "18215078533326302",
-  "18103129067657715",
-  "18351706948266015",
-  "18030997244696511",
-  "17866308648693195",
-  "18111014381206523",
-  "17916214056492921",
-  "18388574278236336",
-  "18171465202464973",
-  "18129847963687412",
-  "17971290978230483",
-  "18341797402274406",
-  "18108509777255691",
-  "18417553159094716",
-  "18096954560549708",
-  "17994670275077145",
-  "18419034634093069",
-  "17941286304381390",
-  "17968228277978959",
-  "17982146334108334"
+  "18151211212569114",
+  "18109074854360394",
+  "18194157403404700"
  ],
  "perfil_metricas": [
   {
@@ -6154,88 +6245,93 @@
    "data": "2026-12-02",
    "views": 5618,
    "followers_count": 258
+  },
+  {
+   "data": "2026-12-03",
+   "views": 6225,
+   "followers_count": 257
   }
  ],
  "exemplos_dono": [
   {
-   "c": "Se nao pode bancar seja honesto de cara. Dever para conquistar é imaturidade e irresponsabilidade",
-   "r": "quem não pode arcar com a escolha deveria avisar antes de inventar moda"
+   "c": "Tive um Fiat Tipo 93/94 duas portas. Não chamava de clássico: era um importado.",
+   "r": "o status mudou mas o boleto continuou o mesmo kkk"
   },
   {
-   "c": "Que precisava levar a minha avó no pronto socorro 😌🤣",
-   "r": "a avó no pronto socorro ganha fácil do gato abduzido kkk"
+   "c": "O que isso aqui tem de bonito tem de incomodação, puta que pariu",
+   "r": "olhando por esse angulo até parece que funciona bem kkk"
   },
   {
-   "c": "Eu fiquei amigo da minha ex, e toda vez que a gente ficava na abstinência combinava de se encontrar e tirar o \"atraso\" foi bom enquanto durou, depois que terminamos, a gente ficou nessa uns 2 anos...",
-   "r": "dois anos de atraso prolongado é muita dedicação à causa kkkk"
+   "c": "Acho que uma surra já tá bom.",
+   "r": "a cobranca de luz já vem com laudo pericial anexado kkkk"
   },
   {
-   "c": "Por aqui seguimos de manual ✅😮‍💨",
-   "r": "coragem pura de quem gosta de emoção na ladeira"
+   "c": "Na primeira semana é só iof.\nAos poucos o iof vai reduzindo no final de 30 dias chega a zero.",
+   "r": "o banco cobra pressa mas o retorno vem a passos lentos kkk"
   },
   {
-   "c": "Prefiro automático, se eu pegar um manual hoje em dia, nem saio do lugar... mesma coisa se eu sofrer por uma ex e ela não querer nada comigo",
-   "r": "esse paralelo com o ex parado no mesmo lugar é certeiro"
+   "c": "Galaxie 77 branco marcha na coluna placa ICQ. Uma calota se soltou na Jacarezinho e deu na porta dum Escort. Minha esposa se recusou ir na igreja com ele porque sabia que teria que empurrar.",
+   "r": "recusar ir a igreja por falta de confianca no automovel é teste de fe muito forte kkkkkk"
   },
   {
-   "c": "Relacionado a conforto sempre será automatico, mas experiência de dirigir é manual e sempre será.\n\nInclusive galera que só dirige manual e ainda não pegou em um automático, na teoria realmente é só ac",
-   "r": "até pegar o jeito e parar de buscar a embreagem fantasma é uma luta kkk"
+   "c": "Não sei, meu palio 2005 foi pago sem financiamento, mas é uma dúvida que também tenho, vou esperar e ver as respostas. Obrigado.\n(Já achei carro zero km com acabamento pior que meu PALIO 2005)",
+   "r": "palio antigo é patrimônio histórico que venceu na vida kkk"
   },
   {
-   "c": "Sempre escolham a paz",
-   "r": "saúde mental agradece essa escolha"
+   "c": "Tive uma Kombi, mas era por necessidade mesmo... pois entregava leite de madrugada e água durante o dia kkkkk",
+   "r": "trabalho pesado com a kombi ainda conta como prova de amor kkkk"
   },
   {
-   "c": "Nenhum",
-   "r": "perdeu qualquer vestígio de código de conduta faz tempo"
+   "c": "Comet GT 2006 650cc carburada (isso em 2014).\nHorrível e ainda roubaram, consegui achar, fiz empréstimo para tirar do Pátio, vendi pela metade do preço e me sobrou 300$ para pagar metade do aluguel a ",
+   "r": "perder metade do valor e ainda sobrar pouco pro aluguel foi um golpe certeiro do destino"
   },
   {
-   "c": "Depende, a pergunta seria QUAL INTUITO? eu não iria querer fingir que estou sofrendo para aumentar o ego de macho não, a não ser que seja por outros fatores.",
-   "r": "exato, proteger o ego alheio de graça é o fim da picada kkk"
+   "c": "O nome disso aí é dono liso, todos esses problemas que vc citou se resolvem com dinheiro 💰",
+   "r": "dinheiro resolve metade dos problemas e a outra metade a gente chora no acostamento kkk"
   },
   {
-   "c": "A minha tá assim desde os 20",
-   "r": "anteciparam o prazo de validade em dez anos kkkk"
+   "c": "Fuca rebaixado",
+   "r": "mais um detalhe para o bombeiro apagar kkk"
   },
   {
-   "c": "Cavalo a 100 anos: coisa de pobre\nCavalo hoje: coisa de rico",
-   "r": "inflation update em formato equino"
+   "c": "Meu carro atual! Quis me dar de presente e agora todos os dias rezo pra não dar algum BO! Um Fiat 500cc 🙄😁",
+   "r": "presente de grego em formato compacto kkkkk"
   },
   {
-   "c": "Meu divórcio \"surgiu\" por causa que eu limpei vômito da bebê com o Mopy, invés de usar o pano de chão...",
-   "r": "o mopy virou prova material no tribunal do divórcio kkkk"
+   "c": "Um Opala Especial 74, TODO FUDIDO, que eu achava que ia conseguir dar jeito.\nDevolvi em uma semana.\n\n\"Clássico\" é a puta que pariu.",
+   "r": "uma semana foi o tempo de ficha cair kkkk"
   },
   {
-   "c": "Do mesmo criado de: \"Eu odeio maçã farinhenta!\"",
-   "r": "essa categoria merece um processo coletivo kkk"
+   "c": "Às vezes seu ex via potencial no Corsinha, porque em 2028 ele será elegível à placa de colecionador, hehe.",
+   "r": "daqui a pouco vira patrimônio histórico e a gente paga taxa ao invés de IPVA kkk"
   },
   {
-   "c": "Parem de fazer analogias com carro. Vocês não entendem bosta nenhuma sobre carros e a analogia fica completamente sem sentido.",
-   "r": "alguém tinha que trazer dados técnicos para a discussão da terapia"
+   "c": "Corsinha hatch é daora! Se for 1.6 entao eu nao venderia de forma alguma!",
+   "r": "motor 1.6 já muda de figura mesmo"
   },
   {
-   "c": "Depende, café torrado típico brasileiro, tem que ter açúcar Pero no mucho, agora esses café mais gourmet e chá, só sem açúcar.",
-   "r": "o café brasileiro raiz realmente pede um pouco de ajuda"
+   "c": "Algumas lasanhas marcam...tive fusca, Monza, uno, pálio...agora sosseguei o facho e só pego moto véia pra arrumar...",
+   "r": "trocou o trauma de quatro rodas pelo de duas kkk"
   },
   {
-   "c": "Já me acostumei a tomar café sem açúcar! 😝",
-   "r": "sobrevivente de guerra do paladar"
+   "c": "Eu confiaria minha vida a um avião que tem que ter os sistemas atualizados por disquete, mas não confiaria num carro autônomo por mais moderno que ele fosse!",
+   "r": "a tecnologia que decide funcionar baseada na fé e na nostalgia é perigosa"
   },
   {
-   "c": "Uma coisa que eu queria muito, um acessório para o carro, mas já havia dito não ser o momento para comprar. A pessoa comprou e me deu, só que era eu quem pagava a fatura do cartão que ela usava.🤣🤣🤣🤣🤣",
-   "r": "financiamento próprio disfarçado de presente é o ápice do empreendedorismo kkkkkkkkkkk"
+   "c": "Tive um professor de Cálculo Diferencial e Integral na faculdade que surtou, sim ele teve um surto psicótico mesmo, no meio da aula e mandou, aos berros e socos na lousa, que todos saíssem da sala. Sa",
+   "r": "o nível de dedicação desse professor assusta um pouco kkkkkkk"
   },
   {
-   "c": "Foi em um amigo secreto. O valor mínimo era de 50 reais, me deram um CD da Bruna Karla e esqueceram de tirar o preço de 4,99 e pra piorar foi entregue por terceiros, pq a moça que me tirou não pode co",
-   "r": "o frete da desfeita saiu mais caro que o CD kkkkk"
+   "c": "Fui em um date e a mulher disse que o prato era maravilhoso e fez eu pedir... era um bife de contra filé, mas  no menu colocam outro nome pra ficar caro, e ela ainda pediu pra colocar trufas negras po",
+   "r": "700 reais pra sair com fome é um golpe com certificado de garantia kkkkkkk"
   },
   {
-   "c": "Sinto saudade do manual, mas no primeiro trânsito pesado  a saudade passa....também por motivos de joelho podre,continuo no automático....",
-   "r": "joelho não aguenta esse tipo de desgaste diário"
+   "c": "Papo de gente ansiosa. Adorei.",
+   "r": "diagnóstico fechado com sucesso"
   },
   {
-   "c": "",
-   "r": "Cuidado vai virar igual conta de luz e água na sua vida, caminho sem volta"
+   "c": "Não entendo o jogo de desinteresse atual, sinceramente. Qual o problema em responder logo uma pessoa que vc ta afim? Kkk no entendo",
+   "r": "quem tem paciência para esse tipo de cálculo matemático hoje em dia"
   }
  ],
  "aberturas_post": {
@@ -6402,29 +6498,29 @@
    "tecnologia avancada so"
   ]
  },
- "shopee_checada": "2026-12-02|1",
+ "shopee_checada": "2026-12-03|1",
  "shopee_ok": "2026-11-30",
  "shopee_vendas": {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "dias": 7,
   "por_estrategia": {
    "sem_subid": {
-    "pedidos": 84,
-    "comissao": 413.13,
-    "cancelados": 18
+    "pedidos": 94,
+    "comissao": 485.92,
+    "cancelados": 19
    }
   },
   "por_subid": {
    "sem_subid": {
-    "pedidos": 84,
-    "comissao": 413.13,
-    "cancelados": 18
+    "pedidos": 94,
+    "comissao": 485.92,
+    "cancelados": 19
    }
   },
   "total": {
-   "pedidos": 84,
-   "comissao": 413.13,
-   "cancelados": 18
+   "pedidos": 94,
+   "comissao": 485.92,
+   "cancelados": 19
   }
  },
  "shopee_produtos": [
@@ -6432,19 +6528,19 @@
    "campanha": "",
    "peso_campanha": 1.0,
    "desconto": 4.0,
-   "data": "2026-12-02",
+   "data": "2026-12-03",
    "itemId": "23399276688",
    "nome": "Kit 100 Esponjas + Aplicador metálico De Unha Cubo Coloridas E Brancas Com Ferramenta Profissional",
    "preco": 11.4,
    "nota": 5.0,
-   "vendas": 9957,
+   "vendas": 10104,
    "comissao": 0.03,
    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhdq12qdslf4d",
-   "offerLink": "https://s.shopee.com.br/8fUMEdCfLz",
-   "nota_rank": 1.395
+   "offerLink": "https://s.shopee.com.br/1CR6VASmB",
+   "nota_rank": 1.397
   }
  ],
- "shopee_produtos_data": "2026-12-02",
+ "shopee_produtos_data": "2026-12-03",
  "shopee_usados": {
   "29588922747": "2026-10-09T22:37:10.488190-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
@@ -6575,7 +6671,7 @@
   "resultado": "18355590355174970"
  },
  "meme_links_dia": {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "qtd": 0
  },
  "carrosseis_usados": [
