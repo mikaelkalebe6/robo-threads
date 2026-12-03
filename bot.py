@@ -53,7 +53,7 @@ PAUSADO = env("PAUSADO", "0") == "1"
 # FONTE UNICA dos valores padrao (usados so quando a Variable do GitHub esta vazia).
 # Mudou uma regra do robo? Mude a Variable e, se for o novo normal, mude AQUI tambem.
 PADRAO = {
-    "POSTS_MIN": "6", "POSTS_MAX": "16", "HORA_INICIO": "8", "HORA_FIM": "22", "INTERVALO_MINIMO_MIN": "40",
+    "POSTS_MIN": "4", "POSTS_MAX": "8", "HORA_INICIO": "8", "HORA_FIM": "22", "INTERVALO_MINIMO_MIN": "40",
     "RESPOSTAS_POR_RODADA": "30", "RESPOSTAS_POR_DIA": "1000", "RESPOSTAS_POR_PESSOA": "10",
     # teto de respostas por post no dia (para um post viral nao comer o dia todo) e o piso de cada rodada
     "RESPOSTAS_POR_POST_DIA": "100", "RESPOSTAS_MIN_RODADA": "5",
@@ -78,10 +78,10 @@ PADRAO = {
     # Shopee Afiliados (shopee.py): 1 liga o teste diario de conexao (so leitura) quando os Secrets existem, 0 desliga
     "SHOPEE_LIGADO": "1",
     # Shopee Fase 1: cacador, estrategias de links, fila de fios e cota
-    "SHOPEE_PALAVRAS": "acessorio carro,kit ferramentas,fone bluetooth,smartwatch,suporte celular carro,churrasco,academia,carteira masculina,relogio masculino,barbeador,camping,pesca",
-    "SHOPEE_NOTA_MIN": "4.9", "SHOPEE_PRECO_MAX": "80", "SHOPEE_VENDAS_MIN": "300", "SHOPEE_REPETIR_DIAS": "14",
+    "SHOPEE_PALAVRAS": "acessorio carro,kit ferramentas,fone bluetooth,smartwatch,suporte celular carro,churrasco,academia,carteira masculina,relogio masculino,barbeador,camping,pesca,organizador carro,suporte notebook,garrafa termica,mochila masculina,kit organizacao,lanterna,carregador carro,ferramenta multiuso,caixa organizadora",
+    "SHOPEE_NOTA_MIN": "4.7", "SHOPEE_PRECO_MAX": "80", "SHOPEE_VENDAS_MIN": "300", "SHOPEE_REPETIR_DIAS": "7",
     "TESTE_COMENTARIO_PRODUTO": "1",
-    "ESTRATEGIA_MEME": "1", "MEME_JANELA_HORAS": "24", "MEME_CHECAGENS_POR_RODADA": "15", "MEME_VIEWS_LINK": "500", "MEME_LINKS_POR_DIA": "5",
+    "ESTRATEGIA_MEME": "1", "MEME_JANELA_HORAS": "24", "MEME_CHECAGENS_POR_RODADA": "15", "MEME_VIEWS_LINK": "150", "MEME_LINKS_POR_DIA": "5",
     "ESTRATEGIA_FIO": "1",
     # Estrategia 1 ampliada (briefing 10/10): 1 = qualquer post de engajamento do robo que passar de MEME_VIEWS_LINK views
     # recebe o link de um produto ligado ao tema (a IA escolhe; se nada combinar, nao comenta). 0 = so posts "meme"
@@ -96,7 +96,7 @@ PADRAO = {
     # post de produto no formato achadinho (briefing 11/10, referencia @izarovaris): post de descoberta SEM link;
     # o link entra depois numa resposta propria (frase curta + link + #publi, sem foto) quando o post passar de
     # ACHADINHO_VIEWS_LINK views ou, se nao passar, depois de ACHADINHO_LINK_HORAS horas
-    "ACHADINHO_VIEWS_LINK": "500", "ACHADINHO_LINK_HORAS": "18",
+    "ACHADINHO_VIEWS_LINK": "150", "ACHADINHO_LINK_HORAS": "18",
     # aba da planilha dos ganchos com os videos que o Kalebe sobe pelo app (tem prioridade no horario de produto com foto)
     "VIDEOS_ABA": "videos",
     # post viral sem produto que combine: chance de ir mesmo assim com um produto bom do dia (Kalebe 11/10: 50/50)
@@ -108,6 +108,10 @@ PADRAO = {
     "SHOPEE_TOP_SORTEIO": "5", "SHOPEE_VENDAS_DIAS": "7",
     # campanhas da Shopee (10.10, 11.11...) escolhidas pelo Claude em campanhas/campanhas.json: 1 usa, 0 ignora
     "CAMPANHAS_LIGADO": "1",
+    # Modo autonomo: 1 = o robo se vira sozinho (assuntos proprios, sem planilha obrigatoria). 0 = exige planilha.
+    "MODO_AUTONOMO": "1",
+    # Formato DUVIDA SINCERA: chance de cada post sair nesse formato (o que mais rendeu).
+    "CHANCE_DUVIDA_SINCERA": "0.7",
 }
 _USOU_PADRAO = []
 
@@ -133,6 +137,8 @@ RESP_MIN_RODADA = int(cfg("RESPOSTAS_MIN_RODADA"))
 MIN_ENTRE_RODADAS = max(1, int(cfg("MINUTOS_ENTRE_RODADAS")))
 CHANCE_FOTO = float(cfg("CHANCE_FOTO"))
 CHANCE_TREND = float(cfg("CHANCE_TENDENCIA"))
+MODO_AUTONOMO = cfg("MODO_AUTONOMO") == "1"
+CHANCE_DUVIDA = float(cfg("CHANCE_DUVIDA_SINCERA"))
 PAUSA_RESP = sorted((int(cfg("PAUSA_RESPOSTA_MIN")), int(cfg("PAUSA_RESPOSTA_MAX"))))
 ATRASO_POST_MAX = int(cfg("ATRASO_POST_MAX"))
 ATRASO_LINK = sorted((int(cfg("ATRASO_LINK_MIN")), int(cfg("ATRASO_LINK_MAX"))))
@@ -149,10 +155,13 @@ if MIN_POSTS > MAX_POSTS:
     MIN_POSTS, MAX_POSTS = MAX_POSTS, MIN_POSTS
 EXEMPLOS = env("EXEMPLOS_RESPOSTAS", "")
 PERSONA = env("PERSONA", (
-    "Voce escreve como a dona do perfil: uma mulher comum, bem-humorada e extremamente comica e criativa. "
-    "Seus posts focam em humor brasileiro atual, fazendo dialogos engracados, memes de atualidade "
-    "(fofoca, traicao, ias, perrengues). Voce cria fios com inicio, meio e fim elaborados, "
-    "textos envolventes porem super dinamicos que prendem o usuario e o convidam a comentar muito."
+    "Voce e a Lorena, dona do perfil: mulher adulta, direta, bem-humorada e esperta. "
+    "Fala como uma amiga adulta no celular, portugues do dia a dia. "
+    "Humor, giria, risada e emoji sao tempero, nao o prato principal: no maximo 1 piada por post, "
+    "e se a piada nao ajudar a pergunta, corta a piada. "
+    "Prefira uma pergunta concreta da vida real de homens de 25 a 44 anos (carro, dinheiro, casa, trabalho) "
+    "a qualquer historia inventada. Nunca invente historias, fofocas ou dialogos que nao aconteceram. "
+    "Nunca escreva como se fosse homem e nunca finja que usou um produto feito para homens: ela INDICA para os meninos."
 ))
 # Personalidade das RESPOSTAS: vem da Variable PERSONA_RESPOSTA.
 PERSONA_RESPOSTA = env("PERSONA_RESPOSTA", (  # a persona real fica so na Variable; este e um texto de reserva
@@ -257,7 +266,7 @@ def url_csv(url):
         return url
     m = re.search(r"/spreadsheets/d/([a-zA-Z0-9-_]+)", url)
     if not m:
-        raise SystemExit("PLANILHA_URL invalida. Cole o link da Planilha Google.")
+        raise ValueError("PLANILHA_URL invalida. Cole o link da Planilha Google.")
     gid = re.search(r"[#&?]gid=(\d+)", url)
     return f"https://docs.google.com/spreadsheets/d/{m.group(1)}/export?format=csv&gid={gid.group(1) if gid else '0'}"
 
@@ -289,7 +298,7 @@ def ler_planilha():
     with urllib.request.urlopen(req, timeout=60) as r:
         txt = r.read().decode("utf-8-sig", "replace")
     if txt.lstrip().startswith("<"):
-        raise SystemExit("Nao consegui ler a planilha. Compartilhe como 'Qualquer pessoa com o link: Leitor'.")
+        raise ValueError("Nao consegui ler a planilha. Compartilhe como 'Qualquer pessoa com o link: Leitor'.")
     itens = []
     for i, linha in enumerate(csv.DictReader(io.StringIO(txt))):
         l = {sem_acento(k): (v or "").strip() for k, v in linha.items() if k}
@@ -373,7 +382,7 @@ def _avisar_falha_gemini(modelo, msg):
 def gemini(prompt, json_mode=False, busca=False, imagens=None, modelos=None):
     if not GEMINI_KEY:
         return None
-    geracao = {"temperature": 1.0}
+    geracao = {"temperature": 0.7}
     if json_mode:
         geracao["responseMimeType"] = "application/json"
     partes = [{"text": prompt}] + [{"inline_data": {"mime_type": im["mime"], "data": im["b64"]}} for im in (imagens or [])]
@@ -436,7 +445,7 @@ def _compat_openai(nome, base, chave, modelos, prompt, json_mode):
     ultimo = None
     while lista:
         modelo = lista.pop(0)
-        corpo = {"model": modelo, "messages": [{"role": "user", "content": prompt}], "temperature": 1.0, "max_tokens": 2048}
+        corpo = {"model": modelo, "messages": [{"role": "user", "content": prompt}], "temperature": 0.7, "max_tokens": 2048}
         if json_mode:
             corpo["response_format"] = {"type": "json_object"}
         try:
@@ -548,32 +557,137 @@ def limpar_resposta(t):
     return re.sub(r"[ \t]{2,}", " ", t).strip(" ,")
 
 
-def gerar_post(insp, com_link):
+# ---------------------------------------------------------------- assuntos autonomos (modo autonomo: o robo se vira sozinho)
+# Banco interno de temas da vida real do publico (homens de 25 a 44 anos). Nenhum deles
+# exige planilha nem link salvo pelo dono: o robo sorteia um tema e pergunta sobre ele.
+TEMAS_AUTONOMOS = [
+    "carro: gasto com combustivel no mes",
+    "carro: manutencao que sempre adiam",
+    "carro: primeiro carro e quanto custou",
+    "carro: financiamento ou comprar a vista",
+    "dinheiro: conta que mais pesa no fim do mes",
+    "dinheiro: guardar um pouco todo mes ou gastar tudo",
+    "dinheiro: compra por impulso que arrependeu",
+    "casa: coisa que falta em casa e nunca compram",
+    "casa: organizacao da casa e da garagem",
+    "trabalho: perrengue do dia a dia no servico",
+    "trabalho: chefe, colega ou cliente dificil",
+    "trabalho: almoco no servico, marmita ou restaurante",
+    "rotina: acordar cedo ou dormir ate tarde no fim de semana",
+    "rotina: academia, caminhada ou nenhum exercicio",
+    "lazer: churrasco de fim de semana",
+    "lazer: jogo de futebol com os amigos",
+    "celular: aplicativo que mais usa no dia",
+    "compras: achado barato que valeu muito a pena",
+]
+
+
+def _pontuacao_post(p):
+    """Pontos de um post: views valem 1, resposta vale 10, curtida vale 5."""
+    m = p.get("metricas") or {}
+    try:
+        return float(m.get("views") or 0) + 10 * float(m.get("replies") or 0) + 5 * float(m.get("likes") or 0)
+    except Exception:
+        return 0
+
+
+def aprender_com_desempenho(s):
+    """Os 5 melhores e os 5 piores posts guardados, pela pontuacao. Usa so o state, sem arquivo novo."""
+    posts = [p for p in s.get("posts", []) if p.get("texto")]
+    ordem = sorted(posts, key=_pontuacao_post, reverse=True)
+    return ordem[:5], ordem[-5:]
+
+
+def resumo_desempenho(s):
+    """Uma linha com a autoavaliacao do dia, a partir dos dados que o robo ja tem. Sem Jules."""
+    bons, ruins = aprender_com_desempenho(s)
+    if not bons:
+        return "Autoavaliacao: ainda sem posts com metrica para aprender."
+    def _res(p):
+        m = p.get("metricas") or {}
+        return f"{int(m.get('views') or 0)} views, {int(m.get('replies') or 0)} respostas"
+    melhor = bons[0]
+    linha = f"Autoavaliacao: melhor recente ({_res(melhor)}): {(melhor.get('texto') or '')[:80]}"
+    pior = ruins[0] if ruins else None
+    if pior and pior is not melhor:
+        linha += f" | pior recente ({_res(pior)}): {(pior.get('texto') or '')[:80]}"
+    return linha
+
+
+def assuntos_autonomos(s):
+    """Assuntos sem planilha: primeiro os temas dos posts que mais renderam, depois o banco interno.
+    Nunca repete um assunto usado nos ultimos posts."""
+    bons, _ruins = aprender_com_desempenho(s)
+    recentes = {str(p.get("insp")) for p in s.get("posts", [])[-10:]}
+    itens = []
+    for p in bons:
+        texto = (p.get("texto") or "").strip()
+        if not texto:
+            continue
+        ideia = "Pergunta nova, parecida com esta que deu certo: " + texto[:200]
+        iid = hashlib.md5(ideia.encode()).hexdigest()[:10]
+        if iid in recentes:
+            continue
+        itens.append({"id": iid, "ideia": ideia, "produto": "", "link": "", "foto": "", "obs": ""})
+    for tema in TEMAS_AUTONOMOS:
+        ideia = "Pergunta direta sobre " + tema
+        iid = hashlib.md5(ideia.encode()).hexdigest()[:10]
+        if iid in recentes:
+            continue
+        itens.append({"id": iid, "ideia": ideia, "produto": "", "link": "", "foto": "", "obs": ""})
+    return itens
+
+
+def buscar_tendencia_dia(s):
+    """A tendencia do dia, buscada 1 vez por dia e guardada no state. Sem busca nova, devolve o que ja tem.
+    Falha vira log, nunca derruba a rodada."""
+    hoje = dt.datetime.now(TZ).strftime("%Y-%m-%d")
+    if s.get("tendencia_data") == hoje:
+        return s.get("tendencia_texto") or ""
+    texto = ""
+    try:
+        texto = (ia("Liste em ate 5 linhas curtas os assuntos mais comentados hoje no Brasil no Threads e no X (so o tema, sem explicacao).", busca=True) or "").strip()[:600]
+    except Exception as e:
+        log("Busca de tendencia falhou hoje, seguindo sem tendencia:", str(e)[:150])
+    s["tendencia_data"] = hoje
+    s["tendencia_texto"] = texto
+    return texto
+
+
+def gerar_post(insp, com_link, s=None):
     obs = (insp.get("obs") or "").strip().lower()
     if "literal" in obs:
         log("Gancho escrito pelo dono: postando o texto dele sem reescrever.")
         _QUEM[0] = "literal"
         return (insp["ideia"] or "").strip()[:500]
 
-    # 90% das vezes usa as tendencias diarias para remodelar o post de forma comica
-    usar_trend = random.random() < 0.90
+    # Formato: na maioria das vezes DUVIDA SINCERA (o formato que mais rendeu). O resto usa
+    # os estilos curtos da lista ESTILOS, nunca os 4 estilos de humor antigos.
+    if random.random() < CHANCE_DUVIDA:
+        formato = "DUVIDA SINCERA: pergunta direta e concreta da vida real, que faca quem le querer responder"
+    else:
+        formato = random.choice(ESTILOS)
 
-    estilo = random.choice(["fio envolvente de 3-4 paragrafos com final cômico", "post de fofoca brasileira", "meme adaptado para texto", "dialogo ironico simulado"])
+    # Tendencia: usa a variavel CHANCE_TENDENCIA (antes era um numero fixo no codigo) e o cache do dia (1 busca por dia).
+    usar_trend = random.random() < CHANCE_TREND
+    tendencia = ""
+    busca = False
+    if usar_trend:
+        if s is not None:
+            tendencia = buscar_tendencia_dia(s)
+        else:
+            busca = True
 
     prompt = f"""{PERSONA}
 
-Escreva UM post (ou um pequeno fio em formato de texto unico longo) para o Threads, em portugues do Brasil. Use a inspiracao como ponto de partida, mas remodele COMPLETAMENTE para ser EXTREMAMENTE COMICO, criativo e envolvente.
-Inspiracao base: {insp['ideia']}
-Estilo: {estilo}.
-Regras: Crie um inicio chamativo (gancho), um desenvolvimento comico ou uma situacao absurda do dia a dia brasileiro, e um final comico.
-Pode usar historias inventadas de fofoca, ias, traicao, boletos, memes atuais, dialogos ironicos.
-Sem travessoes, sem hashtags em excesso (0 ou 1). Nao cite fontes, nao avise que e uma piada.
-{'Termine de forma muito engracada convidando o pessoal a ver o link abaixo.' if com_link else 'Termine com uma pergunta polemica ou muito comica para gerar debate.'}
+Escreva UM post curto para o Threads, em portugues do Brasil.
+Tema de partida: {insp['ideia']}
+Formato: {formato}.
+Regras: no maximo 1 piada, e so se ela ajudar a pergunta; nada de historia inventada, fofoca, traicao ou dialogo encenado; fale da vida real (carro, dinheiro, casa, trabalho, rotina); termine sempre com uma pergunta direta, com ponto de interrogacao, que faca quem le querer responder; curto e direto, sem travessao, sem hashtag ou no maximo 1; nao cite fontes.
+{'Termine convidando o pessoal a ver o link abaixo.' if com_link else ''}
 Responda so com o texto do post."""
-
-    if usar_trend:
-        prompt += ("\nAntes de escrever, faca uma PESQUISA pelas maiores fofocas, memes ou trends do Threads/Twitter no Brasil HOJE "
-                   "e incorpore isso de forma genial e engracada na sua historia/post. Faca parecer muito atual.")
+    if tendencia:
+        prompt += ("\nAssunto do dia (use so se combinar com o tema, sem forcar): " + tendencia)
 
     teste_reserva = dt.datetime.now(TZ).strftime("%Y-%m-%d") <= TESTE_RESERVA_ATE and random.random() < CHANCE_POST_RESERVA and not usar_trend
     if teste_reserva:
@@ -587,16 +701,16 @@ Responda so com o texto do post."""
 
     try:
         try:
-            txt = limpar(ia(prompt, busca=usar_trend) or "")
-            if usar_trend:
+            txt = limpar(ia(prompt, busca=busca) or "")
+            if busca:
                 log("Post gerado usando tendencia diaria.")
         except Exception as e:
-            if not usar_trend:
+            if not busca:
                 raise
             log("Busca de tendencia falhou, seguindo sem:", str(e)[:150])
-            txt = limpar(ia(prompt.split("\nAntes de escrever, faca")[0]) or "")
+            txt = limpar(ia(prompt) or "")
     except Exception as e:
-        log("Todas as IAs falharam; postando o gancho da planilha do jeito que esta escrito:", str(e)[:200])
+        log("Todas as IAs falharam; postando o gancho do jeito que esta escrito:", str(e)[:200])
         txt = ""
 
     if not txt:
@@ -938,9 +1052,6 @@ def publicar_resposta(cid, texto):
     return threads("POST", "me/threads_publish", creation_id=cid)["id"]
 
 
-CARINHAS_PRODUTO = ["👀", "😍", "🔥", "🙌", "😅", "🤌", "👇", "😂", "🫶", "✨"]
-
-
 def produtos_do_dia(s, agora=None):
     """Lista do cacador da Shopee (1 busca por dia, cache no state). Nunca levanta erro."""
     try:
@@ -1059,7 +1170,7 @@ Produtos da Shopee disponiveis:
 {lista}
 
 1) Escolha o produto que esse publico mais compraria (util no dia a dia, carro, casa, ferramenta, lazer). Evite item de nicho estreito.
-2) Escreva um post curto para o Threads no formato ACHADINHO (descoberta contada por quem usou):
+2) Escreva um post curto para o Threads no formato ACHADINHO (descoberta contada por quem achou e indica, nunca diga que usou o produto):
 - primeira linha: o perrengue do dia a dia que esse produto resolve, com humor leve e do jeito que a pessoa fala (ex.: "X da um trabalhao, ne? 😂");
 - depois: "descobri esse..." contando o que ele faz, como quem mostra para um amigo, nunca como anuncio;
 - feche chamando para olhar a foto ou perguntando o que acharam (ex.: "olha como funciona 👀", "sera que e tudo isso mesmo?").
@@ -1099,29 +1210,48 @@ def marcadores(estrategia, formato, agora, pid):
     return [estrategia, formato, agora.strftime("%H"), str(pid or "x")[-8:]]
 
 
+# O que cada tipo de produto resolve, em palavras simples (para a frase do link ser clara).
+BENEFICIOS_PRODUTO = {
+    "carro": "para deixar o carro em ordem",
+    "organizador": "para deixar tudo no lugar",
+    "suporte": "para deixar o celular firme e a mao livre",
+    "garrafa": "para levar agua gelada o dia todo",
+    "mochila": "para carregar tudo sem bagunca",
+    "ferramenta": "para resolver em casa sem chamar ninguem",
+    "fone": "para ouvir musica sem fio enrolado",
+    "smartwatch": "para acompanhar os passos e as horas",
+    "lanterna": "para enxergar no escuro quando precisa",
+    "carregador": "para nunca ficar sem bateria",
+    "churrasco": "para o churrasco de fim de semana",
+    "academia": "para treinar em casa",
+    "pesca": "para a pescaria",
+    "camping": "para acampar com conforto",
+    "relogio": "para o dia a dia",
+    "carteira": "para guardar cartao e dinheiro",
+    "barbeador": "para fazer a barba em casa",
+}
+
+
 def frase_produto(nome, campanha=""):
-    """Frase do comentario variando e focando em ganchos EXTREMAMENTE criativos, comicos e curtos. Em campanha, as vezes cita a promocao."""
-    modo = random.choice(["frase", "ambos"])
-    extra = f'\nO produto esta na promocao "{campanha}" da Shopee: cite isso de forma engracada.' if campanha else ""
-    carinha = random.choice(CARINHAS_PRODUTO)
-
-    prompt = f"""{PERSONA_RESPOSTA}
-
-Escreva uma frase curtissima e natural (no maximo 80 caracteres) em portugues sobre o produto "{nome}".
-A frase vai logo antes do link (formato: "frase link fecho").
-Seja MUITO CRIATIVA, COMICA e chamativa, estimulando a curiosidade absurda para a pessoa clicar no link.{extra}
-Fugindo totalmente do obvio ("aqui o link"). Exemplo: "O motivo do meu nome sujo, clica por sua conta", "A invencao mais absurda que achei".
-Regras: no maximo 80 caracteres; sem travessoes; sem links; sem @; sem emoji."""
-    try:
-        frase = limpar_resposta(ia(prompt, modelos_gemini=[GEMINI_MODEL_RESPOSTA]) or "")
-    except Exception as e:
-        log("IA falhou ao gerar frase do produto:", str(e)[:100])
-        frase = ""
-    if len(frase) > 80:
-        frase = frase[:80].rsplit(" ", 1)[0]
-    if not frase:
-        return carinha
-    return f"{frase} {carinha}" if modo == "ambos" else frase
+    """Frase curta antes do link: o que e o produto e para que serve. Sem IA (economiza uma chamada)
+    e sem clickbait. A Lorena INDICA para os meninos, nunca diz que usou."""
+    curto = re.sub(r"\s+", " ", (nome or "produto").strip())[:45].rstrip(" ,.-")
+    n = _sem_acento(curto)
+    beneficio = ""
+    for chave, texto in BENEFICIOS_PRODUTO.items():
+        if chave in n:
+            beneficio = texto
+            break
+    def _montar(c):
+        f = f"Meninos, olha esse {c} {beneficio}" if beneficio else f"Meninos, olha esse {c} que eu achei na Shopee"
+        if campanha:
+            f += f" na promocao {campanha}"
+        return f
+    frase = _montar(curto)
+    while len(frase) > 80 and " " in curto:  # encurta o nome, nunca corta a frase no meio
+        curto = curto.rsplit(" ", 1)[0]
+        frase = _montar(curto)
+    return frase[:80]
 
 
 _URL_LINK = re.compile(r"(https?://[^\s<>]+|(?:s\.shopee\.com\.br|shope\.ee|amzn\.to|meli\.la)/[^\s<>]+)", re.I)
@@ -1439,7 +1569,7 @@ def postar_video_app(s, p, h, agora):
 
 
 FRASES_LINK_ACHADINHO = ["Isso aqui fez toda a diferença 🥰", "Pra quem perguntou, é esse aqui", "Achei aqui",
-                         "O que eu usei foi esse", "Tá aqui pra quem quiser"]
+                         "Meninos, olha esse aqui", "Tá aqui pra quem quiser"]
 FRASES_LINK_PARECIDO = ["Olha gente, achei um parecido aqui", "Achei um bem parecido, ó", "Pra quem quer, achei um igualzinho aqui",
                         "Fui atrás e achei um parecido", "Não achei o mesmo, mas esse aqui é bem parecido"]
 FRASES_LINK_TEMA = ["Falando nisso, olha o que eu achei", "Isso me lembrou desse achado aqui", "Tem tudo a ver com isso aqui 😂",
@@ -1893,8 +2023,8 @@ def postar_anuncio_stitch(s, agora):
 Publico do perfil: {PUBLICO_PRODUTO}.
 Produto escolhido: {prod.get('nome', 'produto')} (R$ {float(prod.get('preco') or 0):.0f})
 
-Escreva UM post no formato de meme/fofoca extremamente comico e exagerado brasileiro e crie uma descricao para a imagem IA (Stitch).
-Pode usar humor autodepreciativo, falar de traicao, perrengue com ias, vizinhos, boleto.
+Escreva UM post curto com humor leve do dia a dia (sem exagero, sem fofoca de traicao) e crie uma descricao para a imagem IA (Stitch).
+Pode falar de perrengue do dia a dia, vizinhos e boleto, sem inventar historia.
 1) "imagem_prompt": descricao em ingles para o gerador de imagem da cena MUITO engracada e relacionada. Ex: "A Brazilian woman looking shocked at her smartphone while a dog steals her slice of pizza in the background, funny meme aesthetic".
 2) "texto": texto do post (ate 4 linhas, super envolvente e que termine com uma pergunta engracada).
 
@@ -2025,17 +2155,29 @@ def tarefa_postar(s, agora):
     if h in p.get("horarios_produto", []) and p.get("produtos_feitos", 0) < int(cfg("PRODUTO_POR_DIA")):
         if postar_produto(s, p, h, agora):
             return
+        log("Horario de produto sem produto disponivel: vira post normal e nao conta como produto.")
 
-    itens = ler_planilha()
+    itens = []
+    if PLANILHA:
+        try:
+            itens = ler_planilha()
+        except Exception as e:
+            log("Planilha falhou, usando assuntos autonomos:", str(e)[:150])
     if not itens:
-        log("Planilha vazia. Nada para postar.")
+        if not MODO_AUTONOMO:
+            log("Planilha vazia e modo autonomo desligado. Nada para postar.")
+            return
+        log("Planilha vazia ou sem acesso, usando assuntos autonomos (sem precisar do dono).")
+        itens = assuntos_autonomos(s)
+    if not itens:
+        log("Sem assuntos disponiveis. Nada para postar.")
         return
     texto = None
     for _ in range(4):  # nunca repete um texto igual (repeticao e sinal de spam)
         insp = escolher_inspiracao(itens, s)
         tem_link = bool(insp["link"])
         link_no_post = tem_link and random.random() < 0.5
-        t = gerar_post(insp, com_link=link_no_post)
+        t = gerar_post(insp, com_link=link_no_post, s=s)
         ia_post = _QUEM[0]
         hs = hashlib.md5(sem_acento(t).encode()).hexdigest()
         if hs not in s.get("hashes", []):
@@ -2611,7 +2753,7 @@ def main():
     if not TOKEN and not MODO_TESTE:
         raise SystemExit("Falta o segredo THREADS_TOKEN.")
     if not PLANILHA:
-        raise SystemExit("Falta a variavel PLANILHA_URL.")
+        log("Sem PLANILHA_URL: o robo roda no modo autonomo, sem planilha.")
     s = carregar_estado()
     agora = dt.datetime.now(TZ)
     if s.get("reservas_checadas") != agora.strftime("%Y-%m-%d"):
@@ -2625,6 +2767,10 @@ def main():
             f"produtos hoje {prods_feitos}/{cfg('PRODUTO_POR_DIA')}")
         if _USOU_PADRAO:
             log("Valores do PADRAO do codigo (Variable vazia):", ", ".join(_USOU_PADRAO))
+        try:
+            log(resumo_desempenho(s))
+        except Exception as e:
+            log("Autoavaliacao falhou (segue normal):", str(e)[:120])
         checar_reservas()  # 1 vez por dia: mostra no log se Groq/OpenRouter respondem
         if TOKEN and not MODO_TESTE:
             try:

@@ -432,6 +432,11 @@ def main():
         chave = hashlib.md5((prefixo + link + "|" + video + "|" + texto).encode()).hexdigest()[:12]
         if chave not in feitos:
             novos.append((chave, l))
+    if not novos:
+        log("Sem link novo, nada para ler (sem chamada de IA).")
+        estado["proxima_leitura"] = inicio + HORAS_ENTRE * 3600
+        json.dump(estado, open(ESTADO, "w"))
+        return
     blocos, blocos_m = [], []
     sobrou, parou = len(novos) > POR_RODADA, False
     for chave, l in novos[:POR_RODADA]:

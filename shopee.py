@@ -111,6 +111,17 @@ def campanhas_arquivo():
     return ativas, hashlib.md5(bruto.encode()).hexdigest()[:10]
 
 
+def _sem_acento_txt(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t or "").lower()) if unicodedata.category(c) != "Mn")
+
+
+def _nome_proibido(nome, proibidos):
+    """True se o nome do produto tem palavra proibida (sem acento, sem maiuscula)."""
+    n = _sem_acento_txt(nome)
+    return any(w.strip() and _sem_acento_txt(w).strip() in n for w in proibidos)
+
+
 def sub_id(valor):
     """A Shopee so aceita letras e numeros no subId: limpa e corta em 50."""
     import re
@@ -120,7 +131,7 @@ def sub_id(valor):
 def link_afiliado(url, marcadores=None):
     """Link curto de afiliado para qualquer link da Shopee. Marcadores (ate 5) mostram depois qual post vendeu."""
     q = """mutation($u:String!,$s:[String]){generateShortLink(input:{originUrl:$u,subIds:$s}){shortLink}}"""
-    sub = [sub_id(m) for m in (marcadores or [])][:5]
+    sub = [sub_id(m) for m in (marcadores or ["robo"])][:5]
     return ((consulta(q, {"u": url, "s": sub}).get("generateShortLink") or {}).get("shortLink") or "")
 
 
@@ -249,6 +260,7 @@ def escolher_produtos(s, cfg, log, hoje):
         vendas_min = int(cfg("SHOPEE_VENDAS_MIN"))
         repetir_dias = int(cfg("SHOPEE_REPETIR_DIAS"))
 
+        proibidos = [p.strip() for p in str(cfg("SHOPEE_PROIBIDOS") or "").split(",") if p.strip()]
         usados = s.get("shopee_usados", {})
         dt_hoje = dt.datetime.strptime(hoje, "%Y-%m-%d")
 
@@ -305,6 +317,8 @@ def escolher_produtos(s, cfg, log, hoje):
                 except Exception:
                     continue
 
+                if _nome_proibido(node.get("productName") or "", proibidos):
+                    continue  # produto proibido nao entra no cache (antes ele entrava e era descartado depois)
                 if nota < nota_min or not preco or preco > preco_max or vendas < vendas_min:
                     continue
 
