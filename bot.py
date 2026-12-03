@@ -112,6 +112,19 @@ PADRAO = {
     "MODO_AUTONOMO": "1",
     # Formato DUVIDA SINCERA: chance de cada post sair nesse formato (o que mais rendeu).
     "CHANCE_DUVIDA_SINCERA": "0.7",
+    # Modo afiliado: 1 = a Lorena vende como afiliada (ganchos de venda, CTA junto no dia, fio autonomo).
+    # 0 = desliga so o modo afiliado (o resto do robo continua igual). Desliga com Variable MODO_AFILIADO=0.
+    "MODO_AFILIADO": "1",
+    # CTA do produto: no maximo quantas horas esperar para o link sair depois do post de produto.
+    # O link sai antes se alguem pedir nos comentarios ou se o post passar de ACHADINHO_VIEWS_LINK views.
+    "CTA_LINK_HORAS": "6",
+    # Hashtag no Threads: no maximo quantas por post, sempre no fim, nunca no gancho.
+    # Pesquisa 2026: o Threads aceita 1 tag de topico por post e hashtag nao aumenta o alcance sozinha.
+    "HASHTAG_MAX": "1",
+    # Fio afiliado autonomo: chance de um horario de produto virar fio de 3 a 5 partes (quando nao ha fio aprovado na fila).
+    "FIO_AFILIADO_CHANCE": "0.5",
+    # Fio afiliado: chance de a parte do meio levar a foto do produto (a parte com link nunca leva foto).
+    "FIO_FOTO_CHANCE": "0.33",
 }
 _USOU_PADRAO = []
 
@@ -582,6 +595,77 @@ TEMAS_AUTONOMOS = [
 ]
 
 
+# ---------------------------------------------------------------- ganchos de venda (modo afiliado)
+# Banco de ganchos por tema, no formato DUVIDA SINCERA: pergunta direta da vida real
+# que faz quem le querer responder. Sem trocadilho forcado e sem historia inventada.
+# Fontes da pesquisa: afiliados que vendem usam 80% valor e 20% venda, um produto por
+# conteudo com uma promessa clara, e pergunta aberta no fim; no Threads, resposta
+# vale mais que curtida e fio de 3 a 5 partes rende mais impressoes, salvamentos e seguidores.
+GANCHOS_VENDA = {
+    "carro": [
+        "DÚVIDA SINCERA: quanto vocês gastam por mês só para manter o carro rodando?",
+        "DÚVIDA SINCERA: qual foi o primeiro carro de vocês e quanto custou?",
+        "DÚVIDA SINCERA: o que no carro de vocês vive bagunçado e nunca tem lugar certo?",
+        "DÚVIDA SINCERA: financiar ou juntar e comprar à vista, o que vocês fariam hoje?",
+        "DÚVIDA SINCERA: qual manutenção do carro vocês sempre adiam e depois sai mais caro?",
+        "DÚVIDA SINCERA: o que vocês levam no carro todo dia e não vivem sem?",
+    ],
+    "dinheiro": [
+        "DÚVIDA SINCERA: qual conta chega todo mês e ainda dói pagar?",
+        "DÚVIDA SINCERA: vocês conseguem guardar um pouco todo mês ou o dinheiro some?",
+        "DÚVIDA SINCERA: qual compra por impulso vocês mais se arrependeram?",
+        "DÚVIDA SINCERA: a galera que guarda dinheiro todo mês investe em quê?",
+        "DÚVIDA SINCERA: o que vocês cortariam primeiro se o mês apertar?",
+        "DÚVIDA SINCERA: quanto vocês gastam com besteira sem perceber no mês?",
+    ],
+    "casa": [
+        "DÚVIDA SINCERA: o que na casa de vocês vive bagunçado e ninguém arruma?",
+        "DÚVIDA SINCERA: qual coisa falta em casa e vocês nunca compram?",
+        "DÚVIDA SINCERA: o que vocês compraram barato para casa e valeu muito a pena?",
+        "DÚVIDA SINCERA: organizar a garagem ou o quarto primeiro, o que vocês fariam?",
+        "DÚVIDA SINCERA: qual canto da casa de vocês virou depósito sem querer?",
+        "DÚVIDA SINCERA: o que deixa a casa mais arrumada sem gastar muito?",
+    ],
+    "trabalho": [
+        "DÚVIDA SINCERA: o que no trabalho de vocês mais atrapalha o dia?",
+        "DÚVIDA SINCERA: marmita ou restaurante no almoço do serviço, o que sai mais em conta?",
+        "DÚVIDA SINCERA: o que vocês usam no trabalho todo dia e não vivem sem?",
+        "DÚVIDA SINCERA: qual perrengue do serviço vocês já passaram e nunca esqueceram?",
+        "DÚVIDA SINCERA: o que vocês fazem para o dia no trabalho render mais?",
+        "DÚVIDA SINCERA: home office ou presencial, o que vocês preferem e por quê?",
+    ],
+}
+TEMAS_ORDEM = ["carro", "dinheiro", "casa", "trabalho"]
+
+# Modelos de CTA do post de produto: o link fica no primeiro comentario, nao no post
+# (post com link rende menos no Threads). Frase clara, sem clickbait e sem urgencia falsa.
+CTA_MODELOS = [
+    "O link tá no primeiro comentário, dá uma olhada com calma.",
+    "Quem quiser ver, o link tá no primeiro comentário.",
+    "Deixei o link no primeiro comentário pra quem quiser ver.",
+]
+
+
+def tema_do_dia(s):
+    """Tema do dia guardado no state (escolhido no plano do dia). Sem plano, devolve vazio."""
+    return (s.get("tema_hoje") or "").strip()
+
+
+def limitar_hashtags(txt):
+    """Regra de hashtag do Threads: no maximo HASHTAG_MAX por post, sempre no fim, nunca no gancho.
+    Se passar do limite, tira as extras e deixa so a primeira no fim."""
+    try:
+        max_h = int(cfg("HASHTAG_MAX"))
+    except Exception:
+        max_h = 1
+    tags = re.findall(r"#\w+", txt or "")
+    if len(tags) <= max_h:
+        return txt
+    base = re.sub(r"#\w+", "", txt or "").strip()
+    base = re.sub(r"\s{2,}", " ", base)
+    return f"{base} {tags[0]}" if max_h > 0 and tags else base
+
+
 def _pontuacao_post(p):
     """Pontos de um post: views valem 1, resposta vale 10, curtida vale 5."""
     m = p.get("metricas") or {}
@@ -620,6 +704,14 @@ def assuntos_autonomos(s):
     bons, _ruins = aprender_com_desempenho(s)
     recentes = {str(p.get("insp")) for p in s.get("posts", [])[-10:]}
     itens = []
+    # 1 tema por dia: primeiro os ganchos de venda do tema do dia (a pergunta da manha
+    # e a historia de produto da tarde falam do mesmo assunto).
+    tema = tema_do_dia(s)
+    for gancho in GANCHOS_VENDA.get(tema, []):
+        iid = hashlib.md5(gancho.encode()).hexdigest()[:10]
+        if iid in recentes:
+            continue
+        itens.append({"id": iid, "ideia": gancho, "produto": "", "link": "", "foto": "", "obs": ""})
     for p in bons:
         texto = (p.get("texto") or "").strip()
         if not texto:
@@ -683,7 +775,7 @@ def gerar_post(insp, com_link, s=None):
 Escreva UM post curto para o Threads, em portugues do Brasil.
 Tema de partida: {insp['ideia']}
 Formato: {formato}.
-Regras: no maximo 1 piada, e so se ela ajudar a pergunta; nada de historia inventada, fofoca, traicao ou dialogo encenado; fale da vida real (carro, dinheiro, casa, trabalho, rotina); termine sempre com uma pergunta direta, com ponto de interrogacao, que faca quem le querer responder; curto e direto, sem travessao, sem hashtag ou no maximo 1; nao cite fontes.
+Regras: no maximo 1 piada, e so se ela ajudar a pergunta; nada de historia inventada, fofoca, traicao ou dialogo encenado; fale da vida real (carro, dinheiro, casa, trabalho, rotina); termine sempre com uma pergunta direta, com ponto de interrogacao, que faca quem le querer responder; curto e direto, sem travessao; hashtag: nunca no gancho e no maximo {cfg("HASHTAG_MAX")} no fim, so se for o tema exato; nao cite fontes.
 {'Termine convidando o pessoal a ver o link abaixo.' if com_link else ''}
 Responda so com o texto do post."""
     if tendencia:
@@ -695,7 +787,7 @@ Responda so com o texto do post."""
             txt = limpar(_so_reservas(prompt, False) or "")
             if txt:
                 log(f"Teste de reserva: post escrito por {_QUEM[0]}.")
-                return corrigir_prefixo(txt[:1000])
+                return corrigir_prefixo(limitar_hashtags(txt[:1000]))
         except Exception as e:
             log("Teste de reserva falhou, seguindo com o Gemini:", str(e)[:120])
 
@@ -717,7 +809,7 @@ Responda so com o texto do post."""
         txt = (insp["ideia"] or "").strip()
         _QUEM[0] = "literal (IAs fora)"
 
-    return corrigir_prefixo(txt[:1000])
+    return corrigir_prefixo(limitar_hashtags(txt[:1000]))
 
 
 # prefixo de pergunta (DUVIDA SINCERA etc.) em post que nao pergunta nada engana quem le
@@ -1163,17 +1255,19 @@ def produto_e_texto_dor(s, agora):
         return None, ""
     lista = "\n".join(f"{i}. {p.get('nome', '')[:90]} (R$ {float(p.get('preco') or 0):.0f}, nota {p.get('nota', '')})"
                       for i, p in enumerate(prods))
+    tema = tema_do_dia(s)
     prompt = f"""{PERSONA}
 
 Publico real do perfil: {PUBLICO_PRODUTO}.
+Tema do dia: {tema or "o tema do produto"}. A historia tem que ser do mesmo tema da pergunta da manha.
 Produtos da Shopee disponiveis:
 {lista}
 
 1) Escolha o produto que esse publico mais compraria (util no dia a dia, carro, casa, ferramenta, lazer). Evite item de nicho estreito.
 2) Escreva um post curto para o Threads no formato ACHADINHO (descoberta contada por quem achou e indica, nunca diga que usou o produto):
 - primeira linha: o perrengue do dia a dia que esse produto resolve, com humor leve e do jeito que a pessoa fala (ex.: "X da um trabalhao, ne? 😂");
-- depois: "descobri esse..." contando o que ele faz, como quem mostra para um amigo, nunca como anuncio;
-- feche chamando para olhar a foto ou perguntando o que acharam (ex.: "olha como funciona 👀", "sera que e tudo isso mesmo?").
+- depois: "descobri esse..." contando o que ele faz e para que serve, como quem mostra para um amigo, nunca como anuncio;
+- feche com uma frase de CTA clara, dizendo que o link esta no primeiro comentario (ex.: "O link tá no primeiro comentário, dá uma olhada com calma."). Nada de clickbait e nada de urgencia falsa ("só hoje", "vai acabar").
 Ate 3 linhas, portugues do dia a dia, no maximo 2 emojis, sem link, sem preco, sem hashtag, sem nome de marca, sem travessao.
 Responda so em JSON: {{"indice": numero, "texto": "o post"}}"""
     try:
@@ -1630,9 +1724,10 @@ def _pedidos_no_log(ids):
 
 def tarefa_link_achadinho(s, agora):
     """Post de produto achadinho: poe o link numa resposta propria quando passar de ACHADINHO_VIEWS_LINK views
-    ou depois de ACHADINHO_LINK_HORAS horas. Frase curta + link + #publi, sem foto. Nunca derruba a rodada."""
+    ou depois de CTA_LINK_HORAS horas (o link sai junto no mesmo dia, nao espera o dia seguinte).
+    Frase curta + link + #publi, sem foto. Nunca derruba a rodada."""
     min_views = int(cfg("ACHADINHO_VIEWS_LINK"))
-    horas = float(cfg("ACHADINHO_LINK_HORAS"))
+    horas = min(float(cfg("ACHADINHO_LINK_HORAS")), float(cfg("CTA_LINK_HORAS")))
     pedidos = _pedidos_no_log({str(p.get("id")) for p in s.get("posts", []) if p.get("link_pendente")})
     for p in s.get("posts", []):
         if not p.get("link_pendente") or str(p.get("id", "")).startswith("teste_"):
@@ -1879,10 +1974,107 @@ def publicar_fio(s, agora):
     return primeiro_id
 
 
+# ---------------------------------------------------------------- fio afiliado autonomo (modo afiliado)
+# Quando nao ha fio aprovado na fila, o robo monta sozinho um fio de 3 a 5 partes
+# no modelo gancho, valor e CTA (fio curto rende mais impressoes, salvamentos e seguidores
+# que post solto). A Lorena INDICA para os meninos, nunca diz que usou produto masculino.
+def fio_afiliado_partes(prod, tema):
+    """Monta as partes do fio sem chamar IA: gancho do tema, dor, virada com o produto e CTA."""
+    nome = (prod.get("nome") or "produto").strip()
+    curto = re.sub(r"\s+", " ", nome)[:45].rstrip(" ,.-")
+    frase = frase_produto(nome, prod.get("campanha", ""))
+    ganchos = GANCHOS_VENDA.get(tema) or GANCHOS_VENDA["carro"]
+    gancho = random.choice(ganchos)
+    dores = {
+        "carro": "Todo carro tem um canto que vira bagunça: cabo, papel, moeda, tudo misturado.",
+        "dinheiro": "No fim do mês todo mundo sente: o dinheiro some e ninguém sabe bem com o quê.",
+        "casa": "Toda casa tem um canto que vira depósito sem querer, e ninguém arruma.",
+        "trabalho": "No trabalho todo dia tem uma coisinha que atrapalha e ninguém resolve.",
+    }
+    partes = [
+        {"texto": gancho, "midia": "nenhuma", "link": False},
+        {"texto": dores.get(tema, dores["carro"]), "midia": "nenhuma", "link": False},
+        {"texto": f"{frase}.", "midia": "produto", "link": False},
+        {"texto": random.choice(CTA_MODELOS), "midia": "nenhuma", "link": True},
+    ]
+    return partes
+
+
+def publicar_fio_afiliado(s, agora):
+    """Publica o fio afiliado autonomo. Devolve o id do primeiro post ou None.
+    Falha nunca derruba a rodada. Foto do produto so as vezes, e nunca na parte com link."""
+    if cfg("MODO_AFILIADO") != "1":
+        return None
+    if random.random() >= float(cfg("FIO_AFILIADO_CHANCE")):
+        return None
+    prods = produtos_do_dia(s, agora)
+    prod = sortear_produto(prods, s, agora) if prods else None
+    if not prod or not prod.get("offerLink"):
+        return None
+    tema = tema_do_dia(s) or "carro"
+    partes = fio_afiliado_partes(prod, tema)
+    if len(partes) < 3 or len(partes) > 5:
+        return None
+    com_foto = random.random() < float(cfg("FIO_FOTO_CHANCE"))
+    log(f"Fio afiliado autonomo: tema {tema}, produto {prod.get('itemId')}, foto {'sim' if com_foto else 'nao'}.")
+    ultimo_id = None
+    primeiro_id = None
+    fio_link = ""
+    for idx, parte in enumerate(partes):
+        texto = parte.get("texto", "")
+        foto_url = None
+        if parte.get("midia") == "produto" and com_foto and prod.get("imageUrl") and not parte.get("link"):
+            foto_url = prod.get("imageUrl")
+        if parte.get("link"):
+            try:
+                import shopee
+                link = shopee.link_afiliado(prod.get("offerLink"), marcadores("fio", "fio", agora, primeiro_id))
+            except Exception as e:
+                log("Shopee: link curto do fio afiliado falhou, usando o link da oferta:", str(e)[:150])
+                link = ""
+            link = link or prod.get("offerLink")
+            if not link:
+                log("Fio afiliado: sem link, cancelando.")
+                return None
+            texto = com_publi(texto_link(texto, link))
+            fio_link = link
+        if idx > 0:
+            time.sleep(random.randint(*PAUSA_RESP))
+        try:
+            pid = publicar(texto, foto=foto_url, responder_a=ultimo_id)
+            ultimo_id = pid
+            if idx == 0:
+                primeiro_id = pid
+        except Exception as e:
+            log(f"Erro ao publicar parte {idx + 1} do fio afiliado:", str(e)[:150])
+            if idx == 0:
+                return None
+            break
+    s.setdefault("fios_usados", []).append(f"afiliado_{agora.strftime('%Y-%m-%d')}_{prod.get('itemId')}")
+    s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
+    s.setdefault("posts", []).append({
+        "id": primeiro_id,
+        "insp": f"fio_afiliado_{prod.get('itemId')}",
+        "link": "",
+        "texto": partes[0].get("texto", "")[:300] if partes else "fio",
+        "quando": agora.isoformat(),
+        "ia": "fio_afiliado",
+        "estrategia": "fio",
+        "formato": "fio",
+        "produto": prod.get("itemId"),
+        **({"link_coment": fio_link} if fio_link else {}),
+    })
+    salvar_estado(s)
+    log(f"Fio afiliado publicado. Post principal: {primeiro_id}")
+    return primeiro_id
+
+
 def plano_do_dia(s, agora):
     hoje = agora.strftime("%Y-%m-%d")
     p = s.get("plano")
     if p and p.get("data") == hoje:
+        if p.get("tema"):
+            s["tema_hoje"] = p["tema"]
         return p
     qtd = random.randint(MIN_POSTS, MAX_POSTS)
     ini, fim = HORA_INI * 60, HORA_FIM * 60
@@ -1903,8 +2095,11 @@ def plano_do_dia(s, agora):
         indices = [int(i * passo + passo / 2) for i in range(cota_prod)]
         horarios_prod = [horarios[i] for i in indices]
 
+    # 1 tema por dia: a pergunta da manha e a historia de produto da tarde falam do mesmo assunto.
+    tema = TEMAS_ORDEM[agora.weekday() % len(TEMAS_ORDEM)]
     p = {
         "data": hoje,
+        "tema": tema,
         "horarios": [f"{h // 60:02d}:{h % 60:02d}" for h in horarios],
         "horarios_produto": [f"{h // 60:02d}:{h % 60:02d}" for h in horarios_prod],
         "feitos": [],
@@ -1912,7 +2107,8 @@ def plano_do_dia(s, agora):
         "respostas": 0,
     }
     s["plano"] = p
-    log(f"Plano de hoje: {len(horarios)} posts ({len(horarios_prod)} de produto) ->", ", ".join(p["horarios"]))
+    s["tema_hoje"] = tema
+    log(f"Plano de hoje: tema {tema}, {len(horarios)} posts ({len(horarios_prod)} de produto) ->", ", ".join(p["horarios"]))
     return p
 
 
@@ -2091,6 +2287,17 @@ def postar_produto(s, p, h, agora):
                 log("Fio falhou (segue para a proxima estrategia):", str(e)[:150])
                 pid_fio = None
             if pid_fio:
+                p["feitos"].append(h)
+                p["produtos_feitos"] = p.get("produtos_feitos", 0) + 1
+                salvar_estado(s)
+                return True
+            # Sem fio aprovado na fila: tenta o fio afiliado autonomo (monta sozinho, 3 a 5 partes).
+            try:
+                pid_afiliado = publicar_fio_afiliado(s, agora)
+            except Exception as e:
+                log("Fio afiliado falhou (segue para a proxima estrategia):", str(e)[:150])
+                pid_afiliado = None
+            if pid_afiliado:
                 p["feitos"].append(h)
                 p["produtos_feitos"] = p.get("produtos_feitos", 0) + 1
                 salvar_estado(s)
