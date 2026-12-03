@@ -20,7 +20,8 @@
    "10:30",
    "13:53",
    "16:10",
-   "17:49"
+   "17:49",
+   "19:36"
   ],
   "produtos_feitos": 0,
   "respostas": 11,
@@ -37,23 +38,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17930149875441374",
-   "insp": "2cd94859c5",
-   "link": "",
-   "texto": "comprar notebook recondicionado é basicamente assinar um contrato de namoro com um ex que jura que mudou mas a tela apaga bem na hora do PIX. Aí você abre o bicho e tem foto de uma excursão pra Beto Carrero em 2018 e histórico de busca no Google de como rastrear ex no Tinder.\n\nvocês tivessem que esc",
-   "quando": "2026-11-28T12:37:09.458100-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 76,
-    "likes": 3,
-    "replies": 7,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "18084539432446599",
    "insp": "076d4def4f",
@@ -1072,6 +1056,14 @@
    "texto": "DÚVIDA SINCERA: quem inventou que acordar às cinco da manhã é o segredo da felicidade nunca teve que trabalhar até tarde, né?",
    "quando": "2026-12-03T18:37:08.767139-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18085211573364549",
+   "insp": "0edf5745b6",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem aí depois de adulto ainda abre o biscoito pra comer o recheio primeiro e deixa o resto pro final?",
+   "quando": "2026-12-03T19:37:09.788841-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4077,7 +4069,6 @@
   "17979520203175076"
  ],
  "hashes": [
-  "c08165e4629f14ba29bf1272f2561f14",
   "78238ccd5c7ab5c2a46464bb5f3c2a17",
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
   "3e0340cdf8275523320cb15a20023bbb",
@@ -4276,7 +4267,8 @@
   "ac4f81e6daa3a465c09fb7a1eb21bbc6",
   "2b0c1aea1f17474cd00ccf6fa4045321",
   "50d24d57e3d3937787609cc076ee7e03",
-  "d0f658d0c2726b0b97e4f963c4f96b80"
+  "d0f658d0c2726b0b97e4f963c4f96b80",
+  "96f9e55cf51ab97061bfa039692e3299"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4310,7 +4302,6 @@
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
-  "0edf5745b6": 1791389239.8850503,
   "59c16f2082": 1791403651.236615,
   "0c6e3aa2e9": 1791418053.3214092,
   "6d05f48de0": 1791421663.0746691,
@@ -4687,7 +4678,8 @@
   "b7ff902af0": 1796314064.2160563,
   "e9173b96df": 1796321249.567089,
   "02a5d6ab73": 1796333897.5071898,
-  "a05db3f0dd": 1796337450.9081037
+  "a05db3f0dd": 1796337450.9081037,
+  "0edf5745b6": 1796341064.5117664
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
