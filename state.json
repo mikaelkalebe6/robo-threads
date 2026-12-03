@@ -37,38 +37,22 @@
    "16:46",
    "17:38",
    "18:36",
-   "19:27"
+   "19:27",
+   "20:15"
   ],
   "produtos_feitos": 0,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
    "18131549215853002": 2,
    "18041160593850275": 1,
    "18102730655395664": 1,
    "18078578132751687": 1,
-   "18103654568435492": 11,
+   "18103654568435492": 12,
    "18050497580835081": 1,
    "18218079538362510": 2
   }
  },
  "posts": [
-  {
-   "id": "18085394804367161",
-   "insp": "aa28edd6a1",
-   "link": "",
-   "texto": "Passei três dias colando EVA, glitter e papelão pra ir na festa fantasiada de inflação de dois dígitos e o povo achando que eu era só um abacate deprimido. \n\nO boy olhou pra mim e soltou: nossa, que criativo, tá de imposto atrasado. \n\nAlguém aqui já teve a dignidade destruída por falta de interpreta",
-   "quando": "2026-11-27T19:07:07.510760-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 141,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-02"
-   }
-  },
   {
    "id": "18650126470012578",
    "insp": "574b51f445",
@@ -1015,10 +999,17 @@
    "texto": "SEJAM SINCEROS: qual conta chega todo mês e ainda dói pagar além do boleto da academia que você frequenta exclusivamente através do pensamento?",
    "quando": "2026-12-02T20:37:16.618186-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18000438321114087",
+   "insp": "120d39bc61",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a amizade que evaporou da sua vida do nada e até hoje a única explicação plausível é abdução alienígena? O ser sumiu e o último vestígio foi um story de açaí em 2019. Alguém avisa se foi o Pix que não caiu ou se virou planta?",
+   "quando": "2026-12-02T21:07:09.045379-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18414523123089115",
   "18177643666452656",
   "18635760046030933",
   "18119856649988920",
@@ -4017,10 +4008,10 @@
   "17998136688049255",
   "18133768783872587",
   "18026745320933843",
-  "18124160222522510"
+  "18124160222522510",
+  "18112272614276115"
  ],
  "hashes": [
-  "307404186cdefa13354ab254c7608ea4",
   "858cc10d8f15255ed4379721da28ac65",
   "d213121e21ec63de55afd7a282e35bb3",
   "b65a351fcb21697ded6b264bf4d30ae5",
@@ -4219,7 +4210,8 @@
   "1da8895981f9559b7d665aa20b670ece",
   "b3c9ebf5f4e279aa70ba56eb6ea6e9f6",
   "dcc7b2cfbf55daa434e6918ed69af2b7",
-  "031df6bef20f90fdd4426e83a7edb4de"
+  "031df6bef20f90fdd4426e83a7edb4de",
+  "4eadc496c8a8608d98f49e8142d70455"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4243,7 +4235,6 @@
   "d26d8b821e": 1791032846.9219635,
   "9c1e78bb9a": 1791038248.3376563,
   "143d9cb236": 1791045474.23247,
-  "120d39bc61": 1791052643.211581,
   "3d41eeda62": 1791117448.2717893,
   "4e6f1fb18b": 1791122845.40371,
   "5d46bb3702": 1791131871.1175742,
@@ -4630,7 +4621,8 @@
   "6d7d2f32e2": 1796247492.0678916,
   "30cb84bf04": 1796251050.0782018,
   "09e842892c": 1796252860.2942176,
-  "642c97cc3a": 1796258246.4688792
+  "642c97cc3a": 1796258246.4688792,
+  "120d39bc61": 1796260045.6626022
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4650,15 +4642,11 @@
   "4a3ac93149": 1,
   "b64970afb0": 1,
   "544cbd753a": 1,
-  "ead9db069b": 1
+  "ead9db069b": 1,
+  "859426691a": 1
  },
  "reservas_checadas": "2026-12-02",
  "ultimas_respostas": [
-  {
-   "t": "esse paralelo com o ex parado no mesmo lugar é certeiro",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "coragem pura de quem gosta de emoção na ladeira",
    "p": "concorda",
@@ -4801,6 +4789,11 @@
   },
   {
    "t": "olhando por esse angulo até parece que funciona bem kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "o status mudou mas o boleto continuou o mesmo kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6412,7 +6405,8 @@
    "perder metade do",
    "trabalho pesado com",
    "recusar ir a",
-   "olhando por esse"
+   "olhando por esse",
+   "o status mudou"
   ],
   "18050497580835081": [
    "palio antigo e"
