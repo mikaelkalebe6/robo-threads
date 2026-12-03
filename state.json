@@ -18,7 +18,8 @@
   "feitos": [
    "09:04",
    "10:30",
-   "13:53"
+   "13:53",
+   "16:10"
   ],
   "produtos_feitos": 0,
   "respostas": 10,
@@ -34,23 +35,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18089878928333453",
-   "insp": "ae0c3922a8",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: a inteligência artificial manda um bom dia tão perfeito, com figurinha de gatinho brilhando e solzinho animado, que eu tô a dois passos de terminar com o boy e namorar o chatgpt. o robô nunca esquece meu aniversário, não visualiza e não responde, e ainda calcula os juros do meu bo",
-   "quando": "2026-11-28T10:37:09.427893-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 77,
-    "likes": 0,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "18126620800915006",
    "insp": "f16c6c27c0",
@@ -1087,6 +1071,14 @@
    "texto": "DÚVIDA SINCERA: Quanto tempo de papo até marcar o primeiro encontro? Já troquei 32 memes de gato, 5 figurinhas de “bom dia” e 2 boletos atrasados, e ainda não sei se ele tem mais contas pra pagar ou mais emojis pra usar. Enquanto a IA do app me sugere jantar à luz de vela, eu ainda estou decidindo s",
    "quando": "2026-12-03T14:07:09.604228-04:00",
    "ia": "Groq openai/gpt-oss-120b"
+  },
+  {
+   "id": "18112398632362300",
+   "insp": "02a5d6ab73",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: qual apresentador de TV te marcou tanto na infância que hoje em dia qualquer probleminha no relacionamento você já quer resolver chamando o João Klebe gritando para o boy revelar com quem foi a traição no motel",
+   "quando": "2026-12-03T17:37:10.211233-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4092,7 +4084,6 @@
   "18104748986417571"
  ],
  "hashes": [
-  "576bfd5b5af003bfa285f0ff0ab14287",
   "90c987373e566c3ee41ccf8a7af39f21",
   "c08165e4629f14ba29bf1272f2561f14",
   "78238ccd5c7ab5c2a46464bb5f3c2a17",
@@ -4291,7 +4282,8 @@
   "63f3b3ee303338dd6f0c7040bcf1baf6",
   "70ea77f3450537275a3f1eccb048dd68",
   "ac4f81e6daa3a465c09fb7a1eb21bbc6",
-  "2b0c1aea1f17474cd00ccf6fa4045321"
+  "2b0c1aea1f17474cd00ccf6fa4045321",
+  "50d24d57e3d3937787609cc076ee7e03"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4305,7 +4297,6 @@
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
   "f31593e501": 1790897845.9699235,
-  "02a5d6ab73": 1790905052.903709,
   "0de75da121": 1790953680.934701,
   "ff377f4a44": 1790960890.434097,
   "e66fb581d1": 1790964490.8074522,
@@ -4702,7 +4693,8 @@
   "613abd5c08": 1796263687.9748113,
   "927cd87598": 1796306847.8725917,
   "b7ff902af0": 1796314064.2160563,
-  "e9173b96df": 1796321249.567089
+  "e9173b96df": 1796321249.567089,
+  "02a5d6ab73": 1796333897.5071898
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
