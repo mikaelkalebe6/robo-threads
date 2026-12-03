@@ -94,7 +94,7 @@ PADRAO = {
     # sorteio da estrategia em cada horario de produto (pesos iguais ate 23/10; nao ajustar sozinho)
     "PESOS_ESTRATEGIA": "anuncio_stitch:1,fio:1,produto_foto:1",
     # post de produto no formato achadinho (briefing 11/10, referencia @izarovaris): post de descoberta SEM link;
-    # o link entra depois numa resposta propria (frase curta + link + #publi, sem foto) quando o post passar de
+    # o link entra depois numa resposta propria (frase curta + link, com #publi na frente, sem foto) quando o post passar de
     # ACHADINHO_VIEWS_LINK views ou, se nao passar, depois de ACHADINHO_LINK_HORAS horas
     "ACHADINHO_VIEWS_LINK": "150", "ACHADINHO_LINK_HORAS": "18",
     # aba da planilha dos ganchos com os videos que o Kalebe sobe pelo app (tem prioridade no horario de produto com foto)
@@ -1090,13 +1090,21 @@ def texto_link(frase, link):
     frase = (frase or "").strip().rstrip(" :👇👉⬇\ufe0f").strip()
     link = f"<{link}>"  # TESTE do dono (12/10/2026): link entre < > para ver se some a caixa de previa do Threads
     return f"{frase} {link} {random.choice(FECHOS_LINK)}" if frase else f"{link} {random.choice(FECHOS_LINK)}"
-# texto com link de afiliado sai sempre com #publi discreto no fim (decisao do dono, 10/10/2026)
+# divulgacao de afiliado: so #publi, sozinho na primeira linha, sem frase explicando (decisao do dono, 03/12/2026)
 _LINK_AFILIADO = re.compile(r"(shopee\.com|s\.shopee|shope\.ee|amzn\.to|amazon\.com\.br|mercadolivre\.com|meli\.la)", re.I)
 
 
+def por_publi_na_frente(texto):
+    """Poe so #publi na primeira linha do texto, sem frase explicando. Nunca no fim, nunca escondido."""
+    if not texto:
+        return "#publi"
+    limpo = re.sub(r"(?i)#publi\b", "", texto).strip()
+    return f"#publi\n{limpo}" if limpo else "#publi"
+
+
 def com_publi(texto):
-    if texto and _LINK_AFILIADO.search(texto) and "#publi" not in texto.lower():
-        return texto.rstrip() + " #publi"
+    if texto and _LINK_AFILIADO.search(texto):
+        return por_publi_na_frente(texto)
     return texto
 
 
@@ -1636,6 +1644,9 @@ def postar_video_app(s, p, h, agora):
                 return False
     if not txt:
         txt = "Olha isso 😂" if eh_meme or not prod else "Descobri isso aqui e não sei como vivi sem até hoje 😂 Olha como funciona 👀"
+    # video de produto e post de venda: abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+    if prod:
+        txt = por_publi_na_frente(txt)
     midias = [v["video"]] + ([v["foto"]] if v.get("foto") else [])
     try:
         pid = publicar_carrossel(midias, txt) if len(midias) > 1 else publicar(txt, foto=v["video"])
@@ -1725,7 +1736,7 @@ def _pedidos_no_log(ids):
 def tarefa_link_achadinho(s, agora):
     """Post de produto achadinho: poe o link numa resposta propria quando passar de ACHADINHO_VIEWS_LINK views
     ou depois de CTA_LINK_HORAS horas (o link sai junto no mesmo dia, nao espera o dia seguinte).
-    Frase curta + link + #publi, sem foto. Nunca derruba a rodada."""
+    Frase curta + link, com #publi na frente, sem foto. Nunca derruba a rodada."""
     min_views = int(cfg("ACHADINHO_VIEWS_LINK"))
     horas = min(float(cfg("ACHADINHO_LINK_HORAS")), float(cfg("CTA_LINK_HORAS")))
     pedidos = _pedidos_no_log({str(p.get("id")) for p in s.get("posts", []) if p.get("link_pendente")})
@@ -1922,6 +1933,9 @@ def publicar_fio(s, agora):
         texto = parte.get("texto", "")
         midia = parte.get("midia", "nenhuma")
         tem_link = bool(parte.get("link"))
+        # fio com produto abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+        if idx == 0 and prod_fio.get("offerLink"):
+            texto = por_publi_na_frente(texto)
 
         foto_url = None
         # parte com link que e resposta (comentario) sai sem foto do produto (decisao do dono, 12/10/2026)
@@ -2022,6 +2036,9 @@ def publicar_fio_afiliado(s, agora):
     fio_link = ""
     for idx, parte in enumerate(partes):
         texto = parte.get("texto", "")
+        # fio afiliado abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+        if idx == 0:
+            texto = por_publi_na_frente(texto)
         foto_url = None
         if parte.get("midia") == "produto" and com_foto and prod.get("imageUrl") and not parte.get("link"):
             foto_url = prod.get("imageUrl")
@@ -2251,6 +2268,8 @@ Responda em JSON puro: {{"imagem_prompt": "...", "texto": "..."}}"""
         log("Anuncio Stitch: geracao falhou. Post abortado.")
         return None
 
+    # anuncio de produto abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+    texto_post = por_publi_na_frente(texto_post)
     try:
         pid = publicar(texto_post, foto=imagem_url)
     except Exception as e:
@@ -2318,6 +2337,8 @@ def postar_produto(s, p, h, agora):
             continue
         nome_p = prod.get("nome", "produto")
         txt_prod = txt_prod or f"Olha isso que eu achei: {nome_p[:60]}"
+        # post de venda abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+        txt_prod = por_publi_na_frente(txt_prod)
         time.sleep(random.randint(0, ATRASO_POST_MAX))
         try:
             pid_prod = publicar(txt_prod, foto=prod.get("imageUrl") or None)
@@ -2897,8 +2918,8 @@ def tarefa_responder(s, agora):
         if d.get("mandar_link") and not link_do_post(post) and achadinho_liberavel(post):
             liberar_link_achadinho(s, post, agora)  # achadinho: quem pede o link recebe na hora (24/10/2026)
         if d.get("mandar_link") and link_do_post(post):
-            # resposta a quem pediu o link sai SEM #publi (decisao do dono, 13/10/2026)
-            txt = f"{txt}\n{texto_link(random.choice(FRASES_LINK), link_do_post(post))}"
+            # resposta com link sai com so #publi na frente (decisao do dono, 03/12/2026)
+            txt = por_publi_na_frente(f"{txt}\n{texto_link(random.choice(FRASES_LINK), link_do_post(post))}")
         try:
             cid = criar_resposta(txt, c["id"])
         except Exception as e:
