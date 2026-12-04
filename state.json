@@ -36,7 +36,7 @@
    "17:13"
   ],
   "produtos_feitos": 0,
-  "respostas": 74,
+  "respostas": 76,
   "por_post": {
    "18137630281751371": 10,
    "18085211573364549": 1,
@@ -46,8 +46,8 @@
    "18117433691604777": 16,
    "18141558628727144": 9,
    "18444542407148336": 1,
-   "18646678042026594": 6,
-   "18145924057626246": 5
+   "18646678042026594": 7,
+   "18145924057626246": 6
   },
   "escondidos": 1
  },
@@ -1041,8 +1041,6 @@
   }
  ],
  "respondidos": [
-  "18079293362438333",
-  "18132414742668840",
   "18192933211395051",
   "17985142683088704",
   "18034230152667557",
@@ -4040,7 +4038,9 @@
   "18034340585688963",
   "18092815853296900",
   "18112238534337408",
-  "17877298203639654"
+  "17877298203639654",
+  "18129680564314132",
+  "18078080591483666"
  ],
  "hashes": [
   "cb2e376cec93f43368098dbee4247a13",
@@ -4726,20 +4726,12 @@
   "554296bab8": 1,
   "0565d949a7": 1,
   "cc5b5e5263": 1,
-  "a47fe1a1f0": 1
+  "a47fe1a1f0": 1,
+  "e956d94543": 1,
+  "83333a414f": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "ser arrimo de família multiplica o custo de tudo por dez",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "sampa cobra caro só pra respirar o mesmo ar kkk",
-   "p": "ressalva",
-   "r": 1
-  },
   {
    "t": "tentar impressionar a mesa do lado é o auge do desespero kkk",
    "p": "concorda",
@@ -4879,6 +4871,16 @@
    "t": "verdade, julgar uma vida inteira por dez minutos de papo é pressa demais",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "chorar comendo é o combo perfeito de humilhação e tristeza kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "a única solução valida e eficiente kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6527,14 +6529,16 @@
    "musica alta e",
    "pesado demais a",
    "parece missao impossivel",
-   "o ciclo vicioso"
+   "o ciclo vicioso",
+   "a unica solucao"
   ],
   "18145924057626246": [
    "carneiro tem um",
    "justo demais economiza",
    "refrigerante de 2012",
    "pizza de sardinha",
-   "galinhada tem cara"
+   "galinhada tem cara",
+   "chorar comendo e"
   ]
  },
  "shopee_checada": "2026-12-04|1",
