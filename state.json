@@ -25,9 +25,9 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
-   "18137630281751371": 2
+   "18137630281751371": 3
   }
  },
  "posts": [
@@ -1114,7 +1114,6 @@
   }
  ],
  "respondidos": [
-  "17910901302516242",
   "17919452061243074",
   "17909492709520046",
   "18118907311962343",
@@ -4113,7 +4112,8 @@
   "17989428423103355",
   "18136767040737829",
   "17972144307196441",
-  "18438670216197023"
+  "18438670216197023",
+  "18105788330534850"
  ],
  "hashes": [
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
@@ -4732,15 +4732,11 @@
  "por_pessoa": {
   "_data": "2026-12-04",
   "d46ef03783": 1,
-  "6b8a62b0af": 1
+  "6b8a62b0af": 1,
+  "f8f258f2ab": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "trabalho pesado com a kombi ainda conta como prova de amor kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "palio antigo é patrimônio histórico que venceu na vida kkk",
    "p": "concorda",
@@ -4885,6 +4881,11 @@
    "t": "tecnologia chegando forte para mudar o trânsito",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "seria o sonho de consumo de qualquer eleitor kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6483,7 +6484,8 @@
    "trabalho burocratico ta",
    "autoatendimento chegou com",
    "a automacao digital",
-   "tecnologia chegando forte"
+   "tecnologia chegando forte",
+   "seria o sonho"
   ]
  },
  "shopee_checada": "2026-12-04|1",
