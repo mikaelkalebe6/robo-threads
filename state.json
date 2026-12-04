@@ -23,32 +23,17 @@
    "14:36",
    "19:51"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:22"
+  ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
-   "18137630281751371": 3,
+   "18137630281751371": 4,
    "18085211573364549": 1
   }
  },
  "posts": [
-  {
-   "id": "17883443532554004",
-   "insp": "654bef73ca",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: carro automático tirou a graça de dirigir e transformou o trânsito num episódio de The Sims onde a gente só assiste o avatar sofrer. Meu ex jurava que trocar de marcha era terapia de casal até o câmbio travar na terceira faixa da marginal num dia de chuva. O carro virou um eletrod",
-   "quando": "2026-11-28T15:37:08.251496-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 76,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "17920842291264714",
    "insp": "fb886a59a7",
@@ -1112,10 +1097,17 @@
     "shares": 0,
     "em": "2026-12-04"
    }
+  },
+  {
+   "id": "17886842262652252",
+   "insp": "7208b45268",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem era o preferido dos pais na casa de vocês?",
+   "quando": "2026-12-04T08:37:09.285960-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17909492709520046",
   "18118907311962343",
   "17901570453377057",
   "18115517714120326",
@@ -4114,10 +4106,10 @@
   "17972144307196441",
   "18438670216197023",
   "18105788330534850",
-  "18498443905109508"
+  "18498443905109508",
+  "18062385962809812"
  ],
  "hashes": [
-  "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
   "3e0340cdf8275523320cb15a20023bbb",
   "3e0a099940ba224f681180d57f067fd1",
   "93eb43c8e8444979a4dff8616aeb09eb",
@@ -4316,7 +4308,8 @@
   "50d24d57e3d3937787609cc076ee7e03",
   "d0f658d0c2726b0b97e4f963c4f96b80",
   "96f9e55cf51ab97061bfa039692e3299",
-  "ac2d6d29298fbe3c22a0c324c3ba178a"
+  "ac2d6d29298fbe3c22a0c324c3ba178a",
+  "a32df994aa71bfe7283cdd1f4390b15c"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4450,7 +4443,6 @@
   "4176f68ac7": 1793554670.193656,
   "2abbca2759": 1793561891.0220225,
   "648ff7fceb": 1793572639.0643594,
-  "7208b45268": 1793576284.6036692,
   "ddecfa5388": 1793585294.626591,
   "362b6ca4e3": 1793624898.7144878,
   "ae61b38dfd": 1793637447.2890615,
@@ -4727,7 +4719,8 @@
   "02a5d6ab73": 1796333897.5071898,
   "a05db3f0dd": 1796337450.9081037,
   "0edf5745b6": 1796341064.5117664,
-  "5a9e2b25eb": 1796344654.5786426
+  "5a9e2b25eb": 1796344654.5786426,
+  "7208b45268": 1796387896.8773556
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4735,15 +4728,11 @@
   "d46ef03783": 1,
   "6b8a62b0af": 1,
   "f8f258f2ab": 1,
-  "caeecd6e1e": 1
+  "caeecd6e1e": 1,
+  "0ee3a2dba3": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "recusar ir a igreja por falta de confianca no automovel é teste de fe muito forte kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "o banco cobra pressa mas o retorno vem a passos lentos kkk",
    "p": "concorda",
@@ -4888,6 +4877,11 @@
    "t": "comer sem enrolação é bom demais",
    "p": "neutra",
    "r": 0
+  },
+  {
+   "t": "quem tá no escritório que lute para sobreviver às planilhas kkk",
+   "p": "ressalva",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6488,7 +6482,8 @@
    "autoatendimento chegou com",
    "a automacao digital",
    "tecnologia chegando forte",
-   "seria o sonho"
+   "seria o sonho",
+   "quem ta no"
   ]
  },
  "shopee_checada": "2026-12-04|1",
