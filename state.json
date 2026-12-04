@@ -30,13 +30,14 @@
    "10:58"
   ],
   "produtos_feitos": 0,
-  "respostas": 20,
+  "respostas": 28,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 7,
-   "18232489393334146": 4
+   "18232489393334146": 5,
+   "18117433691604777": 7
   }
  },
  "posts": [
@@ -1087,14 +1088,6 @@
   }
  ],
  "respondidos": [
-  "18192171193394139",
-  "18194678281402313",
-  "17903755503598048",
-  "17906616543580585",
-  "18445856575134271",
-  "18115480277016679",
-  "18118407421952882",
-  "18175147447454390",
   "18124765187510393",
   "18103195835019767",
   "18098910455081568",
@@ -4086,7 +4079,15 @@
   "18028039628931876",
   "18106382762642971",
   "18082443839720608",
-  "17977335210182200"
+  "17977335210182200",
+  "18112958441643819",
+  "18501472726111057",
+  "18361531258170517",
+  "18020333522753382",
+  "18114443240577529",
+  "17890603008625396",
+  "18103881269438302",
+  "18009115494001095"
  ],
  "hashes": [
   "d2072a8279c3867dcce2bfd49ace24f3",
@@ -4722,50 +4723,18 @@
   "c432c7bcac": 1,
   "4a37576ba0": 1,
   "220d3673ae": 1,
-  "54a026b773": 1
+  "54a026b773": 1,
+  "9de7f3b13c": 1,
+  "9e2bb095df": 1,
+  "6e955b8fb1": 1,
+  "faa5b82e11": 1,
+  "348a4881b4": 1,
+  "f7ee0c4e33": 1,
+  "f9b4437e46": 1,
+  "a1741b3ad7": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "sua rotina é um testamento de resistência, o descanso virou luxo proibido",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse é o único jeito que faz sentido de verdade",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "fonte de fibras que chama kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "aí o dia acaba antes de começar kkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "Boa sacada, esses cargos vão sumir rapidinho 😅",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "verdade, o autoatendimento já tá dominando tudo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse posto já tá quase virando peça de museu mesmo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "o algoritmo já faz o trabalho duro de cupido hoje em dia kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "trabalho burocrático tá na corda bamba há tempos kkk",
    "p": "concorda",
@@ -4875,6 +4844,46 @@
    "t": "diálogo limpo poupa metade do estresse do dia a dia",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "carta de intenções logo no começo já entrega o roteiro todo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "o pix na primeira conversa já elimina 90% das dúvidas kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "economia de energia pura, sinal vermelho ativado na hora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Entendo, vc não desiste fácil kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Concordo, energia ruim já afasta, kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "verdade, o boleto não lê a mente e cobra no dia marcado 👎🏼",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "frieza e silêncio são os piores sinais, a gente já sabe que não vai ter retorno",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "pediu dinheiro logo? já vi, mas não é meu estilo kkk",
+   "p": "neutra",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6342,10 +6351,6 @@
   }
  ],
  "aberturas_post": {
-  "18129963307843637": [
-   "meia duzia de",
-   "lista inteligente e"
-  ],
   "18123445850519708": [
    "vou ter que",
    "quatorze anos de"
@@ -6485,7 +6490,17 @@
    "nossa esses videos",
    "queria ter essa",
    "essa e uma",
-   "e muito dificil"
+   "e muito dificil",
+   "verdade o boleto"
+  ],
+  "18117433691604777": [
+   "carta de intencoes",
+   "o pix na",
+   "economia de energia",
+   "entendo vc nao",
+   "concordo energia ruim",
+   "frieza e silencio",
+   "pediu dinheiro logo"
   ]
  },
  "shopee_checada": "2026-12-04|1",
