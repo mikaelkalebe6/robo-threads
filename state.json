@@ -34,7 +34,7 @@
    "14:36"
   ],
   "produtos_feitos": 0,
-  "respostas": 47,
+  "respostas": 49,
   "por_post": {
    "18137630281751371": 6,
    "18085211573364549": 1,
@@ -42,7 +42,8 @@
    "18138777628676214": 9,
    "18232489393334146": 8,
    "18117433691604777": 14,
-   "18141558628727144": 5
+   "18141558628727144": 6,
+   "18444542407148336": 1
   },
   "escondidos": 1
  },
@@ -1056,8 +1057,6 @@
   }
  ],
  "respondidos": [
-  "18484417315129353",
-  "17903017797667670",
   "18107286061938930",
   "18123554095706506",
   "18113429828584280",
@@ -4055,7 +4054,9 @@
   "18110477411641685",
   "18220923778363386",
   "18095972849501797",
-  "18109024547635358"
+  "18109024547635358",
+  "18194896453427945",
+  "17994137721085766"
  ],
  "hashes": [
   "cd5312052b43b9313a9b66398cb113e3",
@@ -4717,20 +4718,12 @@
   "7a15ef4fc1": 1,
   "a118013d7b": 1,
   "97c0eef218": 1,
-  "5a4f6559c6": 2
+  "5a4f6559c6": 2,
+  "9ee62cc883": 1,
+  "412969e010": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "essa é uma excelente pergunta, quem descobre o segredo precisa avisar o resto do mundo",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "É muito difícil, né? Também sinto que o coração pesa quando temos que colocar máscara no trabalho 😭",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "diálogo limpo poupa metade do estresse do dia a dia",
    "p": "concorda",
@@ -4870,6 +4863,16 @@
    "t": "tentar impressionar a mesa do lado é o auge do desespero kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "quem dera ter esse superpoder de sumir e voltar sem dar satisfação",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "com esse valor dá pra comprar um país inteiro e sobra pro café kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6337,10 +6340,6 @@
   }
  ],
  "aberturas_post": {
-  "18121728932087918": [
-   "bem vinda ao",
-   "esse gerente merecia"
-  ],
   "18095490707200642": [
    "genio do mal",
    "inflation update em"
@@ -6503,7 +6502,11 @@
    "15k em ubatuba",
    "floripa cobra caro",
    "ser arrimo de",
-   "sampa cobra caro"
+   "sampa cobra caro",
+   "com esse valor"
+  ],
+  "18444542407148336": [
+   "quem dera ter"
   ]
  },
  "shopee_checada": "2026-12-04|1",
