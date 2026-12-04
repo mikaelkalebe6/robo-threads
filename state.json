@@ -28,37 +28,21 @@
    "09:03",
    "09:55",
    "10:58",
-   "11:55"
+   "11:55",
+   "12:35"
   ],
   "produtos_feitos": 0,
-  "respostas": 34,
+  "respostas": 37,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 8,
-   "18232489393334146": 5,
-   "18117433691604777": 12
+   "18232489393334146": 7,
+   "18117433691604777": 13
   }
  },
  "posts": [
-  {
-   "id": "18110176661363529",
-   "insp": "fbedf7f149",
-   "link": "",
-   "texto": "PESSOAS QUE VIAJAM MUITO: qual o sentido de gastar o FGTS inteiro pra ir pra Europa passar frio se a ex do meu ex foi pra Bangu e voltou noivada de um agiotas com direito a ensaio fotográfico na laje com drone",
-   "quando": "2026-11-28T22:07:07.530762-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 175,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "18067884689717094",
    "insp": "6447474ad3",
@@ -1077,12 +1061,17 @@
    "texto": "DÚVIDA SINCERA: Qual cantinho da casa a diarista sempre diz que limpou, mas ainda tem poeira? 👀 #diaristas",
    "quando": "2026-12-04T12:07:10.383789-04:00",
    "ia": "Groq openai/gpt-oss-120b"
+  },
+  {
+   "id": "17963268954258233",
+   "insp": "a6880f3186",
+   "link": "",
+   "texto": "Quem cresceu nos anos 90 sabe o desespero que era salvar a fita do videocassete com a ponta do dedo ou a caneta Bic. O que mais a geração de hoje nunca vai entender sobre aquela época?",
+   "quando": "2026-12-04T12:37:09.381883-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18117820195783978",
-  "17912272800498257",
-  "18054099356804275",
   "18086746337287655",
   "18077602019437966",
   "18633511894050462",
@@ -4079,10 +4068,12 @@
   "18021206147750804",
   "18004062708306938",
   "18129810763677985",
-  "17889665235502863"
+  "17889665235502863",
+  "18159039667542819",
+  "18234016222331873",
+  "18137224513741925"
  ],
  "hashes": [
-  "a5e7ae27d7a4cad39a8ca8de5b25f0e6",
   "48537f34bfb19c1788501a539b2a558f",
   "85f8f4b2e3a229c94d89a5281149f428",
   "cd5312052b43b9313a9b66398cb113e3",
@@ -4281,7 +4272,8 @@
   "25b3a076a3246644cf1534fb8a1b3c2d",
   "fc38f202766e3d4862fee9bbe6f363a4",
   "7d6753ace06ecc63b0c609f41fe97e65",
-  "840bbf6887f6a8cdf9633cfc6602d491"
+  "840bbf6887f6a8cdf9633cfc6602d491",
+  "b8df91dfd90e90330aae1dc0f1e9c856"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4447,7 +4439,6 @@
   "fc00b47dce": 1794011894.5493534,
   "048fecc76e": 1794017284.4860115,
   "e6849630fe": 1794056839.9159582,
-  "a6880f3186": 1794071293.8193247,
   "da0bcb8dad": 1794082048.1856525,
   "a6bd76aea8": 1794092891.9429147,
   "d0c13e0048": 1794096444.7129052,
@@ -4692,7 +4683,8 @@
   "41aca0f78d": 1796389685.2202485,
   "639172332f": 1796393288.8075678,
   "c201aa73c5": 1796396895.5557926,
-  "9511ce0bfa": 1796400456.8261964
+  "9511ce0bfa": 1796400456.8261964,
+  "a6880f3186": 1796402246.1476152
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4729,25 +4721,13 @@
   "5979617f0f": 1,
   "9b0829ad1c": 1,
   "0629a5f8eb": 1,
-  "b660895133": 1
+  "b660895133": 1,
+  "3c21d9fb71": 1,
+  "994164342a": 1,
+  "9587d4288b": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "quem tá no escritório que lute para sobreviver às planilhas kkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "dividiu a casa certinho para não sobrar duvidas",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "pesado mas honesto kkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "sorte de ouro, paz em dobro em casa",
    "p": "concorda",
@@ -4880,6 +4860,21 @@
   },
   {
    "t": "Concordo, a burrice é comum, mas cada um tem seu tempo.",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "rebolar duas vezes por turno devia entrar na CLT kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "o piloto automático vira a única saída pra dar conta do dia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Entendo, pessoas que respondem só com monossílabos cansam rápido",
    "p": "concorda",
    "r": 0
   }
@@ -6490,7 +6485,9 @@
    "queria ter essa",
    "essa e uma",
    "e muito dificil",
-   "verdade o boleto"
+   "verdade o boleto",
+   "rebolar duas vezes",
+   "o piloto automatico"
   ],
   "18117433691604777": [
    "carta de intencoes",
@@ -6504,7 +6501,8 @@
    "e quem ja",
    "isso e um",
    "isso e sinal",
-   "concordo a burrice"
+   "concordo a burrice",
+   "entendo pessoas que"
   ]
  },
  "shopee_checada": "2026-12-04|1",
