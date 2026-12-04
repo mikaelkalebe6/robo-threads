@@ -33,14 +33,15 @@
    "13:37"
   ],
   "produtos_feitos": 0,
-  "respostas": 39,
+  "respostas": 44,
   "por_post": {
    "18137630281751371": 6,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 8,
-   "18232489393334146": 7,
-   "18117433691604777": 13
+   "18138777628676214": 9,
+   "18232489393334146": 8,
+   "18117433691604777": 13,
+   "18141558628727144": 3
   },
   "escondidos": 1
  },
@@ -1064,11 +1065,6 @@
   }
  ],
  "respondidos": [
-  "17889360657653835",
-  "18342908944258299",
-  "18034750304852696",
-  "18130734043757248",
-  "18488636500107472",
   "17971551018173673",
   "18109795724190514",
   "17908054656556103",
@@ -4063,7 +4059,12 @@
   "18137224513741925",
   "18115983443336832",
   "18122797081974764",
-  "18098737466659093"
+  "18098737466659093",
+  "17979277176315713",
+  "18076119593602049",
+  "17971392456199194",
+  "18048215396837592",
+  "18110477411641685"
  ],
  "hashes": [
   "85f8f4b2e3a229c94d89a5281149f428",
@@ -4718,35 +4719,15 @@
   "994164342a": 1,
   "9587d4288b": 1,
   "28ad63eb7f": 1,
-  "1d279a45ef": 1
+  "1d279a45ef": 1,
+  "c49b511447": 1,
+  "9c05887a28": 1,
+  "c238d9a142": 1,
+  "7a15ef4fc1": 1,
+  "a118013d7b": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "filtro de saúde já virou requisito básico de sobrevivência em casal",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse encaixe leve e raro faz tudo valer a pena",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "normal, manual de instrução de gente nunca veio impresso",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "herdeiros legítimos de todas as regalias da casa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse é um bom sinal mesmo, pensar a dois muda tudo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "base firme para qualquer relacionamento dar certo",
    "p": "concorda",
@@ -4871,6 +4852,31 @@
    "t": "justo, nesse ritmo até influencer de orelha de gato vai rodar kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Verdade, 8k parece justo pra Londrina, boa sacada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "15k em Ubatuba? o aluguel da praia comeu metade kkk",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "Floripa cobra caro pela vista pro mar kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Acho que o espelho do banheiro virou nosso terapeuta kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Ah sinal verde quando a conversa vira oração e motivação, né 🙏",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6338,10 +6344,6 @@
   }
  ],
  "aberturas_post": {
-  "18123445850519708": [
-   "vou ter que",
-   "quatorze anos de"
-  ],
   "18121728932087918": [
    "bem vinda ao",
    "esse gerente merecia"
@@ -6474,7 +6476,8 @@
    "esse e um",
    "base firme para",
    "dialogo limpo poupa",
-   "verdade quem e"
+   "verdade quem e",
+   "ah sinal verde"
   ],
   "18232489393334146": [
    "nossa esses videos",
@@ -6483,7 +6486,8 @@
    "e muito dificil",
    "verdade o boleto",
    "rebolar duas vezes",
-   "o piloto automatico"
+   "o piloto automatico",
+   "acho que o"
   ],
   "18117433691604777": [
    "carta de intencoes",
@@ -6499,6 +6503,11 @@
    "isso e sinal",
    "concordo a burrice",
    "entendo pessoas que"
+  ],
+  "18141558628727144": [
+   "verdade 8k parece",
+   "15k em ubatuba",
+   "floripa cobra caro"
   ]
  },
  "shopee_checada": "2026-12-04|1",
