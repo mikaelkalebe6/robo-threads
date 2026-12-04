@@ -28,11 +28,12 @@
    "09:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 8,
+  "respostas": 14,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
-   "17886842262652252": 3
+   "17886842262652252": 4,
+   "18138777628676214": 5
   }
  },
  "posts": [
@@ -1101,12 +1102,6 @@
   }
  ],
  "respondidos": [
-  "17991605543851514",
-  "18118155659516136",
-  "17884211097623451",
-  "18143212030597329",
-  "18108913412613350",
-  "18100980818530009",
   "17969483567960136",
   "18112180103605229",
   "18078242267715793",
@@ -4100,7 +4095,13 @@
   "18062385962809812",
   "18040386752895146",
   "18106628546655591",
-  "18026924891936424"
+  "18026924891936424",
+  "18121581929012894",
+  "17929963311441459",
+  "17994470835070318",
+  "18095397680232471",
+  "18120167219606328",
+  "17950639098363549"
  ],
  "hashes": [
   "3e0a099940ba224f681180d57f067fd1",
@@ -4725,40 +4726,16 @@
   "0ee3a2dba3": 1,
   "5f2c18fe4f": 1,
   "1e2fdd0b37": 1,
-  "c2e32aec97": 1
+  "c2e32aec97": 1,
+  "a4e801dc7a": 1,
+  "9578b29dfc": 1,
+  "71eba32fe4": 1,
+  "6dd44489d9": 1,
+  "cee1e80d41": 1,
+  "fd7139d847": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "o status mudou mas o boleto continuou o mesmo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "tecnologia avançada só para chorar de boleto kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "esse vem todo mês para testar nossa resiliência financeira",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "perder a roda no meio do caminho é teste de sobrevivência automotiva kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Vixe, condomínio de segunda residência dói mais que academia, né?",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Caneca de 1,99 que parece souvenir de sobrevivência, kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Só falta o boleto de luz de 30k pra fechar o ciclo kkk",
    "p": "concorda",
@@ -4876,6 +4853,36 @@
   },
   {
    "t": "sorte de ouro, paz em dobro em casa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa paciência toda acaba virando um abrigo seguro na relação",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "filtro de saúde já virou requisito básico de sobrevivência em casal",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse encaixe leve e raro faz tudo valer a pena",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "normal, manual de instrução de gente nunca veio impresso",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "herdeiros legítimos de todas as regalias da casa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse é um bom sinal mesmo, pensar a dois muda tudo",
    "p": "concorda",
    "r": 0
   }
@@ -6345,10 +6352,6 @@
   }
  ],
  "aberturas_post": {
-  "17881898121632950": [
-   "quem nao pode",
-   "vr e auto"
-  ],
   "18067884689717094": [
    "setor de criatividade",
    "economia de centavos"
@@ -6480,7 +6483,15 @@
   "17886842262652252": [
    "dividiu a casa",
    "pesado mas honesto",
-   "sorte de ouro"
+   "sorte de ouro",
+   "herdeiros legitimos de"
+  ],
+  "18138777628676214": [
+   "essa paciencia toda",
+   "filtro de saude",
+   "esse encaixe leve",
+   "normal manual de",
+   "esse e um"
   ]
  },
  "shopee_checada": "2026-12-04|1",
