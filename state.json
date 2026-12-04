@@ -35,17 +35,17 @@
    "15:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 57,
+  "respostas": 65,
   "por_post": {
-   "18137630281751371": 8,
+   "18137630281751371": 9,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 9,
+   "18138777628676214": 12,
    "18232489393334146": 9,
    "18117433691604777": 15,
-   "18141558628727144": 8,
+   "18141558628727144": 9,
    "18444542407148336": 1,
-   "18646678042026594": 2
+   "18646678042026594": 5
   },
   "escondidos": 1
  },
@@ -1049,14 +1049,6 @@
   }
  ],
  "respondidos": [
-  "18129048850693532",
-  "17919462369244967",
-  "18108649414930745",
-  "17971160856156635",
-  "17905708239664036",
-  "18130949881744301",
-  "18041241296653557",
-  "17974691985138278",
   "18122357254934511",
   "18110620223177327",
   "17965333466981453",
@@ -4048,7 +4040,15 @@
   "17933832177225684",
   "18345809125277467",
   "17969204550236914",
-  "17919294084509521"
+  "17919294084509521",
+  "17932916964181961",
+  "18094977314696130",
+  "17928634113448870",
+  "17939799963403237",
+  "18041870933908814",
+  "18125800861918005",
+  "18353740906281520",
+  "18122117683798181"
  ],
  "hashes": [
   "5c7c2d81b27a9e1a677b55ec8dac33d4",
@@ -4719,50 +4719,18 @@
   "9107f527dc": 1,
   "de7f4fbd13": 1,
   "a4830ca59e": 1,
-  "50b9ad37cc": 1
+  "50b9ad37cc": 1,
+  "bf3b5c5fc1": 1,
+  "9fc471f973": 1,
+  "b9899e9b3e": 1,
+  "7eb4bef55a": 1,
+  "1d9335c4fe": 1,
+  "18ed114420": 1,
+  "2420bb9aaa": 1,
+  "a49ef1a662": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "pediu dinheiro logo? já vi, mas não é meu estilo kkk",
-   "p": "neutra",
-   "r": 2
-  },
-  {
-   "t": "Ah, conheço, parece que a gente precisa de escudo logo na primeira fala kk 😅",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Verdade, quem é normal demais dá sono kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "É, quem já diz que não tá afim já encerra a conversa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "isso é um limite muito válido, cada um sabe o que aguenta",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "isso é sinal de ansiedade, não de desistência",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "Concordo, a burrice é comum, mas cada um tem seu tempo.",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "rebolar duas vezes por turno devia entrar na CLT kkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "o piloto automático vira a única saída pra dar conta do dia",
    "p": "concorda",
@@ -4870,6 +4838,46 @@
   },
   {
    "t": "essa é a mais clássica de todas",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "música alta e corrida parece boa receita pra capotar na cama",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "pesado demais, a mente não descansa nunca",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "parece missão impossível mesmo, a cabeça continua a mil por hora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "cidade linda mas o custo de vida assusta",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "político decidir acabar com privilégio é pedir milagre para Papai Noel",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quem cuida de bicho assim já ganha muitos pontos logo de cara",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "torcer pro fluminense é teste de resiliência logo cedo kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "transparência poupa um tempo precioso de adivinhação",
    "p": "concorda",
    "r": 0
   }
@@ -6449,7 +6457,8 @@
    "essa fragmentacao das",
    "justo nesse ritmo",
    "verdade o preco",
-   "boa lista ja"
+   "boa lista ja",
+   "politico decidir acabar"
   ],
   "17886842262652252": [
    "dividiu a casa",
@@ -6466,7 +6475,10 @@
    "base firme para",
    "dialogo limpo poupa",
    "verdade quem e",
-   "ah sinal verde"
+   "ah sinal verde",
+   "quem cuida de",
+   "torcer pro fluminense",
+   "transparencia poupa um"
   ],
   "18232489393334146": [
    "nossa esses videos",
@@ -6504,14 +6516,18 @@
    "sampa cobra caro",
    "com esse valor",
    "filho em sao",
-   "7k pra lavinia"
+   "7k pra lavinia",
+   "cidade linda mas"
   ],
   "18444542407148336": [
    "quem dera ter"
   ],
   "18646678042026594": [
    "pelo menos o",
-   "esse metodo e"
+   "esse metodo e",
+   "musica alta e",
+   "pesado demais a",
+   "parece missao impossivel"
   ]
  },
  "shopee_checada": "2026-12-04|1",
