@@ -24,33 +24,18 @@
    "19:51"
   ],
   "feitos": [
-   "08:22"
+   "08:22",
+   "09:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 8,
   "por_post": {
    "18137630281751371": 4,
-   "18085211573364549": 1
+   "18085211573364549": 1,
+   "17886842262652252": 3
   }
  },
  "posts": [
-  {
-   "id": "17920842291264714",
-   "insp": "fb886a59a7",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: dar nome pra carro é o menor dos problemas perto de mim que chamo o meu Corsa de ex tóxico porque ele só me humilha na rua e ainda exige que eu gaste todo o meu salário com a terapia dele no mecânico. Quem aqui já terminou com o próprio veículo e voltou no dia seguinte porque tava",
-   "quando": "2026-11-28T18:37:10.232419-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 70,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "18137395321684087",
    "insp": "bc90ccda37",
@@ -1105,12 +1090,17 @@
    "texto": "DÚVIDA SINCERA: quem era o preferido dos pais na casa de vocês?",
    "quando": "2026-12-04T08:37:09.285960-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18138777628676214",
+   "insp": "41aca0f78d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual sinal verde numa pessoa faz você pensar que essa relação tem futuro?",
+   "quando": "2026-12-04T09:07:09.280954-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18118907311962343",
-  "17901570453377057",
-  "18115517714120326",
   "17991605543851514",
   "18118155659516136",
   "17884211097623451",
@@ -4107,10 +4097,12 @@
   "18438670216197023",
   "18105788330534850",
   "18498443905109508",
-  "18062385962809812"
+  "18062385962809812",
+  "18040386752895146",
+  "18106628546655591",
+  "18026924891936424"
  ],
  "hashes": [
-  "3e0340cdf8275523320cb15a20023bbb",
   "3e0a099940ba224f681180d57f067fd1",
   "93eb43c8e8444979a4dff8616aeb09eb",
   "d2072a8279c3867dcce2bfd49ace24f3",
@@ -4309,7 +4301,8 @@
   "d0f658d0c2726b0b97e4f963c4f96b80",
   "96f9e55cf51ab97061bfa039692e3299",
   "ac2d6d29298fbe3c22a0c324c3ba178a",
-  "a32df994aa71bfe7283cdd1f4390b15c"
+  "a32df994aa71bfe7283cdd1f4390b15c",
+  "25b3a076a3246644cf1534fb8a1b3c2d"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4485,7 +4478,6 @@
   "66f806d7b8": 1794141490.8668044,
   "01d9d1e7d7": 1794145037.9918373,
   "0c2c19145c": 1794152244.940416,
-  "41aca0f78d": 1794155845.9663742,
   "03269f6c0e": 1794157663.8763182,
   "c4388fbfd7": 1794161293.453224,
   "0dc0e78f0f": 1794170281.688949,
@@ -4720,7 +4712,8 @@
   "a05db3f0dd": 1796337450.9081037,
   "0edf5745b6": 1796341064.5117664,
   "5a9e2b25eb": 1796344654.5786426,
-  "7208b45268": 1796387896.8773556
+  "7208b45268": 1796387896.8773556,
+  "41aca0f78d": 1796389685.2202485
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4729,25 +4722,13 @@
   "6b8a62b0af": 1,
   "f8f258f2ab": 1,
   "caeecd6e1e": 1,
-  "0ee3a2dba3": 1
+  "0ee3a2dba3": 1,
+  "5f2c18fe4f": 1,
+  "1e2fdd0b37": 1,
+  "c2e32aec97": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "o banco cobra pressa mas o retorno vem a passos lentos kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "a cobranca de luz já vem com laudo pericial anexado kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "olhando por esse angulo até parece que funciona bem kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "o status mudou mas o boleto continuou o mesmo kkk",
    "p": "concorda",
@@ -4882,6 +4863,21 @@
    "t": "quem tá no escritório que lute para sobreviver às planilhas kkk",
    "p": "ressalva",
    "r": 1
+  },
+  {
+   "t": "dividiu a casa certinho para não sobrar duvidas",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "pesado mas honesto kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "sorte de ouro, paz em dobro em casa",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6349,10 +6345,6 @@
   }
  ],
  "aberturas_post": {
-  "17898984510427599": [
-   "pode preparar o",
-   "um modelo que"
-  ],
   "17881898121632950": [
    "quem nao pode",
    "vr e auto"
@@ -6484,6 +6476,11 @@
    "tecnologia chegando forte",
    "seria o sonho",
    "quem ta no"
+  ],
+  "17886842262652252": [
+   "dividiu a casa",
+   "pesado mas honesto",
+   "sorte de ouro"
   ]
  },
  "shopee_checada": "2026-12-04|1",
