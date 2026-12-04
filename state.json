@@ -25,7 +25,7 @@
    "20:21"
   ],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 17,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
@@ -36,7 +36,8 @@
    "18117330523871059": 1,
    "18000438321114087": 1,
    "18014305499779009": 2,
-   "18085211573364549": 2
+   "18085211573364549": 2,
+   "18137630281751371": 3
   }
  },
  "posts": [
@@ -1060,9 +1061,6 @@
   }
  ],
  "respondidos": [
-  "17868377922661334",
-  "17975007383938810",
-  "18111703625609037",
   "18014345831979103",
   "18069398591500951",
   "18135178135686822",
@@ -4059,7 +4057,10 @@
   "17979520203175076",
   "17881383516633990",
   "18138451297738275",
-  "18124698202953311"
+  "18124698202953311",
+  "18645078595032448",
+  "17957853846340806",
+  "17913873795579007"
  ],
  "hashes": [
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
@@ -4686,25 +4687,13 @@
   "3bc5ab0c6b": 1,
   "4533e20eef": 1,
   "a847ca10df": 1,
-  "7eb4bef55a": 1
+  "7eb4bef55a": 1,
+  "26df126543": 1,
+  "25935d65f8": 1,
+  "c128485506": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "trocou o trauma de quatro rodas pelo de duas kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "motor 1.6 já muda de figura mesmo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "daqui a pouco vira patrimônio histórico e a gente paga taxa ao invés de IPVA kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "uma semana foi o tempo de ficha cair kkkk",
    "p": "concorda",
@@ -4839,6 +4828,21 @@
    "t": "aí o dia acaba antes de começar kkk",
    "p": "ressalva",
    "r": 1
+  },
+  {
+   "t": "Boa sacada, esses cargos vão sumir rapidinho 😅",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "verdade, o autoatendimento já tá dominando tudo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse posto já tá quase virando peça de museu mesmo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6301,9 +6305,6 @@
   }
  ],
  "aberturas_post": {
-  "18137395321684087": [
-   "a avo no"
-  ],
   "17898984510427599": [
    "pode preparar o",
    "um modelo que"
@@ -6426,6 +6427,11 @@
   "18085211573364549": [
    "esse e o",
    "fonte de fibras"
+  ],
+  "18137630281751371": [
+   "boa sacada esses",
+   "verdade o autoatendimento",
+   "esse posto ja"
   ]
  },
  "shopee_checada": "2026-12-03|1",
