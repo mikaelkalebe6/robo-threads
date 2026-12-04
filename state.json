@@ -35,16 +35,17 @@
    "15:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 50,
+  "respostas": 57,
   "por_post": {
-   "18137630281751371": 7,
+   "18137630281751371": 8,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 9,
-   "18232489393334146": 8,
-   "18117433691604777": 14,
-   "18141558628727144": 6,
-   "18444542407148336": 1
+   "18232489393334146": 9,
+   "18117433691604777": 15,
+   "18141558628727144": 8,
+   "18444542407148336": 1,
+   "18646678042026594": 2
   },
   "escondidos": 1
  },
@@ -1048,13 +1049,6 @@
   }
  ],
  "respondidos": [
-  "18123554095706506",
-  "18113429828584280",
-  "18117215501326010",
-  "17941532748096344",
-  "18150941989543271",
-  "17899775910671394",
-  "18128720230829726",
   "18129048850693532",
   "17919462369244967",
   "18108649414930745",
@@ -4047,7 +4041,14 @@
   "18109024547635358",
   "18194896453427945",
   "17994137721085766",
-  "17973999738195916"
+  "17973999738195916",
+  "18163835344510029",
+  "18166930984544760",
+  "18087733184340511",
+  "17933832177225684",
+  "18345809125277467",
+  "17969204550236914",
+  "17919294084509521"
  ],
  "hashes": [
   "5c7c2d81b27a9e1a677b55ec8dac33d4",
@@ -4700,7 +4701,7 @@
   "b660895133": 1,
   "3c21d9fb71": 1,
   "994164342a": 1,
-  "9587d4288b": 1,
+  "9587d4288b": 2,
   "28ad63eb7f": 1,
   "1d279a45ef": 1,
   "c49b511447": 1,
@@ -4712,45 +4713,16 @@
   "5a4f6559c6": 2,
   "9ee62cc883": 1,
   "412969e010": 1,
-  "a5faffde4f": 1
+  "a5faffde4f": 1,
+  "c1fc32e0b7": 1,
+  "4d5f51983a": 1,
+  "9107f527dc": 1,
+  "de7f4fbd13": 1,
+  "a4830ca59e": 1,
+  "50b9ad37cc": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "carta de intenções logo no começo já entrega o roteiro todo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "o pix na primeira conversa já elimina 90% das dúvidas kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "economia de energia pura, sinal vermelho ativado na hora",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Entendo, vc não desiste fácil kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Concordo, energia ruim já afasta, kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "verdade, o boleto não lê a mente e cobra no dia marcado 👎🏼",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "frieza e silêncio são os piores sinais, a gente já sabe que não vai ter retorno",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "pediu dinheiro logo? já vi, mas não é meu estilo kkk",
    "p": "neutra",
@@ -4864,6 +4836,41 @@
   {
    "t": "verdade, o preço da brincadeira pesa muito pro bolso de quem tá começando",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "pelo menos o corpo economiza tempo de transição",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse método é antigo mas dizem que funciona kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "filho em são paulo multiplica o boleto por três kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "7k pra Lavinia parece justo, viu? kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Boa lista, já vejo o designer e o social mídia sendo automatizados, atenção ao caixa!",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, o filtro mental é a única defesa que temos",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa é a mais clássica de todas",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6332,10 +6339,6 @@
   }
  ],
  "aberturas_post": {
-  "18095490707200642": [
-   "genio do mal",
-   "inflation update em"
-  ],
   "18102053255658833": [
    "anteciparam o prazo"
   ],
@@ -6445,7 +6448,8 @@
    "quem ta no",
    "essa fragmentacao das",
    "justo nesse ritmo",
-   "verdade o preco"
+   "verdade o preco",
+   "boa lista ja"
   ],
   "17886842262652252": [
    "dividiu a casa",
@@ -6472,7 +6476,8 @@
    "verdade o boleto",
    "rebolar duas vezes",
    "o piloto automatico",
-   "acho que o"
+   "acho que o",
+   "verdade o filtro"
   ],
   "18117433691604777": [
    "carta de intencoes",
@@ -6488,7 +6493,8 @@
    "isso e sinal",
    "concordo a burrice",
    "entendo pessoas que",
-   "tentar impressionar a"
+   "tentar impressionar a",
+   "essa e a"
   ],
   "18141558628727144": [
    "verdade 8k parece",
@@ -6496,10 +6502,16 @@
    "floripa cobra caro",
    "ser arrimo de",
    "sampa cobra caro",
-   "com esse valor"
+   "com esse valor",
+   "filho em sao",
+   "7k pra lavinia"
   ],
   "18444542407148336": [
    "quem dera ter"
+  ],
+  "18646678042026594": [
+   "pelo menos o",
+   "esse metodo e"
   ]
  },
  "shopee_checada": "2026-12-04|1",
