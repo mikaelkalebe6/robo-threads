@@ -29,12 +29,13 @@
    "09:55",
    "10:58",
    "11:55",
-   "12:35"
+   "12:35",
+   "13:37"
   ],
   "produtos_feitos": 0,
-  "respostas": 38,
+  "respostas": 39,
   "por_post": {
-   "18137630281751371": 5,
+   "18137630281751371": 6,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 8,
@@ -44,24 +45,6 @@
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18067884689717094",
-   "insp": "6447474ad3",
-   "link": "",
-   "texto": "SEM MENTIR: descobrir que o chefe que passa o dia palestrando sobre meritocracia e foco na empresa foi demitido porque foi pego no RH tentando reembolsar uma coxinha e um Corote como viagem de negócios internacional é o entretenimento que o pobre merece.",
-   "quando": "2026-11-29T09:07:08.905189-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 477,
-    "likes": 6,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   },
-   "viral_chk": "2026-11-30T08:37:09.002565-04:00"
-  },
   {
    "id": "18129963307843637",
    "insp": "5f95698f56",
@@ -1070,10 +1053,17 @@
    "texto": "Quem cresceu nos anos 90 sabe o desespero que era salvar a fita do videocassete com a ponta do dedo ou a caneta Bic. O que mais a geração de hoje nunca vai entender sobre aquela época?",
    "quando": "2026-12-04T12:37:09.381883-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18141558628727144",
+   "insp": "00c9530901",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quanto você acha que precisa ganhar por mês pra viver tranquilo na sua cidade? Comenta a cidade.",
+   "quando": "2026-12-04T13:37:09.870943-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18633511894050462",
   "17889360657653835",
   "18342908944258299",
   "18034750304852696",
@@ -4072,10 +4062,10 @@
   "18234016222331873",
   "18137224513741925",
   "18115983443336832",
-  "18122797081974764"
+  "18122797081974764",
+  "18098737466659093"
  ],
  "hashes": [
-  "48537f34bfb19c1788501a539b2a558f",
   "85f8f4b2e3a229c94d89a5281149f428",
   "cd5312052b43b9313a9b66398cb113e3",
   "5c7c2d81b27a9e1a677b55ec8dac33d4",
@@ -4274,7 +4264,8 @@
   "fc38f202766e3d4862fee9bbe6f363a4",
   "7d6753ace06ecc63b0c609f41fe97e65",
   "840bbf6887f6a8cdf9633cfc6602d491",
-  "b8df91dfd90e90330aae1dc0f1e9c856"
+  "b8df91dfd90e90330aae1dc0f1e9c856",
+  "c4a47620351b244eaa2af3965ed20971"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4282,7 +4273,6 @@
   "d12059d204": 1790636883.6793935,
   "4c34f415ce": 1790690916.9672582,
   "018fcf3621": 1790782693.9690814,
-  "00c9530901": 1790798863.395636,
   "3ce988f7a6": 1790807853.3159423,
   "559f0792a7": 1790820449.309396,
   "52a7f9104a": 1790863692.6714327,
@@ -4685,7 +4675,8 @@
   "639172332f": 1796393288.8075678,
   "c201aa73c5": 1796396895.5557926,
   "9511ce0bfa": 1796400456.8261964,
-  "a6880f3186": 1796402246.1476152
+  "a6880f3186": 1796402246.1476152,
+  "00c9530901": 1796405846.3729582
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4726,15 +4717,11 @@
   "3c21d9fb71": 1,
   "994164342a": 1,
   "9587d4288b": 1,
-  "28ad63eb7f": 1
+  "28ad63eb7f": 1,
+  "1d279a45ef": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "essa paciência toda acaba virando um abrigo seguro na relação",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "filtro de saúde já virou requisito básico de sobrevivência em casal",
    "p": "concorda",
@@ -4879,6 +4866,11 @@
    "t": "essa fragmentacao das profissoes em niches especificos tá acontecendo em varias areas msm",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "justo, nesse ritmo até influencer de orelha de gato vai rodar kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6465,7 +6457,8 @@
    "tecnologia chegando forte",
    "seria o sonho",
    "quem ta no",
-   "essa fragmentacao das"
+   "essa fragmentacao das",
+   "justo nesse ritmo"
   ],
   "17886842262652252": [
    "dividiu a casa",
