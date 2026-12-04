@@ -34,9 +34,9 @@
    "14:36"
   ],
   "produtos_feitos": 0,
-  "respostas": 49,
+  "respostas": 50,
   "por_post": {
-   "18137630281751371": 6,
+   "18137630281751371": 7,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 9,
@@ -1057,7 +1057,6 @@
   }
  ],
  "respondidos": [
-  "18107286061938930",
   "18123554095706506",
   "18113429828584280",
   "18117215501326010",
@@ -4056,7 +4055,8 @@
   "18095972849501797",
   "18109024547635358",
   "18194896453427945",
-  "17994137721085766"
+  "17994137721085766",
+  "17973999738195916"
  ],
  "hashes": [
   "cd5312052b43b9313a9b66398cb113e3",
@@ -4720,15 +4720,11 @@
   "97c0eef218": 1,
   "5a4f6559c6": 2,
   "9ee62cc883": 1,
-  "412969e010": 1
+  "412969e010": 1,
+  "a5faffde4f": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "diálogo limpo poupa metade do estresse do dia a dia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "carta de intenções logo no começo já entrega o roteiro todo",
    "p": "concorda",
@@ -4873,6 +4869,11 @@
    "t": "com esse valor dá pra comprar um país inteiro e sobra pro café kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "verdade, o preço da brincadeira pesa muito pro bolso de quem tá começando",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6452,7 +6453,8 @@
    "seria o sonho",
    "quem ta no",
    "essa fragmentacao das",
-   "justo nesse ritmo"
+   "justo nesse ritmo",
+   "verdade o preco"
   ],
   "17886842262652252": [
    "dividiu a casa",
