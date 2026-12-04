@@ -30,40 +30,23 @@
    "10:58",
    "11:55",
    "12:35",
-   "13:37"
+   "13:37",
+   "14:36"
   ],
   "produtos_feitos": 0,
-  "respostas": 44,
+  "respostas": 47,
   "por_post": {
    "18137630281751371": 6,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 9,
    "18232489393334146": 8,
-   "18117433691604777": 13,
-   "18141558628727144": 3
+   "18117433691604777": 14,
+   "18141558628727144": 5
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18129963307843637",
-   "insp": "5f95698f56",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: primeiro encontro em restaurante caro é só uma entrevista de emprego gourmet onde o RH te avalia pelo jeito que você come o risoto e no fim ainda te obriga a dividir o boleto do meu estresse.\n\nGarçom, traz um CV impresso e a carteira de trabalho por favor, porque pelo preço desse ",
-   "quando": "2026-11-29T12:37:13.043670-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 106,
-    "likes": 2,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   },
-   "viral_chk": "2026-11-30T12:07:08.961771-04:00"
-  },
   {
    "id": "18123445850519708",
    "insp": "b6e8893db8",
@@ -1062,12 +1045,17 @@
    "texto": "DÚVIDA SINCERA: quanto você acha que precisa ganhar por mês pra viver tranquilo na sua cidade? Comenta a cidade.",
    "quando": "2026-12-04T13:37:09.870943-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18444542407148336",
+   "insp": "da2a07512c",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vcs também têm aquela amiga que some do mapa por meses e reaparece do nada só com fofoca nova?",
+   "quando": "2026-12-04T14:37:10.010709-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17971551018173673",
-  "18109795724190514",
-  "17908054656556103",
   "18484417315129353",
   "17903017797667670",
   "18107286061938930",
@@ -4064,10 +4052,12 @@
   "18076119593602049",
   "17971392456199194",
   "18048215396837592",
-  "18110477411641685"
+  "18110477411641685",
+  "18220923778363386",
+  "18095972849501797",
+  "18109024547635358"
  ],
  "hashes": [
-  "85f8f4b2e3a229c94d89a5281149f428",
   "cd5312052b43b9313a9b66398cb113e3",
   "5c7c2d81b27a9e1a677b55ec8dac33d4",
   "cb2e376cec93f43368098dbee4247a13",
@@ -4266,7 +4256,8 @@
   "7d6753ace06ecc63b0c609f41fe97e65",
   "840bbf6887f6a8cdf9633cfc6602d491",
   "b8df91dfd90e90330aae1dc0f1e9c856",
-  "c4a47620351b244eaa2af3965ed20971"
+  "c4a47620351b244eaa2af3965ed20971",
+  "f10ff9de72d3ef5416f082d19becdcb8"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4309,7 +4300,6 @@
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
   "c23c34d690": 1791563875.9416332,
-  "da2a07512c": 1791576445.2365634,
   "6ab249fcf7": 1791580080.9198704,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
@@ -4677,7 +4667,8 @@
   "c201aa73c5": 1796396895.5557926,
   "9511ce0bfa": 1796400456.8261964,
   "a6880f3186": 1796402246.1476152,
-  "00c9530901": 1796405846.3729582
+  "00c9530901": 1796405846.3729582,
+  "da2a07512c": 1796409457.2877905
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4724,25 +4715,12 @@
   "9c05887a28": 1,
   "c238d9a142": 1,
   "7a15ef4fc1": 1,
-  "a118013d7b": 1
+  "a118013d7b": 1,
+  "97c0eef218": 1,
+  "5a4f6559c6": 2
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "base firme para qualquer relacionamento dar certo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Nossa, esses vídeos são salvadores mesmo 🙏🏼",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "queria ter essa coragem mas o boleto não deixa a gente ter dia ruim",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa é uma excelente pergunta, quem descobre o segredo precisa avisar o resto do mundo",
    "p": "neutra",
@@ -4877,6 +4855,21 @@
    "t": "Ah sinal verde quando a conversa vira oração e motivação, né 🙏",
    "p": "neutra",
    "r": 0
+  },
+  {
+   "t": "ser arrimo de família multiplica o custo de tudo por dez",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "sampa cobra caro só pra respirar o mesmo ar kkk",
+   "p": "ressalva",
+   "r": 1
+  },
+  {
+   "t": "tentar impressionar a mesa do lado é o auge do desespero kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6502,12 +6495,15 @@
    "isso e um",
    "isso e sinal",
    "concordo a burrice",
-   "entendo pessoas que"
+   "entendo pessoas que",
+   "tentar impressionar a"
   ],
   "18141558628727144": [
    "verdade 8k parece",
    "15k em ubatuba",
-   "floripa cobra caro"
+   "floripa cobra caro",
+   "ser arrimo de",
+   "sampa cobra caro"
   ]
  },
  "shopee_checada": "2026-12-04|1",
