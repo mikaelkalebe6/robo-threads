@@ -29,12 +29,13 @@
    "09:55"
   ],
   "produtos_feitos": 0,
-  "respostas": 15,
+  "respostas": 18,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 6
+   "18138777628676214": 6,
+   "18232489393334146": 3
   }
  },
  "posts": [
@@ -1094,9 +1095,6 @@
   }
  ],
  "respondidos": [
-  "18112180103605229",
-  "18078242267715793",
-  "18143557840886313",
   "18144892810505575",
   "18068223374510286",
   "18192171193394139",
@@ -4093,7 +4091,10 @@
   "18095397680232471",
   "18120167219606328",
   "17950639098363549",
-  "17987762648898813"
+  "17987762648898813",
+  "18653302702021605",
+  "18028039628931876",
+  "18106382762642971"
  ],
  "hashes": [
   "93eb43c8e8444979a4dff8616aeb09eb",
@@ -4714,7 +4715,7 @@
   "d46ef03783": 1,
   "6b8a62b0af": 1,
   "f8f258f2ab": 1,
-  "caeecd6e1e": 1,
+  "caeecd6e1e": 2,
   "0ee3a2dba3": 1,
   "5f2c18fe4f": 1,
   "1e2fdd0b37": 1,
@@ -4725,25 +4726,12 @@
   "6dd44489d9": 1,
   "cee1e80d41": 1,
   "fd7139d847": 1,
-  "5c6a4ec178": 1
+  "5c6a4ec178": 1,
+  "c432c7bcac": 1,
+  "4a37576ba0": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "a gente aceita tanto imposto e taxa que quando assina o contrato já acha que é parte do acordo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "se a capivara aceitar pix a viagem esta garantida",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "divisão de conta em dez pessoas deveria vir com consultoria jurídica inclusa kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "apagou todas as pistas do mapa e foi viver em sigilo total",
    "p": "concorda",
@@ -4877,6 +4865,21 @@
   {
    "t": "base firme para qualquer relacionamento dar certo",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Nossa, esses vídeos são salvadores mesmo 🙏🏼",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "queria ter essa coragem mas o boleto não deixa a gente ter dia ruim",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa é uma excelente pergunta, quem descobre o segredo precisa avisar o resto do mundo",
+   "p": "neutra",
    "r": 0
   }
  ],
@@ -6345,10 +6348,6 @@
   }
  ],
  "aberturas_post": {
-  "18067884689717094": [
-   "setor de criatividade",
-   "economia de centavos"
-  ],
   "18129963307843637": [
    "meia duzia de",
    "lista inteligente e"
@@ -6486,6 +6485,11 @@
    "normal manual de",
    "esse e um",
    "base firme para"
+  ],
+  "18232489393334146": [
+   "nossa esses videos",
+   "queria ter essa",
+   "essa e uma"
   ]
  },
  "shopee_checada": "2026-12-04|1",
