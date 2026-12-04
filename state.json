@@ -25,7 +25,7 @@
    "20:21"
   ],
   "produtos_feitos": 0,
-  "respostas": 17,
+  "respostas": 19,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
@@ -37,7 +37,7 @@
    "18000438321114087": 1,
    "18014305499779009": 2,
    "18085211573364549": 2,
-   "18137630281751371": 3
+   "18137630281751371": 5
   }
  },
  "posts": [
@@ -1061,8 +1061,6 @@
   }
  ],
  "respondidos": [
-  "18014345831979103",
-  "18069398591500951",
   "18135178135686822",
   "18042482363824517",
   "18122703400934344",
@@ -4060,7 +4058,9 @@
   "18124698202953311",
   "18645078595032448",
   "17957853846340806",
-  "17913873795579007"
+  "17913873795579007",
+  "17893871673687335",
+  "17989428423103355"
  ],
  "hashes": [
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
@@ -4690,20 +4690,12 @@
   "7eb4bef55a": 1,
   "26df126543": 1,
   "25935d65f8": 1,
-  "c128485506": 1
+  "c128485506": 1,
+  "f5c392d9af": 1,
+  "06a4bc3ad8": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "uma semana foi o tempo de ficha cair kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "presente de grego em formato compacto kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "mais um detalhe para o bombeiro apagar kkk",
    "p": "concorda",
@@ -4843,6 +4835,16 @@
    "t": "esse posto já tá quase virando peça de museu mesmo",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o algoritmo já faz o trabalho duro de cupido hoje em dia kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "trabalho burocrático tá na corda bamba há tempos kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6431,7 +6433,9 @@
   "18137630281751371": [
    "boa sacada esses",
    "verdade o autoatendimento",
-   "esse posto ja"
+   "esse posto ja",
+   "o algoritmo ja",
+   "trabalho burocratico ta"
   ]
  },
  "shopee_checada": "2026-12-03|1",
