@@ -32,15 +32,16 @@
    "12:35"
   ],
   "produtos_feitos": 0,
-  "respostas": 37,
+  "respostas": 38,
   "por_post": {
-   "18137630281751371": 4,
+   "18137630281751371": 5,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 8,
    "18232489393334146": 7,
    "18117433691604777": 13
-  }
+  },
+  "escondidos": 1
  },
  "posts": [
   {
@@ -1072,8 +1073,6 @@
   }
  ],
  "respondidos": [
-  "18086746337287655",
-  "18077602019437966",
   "18633511894050462",
   "17889360657653835",
   "18342908944258299",
@@ -4071,7 +4070,9 @@
   "17889665235502863",
   "18159039667542819",
   "18234016222331873",
-  "18137224513741925"
+  "18137224513741925",
+  "18115983443336832",
+  "18122797081974764"
  ],
  "hashes": [
   "48537f34bfb19c1788501a539b2a558f",
@@ -4724,15 +4725,11 @@
   "b660895133": 1,
   "3c21d9fb71": 1,
   "994164342a": 1,
-  "9587d4288b": 1
+  "9587d4288b": 1,
+  "28ad63eb7f": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "sorte de ouro, paz em dobro em casa",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa paciência toda acaba virando um abrigo seguro na relação",
    "p": "concorda",
@@ -4875,6 +4872,11 @@
   },
   {
    "t": "Entendo, pessoas que respondem só com monossílabos cansam rápido",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa fragmentacao das profissoes em niches especificos tá acontecendo em varias areas msm",
    "p": "concorda",
    "r": 0
   }
@@ -6462,7 +6464,8 @@
    "a automacao digital",
    "tecnologia chegando forte",
    "seria o sonho",
-   "quem ta no"
+   "quem ta no",
+   "essa fragmentacao das"
   ],
   "17886842262652252": [
    "dividiu a casa",
