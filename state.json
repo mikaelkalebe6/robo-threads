@@ -37,9 +37,9 @@
    "18:43"
   ],
   "produtos_feitos": 0,
-  "respostas": 76,
+  "respostas": 80,
   "por_post": {
-   "18137630281751371": 10,
+   "18137630281751371": 12,
    "18085211573364549": 1,
    "17886842262652252": 5,
    "18138777628676214": 12,
@@ -48,7 +48,8 @@
    "18141558628727144": 9,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 6
+   "18145924057626246": 7,
+   "17935131159167678": 1
   },
   "escondidos": 1
  },
@@ -1032,10 +1033,6 @@
   }
  ],
  "respondidos": [
-  "18192933211395051",
-  "17985142683088704",
-  "18034230152667557",
-  "17906723601590534",
   "18367226038215255",
   "17939939421371529",
   "18137973448618508",
@@ -4031,7 +4028,11 @@
   "18112238534337408",
   "17877298203639654",
   "18129680564314132",
-  "18078080591483666"
+  "18078080591483666",
+  "18074627150612366",
+  "18193056484415993",
+  "18181002874444786",
+  "17925174051459938"
  ],
  "hashes": [
   "62b6e451462ccac63acdcb6cfcb37cfb",
@@ -4719,30 +4720,14 @@
   "cc5b5e5263": 1,
   "a47fe1a1f0": 1,
   "e956d94543": 1,
-  "83333a414f": 1
+  "83333a414f": 1,
+  "c1ec4db305": 1,
+  "5f4754a6b0": 1,
+  "608c52918d": 1,
+  "32a4dddf26": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "tentar impressionar a mesa do lado é o auge do desespero kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "quem dera ter esse superpoder de sumir e voltar sem dar satisfação",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "com esse valor dá pra comprar um país inteiro e sobra pro café kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "verdade, o preço da brincadeira pesa muito pro bolso de quem tá começando",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "pelo menos o corpo economiza tempo de transição",
    "p": "concorda",
@@ -4872,6 +4857,26 @@
    "t": "a única solução valida e eficiente kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "a pior cilada da viagem é o cérebro inventando taxa de câmbio favorável kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "doce de feijão exige muita fé para encarar kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "com a inteligência artificial avançando desse jeito, quem escreve código vai ter que virar criador de meme",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse tem vaga garantida no museu do caos urbano kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6339,10 +6344,6 @@
   }
  ],
  "aberturas_post": {
-  "18139246753648497": [
-   "exato proteger o",
-   "perdeu qualquer vestigio"
-  ],
   "17993364939087428": [
    "saude mental agradece",
    "ate pegar o",
@@ -6448,7 +6449,9 @@
    "verdade o preco",
    "boa lista ja",
    "politico decidir acabar",
-   "criador de conteudo"
+   "criador de conteudo",
+   "com a inteligencia",
+   "esse tem vaga"
   ],
   "17886842262652252": [
    "dividiu a casa",
@@ -6529,7 +6532,11 @@
    "refrigerante de 2012",
    "pizza de sardinha",
    "galinhada tem cara",
-   "chorar comendo e"
+   "chorar comendo e",
+   "doce de feijao"
+  ],
+  "17935131159167678": [
+   "a pior cilada"
   ]
  },
  "shopee_checada": "2026-12-04|1",
