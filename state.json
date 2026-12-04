@@ -32,12 +32,13 @@
    "12:35",
    "13:37",
    "14:36",
-   "15:59"
+   "15:59",
+   "17:13"
   ],
   "produtos_feitos": 0,
-  "respostas": 65,
+  "respostas": 67,
   "por_post": {
-   "18137630281751371": 9,
+   "18137630281751371": 10,
    "18085211573364549": 1,
    "17886842262652252": 4,
    "18138777628676214": 12,
@@ -45,29 +46,11 @@
    "18117433691604777": 15,
    "18141558628727144": 9,
    "18444542407148336": 1,
-   "18646678042026594": 5
+   "18646678042026594": 6
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18121728932087918",
-   "insp": "75f882533b",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: o único livro que realmente mudou minha cabeça e que eu indico pra todo mundo é o extrato do meu banco às vezes de manhã cedo. depois do capítulo do saldo negativo em plena terça-feira eu juro que curei até a minha vontade de comer fora de casa. quem precisa de autoajuda quando a ",
-   "quando": "2026-11-29T15:37:09.595215-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 121,
-    "likes": 3,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   },
-   "viral_chk": "2026-11-30T15:37:09.135364-04:00"
-  },
   {
    "id": "18095490707200642",
    "insp": "f7a0caefa7",
@@ -1046,11 +1029,17 @@
    "texto": "DÚVIDA SINCERA: como vocês conseguem desligar a cabeça depois de um dia cheio sem jogar nem ver série até tarde?",
    "quando": "2026-12-04T16:07:08.601866-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18145924057626246",
+   "insp": "9a79b11d92",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a pior comida que já te serviram na casa de alguém e você teve que comer inteiro só por educação?",
+   "quando": "2026-12-04T17:37:08.040601-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18122357254934511",
-  "18110620223177327",
   "17965333466981453",
   "17975883150130079",
   "18097589276104759",
@@ -4048,10 +4037,11 @@
   "18041870933908814",
   "18125800861918005",
   "18353740906281520",
-  "18122117683798181"
+  "18122117683798181",
+  "18061641005658267",
+  "18119981345107370"
  ],
  "hashes": [
-  "5c7c2d81b27a9e1a677b55ec8dac33d4",
   "cb2e376cec93f43368098dbee4247a13",
   "62b6e451462ccac63acdcb6cfcb37cfb",
   "2cefbf3930816b68c4282be424bfce6c",
@@ -4250,7 +4240,8 @@
   "b8df91dfd90e90330aae1dc0f1e9c856",
   "c4a47620351b244eaa2af3965ed20971",
   "f10ff9de72d3ef5416f082d19becdcb8",
-  "6216221d51586090e6cb7e3f1aa9388b"
+  "6216221d51586090e6cb7e3f1aa9388b",
+  "5baee83b6f4b86cc483b13236a02748e"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4498,7 +4489,6 @@
   "d8d17a2688": 1794845257.173013,
   "d3233367fd": 1794848879.5093079,
   "cadb3d9e75": 1794856058.4282978,
-  "9a79b11d92": 1794857858.4747362,
   "fb4677367c": 1794859696.6385975,
   "039df70d88": 1794865100.0168946,
   "20c7cdebe0": 1794872252.8591666,
@@ -4661,7 +4651,8 @@
   "a6880f3186": 1796402246.1476152,
   "00c9530901": 1796405846.3729582,
   "da2a07512c": 1796409457.2877905,
-  "3394e0a232": 1796414892.0849087
+  "3394e0a232": 1796414892.0849087,
+  "9a79b11d92": 1796420291.075985
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4727,20 +4718,12 @@
   "1d9335c4fe": 1,
   "18ed114420": 1,
   "2420bb9aaa": 1,
-  "a49ef1a662": 1
+  "a49ef1a662": 1,
+  "1757b8a63e": 1,
+  "5b1cc25bbd": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "o piloto automático vira a única saída pra dar conta do dia",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Entendo, pessoas que respondem só com monossílabos cansam rápido",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa fragmentacao das profissoes em niches especificos tá acontecendo em varias areas msm",
    "p": "concorda",
@@ -4880,6 +4863,16 @@
    "t": "transparência poupa um tempo precioso de adivinhação",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o ciclo vicioso perfeito, a gente fica preso no meio dos dois sem paz",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "criador de conteúdo vai virar peça de museu ou robô de terno kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6458,7 +6451,8 @@
    "justo nesse ritmo",
    "verdade o preco",
    "boa lista ja",
-   "politico decidir acabar"
+   "politico decidir acabar",
+   "criador de conteudo"
   ],
   "17886842262652252": [
    "dividiu a casa",
@@ -6527,7 +6521,8 @@
    "esse metodo e",
    "musica alta e",
    "pesado demais a",
-   "parece missao impossivel"
+   "parece missao impossivel",
+   "o ciclo vicioso"
   ]
  },
  "shopee_checada": "2026-12-04|1",
