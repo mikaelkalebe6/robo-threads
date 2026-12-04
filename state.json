@@ -21,10 +21,11 @@
    "13:53",
    "16:10",
    "17:49",
-   "19:36"
+   "19:36",
+   "20:21"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 14,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
@@ -34,28 +35,11 @@
    "18198390040396421": 1,
    "18117330523871059": 1,
    "18000438321114087": 1,
-   "18014305499779009": 1,
+   "18014305499779009": 2,
    "18085211573364549": 2
   }
  },
  "posts": [
-  {
-   "id": "18084539432446599",
-   "insp": "076d4def4f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a gente já pode cancelar o boleto da academia desse ano e fingir que 2024 nem aconteceu ou vocês ainda têm esperança que aquela dieta de segunda-feira vai rolar em novembro?",
-   "quando": "2026-11-28T14:37:08.756617-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 73,
-    "likes": 1,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-03"
-   }
-  },
   {
    "id": "17883443532554004",
    "insp": "654bef73ca",
@@ -1065,10 +1049,17 @@
    "texto": "DÚVIDA SINCERA: quem aí depois de adulto ainda abre o biscoito pra comer o recheio primeiro e deixa o resto pro final?",
    "quando": "2026-12-03T19:37:09.788841-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18137630281751371",
+   "insp": "5a9e2b25eb",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual profissão vocês acham que vai sumir de vez nos próximos 10 anos?",
+   "quando": "2026-12-03T20:37:10.344932-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18420614569155758",
   "17868377922661334",
   "17975007383938810",
   "18111703625609037",
@@ -4067,10 +4058,10 @@
   "18104748986417571",
   "17979520203175076",
   "17881383516633990",
-  "18138451297738275"
+  "18138451297738275",
+  "18124698202953311"
  ],
  "hashes": [
-  "78238ccd5c7ab5c2a46464bb5f3c2a17",
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
   "3e0340cdf8275523320cb15a20023bbb",
   "3e0a099940ba224f681180d57f067fd1",
@@ -4269,7 +4260,8 @@
   "2b0c1aea1f17474cd00ccf6fa4045321",
   "50d24d57e3d3937787609cc076ee7e03",
   "d0f658d0c2726b0b97e4f963c4f96b80",
-  "96f9e55cf51ab97061bfa039692e3299"
+  "96f9e55cf51ab97061bfa039692e3299",
+  "ac2d6d29298fbe3c22a0c324c3ba178a"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4421,7 +4413,6 @@
   "db72a20743": 1793830093.6415808,
   "639172332f": 1793833650.1521714,
   "a31c102c39": 1793835454.8069456,
-  "5a9e2b25eb": 1793844494.0635777,
   "9f951d595e": 1793884092.7530274,
   "69ff1de9c3": 1793896661.0702653,
   "79dfd69787": 1793902044.3623226,
@@ -4680,7 +4671,8 @@
   "e9173b96df": 1796321249.567089,
   "02a5d6ab73": 1796333897.5071898,
   "a05db3f0dd": 1796337450.9081037,
-  "0edf5745b6": 1796341064.5117664
+  "0edf5745b6": 1796341064.5117664,
+  "5a9e2b25eb": 1796344654.5786426
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4693,15 +4685,11 @@
   "cc5b5e5263": 1,
   "3bc5ab0c6b": 1,
   "4533e20eef": 1,
-  "a847ca10df": 1
+  "a847ca10df": 1,
+  "7eb4bef55a": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "a tecnologia que decide funcionar baseada na fé e na nostalgia é perigosa",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "trocou o trauma de quatro rodas pelo de duas kkk",
    "p": "concorda",
@@ -4846,6 +4834,11 @@
    "t": "fonte de fibras que chama kkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "aí o dia acaba antes de começar kkk",
+   "p": "ressalva",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6427,7 +6420,8 @@
    "apagou todas as"
   ],
   "18014305499779009": [
-   "sua rotina e"
+   "sua rotina e",
+   "ai o dia"
   ],
   "18085211573364549": [
    "esse e o",
