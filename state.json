@@ -25,7 +25,7 @@
    "20:21"
   ],
   "produtos_feitos": 0,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
    "18508709272100091": 2,
    "18103654568435492": 1,
@@ -37,7 +37,7 @@
    "18000438321114087": 1,
    "18014305499779009": 2,
    "18085211573364549": 2,
-   "18137630281751371": 5
+   "18137630281751371": 6
   }
  },
  "posts": [
@@ -1061,7 +1061,6 @@
   }
  ],
  "respondidos": [
-  "18135178135686822",
   "18042482363824517",
   "18122703400934344",
   "17910901302516242",
@@ -4060,7 +4059,8 @@
   "17957853846340806",
   "17913873795579007",
   "17893871673687335",
-  "17989428423103355"
+  "17989428423103355",
+  "18136767040737829"
  ],
  "hashes": [
   "2a8c891b4a4d1e6207b2bf0e46dd7ac1",
@@ -4692,15 +4692,11 @@
   "25935d65f8": 1,
   "c128485506": 1,
   "f5c392d9af": 1,
-  "06a4bc3ad8": 1
+  "06a4bc3ad8": 1,
+  "e86f8a4199": 1
  },
  "reservas_checadas": "2026-12-03",
  "ultimas_respostas": [
-  {
-   "t": "mais um detalhe para o bombeiro apagar kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "dinheiro resolve metade dos problemas e a outra metade a gente chora no acostamento kkk",
    "p": "concorda",
@@ -4843,6 +4839,11 @@
   },
   {
    "t": "trabalho burocrático tá na corda bamba há tempos kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "autoatendimento chegou com tudo para acelerar as compras kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6435,7 +6436,8 @@
    "verdade o autoatendimento",
    "esse posto ja",
    "o algoritmo ja",
-   "trabalho burocratico ta"
+   "trabalho burocratico ta",
+   "autoatendimento chegou com"
   ]
  },
  "shopee_checada": "2026-12-03|1",
