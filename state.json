@@ -27,37 +27,21 @@
    "08:22",
    "09:03",
    "09:55",
-   "10:58"
+   "10:58",
+   "11:55"
   ],
   "produtos_feitos": 0,
-  "respostas": 28,
+  "respostas": 34,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 7,
+   "18138777628676214": 8,
    "18232489393334146": 5,
-   "18117433691604777": 7
+   "18117433691604777": 12
   }
  },
  "posts": [
-  {
-   "id": "17898984510427599",
-   "insp": "07137399ea",
-   "link": "",
-   "texto": "GENTE do céu, descobri que meu mecânico de confiança não é mecânico, é um sacerdote da caridade porque o homem me cobra um abraço e meio salário mínimo por cada parafuso solto. O pior é que ele jura por Deus que a junta da homocinética tá chorando e eu só consigo chorar junto vendo o boleto. O carro",
-   "quando": "2026-11-28T20:37:09.251370-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 200,
-    "likes": 3,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "18110176661363529",
    "insp": "fbedf7f149",
@@ -1085,15 +1069,17 @@
    "texto": "DÚVIDA SINCERA: o que faz vocês desistirem de alguém logo na primeira conversa?",
    "quando": "2026-12-04T11:07:09.859748-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18117670409618033",
+   "insp": "9511ce0bfa",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Qual cantinho da casa a diarista sempre diz que limpou, mas ainda tem poeira? 👀 #diaristas",
+   "quando": "2026-12-04T12:07:10.383789-04:00",
+   "ia": "Groq openai/gpt-oss-120b"
   }
  ],
  "respondidos": [
-  "18124765187510393",
-  "18103195835019767",
-  "18098910455081568",
-  "18106497968579954",
-  "18127780240869890",
-  "18094618229430807",
   "18117820195783978",
   "17912272800498257",
   "18054099356804275",
@@ -4087,10 +4073,15 @@
   "18114443240577529",
   "17890603008625396",
   "18103881269438302",
-  "18009115494001095"
+  "18009115494001095",
+  "18130354189910158",
+  "17921248080524438",
+  "18021206147750804",
+  "18004062708306938",
+  "18129810763677985",
+  "17889665235502863"
  ],
  "hashes": [
-  "d2072a8279c3867dcce2bfd49ace24f3",
   "a5e7ae27d7a4cad39a8ca8de5b25f0e6",
   "48537f34bfb19c1788501a539b2a558f",
   "85f8f4b2e3a229c94d89a5281149f428",
@@ -4289,7 +4280,8 @@
   "a32df994aa71bfe7283cdd1f4390b15c",
   "25b3a076a3246644cf1534fb8a1b3c2d",
   "fc38f202766e3d4862fee9bbe6f363a4",
-  "7d6753ace06ecc63b0c609f41fe97e65"
+  "7d6753ace06ecc63b0c609f41fe97e65",
+  "840bbf6887f6a8cdf9633cfc6602d491"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4388,7 +4380,6 @@
   "31631bee08": 1792861687.3606534,
   "23052490c4": 1792872469.8408012,
   "60aee01b67": 1792939046.8483899,
-  "9511ce0bfa": 1792967893.077666,
   "9cb883fe04": 1792980455.4338508,
   "fc5634c543": 1793020059.729484,
   "6a712ecbe9": 1793034538.0364904,
@@ -4700,7 +4691,8 @@
   "7208b45268": 1796387896.8773556,
   "41aca0f78d": 1796389685.2202485,
   "639172332f": 1796393288.8075678,
-  "c201aa73c5": 1796396895.5557926
+  "c201aa73c5": 1796396895.5557926,
+  "9511ce0bfa": 1796400456.8261964
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4731,40 +4723,16 @@
   "348a4881b4": 1,
   "f7ee0c4e33": 1,
   "f9b4437e46": 1,
-  "a1741b3ad7": 1
+  "a1741b3ad7": 1,
+  "80169f7201": 1,
+  "746add46e2": 1,
+  "5979617f0f": 1,
+  "9b0829ad1c": 1,
+  "0629a5f8eb": 1,
+  "b660895133": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "trabalho burocrático tá na corda bamba há tempos kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "autoatendimento chegou com tudo para acelerar as compras kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "a automacao digital tá vindo com tudo mesmo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "tecnologia chegando forte para mudar o trânsito",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "seria o sonho de consumo de qualquer eleitor kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "comer sem enrolação é bom demais",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "quem tá no escritório que lute para sobreviver às planilhas kkk",
    "p": "ressalva",
@@ -4884,6 +4852,36 @@
    "t": "pediu dinheiro logo? já vi, mas não é meu estilo kkk",
    "p": "neutra",
    "r": 2
+  },
+  {
+   "t": "Ah, conheço, parece que a gente precisa de escudo logo na primeira fala kk 😅",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Verdade, quem é normal demais dá sono kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "É, quem já diz que não tá afim já encerra a conversa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "isso é um limite muito válido, cada um sabe o que aguenta",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "isso é sinal de ansiedade, não de desistência",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "Concordo, a burrice é comum, mas cada um tem seu tempo.",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6484,7 +6482,8 @@
    "normal manual de",
    "esse e um",
    "base firme para",
-   "dialogo limpo poupa"
+   "dialogo limpo poupa",
+   "verdade quem e"
   ],
   "18232489393334146": [
    "nossa esses videos",
@@ -6500,7 +6499,12 @@
    "entendo vc nao",
    "concordo energia ruim",
    "frieza e silencio",
-   "pediu dinheiro logo"
+   "pediu dinheiro logo",
+   "ah conheco parece",
+   "e quem ja",
+   "isso e um",
+   "isso e sinal",
+   "concordo a burrice"
   ]
  },
  "shopee_checada": "2026-12-04|1",
