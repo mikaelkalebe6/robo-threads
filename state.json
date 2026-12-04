@@ -25,35 +25,19 @@
   ],
   "feitos": [
    "08:22",
-   "09:03"
+   "09:03",
+   "09:55"
   ],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 15,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 5
+   "18138777628676214": 6
   }
  },
  "posts": [
-  {
-   "id": "18137395321684087",
-   "insp": "bc90ccda37",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: a pessoa me chama pro rolê às dez da noite e acha que eu vou descer do prédio de pijama rasgado só porque o Uber tá dando doze reais. Eu mandei no grupo que meu gato foi abduzido por um entregador do iFood e agora tô aqui comendo pão com gordura de bacon no escuro. Qual foi a mentira",
-   "quando": "2026-11-28T19:07:08.995164-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 126,
-    "likes": 2,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "17881898121632950",
    "insp": "bfb39abc85",
@@ -1099,10 +1083,17 @@
    "texto": "DÚVIDA SINCERA: qual sinal verde numa pessoa faz você pensar que essa relação tem futuro?",
    "quando": "2026-12-04T09:07:09.280954-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18232489393334146",
+   "insp": "639172332f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: como é que a gente finge que tá tudo bem no trabalho quando a vida pessoal desabou inteira?",
+   "quando": "2026-12-04T10:07:10.089208-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17969483567960136",
   "18112180103605229",
   "18078242267715793",
   "18143557840886313",
@@ -4101,10 +4092,10 @@
   "17994470835070318",
   "18095397680232471",
   "18120167219606328",
-  "17950639098363549"
+  "17950639098363549",
+  "17987762648898813"
  ],
  "hashes": [
-  "3e0a099940ba224f681180d57f067fd1",
   "93eb43c8e8444979a4dff8616aeb09eb",
   "d2072a8279c3867dcce2bfd49ace24f3",
   "a5e7ae27d7a4cad39a8ca8de5b25f0e6",
@@ -4303,7 +4294,8 @@
   "96f9e55cf51ab97061bfa039692e3299",
   "ac2d6d29298fbe3c22a0c324c3ba178a",
   "a32df994aa71bfe7283cdd1f4390b15c",
-  "25b3a076a3246644cf1534fb8a1b3c2d"
+  "25b3a076a3246644cf1534fb8a1b3c2d",
+  "fc38f202766e3d4862fee9bbe6f363a4"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4452,7 +4444,6 @@
   "db1e9eddc7": 1793803052.0079184,
   "35da4326cb": 1793812060.853649,
   "db72a20743": 1793830093.6415808,
-  "639172332f": 1793833650.1521714,
   "a31c102c39": 1793835454.8069456,
   "9f951d595e": 1793884092.7530274,
   "69ff1de9c3": 1793896661.0702653,
@@ -4714,7 +4705,8 @@
   "0edf5745b6": 1796341064.5117664,
   "5a9e2b25eb": 1796344654.5786426,
   "7208b45268": 1796387896.8773556,
-  "41aca0f78d": 1796389685.2202485
+  "41aca0f78d": 1796389685.2202485,
+  "639172332f": 1796393288.8075678
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4732,15 +4724,11 @@
   "71eba32fe4": 1,
   "6dd44489d9": 1,
   "cee1e80d41": 1,
-  "fd7139d847": 1
+  "fd7139d847": 1,
+  "5c6a4ec178": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "Só falta o boleto de luz de 30k pra fechar o ciclo kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "a gente aceita tanto imposto e taxa que quando assina o contrato já acha que é parte do acordo",
    "p": "concorda",
@@ -4883,6 +4871,11 @@
   },
   {
    "t": "esse é um bom sinal mesmo, pensar a dois muda tudo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "base firme para qualquer relacionamento dar certo",
    "p": "concorda",
    "r": 0
   }
@@ -6491,7 +6484,8 @@
    "filtro de saude",
    "esse encaixe leve",
    "normal manual de",
-   "esse e um"
+   "esse e um",
+   "base firme para"
   ]
  },
  "shopee_checada": "2026-12-04|1",
@@ -6805,5 +6799,7 @@
   "1eed5ab929": "2026-10-27T11:07:19.363213-04:00",
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
- "tema_hoje": "carro"
+ "tema_hoje": "carro",
+ "tendencia_data": "2026-12-04",
+ "tendencia_texto": ""
 }
