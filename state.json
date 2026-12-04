@@ -36,17 +36,18 @@
    "17:13"
   ],
   "produtos_feitos": 0,
-  "respostas": 67,
+  "respostas": 74,
   "por_post": {
    "18137630281751371": 10,
    "18085211573364549": 1,
-   "17886842262652252": 4,
+   "17886842262652252": 5,
    "18138777628676214": 12,
    "18232489393334146": 9,
-   "18117433691604777": 15,
+   "18117433691604777": 16,
    "18141558628727144": 9,
    "18444542407148336": 1,
-   "18646678042026594": 6
+   "18646678042026594": 6,
+   "18145924057626246": 5
   },
   "escondidos": 1
  },
@@ -1040,13 +1041,6 @@
   }
  ],
  "respondidos": [
-  "17965333466981453",
-  "17975883150130079",
-  "18097589276104759",
-  "18099289484188072",
-  "18089742995238897",
-  "18105879401218377",
-  "18118020548068214",
   "18079293362438333",
   "18132414742668840",
   "18192933211395051",
@@ -4039,7 +4033,14 @@
   "18353740906281520",
   "18122117683798181",
   "18061641005658267",
-  "18119981345107370"
+  "18119981345107370",
+  "18130475278904480",
+  "18120644243099354",
+  "18502995121109907",
+  "18034340585688963",
+  "18092815853296900",
+  "18112238534337408",
+  "17877298203639654"
  ],
  "hashes": [
   "cb2e376cec93f43368098dbee4247a13",
@@ -4701,7 +4702,7 @@
   "7a15ef4fc1": 1,
   "a118013d7b": 1,
   "97c0eef218": 1,
-  "5a4f6559c6": 2,
+  "5a4f6559c6": 3,
   "9ee62cc883": 1,
   "412969e010": 1,
   "a5faffde4f": 1,
@@ -4719,46 +4720,16 @@
   "18ed114420": 1,
   "2420bb9aaa": 1,
   "a49ef1a662": 1,
-  "1757b8a63e": 1,
-  "5b1cc25bbd": 1
+  "1757b8a63e": 2,
+  "5b1cc25bbd": 1,
+  "3944861d9d": 1,
+  "554296bab8": 1,
+  "0565d949a7": 1,
+  "cc5b5e5263": 1,
+  "a47fe1a1f0": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "essa fragmentacao das profissoes em niches especificos tá acontecendo em varias areas msm",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "justo, nesse ritmo até influencer de orelha de gato vai rodar kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Verdade, 8k parece justo pra Londrina, boa sacada",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "15k em Ubatuba? o aluguel da praia comeu metade kkk",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "Floripa cobra caro pela vista pro mar kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Acho que o espelho do banheiro virou nosso terapeuta kkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "Ah sinal verde quando a conversa vira oração e motivação, né 🙏",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "ser arrimo de família multiplica o custo de tudo por dez",
    "p": "concorda",
@@ -4873,6 +4844,41 @@
    "t": "criador de conteúdo vai virar peça de museu ou robô de terno kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "carneiro tem um gosto forte que exige muita coragem para disfarçar no prato",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo demais, economiza o paladar e evita sofrimento desnecessario",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "refrigerante de 2012 já tem direito a usucapião kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "pizza de sardinha é teste de fidelidade à amizade kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "galinhada tem cara de comida afetiva mas às vezes vem com alma de vingança kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "ser filho único é carregar o peso do mundo e a expectativa de toda a árvore genealógica",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, julgar uma vida inteira por dez minutos de papo é pressa demais",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6340,9 +6346,6 @@
   }
  ],
  "aberturas_post": {
-  "18102053255658833": [
-   "anteciparam o prazo"
-  ],
   "18139246753648497": [
    "exato proteger o",
    "perdeu qualquer vestigio"
@@ -6458,7 +6461,8 @@
    "dividiu a casa",
    "pesado mas honesto",
    "sorte de ouro",
-   "herdeiros legitimos de"
+   "herdeiros legitimos de",
+   "ser filho unico"
   ],
   "18138777628676214": [
    "essa paciencia toda",
@@ -6500,7 +6504,8 @@
    "concordo a burrice",
    "entendo pessoas que",
    "tentar impressionar a",
-   "essa e a"
+   "essa e a",
+   "verdade julgar uma"
   ],
   "18141558628727144": [
    "verdade 8k parece",
@@ -6523,6 +6528,13 @@
    "pesado demais a",
    "parece missao impossivel",
    "o ciclo vicioso"
+  ],
+  "18145924057626246": [
+   "carneiro tem um",
+   "justo demais economiza",
+   "refrigerante de 2012",
+   "pizza de sardinha",
+   "galinhada tem cara"
   ]
  },
  "shopee_checada": "2026-12-04|1",
