@@ -26,36 +26,20 @@
   "feitos": [
    "08:22",
    "09:03",
-   "09:55"
+   "09:55",
+   "10:58"
   ],
   "produtos_feitos": 0,
-  "respostas": 18,
+  "respostas": 20,
   "por_post": {
    "18137630281751371": 4,
    "18085211573364549": 1,
    "17886842262652252": 4,
-   "18138777628676214": 6,
-   "18232489393334146": 3
+   "18138777628676214": 7,
+   "18232489393334146": 4
   }
  },
  "posts": [
-  {
-   "id": "17881898121632950",
-   "insp": "bfb39abc85",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Pagar a conta inteira no primeiro encontro não é gentileza e nem pressão, é investimento de alto risco. O maluco te leva pra comer sushi achando que vai fechar sociedade na minha alegria e sai de lá devendo no cheque especial e repensando as escolhas de vida porque eu pedi o hot r",
-   "quando": "2026-11-28T20:07:08.498556-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 254,
-    "likes": 2,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "17898984510427599",
    "insp": "07137399ea",
@@ -1092,11 +1076,17 @@
    "texto": "DÚVIDA SINCERA: como é que a gente finge que tá tudo bem no trabalho quando a vida pessoal desabou inteira?",
    "quando": "2026-12-04T10:07:10.089208-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18117433691604777",
+   "insp": "c201aa73c5",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o que faz vocês desistirem de alguém logo na primeira conversa?",
+   "quando": "2026-12-04T11:07:09.859748-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18144892810505575",
-  "18068223374510286",
   "18192171193394139",
   "18194678281402313",
   "17903755503598048",
@@ -4094,10 +4084,11 @@
   "17987762648898813",
   "18653302702021605",
   "18028039628931876",
-  "18106382762642971"
+  "18106382762642971",
+  "18082443839720608",
+  "17977335210182200"
  ],
  "hashes": [
-  "93eb43c8e8444979a4dff8616aeb09eb",
   "d2072a8279c3867dcce2bfd49ace24f3",
   "a5e7ae27d7a4cad39a8ca8de5b25f0e6",
   "48537f34bfb19c1788501a539b2a558f",
@@ -4296,7 +4287,8 @@
   "ac2d6d29298fbe3c22a0c324c3ba178a",
   "a32df994aa71bfe7283cdd1f4390b15c",
   "25b3a076a3246644cf1534fb8a1b3c2d",
-  "fc38f202766e3d4862fee9bbe6f363a4"
+  "fc38f202766e3d4862fee9bbe6f363a4",
+  "7d6753ace06ecc63b0c609f41fe97e65"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4390,7 +4382,6 @@
   "35da8217ed": 1792759082.5340042,
   "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
-  "c201aa73c5": 1792778846.8173857,
   "876494bf5b": 1792789682.5346763,
   "ba30bb89b0": 1792805884.0814035,
   "31631bee08": 1792861687.3606534,
@@ -4707,7 +4698,8 @@
   "5a9e2b25eb": 1796344654.5786426,
   "7208b45268": 1796387896.8773556,
   "41aca0f78d": 1796389685.2202485,
-  "639172332f": 1796393288.8075678
+  "639172332f": 1796393288.8075678,
+  "c201aa73c5": 1796396895.5557926
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4728,20 +4720,12 @@
   "fd7139d847": 1,
   "5c6a4ec178": 1,
   "c432c7bcac": 1,
-  "4a37576ba0": 1
+  "4a37576ba0": 1,
+  "220d3673ae": 1,
+  "54a026b773": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "apagou todas as pistas do mapa e foi viver em sigilo total",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "investimento em acabamento que pelo menos não derrete na chuva",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "sua rotina é um testamento de resistência, o descanso virou luxo proibido",
    "p": "concorda",
@@ -4880,6 +4864,16 @@
   {
    "t": "essa é uma excelente pergunta, quem descobre o segredo precisa avisar o resto do mundo",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "É muito difícil, né? Também sinto que o coração pesa quando temos que colocar máscara no trabalho 😭",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "diálogo limpo poupa metade do estresse do dia a dia",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6484,12 +6478,14 @@
    "esse encaixe leve",
    "normal manual de",
    "esse e um",
-   "base firme para"
+   "base firme para",
+   "dialogo limpo poupa"
   ],
   "18232489393334146": [
    "nossa esses videos",
    "queria ter essa",
-   "essa e uma"
+   "essa e uma",
+   "e muito dificil"
   ]
  },
  "shopee_checada": "2026-12-04|1",
