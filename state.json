@@ -38,7 +38,7 @@
    "19:51"
   ],
   "produtos_feitos": 0,
-  "respostas": 84,
+  "respostas": 89,
   "por_post": {
    "18137630281751371": 12,
    "18085211573364549": 1,
@@ -49,8 +49,9 @@
    "18141558628727144": 9,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 10,
-   "17935131159167678": 2
+   "18145924057626246": 12,
+   "17935131159167678": 2,
+   "17958978456274691": 3
   },
   "escondidos": 1
  },
@@ -1024,11 +1025,6 @@
   }
  ],
  "respondidos": [
-  "18069899030504802",
-  "18127115569650656",
-  "18432326347197027",
-  "17930689377163507",
-  "18103498286631021",
   "18099938714531580",
   "17910412233558752",
   "18435166090151699",
@@ -4023,7 +4019,12 @@
   "17920964895491697",
   "18156692806532250",
   "18138767443743223",
-  "17927691618216729"
+  "17927691618216729",
+  "18249906865315159",
+  "18013452182783206",
+  "18144660949619828",
+  "18113583782366394",
+  "18424466914083789"
  ],
  "hashes": [
   "2cefbf3930816b68c4282be424bfce6c",
@@ -4685,7 +4686,7 @@
   "7a15ef4fc1": 1,
   "a118013d7b": 1,
   "97c0eef218": 1,
-  "5a4f6559c6": 4,
+  "5a4f6559c6": 5,
   "9ee62cc883": 1,
   "412969e010": 1,
   "a5faffde4f": 1,
@@ -4708,7 +4709,7 @@
   "3944861d9d": 1,
   "554296bab8": 1,
   "0565d949a7": 1,
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "a47fe1a1f0": 1,
   "e956d94543": 1,
   "83333a414f": 1,
@@ -4718,35 +4719,13 @@
   "32a4dddf26": 1,
   "fcb0215e34": 1,
   "1a29642058": 1,
-  "c809ed57f1": 1
+  "c809ed57f1": 1,
+  "445e744c3a": 1,
+  "b2c63071c6": 1,
+  "0aa5298414": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "Boa lista, já vejo o designer e o social mídia sendo automatizados, atenção ao caixa!",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "verdade, o filtro mental é a única defesa que temos",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa é a mais clássica de todas",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "música alta e corrida parece boa receita pra capotar na cama",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "pesado demais, a mente não descansa nunca",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "parece missão impossível mesmo, a cabeça continua a mil por hora",
    "p": "concorda",
@@ -4871,6 +4850,31 @@
    "t": "rim de porco exige uma coragem que nem todo mundo tem kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "paixão chega chutando a porta e confundindo o GPS né kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "amor exclusivo por falta de quorum",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "desse jeito o coração não aguenta o trânsito de São Paulo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Kkkkk imagina o prato sem a parte mais suculenta, só falta o molho de drama 😂",
+   "p": "concorda",
+   "r": 3
+  },
+  {
+   "t": "quem tem esse coração bom acaba comendo muita coisa curiosa por aí",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6338,14 +6342,6 @@
   }
  ],
  "aberturas_post": {
-  "17993364939087428": [
-   "saude mental agradece",
-   "ate pegar o",
-   "esse paralelo com",
-   "coragem pura de",
-   "joelho nao aguenta",
-   "alguem tinha que"
-  ],
   "18511422604097892": [
    "dois anos de"
   ],
@@ -6530,11 +6526,18 @@
    "doce de feijao",
    "fome acumulada com",
    "paladar infantil na",
-   "rim de porco"
+   "rim de porco",
+   "imagina o prato",
+   "quem tem esse"
   ],
   "17935131159167678": [
    "a pior cilada",
    "essa lembranca boa"
+  ],
+  "17958978456274691": [
+   "paixao chega chutando",
+   "amor exclusivo por",
+   "desse jeito o"
   ]
  },
  "shopee_checada": "2026-12-04|1",
