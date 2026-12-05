@@ -21,10 +21,10 @@
    "09:55"
   ],
   "produtos_feitos": 1,
-  "respostas": 32,
+  "respostas": 33,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 16,
+   "18145924057626246": 17,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -1097,7 +1097,6 @@
   }
  ],
  "respondidos": [
-  "18092782823676806",
   "18194169193402251",
   "18118751989982926",
   "17975098023138455",
@@ -4096,7 +4095,8 @@
   "17960096736292834",
   "18127631779944260",
   "18123157114957233",
-  "17978247528177553"
+  "17978247528177553",
+  "18083195978777586"
  ],
  "hashes": [
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4745,15 +4745,11 @@
   "aee299d27e": 1,
   "609ad8fc21": 1,
   "ce9f80a42b": 1,
-  "b71c265c29": 1
+  "b71c265c29": 1,
+  "ba1793bb6c": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "missão quase impossível mesmo kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "justo, esse é o tipo de pergunta sem resposta certa kkk",
    "p": "concorda",
@@ -4898,6 +4894,11 @@
    "t": "exato, o importante é fechar o pacote completo de parceria",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "dobradinha em dia de visita é teste de sobrevivência kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6592,7 +6593,8 @@
    "mistura de cinco",
    "polvo inteligente demais",
    "gravata nao perdoa",
-   "arroz de polvo"
+   "arroz de polvo",
+   "dobradinha em dia"
   ],
   "17935131159167678": [
    "a pior cilada",
