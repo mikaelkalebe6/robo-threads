@@ -24,10 +24,10 @@
    "16:21"
   ],
   "produtos_feitos": 2,
-  "respostas": 60,
+  "respostas": 62,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 33,
+   "18145924057626246": 35,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -1066,8 +1066,6 @@
   }
  ],
  "respondidos": [
-  "18152581357526742",
-  "18141375055721893",
   "17982238001907811",
   "17994794739024660",
   "17978844257918521",
@@ -4065,7 +4063,9 @@
   "18112924916626274",
   "18108269093380056",
   "18097377341659802",
-  "18141752357500063"
+  "18141752357500063",
+  "17912387817656252",
+  "17979953286172254"
  ],
  "hashes": [
   "1ff0e849393e899958127bdc6b741823",
@@ -4742,20 +4742,12 @@
   "43b4c27ff2": 1,
   "c1fc32e0b7": 1,
   "6a0b835bf6": 1,
-  "b437018fee": 1
+  "b437018fee": 1,
+  "f7ee84a8f2": 1,
+  "47f32786c6": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "continuar solteiro pelo menos evita dor de cabeça com roteiro de sexta à noite",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "exato, o importante é fechar o pacote completo de parceria",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "dobradinha em dia de visita é teste de sobrevivência kkkk",
    "p": "concorda",
@@ -4895,6 +4887,16 @@
    "t": "dobradinha exige um grau de coragem que nem todo mundo tem na mesa",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "moela exige uma mastigação de respeito que nem todo mundo tem paciência kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "café requentado de dias e o tipo de teste que afasta qualquer visita kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6602,7 +6604,9 @@
    "alergia diplomatica salva",
    "intoxicacao alimentar estraga",
    "diplomacia estomacal salva",
-   "dobradinha exige um"
+   "dobradinha exige um",
+   "moela exige uma",
+   "cafe requentado de"
   ],
   "17935131159167678": [
    "a pior cilada",
