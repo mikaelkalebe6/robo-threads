@@ -18,10 +18,10 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 7,
+  "respostas": 14,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 2,
+   "18145924057626246": 9,
    "18646678042026594": 1,
    "18141558628727144": 2,
    "18232489393334146": 1
@@ -1115,13 +1115,6 @@
   }
  ],
  "respondidos": [
-  "18107263355227095",
-  "18465190759142475",
-  "18025956035872364",
-  "18042854540821220",
-  "18120861772869123",
-  "18110336102184078",
-  "18461498314184236",
   "18103117673010006",
   "18099594167552990",
   "18128472364875966",
@@ -4114,7 +4107,14 @@
   "17956648341350830",
   "17987900585900262",
   "18148798757496827",
-  "17927086869445947"
+  "17927086869445947",
+  "17908184139606099",
+  "17999116995111103",
+  "18039001844848070",
+  "17892709137475582",
+  "18125448599070279",
+  "18025947242937507",
+  "18150136723598665"
  ],
  "hashes": [
   "4d037b1b759cdc82b45f6d4b57c23e9c",
@@ -4738,45 +4738,17 @@
   "f39b837591": 1,
   "7b98aaff80": 1,
   "e37aeab2b4": 1,
-  "073a17e904": 1
+  "073a17e904": 1,
+  "45627e387d": 1,
+  "12fefedd8e": 1,
+  "5d78b2ec3a": 1,
+  "53cdcd0518": 1,
+  "a57450a21b": 1,
+  "b1a5a07cc4": 1,
+  "cbc55f0c03": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "paladar infantil na frente de receita gourmet é prova de fogo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "rim de porco exige uma coragem que nem todo mundo tem kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "paixão chega chutando a porta e confundindo o GPS né kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "amor exclusivo por falta de quorum",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "desse jeito o coração não aguenta o trânsito de São Paulo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Kkkkk imagina o prato sem a parte mais suculenta, só falta o molho de drama 😂",
-   "p": "concorda",
-   "r": 3
-  },
-  {
-   "t": "quem tem esse coração bom acaba comendo muita coisa curiosa por aí",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "o trânsito só serve para confundir a cabeça e o coração kkk",
    "p": "concorda",
@@ -4889,6 +4861,41 @@
   },
   {
    "t": "búzios cobra caro para deixar a gente na praia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "livramento duplo, o fim do namoro e nunca mais precisar comer isso de novo kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "elogiar tanto o arroz do dia a dia para depois devolver um vinagrete impossivel e golpe baixo kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "sorte de quem nunca passou por essa prova de fogo na mesa dos outros",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse nome aí já vinha com aviso previo e a gente fingindo costume",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "nossa, isso já passa de educação, virou sobrevivência pura 😭",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "fome em visita é covardia, o prato vem parecendo amostra gratis",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "bicho exótico na mesa exige concentração total para não fazer careta",
    "p": "concorda",
    "r": 0
   }
@@ -6572,7 +6579,14 @@
    "esse leque foi",
    "pudim de queijo",
    "passar por isso",
-   "salsicha com molho"
+   "salsicha com molho",
+   "livramento duplo o",
+   "elogiar tanto o",
+   "sorte de quem",
+   "esse nome ai",
+   "nossa isso ja",
+   "fome em visita",
+   "bicho exotico na"
   ],
   "17935131159167678": [
    "a pior cilada",
