@@ -20,54 +20,23 @@
    "09:01",
    "09:55",
    "12:33",
-   "15:06"
+   "15:06",
+   "16:21"
   ],
   "produtos_feitos": 2,
-  "respostas": 52,
+  "respostas": 56,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 28,
+   "18145924057626246": 31,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
    "18114561584245355": 12,
    "17999664207048631": 2,
-   "18120590168014671": 1
+   "18120590168014671": 2
   }
  },
  "posts": [
-  {
-   "id": "18191505934418350",
-   "insp": "prod_58261620022",
-   "link": "",
-   "texto": "Cego de faca é tenso na hora do churrasco, né? Descobri esse amolador 4 em 1 que deixa tudo cortando de primeira em segundos. Olha como funciona 👀",
-   "quando": "2026-11-30T15:07:09.390065-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "58261620022",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "58261620022",
-    "nome": "Afiador De Faca Profissional Amolador 4 Em 1 Tesoura Cozinha Churrasco Ergonomico Rapido Antiderrapante Premium",
-    "offerLink": "https://s.shopee.com.br/9AQbEgVzFS",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mot67lu3i1og8d",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 46,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   },
-   "link_coment": "https://s.shopee.com.br/9AQbEgVzFS",
-   "link_em": "2026-12-01T09:07:10.948565-04:00",
-   "link_views": 0
-  },
   {
    "id": "18396974464231504",
    "insp": "34b48535d3",
@@ -1085,13 +1054,17 @@
    "formato": "fio",
    "produto": "23492920424",
    "link_coment": "https://s.shopee.com.br/2VtpGrJtaK"
+  },
+  {
+   "id": "18138417458508050",
+   "insp": "e9335aae02",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês também já mandaram mensagem dizendo que \"estavam no trânsito\" quando na verdade nem tinham achado a chave do carro?",
+   "quando": "2026-12-05T16:37:09.385499-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18118622513092294",
-  "18220559977352042",
-  "17996467533013112",
-  "18092461085185867",
   "17907194298587046",
   "18413657197089823",
   "18116760274951110",
@@ -4087,10 +4060,13 @@
   "17995214532111141",
   "17967644685250480",
   "18131088299480421",
-  "18087242315650939"
+  "18087242315650939",
+  "18081821312426200",
+  "18121583663089956",
+  "18127195999917276",
+  "18119041187150726"
  ],
  "hashes": [
-  "490f4ed1218fffc437b2d09ff2cc7cf6",
   "1ff0e849393e899958127bdc6b741823",
   "081680d45be50b32217feef9106c9b19",
   "85fec8511716f49d511af740ed95df4e",
@@ -4289,7 +4265,8 @@
   "f86f87387ff5e7b00fbaa6958e21023e",
   "22309e7014a18d2cac41a5813293934e",
   "5517493613a1c3ebc35c5af22d376453",
-  "0e4c450527fc6e92bf5a5fd7a9609ffb"
+  "0e4c450527fc6e92bf5a5fd7a9609ffb",
+  "c3eff181d22b5b7853127d3dfa811ced"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4305,7 +4282,6 @@
   "ff377f4a44": 1790960890.434097,
   "e66fb581d1": 1790964490.8074522,
   "170d280425": 1790977043.7117248,
-  "e9335aae02": 1790989648.0792394,
   "20526bb3a2": 1790993249.785394,
   "d26d8b821e": 1791032846.9219635,
   "9c1e78bb9a": 1791038248.3376563,
@@ -4700,7 +4676,8 @@
   "c77e24d709": 1796432873.0397522,
   "2c97391d6e": 1796436489.9008243,
   "36557e440f": 1796476056.482272,
-  "0de75da121": 1796488691.2782722
+  "0de75da121": 1796488691.2782722,
+  "e9335aae02": 1796503078.6427784
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4756,30 +4733,14 @@
   "91acb55b65": 1,
   "997c0ef67f": 1,
   "469f3f7beb": 1,
-  "0eb5933f5e": 1
+  "0eb5933f5e": 1,
+  "5a4f6559c6": 1,
+  "741e10c2f5": 1,
+  "dfadd3304c": 1,
+  "2532e618bc": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "sozinho também conta como economia de paciência",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "cinema e barzinho são ótimos mas exigem sair do pijama e isso pesa na decisão",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "concordo total, alternar os programas evita a famosa preguica de sexta kkk",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "cartão intacto e viajando todo fim de semana é o verdadeiro sonho brasileiro kkkk",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "variar é o segredo para a paciência durar a semana toda",
    "p": "concorda",
@@ -4909,6 +4870,26 @@
    "t": "saúde vem primeiro mesmo, melhor prevenir do que passar mal",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "esses gastos invisíveis são um perigo mesmo, o cartão assusta a gente todo mês",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "beber isso exigiu mais bravura do que enfrentar a segunda-feira",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "alergia diplomatica salva qualquer estômago kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "intoxicação alimentar estraga qualquer prato para sempre kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6614,7 +6595,10 @@
    "economia de paciencia",
    "jogar torta ruim",
    "caldo de mocoto",
-   "saude vem primeiro"
+   "saude vem primeiro",
+   "beber isso exigiu",
+   "alergia diplomatica salva",
+   "intoxicacao alimentar estraga"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6653,7 +6637,8 @@
    "escolher os dois"
   ],
   "18120590168014671": [
-   "melhor nem olhar"
+   "melhor nem olhar",
+   "esses gastos invisiveis"
   ]
  },
  "shopee_checada": "2026-12-05|1",
