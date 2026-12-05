@@ -20,13 +20,14 @@
    "09:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 22,
+  "respostas": 26,
   "por_post": {
    "17958978456274691": 1,
    "18145924057626246": 15,
    "18646678042026594": 1,
-   "18141558628727144": 4,
-   "18232489393334146": 1
+   "18141558628727144": 5,
+   "18232489393334146": 1,
+   "18114561584245355": 3
   }
  },
  "posts": [
@@ -1093,10 +1094,6 @@
   }
  ],
  "respondidos": [
-  "18145853995541627",
-  "18118216160061036",
-  "17931071667166326",
-  "18113667575325531",
   "17905082745349703",
   "18113524385113708",
   "18105651452202406",
@@ -4092,7 +4089,11 @@
   "18673093741059018",
   "18104092883432557",
   "18138976225688068",
-  "18054011642826736"
+  "18054011642826736",
+  "17911913238597736",
+  "18153916264564030",
+  "17917204569491213",
+  "18473735563186770"
  ],
  "hashes": [
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4731,30 +4732,14 @@
   "ec992a973e": 1,
   "df9f241ec1": 1,
   "f5ad5dbe50": 1,
-  "4d644c6cd9": 1
+  "4d644c6cd9": 1,
+  "c0be0433c3": 1,
+  "994164342a": 1,
+  "e6cc81d2f5": 1,
+  "d470f80b48": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "Agradeço a sinceridade, quem nunca ficou na dúvida, né?",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "focada na sobrevivência do dia seguinte, respeito muito essa escolha",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "salva tanto que a semana nem lembra mais que começou",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Verdade segunda opção vira maratona de ressaca kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Entendo, às vezes o trabalho tem aquele jeitinho que a gente nem percebe 🙏🏼",
    "p": "concorda",
@@ -4884,6 +4869,26 @@
    "t": "gravatá não perdoa ninguém e essa buchada aí é teste cardíaco disfarçado de almoço em família kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "sozinho também conta como economia de paciência",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "cinema e barzinho são ótimos mas exigem sair do pijama e isso pesa na decisão",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "concordo total, alternar os programas evita a famosa preguica de sexta kkk",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "cartão intacto e viajando todo fim de semana é o verdadeiro sonho brasileiro kkkk",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6366,10 +6371,6 @@
   }
  ],
  "aberturas_post": {
-  "18110190863203837": [
-   "o frete da",
-   "financiamento proprio disfarcado"
-  ],
   "18124116131073992": [
    "sobrevivente de guerra",
    "o cafe brasileiro"
@@ -6530,7 +6531,8 @@
    "justo esse e",
    "buzios cobra caro",
    "aluguel ta pedindo",
-   "cem mil por"
+   "cem mil por",
+   "cartao intacto e"
   ],
   "18444542407148336": [
    "quem dera ter"
@@ -6599,6 +6601,11 @@
    "salva tanto que",
    "verdade segunda opcao",
    "entendo as vezes"
+  ],
+  "18114561584245355": [
+   "sozinho tambem conta",
+   "cinema e barzinho",
+   "concordo total alternar"
   ]
  },
  "shopee_checada": "2026-12-05|1",
