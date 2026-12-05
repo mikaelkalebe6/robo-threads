@@ -22,10 +22,10 @@
    "12:33"
   ],
   "produtos_feitos": 1,
-  "respostas": 41,
+  "respostas": 42,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 21,
+   "18145924057626246": 22,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -1089,7 +1089,6 @@
   }
  ],
  "respondidos": [
-  "18118296883979488",
   "18157283392506086",
   "18082229570385040",
   "18150504703557623",
@@ -4088,7 +4087,8 @@
   "17919516069556172",
   "18122846177078360",
   "18107839481528746",
-  "17965637078998237"
+  "17965637078998237",
+  "18113664707273914"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4746,15 +4746,11 @@
   "fba4604685": 1,
   "ff71844d99": 1,
   "102fde92d6": 1,
-  "2b97d376d1": 1
+  "2b97d376d1": 1,
+  "d37ee57544": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "nossa, isso já passa de educação, virou sobrevivência pura 😭",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "fome em visita é covardia, o prato vem parecendo amostra gratis",
    "p": "concorda",
@@ -4897,6 +4893,11 @@
   },
   {
    "t": "pior tempero surpresa que inventaram kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "bacon infiltrado que vira cartilagem e susto na certa kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6594,7 +6595,8 @@
    "lasanha de berinjela",
    "estrategia boa para",
    "comida com toque",
-   "pior tempero surpresa"
+   "pior tempero surpresa",
+   "bacon infiltrado que"
   ],
   "17935131159167678": [
    "a pior cilada",
