@@ -18,10 +18,10 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 17,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 9,
+   "18145924057626246": 12,
    "18646678042026594": 1,
    "18141558628727144": 2,
    "18232489393334146": 1
@@ -1115,9 +1115,6 @@
   }
  ],
  "respondidos": [
-  "18103117673010006",
-  "18099594167552990",
-  "18128472364875966",
   "17904058857597943",
   "18118210403006134",
   "17914378392521002",
@@ -4114,7 +4111,10 @@
   "17892709137475582",
   "18125448599070279",
   "18025947242937507",
-  "18150136723598665"
+  "18150136723598665",
+  "18090429464512105",
+  "17961051714298117",
+  "18097948847673879"
  ],
  "hashes": [
   "4d037b1b759cdc82b45f6d4b57c23e9c",
@@ -4745,25 +4745,13 @@
   "53cdcd0518": 1,
   "a57450a21b": 1,
   "b1a5a07cc4": 1,
-  "cbc55f0c03": 1
+  "cbc55f0c03": 1,
+  "6c54697740": 1,
+  "3506fecc71": 1,
+  "b3dff49410": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "o trânsito só serve para confundir a cabeça e o coração kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "pelo menos o aluguel é bem ventilado kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "quatro copos de água já e hidratação de atleta depois de prova kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "strogonoff de coração no ensino medio e teste de amizade kkk",
    "p": "concorda",
@@ -4896,6 +4884,21 @@
   },
   {
    "t": "bicho exótico na mesa exige concentração total para não fazer careta",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "faisão de receita de família é prova de paciência em nível avançado kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "dinheiro na conta não é atestado de bom gosto na cozinha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "lista longa e definitiva, quem tem restrição assim já vai blindado para qualquer jantar",
    "p": "concorda",
    "r": 0
   }
@@ -6586,7 +6589,10 @@
    "esse nome ai",
    "nossa isso ja",
    "fome em visita",
-   "bicho exotico na"
+   "bicho exotico na",
+   "faisao de receita",
+   "dinheiro na conta",
+   "lista longa e"
   ],
   "17935131159167678": [
    "a pior cilada",
