@@ -23,10 +23,10 @@
    "15:06"
   ],
   "produtos_feitos": 2,
-  "respostas": 51,
+  "respostas": 52,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 27,
+   "18145924057626246": 28,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -1054,14 +1054,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "22694227037",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "22694227037",
     "nome": "Revitalizador De Plástico Automotivo Matrix Cera Moto E Carro Para Choque Original",
     "offerLink": "https://s.shopee.com.br/2LaP4YKWvJ",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/2LaP4YKWvJ",
+   "link_em": "2026-12-05T16:07:14.978195-04:00",
+   "link_views": 0
   },
   {
    "id": "17999664207048631",
@@ -1085,7 +1088,6 @@
   }
  ],
  "respondidos": [
-  "18117944615003846",
   "18118622513092294",
   "18220559977352042",
   "17996467533013112",
@@ -4084,7 +4086,8 @@
   "18002979135111056",
   "17995214532111141",
   "17967644685250480",
-  "18131088299480421"
+  "18131088299480421",
+  "18087242315650939"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4752,15 +4755,11 @@
   "be1d0edf46": 1,
   "91acb55b65": 1,
   "997c0ef67f": 1,
-  "469f3f7beb": 1
+  "469f3f7beb": 1,
+  "0eb5933f5e": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "gravatá não perdoa ninguém e essa buchada aí é teste cardíaco disfarçado de almoço em família kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "sozinho também conta como economia de paciência",
    "p": "concorda",
@@ -4905,6 +4904,11 @@
    "t": "caldo de mocotó com brinde indesejado e a planta aguentando tudo kkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "saúde vem primeiro mesmo, melhor prevenir do que passar mal",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5667,6 +5671,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-05T07:07:08.932497-04:00"
+  },
+  "18203099344389722": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-05T16:07:14.978195-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6604,7 +6613,8 @@
    "ver a cabeca",
    "economia de paciencia",
    "jogar torta ruim",
-   "caldo de mocoto"
+   "caldo de mocoto",
+   "saude vem primeiro"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6810,7 +6820,7 @@
   "23198658411": "2026-11-01T13:07:08.715113-04:00",
   "14448900266": "2026-10-16T21:37:07.021297-04:00",
   "18599879164": "2026-11-01T10:07:09.481070-04:00",
-  "22694227037": "2026-12-05T10:07:09.547016-04:00",
+  "22694227037": "2026-12-05T16:07:14.978195-04:00",
   "14065340258": "2026-10-17T15:37:07.980428-04:00",
   "58255737985": "2026-11-04T12:37:08.343067-04:00",
   "58254074073": "2026-11-05T07:07:09.689824-04:00",
