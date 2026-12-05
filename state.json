@@ -17,38 +17,21 @@
    "18:57"
   ],
   "feitos": [
-   "09:01"
+   "09:01",
+   "09:55"
   ],
-  "produtos_feitos": 0,
-  "respostas": 26,
+  "produtos_feitos": 1,
+  "respostas": 30,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 15,
+   "18145924057626246": 16,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 3
+   "18114561584245355": 6
   }
  },
  "posts": [
-  {
-   "id": "18139246753648497",
-   "insp": "0127d41120",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: qual o limite ético de usar IA pra responder meu ex fingindo que tô digitando chorando há três horas",
-   "quando": "2026-11-30T11:37:08.985880-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 375,
-    "likes": 2,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   }
-  },
   {
    "id": "18121410472794580",
    "insp": "4322eb9d04",
@@ -1091,13 +1074,29 @@
    "texto": "DÚVIDA SINCERA: videogame em dupla no sofá numa sexta à noite ainda é o melhor date que existe ou vocês preferem gastar dinheiro e paciência saindo de casa?",
    "quando": "2026-12-05T09:07:09.075154-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17872743837658940",
+   "insp": "prod_22694227037",
+   "link": "",
+   "texto": "#publi\nPlástico do carro ficando esbranquiçado dá uma agonia danada, né? 😂 Descobri esse revitalizador que deixa o parachoque com cara de novo rapidinho. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-05T10:07:09.547016-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "22694227037",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "22694227037",
+    "nome": "Revitalizador De Plástico Automotivo Matrix Cera Moto E Carro Para Choque Original",
+    "offerLink": "https://s.shopee.com.br/2LaP4YKWvJ",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
-  "17905082745349703",
-  "18113524385113708",
-  "18105651452202406",
-  "18338793706279523",
   "18095243645655750",
   "17873243970650048",
   "18092782823676806",
@@ -4093,7 +4092,11 @@
   "17911913238597736",
   "18153916264564030",
   "17917204569491213",
-  "18473735563186770"
+  "18473735563186770",
+  "18659393560018787",
+  "17959814289312553",
+  "17960096736292834",
+  "18127631779944260"
  ],
  "hashes": [
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4736,30 +4739,14 @@
   "c0be0433c3": 1,
   "994164342a": 1,
   "e6cc81d2f5": 1,
-  "d470f80b48": 1
+  "d470f80b48": 1,
+  "3480baffd5": 1,
+  "1757b8a63e": 1,
+  "aee299d27e": 1,
+  "609ad8fc21": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "Entendo, às vezes o trabalho tem aquele jeitinho que a gente nem percebe 🙏🏼",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "corpo cansado e mente em modo avião, já anotei essa dica",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esse leque foi o seu passe de mágica para a vergonha sumir, kkk",
-   "p": "neutra",
-   "r": 1
-  },
-  {
-   "t": "Pudim de queijo? Que drama, hein 😭",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "pelo menos no transito a gente só perde tempo e não o juizo kkk",
    "p": "concorda",
@@ -4889,6 +4876,26 @@
    "t": "cartão intacto e viajando todo fim de semana é o verdadeiro sonho brasileiro kkkk",
    "p": "ressalva",
    "r": 0
+  },
+  {
+   "t": "variar é o segredo para a paciência durar a semana toda",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia de energia e zero fila para entrar na diversão",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "procurando com muito carinho onde assino essa peticao",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "arroz de polvo tem cara de armadilha gourmet pra testar a paciência de convidado kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6582,7 +6589,8 @@
    "lista longa e",
    "mistura de cinco",
    "polvo inteligente demais",
-   "gravata nao perdoa"
+   "gravata nao perdoa",
+   "arroz de polvo"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6605,7 +6613,10 @@
   "18114561584245355": [
    "sozinho tambem conta",
    "cinema e barzinho",
-   "concordo total alternar"
+   "concordo total alternar",
+   "variar e o",
+   "economia de energia",
+   "procurando com muito"
   ]
  },
  "shopee_checada": "2026-12-05|1",
@@ -6772,7 +6783,7 @@
   "23198658411": "2026-11-01T13:07:08.715113-04:00",
   "14448900266": "2026-10-16T21:37:07.021297-04:00",
   "18599879164": "2026-11-01T10:07:09.481070-04:00",
-  "22694227037": "2026-11-19T10:07:16.091626-04:00",
+  "22694227037": "2026-12-05T10:07:09.547016-04:00",
   "14065340258": "2026-10-17T15:37:07.980428-04:00",
   "58255737985": "2026-11-04T12:37:08.343067-04:00",
   "58254074073": "2026-11-05T07:07:09.689824-04:00",
