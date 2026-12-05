@@ -36,12 +36,13 @@
    "17:13",
    "18:43",
    "19:51",
-   "21:03"
+   "21:03",
+   "21:55"
   ],
   "produtos_feitos": 0,
-  "respostas": 95,
+  "respostas": 98,
   "por_post": {
-   "18137630281751371": 12,
+   "18137630281751371": 13,
    "18085211573364549": 1,
    "17886842262652252": 5,
    "18138777628676214": 12,
@@ -50,31 +51,13 @@
    "18141558628727144": 10,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 16,
+   "18145924057626246": 17,
    "17935131159167678": 2,
-   "17958978456274691": 4
+   "17958978456274691": 5
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18102053255658833",
-   "insp": "875bf2eafc",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: depois dos 30 a lombar de vocês também vem com a opção de fábrica \"configurada para travar ao pegar uma caneta no chão\" ou o meu boleto veio com defeito?",
-   "quando": "2026-11-30T09:37:09.434083-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 105,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "18205272469344677",
    "insp": "prod_58252352902",
@@ -1013,12 +996,17 @@
    "texto": "ME CONTA: conheci meu namorado na firma porque a gente dividia o mesmo ódio pela planilha de fechamento do mês. Como foi que você conheceu a pessoa que está com você hoje?",
    "quando": "2026-12-04T21:07:08.265674-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17920218498500478",
+   "insp": "2c97391d6e",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: ir pro barzinho tomar uma cerveja depois do trabalho realmente salva a semana de vocês ou o cansaço do dia seguinte não compensa?",
+   "quando": "2026-12-04T22:07:07.846447-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18126637651889063",
-  "18011986307976210",
-  "17964577557202870",
   "18169768666475432",
   "18154040368523381",
   "18105749888109228",
@@ -4015,10 +4003,12 @@
   "18181207411451039",
   "18441260737195890",
   "18038075696672549",
-  "18186151552382332"
+  "18186151552382332",
+  "18035229950683723",
+  "17929576878199870",
+  "18012655668006203"
  ],
  "hashes": [
-  "54e9e436805f0ac9b44cbbd4f6ab29ce",
   "4d037b1b759cdc82b45f6d4b57c23e9c",
   "0a5e1b9b96327616709bd81a6f07ddab",
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4217,7 +4207,8 @@
   "5baee83b6f4b86cc483b13236a02748e",
   "141991ac71d8afe5c5497271154b5579",
   "e39f70f0e39fac0e5fe0709f761237fa",
-  "f86f87387ff5e7b00fbaa6958e21023e"
+  "f86f87387ff5e7b00fbaa6958e21023e",
+  "22309e7014a18d2cac41a5813293934e"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4276,7 +4267,6 @@
   "30e1771c4d": 1792172245.717424,
   "993899e22c": 1792264088.3358436,
   "36557e440f": 1792273052.9622602,
-  "2c97391d6e": 1792274863.0839956,
   "f4861a96cb": 1792278445.6304848,
   "b8060c0c5a": 1792285646.3168828,
   "92d6999031": 1792330647.7168002,
@@ -4628,7 +4618,8 @@
   "9a79b11d92": 1796420291.075985,
   "c5cc27e19f": 1796425685.8981693,
   "383fb2ad25": 1796429290.8887506,
-  "c77e24d709": 1796432873.0397522
+  "c77e24d709": 1796432873.0397522,
+  "2c97391d6e": 1796436489.9008243
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4695,7 +4686,7 @@
   "18ed114420": 1,
   "2420bb9aaa": 1,
   "a49ef1a662": 1,
-  "1757b8a63e": 2,
+  "1757b8a63e": 3,
   "5b1cc25bbd": 1,
   "3944861d9d": 1,
   "554296bab8": 1,
@@ -4719,25 +4710,12 @@
   "84d04bcf67": 1,
   "6d65e8c34e": 1,
   "cfc35e6225": 1,
-  "0305dfee78": 1
+  "0305dfee78": 1,
+  "ec49880da2": 1,
+  "2db1389bae": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "o ciclo vicioso perfeito, a gente fica preso no meio dos dois sem paz",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "criador de conteúdo vai virar peça de museu ou robô de terno kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "carneiro tem um gosto forte que exige muita coragem para disfarçar no prato",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "justo demais, economiza o paladar e evita sofrimento desnecessario",
    "p": "concorda",
@@ -4870,6 +4848,21 @@
   },
   {
    "t": "Que alívio, ninguém merece aquele drama de prato sem graça",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "cada dia a gente escolhe uma opção diferente para tentar entender",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "exato, o que dá pra automatizar já tem data de validade",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Agradeço a sinceridade, quem nunca ficou na dúvida, né?",
    "p": "concorda",
    "r": 0
   }
@@ -6438,7 +6431,8 @@
    "politico decidir acabar",
    "criador de conteudo",
    "com a inteligencia",
-   "esse tem vaga"
+   "esse tem vaga",
+   "exato o que"
   ],
   "17886842262652252": [
    "dividiu a casa",
@@ -6530,7 +6524,8 @@
    "quatro copos de",
    "strogonoff de coracao",
    "comida gelada que",
-   "que alivio ninguem"
+   "que alivio ninguem",
+   "agradeco a sinceridade"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6540,7 +6535,8 @@
    "paixao chega chutando",
    "amor exclusivo por",
    "desse jeito o",
-   "o transito so"
+   "o transito so",
+   "cada dia a"
   ]
  },
  "shopee_checada": "2026-12-04|1",
