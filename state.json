@@ -35,10 +35,11 @@
    "15:59",
    "17:13",
    "18:43",
-   "19:51"
+   "19:51",
+   "21:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 89,
+  "respostas": 94,
   "por_post": {
    "18137630281751371": 12,
    "18085211573364549": 1,
@@ -46,34 +47,16 @@
    "18138777628676214": 12,
    "18232489393334146": 9,
    "18117433691604777": 16,
-   "18141558628727144": 9,
+   "18141558628727144": 10,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 12,
+   "18145924057626246": 15,
    "17935131159167678": 2,
-   "17958978456274691": 3
+   "17958978456274691": 4
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "17986787375897560",
-   "insp": "bf83cca91b",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: o chefe precisa fazer concurso pra ver quem aguenta mais a nossa vontade de empurrar ele da escada ou o salário que cai pingando já tem que vir com adicional de insalubridade emocional?",
-   "quando": "2026-11-30T08:37:09.002565-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 22,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   }
-  },
   {
    "id": "18102053255658833",
    "insp": "875bf2eafc",
@@ -1022,14 +1005,17 @@
    "texto": "DÚVIDA SINCERA: amor à primeira vista existe de verdade ou a gente só confunde tudo quando cruza com alguém bonito no trânsito?",
    "quando": "2026-12-04T20:07:08.176521-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17998179032847706",
+   "insp": "c77e24d709",
+   "link": "",
+   "texto": "ME CONTA: conheci meu namorado na firma porque a gente dividia o mesmo ódio pela planilha de fechamento do mês. Como foi que você conheceu a pessoa que está com você hoje?",
+   "quando": "2026-12-04T21:07:08.265674-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18099938714531580",
-  "17910412233558752",
-  "18435166090151699",
-  "17948736906306943",
-  "18134099773581683",
   "18182228032426676",
   "18126637651889063",
   "18011986307976210",
@@ -4024,10 +4010,14 @@
   "18013452182783206",
   "18144660949619828",
   "18113583782366394",
-  "18424466914083789"
+  "18424466914083789",
+  "18195070411411381",
+  "17920765347552092",
+  "18181207411451039",
+  "18441260737195890",
+  "18038075696672549"
  ],
  "hashes": [
-  "2cefbf3930816b68c4282be424bfce6c",
   "54e9e436805f0ac9b44cbbd4f6ab29ce",
   "4d037b1b759cdc82b45f6d4b57c23e9c",
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4226,7 +4216,8 @@
   "6216221d51586090e6cb7e3f1aa9388b",
   "5baee83b6f4b86cc483b13236a02748e",
   "141991ac71d8afe5c5497271154b5579",
-  "e39f70f0e39fac0e5fe0709f761237fa"
+  "e39f70f0e39fac0e5fe0709f761237fa",
+  "f86f87387ff5e7b00fbaa6958e21023e"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4461,7 +4452,6 @@
   "9dfc1777fa": 1794755287.134633,
   "c73aca2192": 1794758886.6755836,
   "9ff7d269b6": 1794762489.1846814,
-  "c77e24d709": 1794764263.1120522,
   "db597fa355": 1794773294.2520335,
   "fb72b5075b": 1794782292.5138488,
   "3d5b6c562f": 1794784094.3589349,
@@ -4637,7 +4627,8 @@
   "3394e0a232": 1796414892.0849087,
   "9a79b11d92": 1796420291.075985,
   "c5cc27e19f": 1796425685.8981693,
-  "383fb2ad25": 1796429290.8887506
+  "383fb2ad25": 1796429290.8887506,
+  "c77e24d709": 1796432873.0397522
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4722,35 +4713,15 @@
   "c809ed57f1": 1,
   "445e744c3a": 1,
   "b2c63071c6": 1,
-  "0aa5298414": 1
+  "0aa5298414": 1,
+  "5927610be2": 1,
+  "9b04070464": 1,
+  "84d04bcf67": 1,
+  "6d65e8c34e": 1,
+  "cfc35e6225": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "parece missão impossível mesmo, a cabeça continua a mil por hora",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "cidade linda mas o custo de vida assusta",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "político decidir acabar com privilégio é pedir milagre para Papai Noel",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "quem cuida de bicho assim já ganha muitos pontos logo de cara",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "torcer pro fluminense é teste de resiliência logo cedo kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "transparência poupa um tempo precioso de adivinhação",
    "p": "concorda",
@@ -4875,6 +4846,31 @@
    "t": "quem tem esse coração bom acaba comendo muita coisa curiosa por aí",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o trânsito só serve para confundir a cabeça e o coração kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "pelo menos o aluguel é bem ventilado kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "quatro copos de água já e hidratação de atleta depois de prova kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "strogonoff de coração no ensino medio e teste de amizade kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "comida gelada que parece de geladeira de hospital é teste para qualquer convidado kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6502,7 +6498,8 @@
    "com esse valor",
    "filho em sao",
    "7k pra lavinia",
-   "cidade linda mas"
+   "cidade linda mas",
+   "pelo menos o"
   ],
   "18444542407148336": [
    "quem dera ter"
@@ -6528,7 +6525,10 @@
    "paladar infantil na",
    "rim de porco",
    "imagina o prato",
-   "quem tem esse"
+   "quem tem esse",
+   "quatro copos de",
+   "strogonoff de coracao",
+   "comida gelada que"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6537,7 +6537,8 @@
   "17958978456274691": [
    "paixao chega chutando",
    "amor exclusivo por",
-   "desse jeito o"
+   "desse jeito o",
+   "o transito so"
   ]
  },
  "shopee_checada": "2026-12-04|1",
