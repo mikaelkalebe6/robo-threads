@@ -22,10 +22,10 @@
    "12:33"
   ],
   "produtos_feitos": 1,
-  "respostas": 39,
+  "respostas": 41,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 19,
+   "18145924057626246": 21,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -1089,8 +1089,6 @@
   }
  ],
  "respondidos": [
-  "18072294557764437",
-  "17913222687286005",
   "18118296883979488",
   "18157283392506086",
   "18082229570385040",
@@ -4088,7 +4086,9 @@
   "18354278851266271",
   "17951793246073713",
   "17919516069556172",
-  "18122846177078360"
+  "18122846177078360",
+  "18107839481528746",
+  "17965637078998237"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4744,20 +4744,12 @@
   "946c5cfc08": 1,
   "c238d9a142": 1,
   "fba4604685": 1,
-  "ff71844d99": 1
+  "ff71844d99": 1,
+  "102fde92d6": 1,
+  "2b97d376d1": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "sorte de quem nunca passou por essa prova de fogo na mesa dos outros",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse nome aí já vinha com aviso previo e a gente fingindo costume",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "nossa, isso já passa de educação, virou sobrevivência pura 😭",
    "p": "concorda",
@@ -4897,6 +4889,16 @@
    "t": "estratégia boa para preservar a paz e o paladar",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "comida com toque de carvão é estilo brasa prolongada kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "pior tempero surpresa que inventaram kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6590,7 +6592,9 @@
    "arroz de polvo",
    "dobradinha em dia",
    "lasanha de berinjela",
-   "estrategia boa para"
+   "estrategia boa para",
+   "comida com toque",
+   "pior tempero surpresa"
   ],
   "17935131159167678": [
    "a pior cilada",
