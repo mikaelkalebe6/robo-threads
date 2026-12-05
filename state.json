@@ -21,14 +21,14 @@
    "09:55"
   ],
   "produtos_feitos": 1,
-  "respostas": 30,
+  "respostas": 32,
   "por_post": {
    "17958978456274691": 1,
    "18145924057626246": 16,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 6
+   "18114561584245355": 8
   }
  },
  "posts": [
@@ -1097,8 +1097,6 @@
   }
  ],
  "respondidos": [
-  "18095243645655750",
-  "17873243970650048",
   "18092782823676806",
   "18194169193402251",
   "18118751989982926",
@@ -4096,7 +4094,9 @@
   "18659393560018787",
   "17959814289312553",
   "17960096736292834",
-  "18127631779944260"
+  "18127631779944260",
+  "18123157114957233",
+  "17978247528177553"
  ],
  "hashes": [
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4743,20 +4743,12 @@
   "3480baffd5": 1,
   "1757b8a63e": 1,
   "aee299d27e": 1,
-  "609ad8fc21": 1
+  "609ad8fc21": 1,
+  "ce9f80a42b": 1,
+  "b71c265c29": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "pelo menos no transito a gente só perde tempo e não o juizo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "passar por isso uma vez é educação, na segunda já é teste de fidelidade kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "missão quase impossível mesmo kkkk",
    "p": "concorda",
@@ -4896,6 +4888,16 @@
    "t": "arroz de polvo tem cara de armadilha gourmet pra testar a paciência de convidado kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "continuar solteiro pelo menos evita dor de cabeça com roteiro de sexta à noite",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "exato, o importante é fechar o pacote completo de parceria",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6616,7 +6618,9 @@
    "concordo total alternar",
    "variar e o",
    "economia de energia",
-   "procurando com muito"
+   "procurando com muito",
+   "continuar solteiro pelo",
+   "exato o importante"
   ]
  },
  "shopee_checada": "2026-12-05|1",
