@@ -18,12 +18,12 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 17,
+  "respostas": 20,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 12,
+   "18145924057626246": 13,
    "18646678042026594": 1,
-   "18141558628727144": 2,
+   "18141558628727144": 4,
    "18232489393334146": 1
   }
  },
@@ -1115,9 +1115,6 @@
   }
  ],
  "respondidos": [
-  "17904058857597943",
-  "18118210403006134",
-  "17914378392521002",
   "18031562231899806",
   "18095605352406464",
   "18145853995541627",
@@ -4114,7 +4111,10 @@
   "18150136723598665",
   "18090429464512105",
   "17961051714298117",
-  "18097948847673879"
+  "18097948847673879",
+  "18084891065382733",
+  "18673093741059018",
+  "18104092883432557"
  ],
  "hashes": [
   "4d037b1b759cdc82b45f6d4b57c23e9c",
@@ -4748,25 +4748,13 @@
   "cbc55f0c03": 1,
   "6c54697740": 1,
   "3506fecc71": 1,
-  "b3dff49410": 1
+  "b3dff49410": 1,
+  "a1411b65c6": 1,
+  "ec992a973e": 1,
+  "df9f241ec1": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "strogonoff de coração no ensino medio e teste de amizade kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "comida gelada que parece de geladeira de hospital é teste para qualquer convidado kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Que alívio, ninguém merece aquele drama de prato sem graça",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "cada dia a gente escolhe uma opção diferente para tentar entender",
    "p": "concorda",
@@ -4901,6 +4889,21 @@
    "t": "lista longa e definitiva, quem tem restrição assim já vai blindado para qualquer jantar",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "aluguel tá pedindo um rim por aí",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "cem mil por mês é patrimônio de novela das nove kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "mistura de cinco queijos sem saber a procedencia e teste de sobrevivencia culinaria kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6545,7 +6548,9 @@
    "cidade linda mas",
    "pelo menos o",
    "justo esse e",
-   "buzios cobra caro"
+   "buzios cobra caro",
+   "aluguel ta pedindo",
+   "cem mil por"
   ],
   "18444542407148336": [
    "quem dera ter"
@@ -6592,7 +6597,8 @@
    "bicho exotico na",
    "faisao de receita",
    "dinheiro na conta",
-   "lista longa e"
+   "lista longa e",
+   "mistura de cinco"
   ],
   "17935131159167678": [
    "a pior cilada",
