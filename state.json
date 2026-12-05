@@ -18,38 +18,21 @@
   ],
   "feitos": [
    "09:01",
-   "09:55"
+   "09:55",
+   "12:33"
   ],
   "produtos_feitos": 1,
-  "respostas": 35,
+  "respostas": 36,
   "por_post": {
    "17958978456274691": 1,
    "18145924057626246": 18,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 9
+   "18114561584245355": 10
   }
  },
  "posts": [
-  {
-   "id": "18121410472794580",
-   "insp": "4322eb9d04",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: a pior praga do português não é a gramática, é o carioca chamar qualquer ser vivo, objeto, desgraça ou ex de cria. o cara trai a noiva com a vizinha, bota fogo no microondas e a desculpa é que o boy é cria. cria de quem, do exorcista? o caos em pessoa e a galera acha charmoso. qua",
-   "quando": "2026-11-30T13:37:09.710428-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 39,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   }
-  },
   {
    "id": "18091844141320147",
    "insp": "095d3d6cd4",
@@ -1094,10 +1077,17 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
     "campanha": ""
    }
+  },
+  {
+   "id": "17999664207048631",
+   "insp": "0de75da121",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só pode escolher um",
+   "quando": "2026-12-05T12:37:07.735939-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17975098023138455",
   "18127907170856373",
   "18128160130883325",
   "17962281867250491",
@@ -4096,10 +4086,10 @@
   "17978247528177553",
   "18083195978777586",
   "18111465497298456",
-  "18118169570112451"
+  "18118169570112451",
+  "18354278851266271"
  ],
  "hashes": [
-  "0a5e1b9b96327616709bd81a6f07ddab",
   "490f4ed1218fffc437b2d09ff2cc7cf6",
   "1ff0e849393e899958127bdc6b741823",
   "081680d45be50b32217feef9106c9b19",
@@ -4298,7 +4288,8 @@
   "e39f70f0e39fac0e5fe0709f761237fa",
   "f86f87387ff5e7b00fbaa6958e21023e",
   "22309e7014a18d2cac41a5813293934e",
-  "5517493613a1c3ebc35c5af22d376453"
+  "5517493613a1c3ebc35c5af22d376453",
+  "0e4c450527fc6e92bf5a5fd7a9609ffb"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4311,7 +4302,6 @@
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
   "f31593e501": 1790897845.9699235,
-  "0de75da121": 1790953680.934701,
   "ff377f4a44": 1790960890.434097,
   "e66fb581d1": 1790964490.8074522,
   "170d280425": 1790977043.7117248,
@@ -4709,7 +4699,8 @@
   "383fb2ad25": 1796429290.8887506,
   "c77e24d709": 1796432873.0397522,
   "2c97391d6e": 1796436489.9008243,
-  "36557e440f": 1796476056.482272
+  "36557e440f": 1796476056.482272,
+  "0de75da121": 1796488691.2782722
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4748,15 +4739,11 @@
   "b71c265c29": 1,
   "ba1793bb6c": 1,
   "a56f2cd78e": 1,
-  "3196a9d1f7": 1
+  "3196a9d1f7": 1,
+  "946c5cfc08": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "salsicha com molho branco pronto em dois pacotes juntos é teste de sobrevivência conjugal kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "búzios cobra caro para deixar a gente na praia",
    "p": "concorda",
@@ -4899,6 +4886,11 @@
   },
   {
    "t": "lasanha de berinjela parecendo sola de sapato é triste demais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "passar da fase dos primeiros encontros na rua é o verdadeiro prêmio da relação",
    "p": "concorda",
    "r": 0
   }
@@ -6626,7 +6618,8 @@
    "procurando com muito",
    "continuar solteiro pelo",
    "exato o importante",
-   "pouca gente aguenta"
+   "pouca gente aguenta",
+   "passar da fase"
   ]
  },
  "shopee_checada": "2026-12-05|1",
@@ -7049,6 +7042,6 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "dinheiro",
- "tendencia_data": "2026-12-04",
+ "tendencia_data": "2026-12-05",
  "tendencia_texto": ""
 }
