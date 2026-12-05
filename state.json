@@ -34,10 +34,11 @@
    "14:36",
    "15:59",
    "17:13",
-   "18:43"
+   "18:43",
+   "19:51"
   ],
   "produtos_feitos": 0,
-  "respostas": 80,
+  "respostas": 84,
   "por_post": {
    "18137630281751371": 12,
    "18085211573364549": 1,
@@ -48,30 +49,12 @@
    "18141558628727144": 9,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 7,
-   "17935131159167678": 1
+   "18145924057626246": 10,
+   "17935131159167678": 2
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18122323537771323",
-   "insp": "4c2ec95c55",
-   "link": "",
-   "texto": "O corno que sabe dançar forró ganha um desconto no juízo final, não é possível. O infeliz mete um dois pra lá e dois pra lá que a pessoa esquece que ele financiou um Celta em 72 vezes no nome da tia. A lábia corpórea vence qualquer boleto vencido. Vocês namorariam um pé de valsa caloteiro?",
-   "quando": "2026-11-29T19:07:15.248750-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 12,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-04"
-   },
-   "viral_chk": "2026-11-30T19:07:08.296355-04:00"
-  },
   {
    "id": "17986787375897560",
    "insp": "bf83cca91b",
@@ -1030,13 +1013,17 @@
    "texto": "DÚVIDA SINCERA: qual foi a compra que você deixou passar pra \"pensar com calma\" e se arrepende até hoje?",
    "quando": "2026-12-04T19:07:07.664135-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17958978456274691",
+   "insp": "383fb2ad25",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: amor à primeira vista existe de verdade ou a gente só confunde tudo quando cruza com alguém bonito no trânsito?",
+   "quando": "2026-12-04T20:07:08.176521-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18367226038215255",
-  "17939939421371529",
-  "18137973448618508",
-  "18132150403795083",
   "18069899030504802",
   "18127115569650656",
   "18432326347197027",
@@ -4032,10 +4019,13 @@
   "18074627150612366",
   "18193056484415993",
   "18181002874444786",
-  "17925174051459938"
+  "17925174051459938",
+  "17920964895491697",
+  "18156692806532250",
+  "18138767443743223",
+  "17927691618216729"
  ],
  "hashes": [
-  "62b6e451462ccac63acdcb6cfcb37cfb",
   "2cefbf3930816b68c4282be424bfce6c",
   "54e9e436805f0ac9b44cbbd4f6ab29ce",
   "4d037b1b759cdc82b45f6d4b57c23e9c",
@@ -4234,7 +4224,8 @@
   "f10ff9de72d3ef5416f082d19becdcb8",
   "6216221d51586090e6cb7e3f1aa9388b",
   "5baee83b6f4b86cc483b13236a02748e",
-  "141991ac71d8afe5c5497271154b5579"
+  "141991ac71d8afe5c5497271154b5579",
+  "e39f70f0e39fac0e5fe0709f761237fa"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4491,7 +4482,6 @@
   "7733a769d4": 1794938847.3666458,
   "d1e2f3c049": 1794955096.081281,
   "40b922d817": 1795005469.4103384,
-  "383fb2ad25": 1795007252.4071724,
   "95c7572ca7": 1795016266.9344811,
   "77b88ec144": 1795021651.8070705,
   "2f5da7a997": 1795025289.3249052,
@@ -4645,7 +4635,8 @@
   "da2a07512c": 1796409457.2877905,
   "3394e0a232": 1796414892.0849087,
   "9a79b11d92": 1796420291.075985,
-  "c5cc27e19f": 1796425685.8981693
+  "c5cc27e19f": 1796425685.8981693,
+  "383fb2ad25": 1796429290.8887506
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4694,7 +4685,7 @@
   "7a15ef4fc1": 1,
   "a118013d7b": 1,
   "97c0eef218": 1,
-  "5a4f6559c6": 3,
+  "5a4f6559c6": 4,
   "9ee62cc883": 1,
   "412969e010": 1,
   "a5faffde4f": 1,
@@ -4724,30 +4715,13 @@
   "c1ec4db305": 1,
   "5f4754a6b0": 1,
   "608c52918d": 1,
-  "32a4dddf26": 1
+  "32a4dddf26": 1,
+  "fcb0215e34": 1,
+  "1a29642058": 1,
+  "c809ed57f1": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "pelo menos o corpo economiza tempo de transição",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse método é antigo mas dizem que funciona kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "filho em são paulo multiplica o boleto por três kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "7k pra Lavinia parece justo, viu? kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Boa lista, já vejo o designer e o social mídia sendo automatizados, atenção ao caixa!",
    "p": "concorda",
@@ -4877,6 +4851,26 @@
    "t": "esse tem vaga garantida no museu do caos urbano kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "essa lembrança boa junto com o chocolate perdido mexe demais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "fome acumulada com maionese quente e vagem as três da tarde é teste para qualquer santo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "paladar infantil na frente de receita gourmet é prova de fogo kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "rim de porco exige uma coragem que nem todo mundo tem kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6533,10 +6527,14 @@
    "pizza de sardinha",
    "galinhada tem cara",
    "chorar comendo e",
-   "doce de feijao"
+   "doce de feijao",
+   "fome acumulada com",
+   "paladar infantil na",
+   "rim de porco"
   ],
   "17935131159167678": [
-   "a pior cilada"
+   "a pior cilada",
+   "essa lembranca boa"
   ]
  },
  "shopee_checada": "2026-12-04|1",
