@@ -22,14 +22,15 @@
    "12:33"
   ],
   "produtos_feitos": 1,
-  "respostas": 36,
+  "respostas": 38,
   "por_post": {
    "17958978456274691": 1,
    "18145924057626246": 18,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 10
+   "18114561584245355": 10,
+   "17999664207048631": 2
   }
  },
  "posts": [
@@ -1088,8 +1089,6 @@
   }
  ],
  "respondidos": [
-  "18127907170856373",
-  "18128160130883325",
   "17962281867250491",
   "18072294557764437",
   "17913222687286005",
@@ -4087,7 +4086,9 @@
   "18083195978777586",
   "18111465497298456",
   "18118169570112451",
-  "18354278851266271"
+  "18354278851266271",
+  "17951793246073713",
+  "17919516069556172"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4740,20 +4741,12 @@
   "ba1793bb6c": 1,
   "a56f2cd78e": 1,
   "3196a9d1f7": 1,
-  "946c5cfc08": 1
+  "946c5cfc08": 1,
+  "c238d9a142": 1,
+  "fba4604685": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "búzios cobra caro para deixar a gente na praia",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "livramento duplo, o fim do namoro e nunca mais precisar comer isso de novo kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "elogiar tanto o arroz do dia a dia para depois devolver um vinagrete impossivel e golpe baixo kkk",
    "p": "concorda",
@@ -4893,6 +4886,16 @@
    "t": "passar da fase dos primeiros encontros na rua é o verdadeiro prêmio da relação",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "churrasco em casa ganha pelo conforto de não ter que correr atrás da bola kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "escolher os dois é roubar no jogo kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6375,10 +6378,6 @@
   }
  ],
  "aberturas_post": {
-  "18124116131073992": [
-   "sobrevivente de guerra",
-   "o cafe brasileiro"
-  ],
   "18135532781495365": [
    "essa categoria merece"
   ],
@@ -6620,6 +6619,10 @@
    "exato o importante",
    "pouca gente aguenta",
    "passar da fase"
+  ],
+  "17999664207048631": [
+   "churrasco em casa",
+   "escolher os dois"
   ]
  },
  "shopee_checada": "2026-12-05|1",
