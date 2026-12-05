@@ -19,39 +19,22 @@
   "feitos": [
    "09:01",
    "09:55",
-   "12:33"
+   "12:33",
+   "15:06"
   ],
-  "produtos_feitos": 1,
-  "respostas": 42,
+  "produtos_feitos": 2,
+  "respostas": 44,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 22,
+   "18145924057626246": 23,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 10,
+   "18114561584245355": 11,
    "17999664207048631": 2
   }
  },
  "posts": [
-  {
-   "id": "18091844141320147",
-   "insp": "095d3d6cd4",
-   "link": "",
-   "texto": "SEJAM SINCEROS: \n\nEle: aconteceu alguma coisa grave?\nEu: não, besteira, só um resumo rápido do meu dia.\n*áudio de 07:42*\n\nEle: você me mandou um episódio do Linha Direta? Tem introdução dramática, choro no minuto dois e você parando pra tossir e xingar a fatura do cartão.\nEu: pula pro 4:15 que é qua",
-   "quando": "2026-11-30T14:07:09.732237-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 15,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   }
-  },
   {
    "id": "18191505934418350",
    "insp": "prod_58261620022",
@@ -1086,11 +1069,21 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só pode escolher um",
    "quando": "2026-12-05T12:37:07.735939-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18120590168014671",
+   "insp": "fio_afiliado_23492920424",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quanto vocês gastam com besteira sem perceber no mês?",
+   "quando": "2026-12-05T15:07:07.900962-04:00",
+   "ia": "fio_afiliado",
+   "estrategia": "fio",
+   "formato": "fio",
+   "produto": "23492920424",
+   "link_coment": "https://s.shopee.com.br/2VtpGrJtaK"
   }
  ],
  "respondidos": [
-  "18157283392506086",
-  "18082229570385040",
   "18150504703557623",
   "18063033854787024",
   "17909670567557271",
@@ -4088,7 +4081,9 @@
   "18122846177078360",
   "18107839481528746",
   "17965637078998237",
-  "18113664707273914"
+  "18113664707273914",
+  "18165695806441831",
+  "17923613529532719"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4747,20 +4742,12 @@
   "ff71844d99": 1,
   "102fde92d6": 1,
   "2b97d376d1": 1,
-  "d37ee57544": 1
+  "d37ee57544": 1,
+  "cf19c867bb": 1,
+  "90c3fb5719": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "fome em visita é covardia, o prato vem parecendo amostra gratis",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "bicho exótico na mesa exige concentração total para não fazer careta",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "faisão de receita de família é prova de paciência em nível avançado kkkk",
    "p": "concorda",
@@ -4900,6 +4887,16 @@
    "t": "bacon infiltrado que vira cartilagem e susto na certa kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "dividir as opções é a melhor forma de sobreviver aos boletos",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "panetone com gosto de essência forte é dose para quem não gosta da fruta",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6596,7 +6593,8 @@
    "estrategia boa para",
    "comida com toque",
    "pior tempero surpresa",
-   "bacon infiltrado que"
+   "bacon infiltrado que",
+   "panetone com gosto"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6626,7 +6624,8 @@
    "continuar solteiro pelo",
    "exato o importante",
    "pouca gente aguenta",
-   "passar da fase"
+   "passar da fase",
+   "dividir as opcoes"
   ],
   "17999664207048631": [
    "churrasco em casa",
@@ -6889,7 +6888,8 @@
   "40878630024": "2026-11-24T11:07:09.724799-04:00",
   "20299662924": "2026-12-01T13:07:10.346957-04:00",
   "23395063904": "2026-12-05T07:07:08.932497-04:00",
-  "55459889327": "2026-12-05T07:07:08.932497-04:00"
+  "55459889327": "2026-12-05T07:07:08.932497-04:00",
+  "23492920424": "2026-12-05T15:07:07.900962-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7017,7 +7017,8 @@
   "fio-20261011-1",
   "fio-20261011-2",
   "fio-20261011-3",
-  "fio-20261011-4"
+  "fio-20261011-4",
+  "afiliado_2026-12-05_23492920424"
  ],
  "videos_usados": {
   "6ccf4171d8": "2026-10-12T15:07:08.795491-04:00",
