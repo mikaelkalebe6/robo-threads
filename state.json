@@ -25,17 +25,18 @@
    "18:57"
   ],
   "produtos_feitos": 3,
-  "respostas": 63,
+  "respostas": 65,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 35,
+   "18145924057626246": 36,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
    "18114561584245355": 13,
    "17999664207048631": 2,
    "18120590168014671": 2,
-   "18138417458508050": 2
+   "18138417458508050": 2,
+   "17920218498500478": 1
   }
  },
  "posts": [
@@ -1069,8 +1070,6 @@
   }
  ],
  "respondidos": [
-  "17994794739024660",
-  "17978844257918521",
   "18103094348233099",
   "17988842889080308",
   "18007779509992326",
@@ -4068,7 +4067,9 @@
   "18141752357500063",
   "17912387817656252",
   "17979953286172254",
-  "18135433475490704"
+  "18135433475490704",
+  "18136349170830471",
+  "18650726716022628"
  ],
  "hashes": [
   "1ff0e849393e899958127bdc6b741823",
@@ -4748,20 +4749,12 @@
   "b437018fee": 1,
   "f7ee84a8f2": 1,
   "47f32786c6": 1,
-  "29d636eeb3": 1
+  "29d636eeb3": 1,
+  "3b28a804a1": 1,
+  "d68a216201": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "pouca gente aguenta o tumulto da rua depois de uma semana cheia",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "lasanha de berinjela parecendo sola de sapato é triste demais",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "passar da fase dos primeiros encontros na rua é o verdadeiro prêmio da relação",
    "p": "concorda",
@@ -4901,6 +4894,16 @@
    "t": "essa combinação aí não tem erro, só falta combinar o cardápio",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "desse jeito você não descansa nunca, vai morar direto na mesa do bar kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "sobreviver a meses de fígado por pura educação é teste de resistência kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6610,7 +6613,8 @@
    "diplomacia estomacal salva",
    "dobradinha exige um",
    "moela exige uma",
-   "cafe requentado de"
+   "cafe requentado de",
+   "sobreviver a meses"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6628,7 +6632,8 @@
    "focada na sobrevivencia",
    "salva tanto que",
    "verdade segunda opcao",
-   "entendo as vezes"
+   "entendo as vezes",
+   "desse jeito voce"
   ],
   "18114561584245355": [
    "sozinho tambem conta",
