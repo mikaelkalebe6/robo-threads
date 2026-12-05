@@ -39,7 +39,7 @@
    "21:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 94,
+  "respostas": 95,
   "por_post": {
    "18137630281751371": 12,
    "18085211573364549": 1,
@@ -50,7 +50,7 @@
    "18141558628727144": 10,
    "18444542407148336": 1,
    "18646678042026594": 7,
-   "18145924057626246": 15,
+   "18145924057626246": 16,
    "17935131159167678": 2,
    "17958978456274691": 4
   },
@@ -1016,7 +1016,6 @@
   }
  ],
  "respondidos": [
-  "18182228032426676",
   "18126637651889063",
   "18011986307976210",
   "17964577557202870",
@@ -4015,7 +4014,8 @@
   "17920765347552092",
   "18181207411451039",
   "18441260737195890",
-  "18038075696672549"
+  "18038075696672549",
+  "18186151552382332"
  ],
  "hashes": [
   "54e9e436805f0ac9b44cbbd4f6ab29ce",
@@ -4718,15 +4718,11 @@
   "9b04070464": 1,
   "84d04bcf67": 1,
   "6d65e8c34e": 1,
-  "cfc35e6225": 1
+  "cfc35e6225": 1,
+  "0305dfee78": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "transparência poupa um tempo precioso de adivinhação",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "o ciclo vicioso perfeito, a gente fica preso no meio dos dois sem paz",
    "p": "concorda",
@@ -4871,6 +4867,11 @@
    "t": "comida gelada que parece de geladeira de hospital é teste para qualquer convidado kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Que alívio, ninguém merece aquele drama de prato sem graça",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6528,7 +6529,8 @@
    "quem tem esse",
    "quatro copos de",
    "strogonoff de coracao",
-   "comida gelada que"
+   "comida gelada que",
+   "que alivio ninguem"
   ],
   "17935131159167678": [
    "a pior cilada",
