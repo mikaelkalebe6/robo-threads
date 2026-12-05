@@ -16,50 +16,20 @@
    "15:06",
    "18:57"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:01"
+  ],
   "produtos_feitos": 0,
-  "respostas": 20,
+  "respostas": 22,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 13,
+   "18145924057626246": 15,
    "18646678042026594": 1,
    "18141558628727144": 4,
    "18232489393334146": 1
   }
  },
  "posts": [
-  {
-   "id": "18205272469344677",
-   "insp": "prod_58252352902",
-   "link": "",
-   "texto": "Parafusar qualquer coisa em casa sem ferramenta certa é pedir pra passar raiva, né? Descobri esse kit de pontas magnéticas que encaixam na chave elétrica e salvam demais qualquer aperto rápido. Olha como funciona na foto.",
-   "quando": "2026-11-30T10:37:11.078177-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "58252352902",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "58252352902",
-    "nome": "Kit 6 Ponta Bits Magnéticas K5 Ph2 Philips Alta Dureza e RImpactos Para Chaves Elétricas",
-    "offerLink": "https://s.shopee.com.br/9zziECKPz9",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-ml7mqp1vun7q8b",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 52,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   },
-   "link_coment": "https://s.shopee.com.br/9zziECKPz9",
-   "link_em": "2026-12-01T07:07:10.902691-04:00",
-   "link_views": 0
-  },
   {
    "id": "18139246753648497",
    "insp": "0127d41120",
@@ -1112,11 +1082,17 @@
     "shares": 0,
     "em": "2026-12-05"
    }
+  },
+  {
+   "id": "18114561584245355",
+   "insp": "36557e440f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: videogame em dupla no sofá numa sexta à noite ainda é o melhor date que existe ou vocês preferem gastar dinheiro e paciência saindo de casa?",
+   "quando": "2026-12-05T09:07:09.075154-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18031562231899806",
-  "18095605352406464",
   "18145853995541627",
   "18118216160061036",
   "17931071667166326",
@@ -4114,10 +4090,11 @@
   "18097948847673879",
   "18084891065382733",
   "18673093741059018",
-  "18104092883432557"
+  "18104092883432557",
+  "18138976225688068",
+  "18054011642826736"
  ],
  "hashes": [
-  "4d037b1b759cdc82b45f6d4b57c23e9c",
   "0a5e1b9b96327616709bd81a6f07ddab",
   "490f4ed1218fffc437b2d09ff2cc7cf6",
   "1ff0e849393e899958127bdc6b741823",
@@ -4316,7 +4293,8 @@
   "141991ac71d8afe5c5497271154b5579",
   "e39f70f0e39fac0e5fe0709f761237fa",
   "f86f87387ff5e7b00fbaa6958e21023e",
-  "22309e7014a18d2cac41a5813293934e"
+  "22309e7014a18d2cac41a5813293934e",
+  "5517493613a1c3ebc35c5af22d376453"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4374,7 +4352,6 @@
   "ee7378f2f0": 1792165044.1035805,
   "30e1771c4d": 1792172245.717424,
   "993899e22c": 1792264088.3358436,
-  "36557e440f": 1792273052.9622602,
   "f4861a96cb": 1792278445.6304848,
   "b8060c0c5a": 1792285646.3168828,
   "92d6999031": 1792330647.7168002,
@@ -4727,7 +4704,8 @@
   "c5cc27e19f": 1796425685.8981693,
   "383fb2ad25": 1796429290.8887506,
   "c77e24d709": 1796432873.0397522,
-  "2c97391d6e": 1796436489.9008243
+  "2c97391d6e": 1796436489.9008243,
+  "36557e440f": 1796476056.482272
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4751,20 +4729,12 @@
   "b3dff49410": 1,
   "a1411b65c6": 1,
   "ec992a973e": 1,
-  "df9f241ec1": 1
+  "df9f241ec1": 1,
+  "f5ad5dbe50": 1,
+  "4d644c6cd9": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "cada dia a gente escolhe uma opção diferente para tentar entender",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "exato, o que dá pra automatizar já tem data de validade",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Agradeço a sinceridade, quem nunca ficou na dúvida, né?",
    "p": "concorda",
@@ -4904,6 +4874,16 @@
    "t": "mistura de cinco queijos sem saber a procedencia e teste de sobrevivencia culinaria kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "polvo inteligente demais para acabar no prato de quem a gente conhece kkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "gravatá não perdoa ninguém e essa buchada aí é teste cardíaco disfarçado de almoço em família kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6598,7 +6578,9 @@
    "faisao de receita",
    "dinheiro na conta",
    "lista longa e",
-   "mistura de cinco"
+   "mistura de cinco",
+   "polvo inteligente demais",
+   "gravata nao perdoa"
   ],
   "17935131159167678": [
    "a pior cilada",
