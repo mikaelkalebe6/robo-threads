@@ -23,15 +23,16 @@
    "15:06"
   ],
   "produtos_feitos": 2,
-  "respostas": 44,
+  "respostas": 51,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 23,
-   "18646678042026594": 1,
+   "18145924057626246": 27,
+   "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 11,
-   "17999664207048631": 2
+   "18114561584245355": 12,
+   "17999664207048631": 2,
+   "18120590168014671": 1
   }
  },
  "posts": [
@@ -1084,13 +1085,6 @@
   }
  ],
  "respondidos": [
-  "18150504703557623",
-  "18063033854787024",
-  "17909670567557271",
-  "17913724887281569",
-  "18110115662612308",
-  "18626633401020542",
-  "18111674797872711",
   "18117944615003846",
   "18118622513092294",
   "18220559977352042",
@@ -4083,7 +4077,14 @@
   "17965637078998237",
   "18113664707273914",
   "18165695806441831",
-  "17923613529532719"
+  "17923613529532719",
+  "18095553221649046",
+  "18073649471508203",
+  "17901459423682918",
+  "18002979135111056",
+  "17995214532111141",
+  "17967644685250480",
+  "18131088299480421"
  ],
  "hashes": [
   "490f4ed1218fffc437b2d09ff2cc7cf6",
@@ -4744,45 +4745,17 @@
   "2b97d376d1": 1,
   "d37ee57544": 1,
   "cf19c867bb": 1,
-  "90c3fb5719": 1
+  "90c3fb5719": 1,
+  "050637a8c0": 1,
+  "867c27b1f0": 1,
+  "2e551afbdc": 1,
+  "be1d0edf46": 1,
+  "91acb55b65": 1,
+  "997c0ef67f": 1,
+  "469f3f7beb": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "faisão de receita de família é prova de paciência em nível avançado kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "dinheiro na conta não é atestado de bom gosto na cozinha",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "lista longa e definitiva, quem tem restrição assim já vai blindado para qualquer jantar",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "aluguel tá pedindo um rim por aí",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "cem mil por mês é patrimônio de novela das nove kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "mistura de cinco queijos sem saber a procedencia e teste de sobrevivencia culinaria kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "polvo inteligente demais para acabar no prato de quem a gente conhece kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "gravatá não perdoa ninguém e essa buchada aí é teste cardíaco disfarçado de almoço em família kkkk",
    "p": "concorda",
@@ -4897,6 +4870,41 @@
    "t": "panetone com gosto de essência forte é dose para quem não gosta da fruta",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "melhor nem olhar o extrato e fingir demência kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "som bom ajuda muito a esquecer a correria do dia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "culto de sábado à noite rende muito mais descanso pra alma 🙏🏼",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "ver a cabeça do bicho inteira na mesa é teste para qualquer convidado kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "economia de paciência e saúde mental",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "jogar torta ruim na garagem era o único protesto possível aos 13 anos kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "caldo de mocotó com brinde indesejado e a planta aguentando tudo kkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6379,9 +6387,6 @@
   }
  ],
  "aberturas_post": {
-  "18135532781495365": [
-   "essa categoria merece"
-  ],
   "18138013594775533": [
    "o mopy virou"
   ],
@@ -6550,7 +6555,8 @@
    "o ciclo vicioso",
    "a unica solucao",
    "corpo cansado e",
-   "missao quase impossivel"
+   "missao quase impossivel",
+   "som bom ajuda"
   ],
   "18145924057626246": [
    "carneiro tem um",
@@ -6594,7 +6600,11 @@
    "comida com toque",
    "pior tempero surpresa",
    "bacon infiltrado que",
-   "panetone com gosto"
+   "panetone com gosto",
+   "ver a cabeca",
+   "economia de paciencia",
+   "jogar torta ruim",
+   "caldo de mocoto"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6625,11 +6635,15 @@
    "exato o importante",
    "pouca gente aguenta",
    "passar da fase",
-   "dividir as opcoes"
+   "dividir as opcoes",
+   "culto de sabado"
   ],
   "17999664207048631": [
    "churrasco em casa",
    "escolher os dois"
+  ],
+  "18120590168014671": [
+   "melhor nem olhar"
   ]
  },
  "shopee_checada": "2026-12-05|1",
