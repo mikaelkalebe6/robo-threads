@@ -21,14 +21,14 @@
    "09:55"
   ],
   "produtos_feitos": 1,
-  "respostas": 33,
+  "respostas": 35,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 17,
+   "18145924057626246": 18,
    "18646678042026594": 1,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 8
+   "18114561584245355": 9
   }
  },
  "posts": [
@@ -1097,8 +1097,6 @@
   }
  ],
  "respondidos": [
-  "18194169193402251",
-  "18118751989982926",
   "17975098023138455",
   "18127907170856373",
   "18128160130883325",
@@ -4096,7 +4094,9 @@
   "18127631779944260",
   "18123157114957233",
   "17978247528177553",
-  "18083195978777586"
+  "18083195978777586",
+  "18111465497298456",
+  "18118169570112451"
  ],
  "hashes": [
   "0a5e1b9b96327616709bd81a6f07ddab",
@@ -4746,20 +4746,12 @@
   "609ad8fc21": 1,
   "ce9f80a42b": 1,
   "b71c265c29": 1,
-  "ba1793bb6c": 1
+  "ba1793bb6c": 1,
+  "a56f2cd78e": 1,
+  "3196a9d1f7": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "justo, esse é o tipo de pergunta sem resposta certa kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "exato, manter essa fachada o dia inteiro esgota qualquer um",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "salsicha com molho branco pronto em dois pacotes juntos é teste de sobrevivência conjugal kkkkkk",
    "p": "concorda",
@@ -4899,6 +4891,16 @@
    "t": "dobradinha em dia de visita é teste de sobrevivência kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "pouca gente aguenta o tumulto da rua depois de uma semana cheia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "lasanha de berinjela parecendo sola de sapato é triste demais",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6594,7 +6596,8 @@
    "polvo inteligente demais",
    "gravata nao perdoa",
    "arroz de polvo",
-   "dobradinha em dia"
+   "dobradinha em dia",
+   "lasanha de berinjela"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6622,7 +6625,8 @@
    "economia de energia",
    "procurando com muito",
    "continuar solteiro pelo",
-   "exato o importante"
+   "exato o importante",
+   "pouca gente aguenta"
   ]
  },
  "shopee_checada": "2026-12-05|1",
