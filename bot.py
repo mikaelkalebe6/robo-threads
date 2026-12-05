@@ -16,7 +16,7 @@ Quantidades, horarios e limites: Variables do GitHub. Sem Variable, vale o dicio
 REGRA: nao escreva numeros de configuracao neste texto nem em comentarios; eles ficam so no PADRAO
 (o log mostra 1 vez por dia a "Config em uso"). Assim nada fica desatualizado.
 """
-import os, re, json, time, random, hashlib, csv, io, unicodedata, sys, base64
+import os, re, json, time, random, hashlib, csv, io, unicodedata, sys, base64, math
 import urllib.request, urllib.parse, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
@@ -111,7 +111,8 @@ PADRAO = {
     # Modo autonomo: 1 = o robo se vira sozinho (assuntos proprios, sem planilha obrigatoria). 0 = exige planilha.
     "MODO_AUTONOMO": "1",
     # Formato DUVIDA SINCERA: chance de cada post sair nesse formato (o que mais rendeu).
-    "CHANCE_DUVIDA_SINCERA": "0.7",
+    # 0.85 desde 05/12: nos dias 03-04/12 os 4 posts de maior alcance foram DUVIDA SINCERA e os outros formatos ficaram em 37-390 views.
+    "CHANCE_DUVIDA_SINCERA": "0.85",
     # Modo afiliado: 1 = a Lorena vende como afiliada (ganchos de venda, CTA junto no dia, fio autonomo).
     # 0 = desliga so o modo afiliado (o resto do robo continua igual). Desliga com Variable MODO_AFILIADO=0.
     "MODO_AFILIADO": "1",
@@ -1497,8 +1498,10 @@ def _produto_parecido(s, agora, termos):
                     and 0 < x["preco"] <= preco_max and x["vendas"] >= vendas_min and not produto_proibido(x["nome"])
                     and not produto_usado_recente(s, x["itemId"], agora)]
             if bons:
-                x = max(bons, key=lambda y: (y["vendas"], y["nota"]))
-                log(f"Produto do tema '{termo}': {x['nome'][:60]} (nota {x['nota']}, {x['vendas']} vendas, R$ {x['preco']:.0f})")
+                # Melhor produto = maior comissao esperada por venda (preco x % comissao, pesada pela procura),
+                # mesma conta do nota_rank do cache da Shopee; antes escolhia so pelo nº de vendas.
+                x = max(bons, key=lambda y: (y["preco"] * y["comissao"] * math.log10(y["vendas"] + 1), y["vendas"]))
+                log(f"Produto do tema '{termo}': {x['nome'][:60]} (nota {x['nota']}, {x['vendas']} vendas, R$ {x['preco']:.0f}, comissao esperada R$ {x['preco'] * x['comissao']:.2f}/venda)")
                 return x, False
     if achados:
         log("Busca de produto: nada passou nem nos filtros relaxados:", ", ".join(f"{t} ({len(l)})" for t, l in achados.items()))
