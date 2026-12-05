@@ -24,16 +24,17 @@
    "16:21"
   ],
   "produtos_feitos": 2,
-  "respostas": 56,
+  "respostas": 60,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 31,
+   "18145924057626246": 33,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
    "18114561584245355": 12,
    "17999664207048631": 2,
-   "18120590168014671": 2
+   "18120590168014671": 2,
+   "18138417458508050": 2
   }
  },
  "posts": [
@@ -1065,10 +1066,6 @@
   }
  ],
  "respondidos": [
-  "17907194298587046",
-  "18413657197089823",
-  "18116760274951110",
-  "18113524886465630",
   "18152581357526742",
   "18141375055721893",
   "17982238001907811",
@@ -4064,7 +4061,11 @@
   "18081821312426200",
   "18121583663089956",
   "18127195999917276",
-  "18119041187150726"
+  "18119041187150726",
+  "18112924916626274",
+  "18108269093380056",
+  "18097377341659802",
+  "18141752357500063"
  ],
  "hashes": [
   "1ff0e849393e899958127bdc6b741823",
@@ -4737,30 +4738,14 @@
   "5a4f6559c6": 1,
   "741e10c2f5": 1,
   "dfadd3304c": 1,
-  "2532e618bc": 1
+  "2532e618bc": 1,
+  "43b4c27ff2": 1,
+  "c1fc32e0b7": 1,
+  "6a0b835bf6": 1,
+  "b437018fee": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "variar é o segredo para a paciência durar a semana toda",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "economia de energia e zero fila para entrar na diversão",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "procurando com muito carinho onde assino essa peticao",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "arroz de polvo tem cara de armadilha gourmet pra testar a paciência de convidado kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "continuar solteiro pelo menos evita dor de cabeça com roteiro de sexta à noite",
    "p": "concorda",
@@ -4890,6 +4875,26 @@
    "t": "intoxicação alimentar estraga qualquer prato para sempre kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "banho demorado é um perigo pro horário de qualquer compromisso kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "quem tem coragem de falar a verdade assim perde a chance de inventar uma novela",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "diplomacia estomacal salva vidas e evita tragédias à mesa kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "dobradinha exige um grau de coragem que nem todo mundo tem na mesa",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6377,9 +6382,6 @@
   }
  ],
  "aberturas_post": {
-  "18138013594775533": [
-   "o mopy virou"
-  ],
   "18131549215853002": [
    "quem tem paciencia",
    "diagnostico fechado com"
@@ -6598,7 +6600,9 @@
    "saude vem primeiro",
    "beber isso exigiu",
    "alergia diplomatica salva",
-   "intoxicacao alimentar estraga"
+   "intoxicacao alimentar estraga",
+   "diplomacia estomacal salva",
+   "dobradinha exige um"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6639,6 +6643,10 @@
   "18120590168014671": [
    "melhor nem olhar",
    "esses gastos invisiveis"
+  ],
+  "18138417458508050": [
+   "banho demorado e",
+   "quem tem coragem"
   ]
  },
  "shopee_checada": "2026-12-05|1",
