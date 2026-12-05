@@ -40,7 +40,7 @@
    "21:55"
   ],
   "produtos_feitos": 0,
-  "respostas": 98,
+  "respostas": 105,
   "por_post": {
    "18137630281751371": 13,
    "18085211573364549": 1,
@@ -50,10 +50,11 @@
    "18117433691604777": 16,
    "18141558628727144": 10,
    "18444542407148336": 1,
-   "18646678042026594": 7,
-   "18145924057626246": 17,
+   "18646678042026594": 8,
+   "18145924057626246": 19,
    "17935131159167678": 2,
-   "17958978456274691": 5
+   "17958978456274691": 5,
+   "17920218498500478": 4
   },
   "escondidos": 1
  },
@@ -1007,13 +1008,6 @@
   }
  ],
  "respondidos": [
-  "18169768666475432",
-  "18154040368523381",
-  "18105749888109228",
-  "18150366424545390",
-  "17995195587046512",
-  "18074606864479905",
-  "17960986475999095",
   "18095814116126859",
   "17984348172083490",
   "18114002009157267",
@@ -4006,7 +4000,14 @@
   "18186151552382332",
   "18035229950683723",
   "17929576878199870",
-  "18012655668006203"
+  "18012655668006203",
+  "18113193674526161",
+  "17914334808665992",
+  "18259078804309517",
+  "18100852202450465",
+  "18343846387260106",
+  "17976751881177444",
+  "18140730538666800"
  ],
  "hashes": [
   "4d037b1b759cdc82b45f6d4b57c23e9c",
@@ -4712,45 +4713,17 @@
   "cfc35e6225": 1,
   "0305dfee78": 1,
   "ec49880da2": 1,
-  "2db1389bae": 1
+  "2db1389bae": 1,
+  "976910eb4f": 1,
+  "55ddbbc626": 1,
+  "b212521b90": 1,
+  "cfdef63f83": 1,
+  "4e067ca12b": 1,
+  "d665ecd036": 1,
+  "d51fe742fa": 1
  },
  "reservas_checadas": "2026-12-04",
  "ultimas_respostas": [
-  {
-   "t": "justo demais, economiza o paladar e evita sofrimento desnecessario",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "refrigerante de 2012 já tem direito a usucapião kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "pizza de sardinha é teste de fidelidade à amizade kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "galinhada tem cara de comida afetiva mas às vezes vem com alma de vingança kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "ser filho único é carregar o peso do mundo e a expectativa de toda a árvore genealógica",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "verdade, julgar uma vida inteira por dez minutos de papo é pressa demais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "chorar comendo é o combo perfeito de humilhação e tristeza kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "a única solução valida e eficiente kkk",
    "p": "concorda",
@@ -4865,6 +4838,41 @@
    "t": "Agradeço a sinceridade, quem nunca ficou na dúvida, né?",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "focada na sobrevivência do dia seguinte, respeito muito essa escolha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "salva tanto que a semana nem lembra mais que começou",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Verdade segunda opção vira maratona de ressaca kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Entendo, às vezes o trabalho tem aquele jeitinho que a gente nem percebe 🙏🏼",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "corpo cansado e mente em modo avião, já anotei essa dica",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse leque foi o seu passe de mágica para a vergonha sumir, kkk",
+   "p": "neutra",
+   "r": 1
+  },
+  {
+   "t": "Pudim de queijo? Que drama, hein 😭",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6332,9 +6340,6 @@
   }
  ],
  "aberturas_post": {
-  "18511422604097892": [
-   "dois anos de"
-  ],
   "18110190863203837": [
    "o frete da",
    "financiamento proprio disfarcado"
@@ -6506,7 +6511,8 @@
    "pesado demais a",
    "parece missao impossivel",
    "o ciclo vicioso",
-   "a unica solucao"
+   "a unica solucao",
+   "corpo cansado e"
   ],
   "18145924057626246": [
    "carneiro tem um",
@@ -6525,7 +6531,9 @@
    "strogonoff de coracao",
    "comida gelada que",
    "que alivio ninguem",
-   "agradeco a sinceridade"
+   "agradeco a sinceridade",
+   "esse leque foi",
+   "pudim de queijo"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6537,6 +6545,12 @@
    "desse jeito o",
    "o transito so",
    "cada dia a"
+  ],
+  "17920218498500478": [
+   "focada na sobrevivencia",
+   "salva tanto que",
+   "verdade segunda opcao",
+   "entendo as vezes"
   ]
  },
  "shopee_checada": "2026-12-04|1",
