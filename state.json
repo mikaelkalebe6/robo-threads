@@ -24,14 +24,14 @@
    "16:21"
   ],
   "produtos_feitos": 2,
-  "respostas": 62,
+  "respostas": 63,
   "por_post": {
    "17958978456274691": 1,
    "18145924057626246": 35,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
-   "18114561584245355": 12,
+   "18114561584245355": 13,
    "17999664207048631": 2,
    "18120590168014671": 2,
    "18138417458508050": 2
@@ -1066,7 +1066,6 @@
   }
  ],
  "respondidos": [
-  "17982238001907811",
   "17994794739024660",
   "17978844257918521",
   "18103094348233099",
@@ -4065,7 +4064,8 @@
   "18097377341659802",
   "18141752357500063",
   "17912387817656252",
-  "17979953286172254"
+  "17979953286172254",
+  "18135433475490704"
  ],
  "hashes": [
   "1ff0e849393e899958127bdc6b741823",
@@ -4744,15 +4744,11 @@
   "6a0b835bf6": 1,
   "b437018fee": 1,
   "f7ee84a8f2": 1,
-  "47f32786c6": 1
+  "47f32786c6": 1,
+  "29d636eeb3": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "dobradinha em dia de visita é teste de sobrevivência kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "pouca gente aguenta o tumulto da rua depois de uma semana cheia",
    "p": "concorda",
@@ -4897,6 +4893,11 @@
    "t": "café requentado de dias e o tipo de teste que afasta qualquer visita kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "essa combinação aí não tem erro, só falta combinar o cardápio",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6638,7 +6639,8 @@
    "pouca gente aguenta",
    "passar da fase",
    "dividir as opcoes",
-   "culto de sabado"
+   "culto de sabado",
+   "essa combinacao ai"
   ],
   "17999664207048631": [
    "churrasco em casa",
