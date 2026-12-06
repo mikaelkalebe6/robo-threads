@@ -31,7 +31,8 @@
    "10:45",
    "11:29",
    "12:11",
-   "13:22"
+   "13:22",
+   "14:09"
   ],
   "produtos_feitos": 0,
   "respostas": 48,
@@ -49,23 +50,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18124116131073992",
-   "insp": "f9515d2675",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: quem toma café puro amargo de manhã cedo não é forte, é uma pessoa ferida pela vida que desconta no paladar e precisa de terapia urgente. O café tem que virar uma sobremesa aceitável perante a lei, com tanto açúcar que a colher quase trava em pé. Afinal, a vida já é um boleto venc",
-   "quando": "2026-12-01T11:07:11.570595-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 489,
-    "likes": 2,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "17970540015241388",
    "insp": "d4f6b1be43",
@@ -1050,6 +1034,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual jogo de celular vocês viciaram a ponto de passar raiva e apagar no mesmo dia?",
    "quando": "2026-12-06T13:37:09.246855-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18104690525404372",
+   "insp": "17f68f2d68",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual comida típica do seu estado o resto do Brasil simplesmente não dá o devido valor?",
+   "quando": "2026-12-06T14:37:07.801689-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4056,7 +4048,6 @@
   "18135672907877354"
  ],
  "hashes": [
-  "9d23dc77686e7f872a6f43cd0a6b76f8",
   "08994cbff28b55a24f0ac80374489c23",
   "e978884bcc836bb02b8c3082e6d220f1",
   "03765c3036d308e76d2d46fed6f624d0",
@@ -4255,7 +4246,8 @@
   "1592b813af2691b9ae33d2157b141387",
   "53e29433ad836ea005ee925929b688cd",
   "0f7b9f48b73344561467d424ed2b3d6e",
-  "7095b55397147fbe9451ea11068e8a8a"
+  "7095b55397147fbe9451ea11068e8a8a",
+  "4bf48191417d1bcbac60c7c808cb1b8a"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4319,7 +4311,6 @@
   "a998017f2f": 1792413453.4373097,
   "1918758b46": 1792420653.077342,
   "5a11d3ea8d": 1792438695.5831506,
-  "17f68f2d68": 1792449450.006739,
   "bf80c2c0a0": 1792458487.7854679,
   "87c4f84770": 1792503448.3913825,
   "693cca0994": 1792526849.6093185,
@@ -4666,7 +4657,8 @@
   "6ab249fcf7": 1796569647.3993003,
   "0c6e3aa2e9": 1796571494.4575117,
   "00e682aa73": 1796575087.8990982,
-  "239781c6f2": 1796578645.9339538
+  "239781c6f2": 1796578645.9339538,
+  "17f68f2d68": 1796582291.654048
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
