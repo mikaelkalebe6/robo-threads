@@ -32,41 +32,27 @@
    "11:29",
    "12:11",
    "13:22",
-   "14:09"
+   "14:09",
+   "14:52"
   ],
   "produtos_feitos": 0,
-  "respostas": 48,
+  "respostas": 58,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 18,
+   "18213515701365365": 19,
    "18445676707197820": 6,
    "18419377357088763": 2,
    "17891681856690478": 6,
    "18392995963226280": 5,
-   "18112534292110735": 4
+   "18112534292110735": 4,
+   "18104690525404372": 8,
+   "17917871544287090": 1
   }
  },
  "posts": [
-  {
-   "id": "17970540015241388",
-   "insp": "d4f6b1be43",
-   "link": "",
-   "texto": "Abri o app do banco hoje e achei que era perfil de ex stalkeando porque só veio rejeição e cobrança de empréstimo antigo. A minha conta tá tão magrinha que se bobear o gerente me liga só pra perguntar se eu tô comendo direito. Alguém mais coleciona notificação de boleto vencido como se fossem figuri",
-   "quando": "2026-12-01T12:37:11.351984-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 76,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18138013594775533",
    "insp": "40d9bc7aa4",
@@ -1043,19 +1029,17 @@
    "texto": "DÚVIDA SINCERA: qual comida típica do seu estado o resto do Brasil simplesmente não dá o devido valor?",
    "quando": "2026-12-06T14:37:07.801689-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18088460204530440",
+   "insp": "d8d17a2688",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual o celular dos seus sonhos e qual está no seu bolso agora?",
+   "quando": "2026-12-06T15:07:09.741368-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17928378711181840",
-  "18227916076330259",
-  "17921130486449587",
-  "17977587906134569",
-  "18100242986334469",
-  "17931104145166295",
-  "17971097610151754",
-  "17944089180360032",
-  "17904502341576177",
-  "18632245372042462",
   "17957187378256405",
   "18043926629829246",
   "18467553613144000",
@@ -4045,10 +4029,19 @@
   "18225141610343882",
   "17906657022375155",
   "18127785856919300",
-  "18135672907877354"
+  "18135672907877354",
+  "18139178128673475",
+  "18114271988185985",
+  "18079520759477594",
+  "18134937136899620",
+  "18127541326726362",
+  "18089289095325233",
+  "18080949053759400",
+  "17965681935000699",
+  "18128778373904738",
+  "17956853238341127"
  ],
  "hashes": [
-  "08994cbff28b55a24f0ac80374489c23",
   "e978884bcc836bb02b8c3082e6d220f1",
   "03765c3036d308e76d2d46fed6f624d0",
   "72b89b740e61e59a50ab565e2d903a49",
@@ -4247,7 +4240,8 @@
   "53e29433ad836ea005ee925929b688cd",
   "0f7b9f48b73344561467d424ed2b3d6e",
   "7095b55397147fbe9451ea11068e8a8a",
-  "4bf48191417d1bcbac60c7c808cb1b8a"
+  "4bf48191417d1bcbac60c7c808cb1b8a",
+  "9d933c50db2914207a02b1c7d660895a"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4479,7 +4473,6 @@
   "bc64a2ff13": 1794793096.7968543,
   "08c5fced1d": 1794839889.979296,
   "41c97f7daf": 1794843453.6286013,
-  "d8d17a2688": 1794845257.173013,
   "d3233367fd": 1794848879.5093079,
   "cadb3d9e75": 1794856058.4282978,
   "fb4677367c": 1794859696.6385975,
@@ -4658,12 +4651,13 @@
   "0c6e3aa2e9": 1796571494.4575117,
   "00e682aa73": 1796575087.8990982,
   "239781c6f2": 1796578645.9339538,
-  "17f68f2d68": 1796582291.654048
+  "17f68f2d68": 1796582291.654048,
+  "d8d17a2688": 1796584043.6336877
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-06",
-  "0af1701b18": 3,
+  "0af1701b18": 5,
   "7f77be59b0": 1,
   "beec11face": 1,
   "798dbec8d9": 1,
@@ -4707,61 +4701,18 @@
   "b058a9f610": 1,
   "139cc2c3ae": 1,
   "4bfc053d40": 1,
-  "5a4f6559c6": 1,
-  "7cd1910435": 1
+  "5a4f6559c6": 2,
+  "7cd1910435": 1,
+  "86b2680856": 1,
+  "7f9d8406be": 1,
+  "66a1e9ed57": 1,
+  "525de7cfc5": 1,
+  "48eab85c69": 1,
+  "fa4ec64ced": 1,
+  "a116866780": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "praticidade pura, resolve o problema rapidinho",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "ganha tempo precioso que a estrada nunca entrega",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Kkkkkkkkkkkkkmmmkkkkkkk na Malásia é golpe baixo demais",
-   "p": "concorda",
-   "r": 3
-  },
-  {
-   "t": "estratégia perfeita para quem quer fugir da surpresa desagradable na hora da troca",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "economia de tempo que compensa qualquer coisa kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "dividir assim faz todo o sentido dependendo do mapa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "aeroporto consegue mesmo acabar com a paz de qualquer um kkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "para quem roda o dia todo na rua o cálculo com certeza é outro mesmo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "depende muito do destino e da pressa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "atalho oficial para chegar logo sem sofrimento no caminho",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "trem fora do país é um caminho sem volta de tão bom",
    "p": "concorda",
@@ -4861,6 +4812,56 @@
    "t": "esse tem a biblioteca mais apelativa de todos os tempos",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "bolo de rolo é bom demais, merecia um fandom nacional kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "justo, aí depende do cardápio né kkk",
+   "p": "ressalva",
+   "r": 1
+  },
+  {
+   "t": "cozido bem feito com um pirão daqueles ganha o meu respeito na hora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "doce de batata doce é daqueles que a gente só conhece se alguém de lá avisa",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "cuscuz paulista é uma verdadeira caixa de surpresas kkk",
+   "p": "neutra",
+   "r": 1
+  },
+  {
+   "t": "comida com cara de que abraça o café da tarde com força",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Nossa, que delícia! Moqueca capixaba entrou na minha lista, obrigada 🙏🏻",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "essa combinação divide opiniões mas tem seus defensores fieis",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Verdade, cachorro quente de Osasco merece mais hype 😋",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "dez horas de ônibus exige uma paz de espírito que eu não tenho kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6358,16 +6359,6 @@
   }
  ],
  "aberturas_post": {
-  "18218079538362510": [
-   "o banco cobra",
-   "a cobranca de",
-   "so falta o"
-  ],
-  "18508709272100091": [
-   "tecnologia avancada so",
-   "esse vem todo",
-   "vixe condominio de"
-  ],
   "18120160832015600": [
    "caneca de 1"
   ],
@@ -6632,7 +6623,8 @@
    "trem fora do",
    "heranca maldita essa",
    "liberdade no destino",
-   "realmente o tempo"
+   "realmente o tempo",
+   "dez horas de"
   ],
   "18445676707197820": [
    "concordo parece que",
@@ -6662,6 +6654,19 @@
    "dupla de respeito",
    "esse e classico",
    "minecraft e stardew"
+  ],
+  "18104690525404372": [
+   "bolo de rolo",
+   "cozido bem feito",
+   "doce de batata",
+   "cuscuz paulista e",
+   "comida com cara",
+   "nossa que delicia",
+   "essa combinacao divide",
+   "verdade cachorro quente"
+  ],
+  "17917871544287090": [
+   "justo ai depende"
   ]
  },
  "shopee_checada": "2026-12-06|1",
