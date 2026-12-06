@@ -33,17 +33,17 @@
    "12:11"
   ],
   "produtos_feitos": 0,
-  "respostas": 40,
+  "respostas": 42,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 17,
+   "18213515701365365": 18,
    "18445676707197820": 6,
    "18419377357088763": 2,
    "17891681856690478": 5,
-   "18392995963226280": 3
+   "18392995963226280": 4
   }
  },
  "posts": [
@@ -1061,8 +1061,6 @@
   }
  ],
  "respondidos": [
-  "18162489022494054",
-  "18194507101393325",
   "18092988668186236",
   "18134973973683503",
   "18129100108712049",
@@ -4060,7 +4058,9 @@
   "18125413193063034",
   "17973188019200055",
   "18105541448407945",
-  "18024013649734417"
+  "18024013649734417",
+  "18348035059258974",
+  "17998301709067007"
  ],
  "hashes": [
   "adef2f9f6368d38572baaa1ee65f306c",
@@ -4715,20 +4715,12 @@
   "0f0735c4c5": 1,
   "69704e2689": 1,
   "9587d4288b": 1,
-  "b90d794832": 1
+  "b90d794832": 1,
+  "73826f5cc4": 1,
+  "fded0d5717": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "verdade, o preço da gasolina hoje em dia assusta mais que viagem longa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "avião ganha muito tempo mesmo quando a distância é grande",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "desse jeito o destino final vira o menor dos detalhes",
    "p": "concorda",
@@ -4866,6 +4858,16 @@
   },
   {
    "t": "liberdade no destino compensa qualquer perrengue na estrada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa tática da toalha salva vidas em noite abafada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "realmente o tempo ganho compensa demais",
    "p": "concorda",
    "r": 0
   }
@@ -6643,7 +6645,8 @@
    "atalho oficial para",
    "trem fora do",
    "heranca maldita essa",
-   "liberdade no destino"
+   "liberdade no destino",
+   "realmente o tempo"
   ],
   "18445676707197820": [
    "concordo parece que",
@@ -6663,7 +6666,8 @@
   "18392995963226280": [
    "banho gelado nessa",
    "assim fica facil",
-   "sorte de quem"
+   "sorte de quem",
+   "essa tatica da"
   ]
  },
  "shopee_checada": "2026-12-06|1",
