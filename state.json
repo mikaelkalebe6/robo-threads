@@ -25,16 +25,16 @@
    "18:57"
   ],
   "produtos_feitos": 3,
-  "respostas": 65,
+  "respostas": 67,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 36,
+   "18145924057626246": 37,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
    "18114561584245355": 13,
    "17999664207048631": 2,
-   "18120590168014671": 2,
+   "18120590168014671": 3,
    "18138417458508050": 2,
    "17920218498500478": 1
   }
@@ -1070,8 +1070,6 @@
   }
  ],
  "respondidos": [
-  "18103094348233099",
-  "17988842889080308",
   "18007779509992326",
   "18023190953712921",
   "18488295307128464",
@@ -4069,7 +4067,9 @@
   "17979953286172254",
   "18135433475490704",
   "18136349170830471",
-  "18650726716022628"
+  "18650726716022628",
+  "17970544740212214",
+  "17948154315380115"
  ],
  "hashes": [
   "1ff0e849393e899958127bdc6b741823",
@@ -4751,20 +4751,12 @@
   "47f32786c6": 1,
   "29d636eeb3": 1,
   "3b28a804a1": 1,
-  "d68a216201": 1
+  "d68a216201": 1,
+  "2f597cf855": 1,
+  "dc18f3e030": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "passar da fase dos primeiros encontros na rua é o verdadeiro prêmio da relação",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "churrasco em casa ganha pelo conforto de não ter que correr atrás da bola kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "escolher os dois é roubar no jogo kkk",
    "p": "concorda",
@@ -4904,6 +4896,16 @@
    "t": "sobreviver a meses de fígado por pura educação é teste de resistência kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "essa conta de farmácia que vende de tudo é um perigo invisível para o salário",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia de tempo e de paciência com o prato dos outros",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6614,7 +6616,8 @@
    "dobradinha exige um",
    "moela exige uma",
    "cafe requentado de",
-   "sobreviver a meses"
+   "sobreviver a meses",
+   "economia de tempo"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6656,7 +6659,8 @@
   ],
   "18120590168014671": [
    "melhor nem olhar",
-   "esses gastos invisiveis"
+   "esses gastos invisiveis",
+   "essa conta de"
   ],
   "18138417458508050": [
    "banho demorado e",
