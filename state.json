@@ -33,10 +33,11 @@
    "12:11",
    "13:22",
    "14:09",
-   "14:52"
+   "14:52",
+   "15:53"
   ],
   "produtos_feitos": 0,
-  "respostas": 65,
+  "respostas": 68,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -50,27 +51,11 @@
    "18112534292110735": 4,
    "18104690525404372": 10,
    "17917871544287090": 1,
-   "18088460204530440": 5
+   "18088460204530440": 7,
+   "17966948706249781": 1
   }
  },
  "posts": [
-  {
-   "id": "18138013594775533",
-   "insp": "40d9bc7aa4",
-   "link": "",
-   "texto": "PESSOAS QUE casam acham que a maior crise vai ser traição ou quem lava a louça mas a verdade é que o primeiro divórcio quase sai porque um comprou requeijão de marca e o outro comprou a versão industrializada que tem gosto de cal virgem e emulsificante. Quem foi o visionário na sua casa que consegui",
-   "quando": "2026-12-01T13:37:09.480328-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 347,
-    "likes": 1,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18021778364950222",
    "insp": "cbd68162a7",
@@ -1038,12 +1023,17 @@
    "texto": "DÚVIDA SINCERA: qual o celular dos seus sonhos e qual está no seu bolso agora?",
    "quando": "2026-12-06T15:07:09.741368-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18123502736066262",
+   "insp": "3d3928277d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual é aquela comida ou parada clássica que, se você não fizer logo na saída, parece que a viagem de carro nem começou?",
+   "quando": "2026-12-06T16:07:08.170121-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "17992539150022466",
-  "18118323859997956",
-  "18116931212090802",
   "18131136232755358",
   "17866178133690310",
   "17904829410353577",
@@ -4040,10 +4030,12 @@
   "18118259342173946",
   "18449335438181021",
   "18091221506528053",
-  "18644764561059530"
+  "18644764561059530",
+  "18160310911533856",
+  "18124297696962879",
+  "18356109148271676"
  ],
  "hashes": [
-  "e978884bcc836bb02b8c3082e6d220f1",
   "03765c3036d308e76d2d46fed6f624d0",
   "72b89b740e61e59a50ab565e2d903a49",
   "53f8e65d19fa624d7ba13f4de1225a96",
@@ -4242,7 +4234,8 @@
   "0f7b9f48b73344561467d424ed2b3d6e",
   "7095b55397147fbe9451ea11068e8a8a",
   "4bf48191417d1bcbac60c7c808cb1b8a",
-  "9d933c50db2914207a02b1c7d660895a"
+  "9d933c50db2914207a02b1c7d660895a",
+  "58ffed6e7e8b0eb9115463671654f9e1"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4347,7 +4340,6 @@
   "1fd8d1a0a2": 1793284700.7855046,
   "6fc3351715": 1793365691.5429385,
   "ff37b68cb2": 1793376490.7384787,
-  "3d3928277d": 1793385489.4548943,
   "7ef1d6fca0": 1793394450.0635054,
   "a323f41843": 1793398044.5965128,
   "35fc27c176": 1793399891.0611634,
@@ -4653,12 +4645,13 @@
   "00e682aa73": 1796575087.8990982,
   "239781c6f2": 1796578645.9339538,
   "17f68f2d68": 1796582291.654048,
-  "d8d17a2688": 1796584043.6336877
+  "d8d17a2688": 1796584043.6336877,
+  "3d3928277d": 1796587699.0211334
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-06",
-  "0af1701b18": 5,
+  "0af1701b18": 6,
   "7f77be59b0": 1,
   "beec11face": 1,
   "798dbec8d9": 1,
@@ -4689,7 +4682,7 @@
   "e1bf0d4578": 1,
   "385eed4dc3": 1,
   "0f8caf7a65": 1,
-  "4d50bf55b6": 1,
+  "4d50bf55b6": 2,
   "2f597cf855": 1,
   "dfeaea9787": 1,
   "0f0735c4c5": 1,
@@ -4717,25 +4710,11 @@
   "cfc3b3237f": 1,
   "da07551974": 1,
   "a4204f76a3": 1,
-  "9404573080": 1
+  "9404573080": 1,
+  "8e10340e79": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "banho gelado nessa hora é o único que traz paz de espírito",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "assim fica fácil resolver o problema do calor",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "sorte de quem está com um friozinho desses, aqui a gente tá derretendo",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "parece que o mercado ainda precisa caminhar bastante por aqui",
    "p": "concorda",
@@ -4870,6 +4849,21 @@
    "t": "feito em casa desse jeito muda de figura completamente",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o estrago é grande mas a gente continua fingindo que tá tudo bem",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo, a realidade dos boletos já toma conta de todo o resto mesmo",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "xiaomi guerreiro que vai de f é um clássico moderno kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6367,9 +6361,6 @@
   }
  ],
  "aberturas_post": {
-  "18198390040396421": [
-   "se a capivara"
-  ],
   "18117330523871059": [
    "divisao de conta"
   ],
@@ -6680,7 +6671,12 @@
    "durou bem ne",
    "sorte a sua",
    "o sonho de",
-   "o bolso sempre"
+   "o bolso sempre",
+   "justo a realidade",
+   "xiaomi guerreiro que"
+  ],
+  "17966948706249781": [
+   "o estrago e"
   ]
  },
  "shopee_checada": "2026-12-06|1",
