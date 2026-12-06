@@ -25,7 +25,8 @@
    "19:16"
   ],
   "feitos": [
-   "08:03"
+   "08:03",
+   "08:50"
   ],
   "produtos_feitos": 0,
   "respostas": 13,
@@ -38,38 +39,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17958811131337778",
-   "insp": "prod_20299662924",
-   "link": "",
-   "texto": "Treinar abdominal em casa sem prender o pé em nenhum lugar é quase impossível, né? 😂 Descobri esse suporte com ventosa que gruda no chão de verdade e dá pra ajustar a altura pra não machucar o joelho. Olha como funciona na foto 👀",
-   "quando": "2026-11-30T19:07:08.296355-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "20299662924",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "20299662924",
-    "nome": "Portátil Abdominais Ventosas Fortes 3 Ajustes | Protege Barriga/Joelhos | Casa/Academia /Resistente V2",
-    "offerLink": "https://s.shopee.com.br/6fjGG5x6Qu",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg93czpmz30ld9",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 73,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   },
-   "link_coment": "https://s.shopee.com.br/6fjGG5x6Qu",
-   "link_em": "2026-12-01T13:07:10.346957-04:00",
-   "link_views": 0
-  },
   {
    "id": "18511422604097892",
    "insp": "69415b36aa",
@@ -1110,6 +1079,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: vocês preferem viajar de carro ou de avião, mesmo sendo longe?",
    "quando": "2026-12-06T08:07:13.280589-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18445676707197820",
+   "insp": "74bdceb463",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vale a pena comprar carro elétrico no Brasil hoje ou ainda é cedo?",
+   "quando": "2026-12-06T09:07:09.189753-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4116,7 +4093,6 @@
   "18110933414209369"
  ],
  "hashes": [
-  "85fec8511716f49d511af740ed95df4e",
   "e3e8b437ef122d213798d2e9fc05cacc",
   "3cc7ef3cda2c3f271cab397d81565f9e",
   "1bc21e38a2c6ee25a12a65e0352e4e51",
@@ -4315,7 +4291,8 @@
   "0e4c450527fc6e92bf5a5fd7a9609ffb",
   "c3eff181d22b5b7853127d3dfa811ced",
   "aebb56fa7aba0e9f8c6e14749212e98c",
-  "09868ed6dbd06a76ada2a00ce56b141c"
+  "09868ed6dbd06a76ada2a00ce56b141c",
+  "c61ca657116bdebedb905b03defa648e"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4430,7 +4407,6 @@
   "35fc27c176": 1793399891.0611634,
   "7ba592d22e": 1793403484.6466517,
   "da475bd113": 1793408851.1002078,
-  "74bdceb463": 1793468270.5694325,
   "2096a4fb50": 1793471856.3255594,
   "00e682aa73": 1793479087.9723935,
   "1e650f09c7": 1793482688.9461372,
@@ -4726,7 +4702,8 @@
   "0de75da121": 1796488691.2782722,
   "e9335aae02": 1796503078.6427784,
   "fb0beb9a45": 1796522877.0976832,
-  "b69825cad0": 1796558889.4336827
+  "b69825cad0": 1796558889.4336827,
+  "74bdceb463": 1796562450.8557217
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
