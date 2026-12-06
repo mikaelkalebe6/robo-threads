@@ -26,39 +26,22 @@
   ],
   "feitos": [
    "08:03",
-   "08:50"
+   "08:50",
+   "10:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 20,
+  "respostas": 25,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 9,
-   "18445676707197820": 3,
-   "18419377357088763": 1
+   "18213515701365365": 12,
+   "18445676707197820": 4,
+   "18419377357088763": 2
   }
  },
  "posts": [
-  {
-   "id": "18511422604097892",
-   "insp": "69415b36aa",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: dá pra ser amiga de ex ou a amizade só resiste até o dia em que o infeliz compra um carro melhor que o seu e você precisa fingir que achou o painel de led bonitinho",
-   "quando": "2026-11-30T20:37:10.079591-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 40,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18657420016049819",
    "insp": "b8bafc8bd6",
@@ -1090,14 +1073,17 @@
    "texto": "DÚVIDA SINCERA: vale a pena comprar carro elétrico no Brasil hoje ou ainda é cedo?",
    "quando": "2026-12-06T09:07:09.189753-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17917871544287090",
+   "insp": "c7f375102c",
+   "link": "",
+   "texto": "Homem que cozinha bem ganha quantos pontos?\n\n[ ] Nota 10, já quero casar\n[ ] Nota 0, cozinha é o mínimo",
+   "quando": "2026-12-06T10:07:08.024587-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18115447787078227",
-  "18114234002464516",
-  "18115375988044659",
-  "17972897517168785",
-  "18126884797879125",
   "18029215559911060",
   "18168154468474660",
   "18125174620681400",
@@ -4092,10 +4078,14 @@
   "18140214103677368",
   "18037952420673077",
   "18155943412544073",
-  "18024045656767926"
+  "18024045656767926",
+  "18042109430897092",
+  "18111862031198939",
+  "18117358760145625",
+  "18650382721053125",
+  "18658409734001869"
  ],
  "hashes": [
-  "e3e8b437ef122d213798d2e9fc05cacc",
   "3cc7ef3cda2c3f271cab397d81565f9e",
   "1bc21e38a2c6ee25a12a65e0352e4e51",
   "7c7e881ea043c69be8441f671a86d604",
@@ -4294,7 +4284,8 @@
   "c3eff181d22b5b7853127d3dfa811ced",
   "aebb56fa7aba0e9f8c6e14749212e98c",
   "09868ed6dbd06a76ada2a00ce56b141c",
-  "c61ca657116bdebedb905b03defa648e"
+  "c61ca657116bdebedb905b03defa648e",
+  "b1b278e4e0705475a0d4bb3debbc64f8"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4317,7 +4308,6 @@
   "3d41eeda62": 1791117448.2717893,
   "4e6f1fb18b": 1791122845.40371,
   "5d46bb3702": 1791131871.1175742,
-  "c7f375102c": 1791160638.6544247,
   "7e797582de": 1791216456.696685,
   "de9bf80054": 1791220047.5941434,
   "2832d4baf6": 1791247069.3264678,
@@ -4705,7 +4695,8 @@
   "e9335aae02": 1796503078.6427784,
   "fb0beb9a45": 1796522877.0976832,
   "b69825cad0": 1796558889.4336827,
-  "74bdceb463": 1796562450.8557217
+  "74bdceb463": 1796562450.8557217,
+  "c7f375102c": 1796566092.053259
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4727,35 +4718,15 @@
   "a6b95b1426": 1,
   "5347d632a7": 1,
   "71e5e3541d": 1,
-  "c238d9a142": 1
+  "c238d9a142": 1,
+  "81614a11e3": 1,
+  "e44baff5fc": 1,
+  "5d9005ba46": 1,
+  "b3cc10203d": 1,
+  "0a7d56e789": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "essa combinação aí não tem erro, só falta combinar o cardápio",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "desse jeito você não descansa nunca, vai morar direto na mesa do bar kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "sobreviver a meses de fígado por pura educação é teste de resistência kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "essa conta de farmácia que vende de tudo é um perigo invisível para o salário",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "economia de tempo e de paciência com o prato dos outros",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "diplomacia infantil no almoço exige muito talento kkk",
    "p": "concorda",
@@ -4880,6 +4851,31 @@
    "t": "ganha tempo precioso que a estrada nunca entrega",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Kkkkkkkkkkkkkmmmkkkkkkk na Malásia é golpe baixo demais",
+   "p": "concorda",
+   "r": 3
+  },
+  {
+   "t": "estratégia perfeita para quem quer fugir da surpresa desagradable na hora da troca",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia de tempo que compensa qualquer coisa kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "dividir assim faz todo o sentido dependendo do mapa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "aeroporto consegue mesmo acabar com a paz de qualquer um kkk",
+   "p": "ressalva",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6653,7 +6649,8 @@
   "18419377357088763": [
    "touca de cetim",
    "esquecer protetor solar",
-   "lista pronta e"
+   "lista pronta e",
+   "na malasia e"
   ],
   "18213515701365365": [
    "otima saida pra",
@@ -6664,12 +6661,16 @@
    "aviao ganha muito",
    "desse jeito o",
    "praticidade pura resolve",
-   "ganha tempo precioso"
+   "ganha tempo precioso",
+   "economia de tempo",
+   "dividir assim faz",
+   "aeroporto consegue mesmo"
   ],
   "18445676707197820": [
    "concordo parece que",
    "esse mercado de",
-   "verdade na cidade"
+   "verdade na cidade",
+   "estrategia perfeita para"
   ]
  },
  "shopee_checada": "2026-12-06|1",
