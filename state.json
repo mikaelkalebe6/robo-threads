@@ -26,10 +26,10 @@
    "21:43"
   ],
   "produtos_feitos": 3,
-  "respostas": 70,
+  "respostas": 72,
   "por_post": {
    "17958978456274691": 1,
-   "18145924057626246": 39,
+   "18145924057626246": 40,
    "18646678042026594": 2,
    "18141558628727144": 5,
    "18232489393334146": 1,
@@ -38,7 +38,7 @@
    "18120590168014671": 3,
    "18138417458508050": 2,
    "17920218498500478": 1,
-   "18419377357088763": 1
+   "18419377357088763": 2
   }
  },
  "posts": [
@@ -1062,8 +1062,6 @@
   }
  ],
  "respondidos": [
-  "18450317872126983",
-  "17906824953568526",
   "18155992204454647",
   "18180405136429695",
   "17931562266410872",
@@ -4061,7 +4059,9 @@
   "17948154315380115",
   "18061942415567282",
   "18115421072632081",
-  "18025923869937893"
+  "18025923869937893",
+  "18649524772059570",
+  "18123365752770397"
  ],
  "hashes": [
   "081680d45be50b32217feef9106c9b19",
@@ -4748,20 +4748,12 @@
   "dc18f3e030": 1,
   "0704927b37": 1,
   "4c8e456a80": 1,
-  "879cd72917": 1
+  "879cd72917": 1,
+  "b236c604e3": 1,
+  "b651f84aac": 1
  },
  "reservas_checadas": "2026-12-05",
  "ultimas_respostas": [
-  {
-   "t": "pior tempero surpresa que inventaram kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "bacon infiltrado que vira cartilagem e susto na certa kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "dividir as opções é a melhor forma de sobreviver aos boletos",
    "p": "concorda",
@@ -4899,6 +4891,16 @@
   },
   {
    "t": "touca de cetim no ônibus e estrategia de quem viaja pronta para a foto kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esquecer protetor solar e a passagem expressa para virar um camarão humano kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "pelo menos poupou o paladar e foi direto ao ponto kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6610,7 +6612,8 @@
    "sobreviver a meses",
    "economia de tempo",
    "diplomacia infantil no",
-   "doce de melancia"
+   "doce de melancia",
+   "pelo menos poupou"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6660,7 +6663,8 @@
    "quem tem coragem"
   ],
   "18419377357088763": [
-   "touca de cetim"
+   "touca de cetim",
+   "esquecer protetor solar"
   ]
  },
  "shopee_checada": "2026-12-05|1",
