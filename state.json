@@ -35,10 +35,11 @@
    "14:09",
    "14:52",
    "15:53",
-   "17:14"
+   "17:14",
+   "18:07"
   ],
   "produtos_feitos": 0,
-  "respostas": 74,
+  "respostas": 80,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -49,32 +50,16 @@
    "18419377357088763": 2,
    "17891681856690478": 7,
    "18392995963226280": 5,
-   "18112534292110735": 4,
-   "18104690525404372": 12,
+   "18112534292110735": 5,
+   "18104690525404372": 13,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 1,
-   "18123502736066262": 1
+   "18123502736066262": 1,
+   "18141016390726486": 4
   }
  },
  "posts": [
-  {
-   "id": "18130841188959176",
-   "insp": "d97c7d9c44",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: minha avó jurava que quem guarda tem, mas hoje em dia a única coisa que eu consigo guardar com esforço é o ranço da fatura do cartão vencendo enquanto eu finjo demência olhando pro teto e pensando se pix retroativo desconta da alma.",
-   "quando": "2026-12-01T17:37:08.835230-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 20,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18135532781495365",
    "insp": "9251fb6a0d",
@@ -1024,15 +1009,17 @@
    "texto": "DÚVIDA SINCERA: qual item de bebê vocês compraram e no fim das contas nunca usaram?",
    "quando": "2026-12-06T17:37:08.974174-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18407739772167905",
+   "insp": "d25c82e639",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: homem que lava o carro sábado de manhã tá fugindo de alguma coisa em casa?",
+   "quando": "2026-12-06T18:07:09.549621-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18195616558400670",
-  "17917838496452045",
-  "18013237175972472",
-  "18108806867462743",
-  "18123594883906449",
-  "18394550362206127",
   "17976617907137349",
   "17963922567237962",
   "18129013850495121",
@@ -4026,10 +4013,15 @@
   "18086115044417680",
   "18156480469555867",
   "18166528981502131",
-  "18184602949435766"
+  "18184602949435766",
+  "18141558004660111",
+  "18136440346766229",
+  "18168346504493287",
+  "18130211777294138",
+  "18149267929720820",
+  "18145431457615531"
  ],
  "hashes": [
-  "72b89b740e61e59a50ab565e2d903a49",
   "53f8e65d19fa624d7ba13f4de1225a96",
   "c8163640e5a6741900b896e684e54482",
   "7fdd31e782e90c7be8187c674d42abb8",
@@ -4228,7 +4220,8 @@
   "4bf48191417d1bcbac60c7c808cb1b8a",
   "9d933c50db2914207a02b1c7d660895a",
   "58ffed6e7e8b0eb9115463671654f9e1",
-  "46ef276027bfc16553de0ccae36f8d8e"
+  "46ef276027bfc16553de0ccae36f8d8e",
+  "023e6980cf78eaa38e9a30cdb037e14c"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4301,7 +4294,6 @@
   "07943be66b": 1792609666.9940557,
   "041d158196": 1792618645.1492493,
   "304d0a9ace": 1792631296.153229,
-  "d25c82e639": 1792633048.3753517,
   "55ef5ab4ee": 1792683447.603377,
   "bcd56c55f6": 1792688850.6268787,
   "2b3a6a81d7": 1792701496.5239007,
@@ -4639,7 +4631,8 @@
   "17f68f2d68": 1796582291.654048,
   "d8d17a2688": 1796584043.6336877,
   "3d3928277d": 1796587699.0211334,
-  "4b99e3a872": 1796593088.9776895
+  "4b99e3a872": 1796593088.9776895,
+  "d25c82e639": 1796594889.58219
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4709,40 +4702,16 @@
   "b4314a41ee": 1,
   "4aeb7e40b2": 1,
   "1fdcff3a1e": 1,
-  "030c87dfcf": 2
+  "030c87dfcf": 2,
+  "cd03efb79f": 1,
+  "caba572ce9": 1,
+  "e36794ac12": 1,
+  "3f215fc3db": 1,
+  "270977caab": 1,
+  "a2220daa98": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "esse é clássico pra acabar com a paz de qualquer um kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Minecraft e Stardew Valley salvam a sanidade de qualquer um kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esse é o único jeito que vale a pena mesmo kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esse tem a biblioteca mais apelativa de todos os tempos",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "bolo de rolo é bom demais, merecia um fandom nacional kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "justo, aí depende do cardápio né kkk",
-   "p": "ressalva",
-   "r": 1
-  },
   {
    "t": "cozido bem feito com um pirão daqueles ganha o meu respeito na hora",
    "p": "concorda",
@@ -4861,6 +4830,36 @@
   {
    "t": "em cima do muro hein",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "essa criatura decide tudo no grito né kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "berço virou cabide de roupa ou só enfeite no quarto kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "esse é clássico, a criança acaba dormindo em qualquer outro lugar menos nele",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "naninha é um clássico que às vezes ganha mais função de enfeite do que de uso kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse aí destrói a paz de espírito de qualquer um KKKKKKK",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "a maniçoba assusta quem não conhece mas o sabor compensa tudo",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6359,9 +6358,6 @@
   }
  ],
  "aberturas_post": {
-  "18000438321114087": [
-   "apagou todas as"
-  ],
   "18014305499779009": [
    "sua rotina e",
    "ai o dia"
@@ -6647,7 +6643,8 @@
    "pelo menos poupa",
    "dupla de respeito",
    "esse e classico",
-   "minecraft e stardew"
+   "minecraft e stardew",
+   "esse ai destroi"
   ],
   "18104690525404372": [
    "bolo de rolo",
@@ -6661,7 +6658,8 @@
    "acham que e",
    "feito em casa",
    "barreado e maravilhoso",
-   "arroz com pequi"
+   "arroz com pequi",
+   "a manicoba assusta"
   ],
   "17917871544287090": [
    "justo ai depende"
@@ -6680,6 +6678,12 @@
   ],
   "18123502736066262": [
    "esse combo ai"
+  ],
+  "18141016390726486": [
+   "essa criatura decide",
+   "berco virou cabide",
+   "esse e classico",
+   "naninha e um"
   ]
  },
  "shopee_checada": "2026-12-06|1",
