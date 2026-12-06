@@ -37,7 +37,7 @@
    "15:53"
   ],
   "produtos_feitos": 0,
-  "respostas": 68,
+  "respostas": 69,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -49,7 +49,7 @@
    "17891681856690478": 6,
    "18392995963226280": 5,
    "18112534292110735": 4,
-   "18104690525404372": 10,
+   "18104690525404372": 11,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 1
@@ -1034,7 +1034,6 @@
   }
  ],
  "respondidos": [
-  "18131136232755358",
   "17866178133690310",
   "17904829410353577",
   "18016719206748006",
@@ -4033,7 +4032,8 @@
   "18644764561059530",
   "18160310911533856",
   "18124297696962879",
-  "18356109148271676"
+  "18356109148271676",
+  "17920390227553671"
  ],
  "hashes": [
   "03765c3036d308e76d2d46fed6f624d0",
@@ -4711,15 +4711,11 @@
   "da07551974": 1,
   "a4204f76a3": 1,
   "9404573080": 1,
-  "8e10340e79": 1
+  "8e10340e79": 1,
+  "9e703c8c4a": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "parece que o mercado ainda precisa caminhar bastante por aqui",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "liberdade no destino compensa qualquer perrengue na estrada",
    "p": "concorda",
@@ -4864,6 +4860,11 @@
    "t": "xiaomi guerreiro que vai de f é um clássico moderno kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Barreado é maravilhoso mesmo, cozido lento daquele jeito é bom demais",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6661,7 +6662,8 @@
    "essa combinacao divide",
    "verdade cachorro quente",
    "acham que e",
-   "feito em casa"
+   "feito em casa",
+   "barreado e maravilhoso"
   ],
   "17917871544287090": [
    "justo ai depende"
