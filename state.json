@@ -34,7 +34,7 @@
    "13:22"
   ],
   "produtos_feitos": 0,
-  "respostas": 42,
+  "respostas": 48,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -43,8 +43,9 @@
    "18213515701365365": 18,
    "18445676707197820": 6,
    "18419377357088763": 2,
-   "17891681856690478": 5,
-   "18392995963226280": 4
+   "17891681856690478": 6,
+   "18392995963226280": 5,
+   "18112534292110735": 4
   }
  },
  "posts": [
@@ -1053,12 +1054,6 @@
   }
  ],
  "respondidos": [
-  "18092988668186236",
-  "18134973973683503",
-  "18129100108712049",
-  "18421380268156339",
-  "18392990788162816",
-  "18112143836520967",
   "17928378711181840",
   "18227916076330259",
   "17921130486449587",
@@ -4052,7 +4047,13 @@
   "18105541448407945",
   "18024013649734417",
   "18348035059258974",
-  "17998301709067007"
+  "17998301709067007",
+  "18085437035348022",
+  "17895624369458121",
+  "18225141610343882",
+  "17906657022375155",
+  "18127785856919300",
+  "18135672907877354"
  ],
  "hashes": [
   "9d23dc77686e7f872a6f43cd0a6b76f8",
@@ -4709,40 +4710,16 @@
   "9587d4288b": 1,
   "b90d794832": 1,
   "73826f5cc4": 1,
-  "fded0d5717": 1
+  "fded0d5717": 1,
+  "fec8fe29ca": 1,
+  "b058a9f610": 1,
+  "139cc2c3ae": 1,
+  "4bfc053d40": 1,
+  "5a4f6559c6": 1,
+  "7cd1910435": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "desse jeito o destino final vira o menor dos detalhes",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "concordo, parece que a gente ainda está assistindo os primeiros capítulos dessa novela",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "lista pronta é a paz de espírito mas a comprinha extra sempre acha um jeito de acontecer kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esse mercado de usados até que segura bem o valor dependendo do modelo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "diplomacia conjugal em dia, o marido foi o herói da noite kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "verdade, na cidade a autonomia rende bem mais e compensa bastante",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "praticidade pura, resolve o problema rapidinho",
    "p": "concorda",
@@ -4860,6 +4837,36 @@
   },
   {
    "t": "realmente o tempo ganho compensa demais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "pelo menos poupa a sua paciência",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "dupla de respeito para passar raiva",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse é clássico pra acabar com a paz de qualquer um kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Minecraft e Stardew Valley salvam a sanidade de qualquer um kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse é o único jeito que vale a pena mesmo kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse tem a biblioteca mais apelativa de todos os tempos",
    "p": "concorda",
    "r": 0
   }
@@ -6359,11 +6366,6 @@
   }
  ],
  "aberturas_post": {
-  "18050497580835081": [
-   "palio antigo e",
-   "a gente aceita",
-   "investimento em acabamento"
-  ],
   "18218079538362510": [
    "o banco cobra",
    "a cobranca de",
@@ -6653,13 +6655,21 @@
    "quem passou por",
    "atari e raiz",
    "veio forte na",
-   "dreamcast aparecendo para"
+   "dreamcast aparecendo para",
+   "esse tem a"
   ],
   "18392995963226280": [
    "banho gelado nessa",
    "assim fica facil",
    "sorte de quem",
-   "essa tatica da"
+   "essa tatica da",
+   "esse e o"
+  ],
+  "18112534292110735": [
+   "pelo menos poupa",
+   "dupla de respeito",
+   "esse e classico",
+   "minecraft e stardew"
   ]
  },
  "shopee_checada": "2026-12-06|1",
