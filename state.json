@@ -24,7 +24,9 @@
    "14:09",
    "19:16"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:03"
+  ],
   "produtos_feitos": 0,
   "respostas": 6,
   "por_post": {
@@ -35,24 +37,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18118797476155189",
-   "insp": "bcecb54c92",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Fingir que tá ocupada respondendo boleto no meio da pista de dança só pro boy achar que você é CEO de startup é o ápice do marketing pessoal do desespero. O pior é que o infeliz acha chique, quando na verdade eu só tô ignorando a mensagem dele com elegância enquanto calculo se o m",
-   "quando": "2026-11-30T17:37:09.015251-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 28,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "17958811131337778",
    "insp": "prod_20299662924",
@@ -1118,6 +1102,14 @@
     "shares": 0,
     "em": "2026-12-06"
    }
+  },
+  {
+   "id": "18213515701365365",
+   "insp": "b69825cad0",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês preferem viajar de carro ou de avião, mesmo sendo longe?",
+   "quando": "2026-12-06T08:07:13.280589-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4123,7 +4115,6 @@
   "18137296516754353"
  ],
  "hashes": [
-  "081680d45be50b32217feef9106c9b19",
   "85fec8511716f49d511af740ed95df4e",
   "e3e8b437ef122d213798d2e9fc05cacc",
   "3cc7ef3cda2c3f271cab397d81565f9e",
@@ -4322,7 +4313,8 @@
   "5517493613a1c3ebc35c5af22d376453",
   "0e4c450527fc6e92bf5a5fd7a9609ffb",
   "c3eff181d22b5b7853127d3dfa811ced",
-  "aebb56fa7aba0e9f8c6e14749212e98c"
+  "aebb56fa7aba0e9f8c6e14749212e98c",
+  "09868ed6dbd06a76ada2a00ce56b141c"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4449,7 +4441,6 @@
   "ddecfa5388": 1793585294.626591,
   "362b6ca4e3": 1793624898.7144878,
   "ae61b38dfd": 1793637447.2890615,
-  "b69825cad0": 1793639290.484434,
   "b8d04ab1d5": 1793642845.0202954,
   "9bbd821472": 1793644650.9983938,
   "19d5dbcfc8": 1793651890.7374792,
@@ -4733,7 +4724,8 @@
   "36557e440f": 1796476056.482272,
   "0de75da121": 1796488691.2782722,
   "e9335aae02": 1796503078.6427784,
-  "fb0beb9a45": 1796522877.0976832
+  "fb0beb9a45": 1796522877.0976832,
+  "b69825cad0": 1796558889.4336827
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -6991,6 +6983,6 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "casa",
- "tendencia_data": "2026-12-05",
+ "tendencia_data": "2026-12-06",
  "tendencia_texto": ""
 }
