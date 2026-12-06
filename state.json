@@ -32,7 +32,7 @@
    "11:29"
   ],
   "produtos_feitos": 0,
-  "respostas": 35,
+  "respostas": 37,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -41,7 +41,8 @@
    "18213515701365365": 16,
    "18445676707197820": 5,
    "18419377357088763": 2,
-   "17891681856690478": 5
+   "17891681856690478": 5,
+   "18392995963226280": 2
   }
  },
  "posts": [
@@ -1068,8 +1069,6 @@
   }
  ],
  "respondidos": [
-  "17965679556206405",
-  "18102662564561919",
   "18110142089265956",
   "17931843558410605",
   "18016948802743703",
@@ -4067,7 +4066,9 @@
   "18172869742470606",
   "18135645944481949",
   "17998833810022645",
-  "18122661698586010"
+  "18122661698586010",
+  "18654250699006636",
+  "18125413193063034"
  ],
  "hashes": [
   "7c7e881ea043c69be8441f671a86d604",
@@ -4717,20 +4718,12 @@
   "385eed4dc3": 1,
   "0f8caf7a65": 1,
   "4d50bf55b6": 1,
-  "2f597cf855": 1
+  "2f597cf855": 1,
+  "dfeaea9787": 1,
+  "0f0735c4c5": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "KKKK é tipo um encontro, mas com controle na mão e sem conta de restaurante pra te assustar depois",
-   "p": "neutra",
-   "r": 2
-  },
-  {
-   "t": "ótima saída pra fugir da estrada e ainda ter liberdade lá",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "tempo economizado em transito sempre vale ouro",
    "p": "concorda",
@@ -4870,6 +4863,16 @@
    "t": "herança maldita essa de não nascer rica kkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "banho gelado nessa hora é o único que traz paz de espírito",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "assim fica fácil resolver o problema do calor",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6367,21 +6370,6 @@
   }
  ],
  "aberturas_post": {
-  "18103654568435492": [
-   "trocou o trauma",
-   "motor 1 6",
-   "daqui a pouco",
-   "uma semana foi",
-   "presente de grego",
-   "mais um detalhe",
-   "dinheiro resolve metade",
-   "perder metade do",
-   "trabalho pesado com",
-   "recusar ir a",
-   "olhando por esse",
-   "o status mudou",
-   "perder a roda"
-  ],
   "18050497580835081": [
    "palio antigo e",
    "a gente aceita",
@@ -6674,6 +6662,10 @@
    "atari e raiz",
    "veio forte na",
    "dreamcast aparecendo para"
+  ],
+  "18392995963226280": [
+   "banho gelado nessa",
+   "assim fica facil"
   ]
  },
  "shopee_checada": "2026-12-06|1",
