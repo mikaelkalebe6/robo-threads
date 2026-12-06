@@ -29,40 +29,24 @@
    "08:50",
    "10:01",
    "10:45",
-   "11:29"
+   "11:29",
+   "12:11"
   ],
   "produtos_feitos": 0,
-  "respostas": 37,
+  "respostas": 40,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 16,
-   "18445676707197820": 5,
+   "18213515701365365": 17,
+   "18445676707197820": 6,
    "18419377357088763": 2,
    "17891681856690478": 5,
-   "18392995963226280": 2
+   "18392995963226280": 3
   }
  },
  "posts": [
-  {
-   "id": "18110190863203837",
-   "insp": "927cd87598",
-   "link": "",
-   "texto": "SEM MENTIR: qual foi o presente mais sem noção que você já ganhou? Juro que o meu foi um boleto de IPVA vencido com um lacinho de fita vermelha, o romântico moderno tá muito ousado.",
-   "quando": "2026-12-01T09:37:11.217951-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 379,
-    "likes": 3,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18116411486520711",
    "insp": "615229a3f1",
@@ -1066,12 +1050,17 @@
    "texto": "DÚVIDA SINCERA: esse calor tá impossível e o ventilador só joga ar quente na cara, qual o truque real de vocês pra conseguir dormir numa noite dessas?",
    "quando": "2026-12-06T11:37:07.596572-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17966948706249781",
+   "insp": "00e682aa73",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: você já comprou alguma coisa só porque estava em promoção e nunca usou?",
+   "quando": "2026-12-06T12:37:09.151715-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18110142089265956",
-  "17931843558410605",
-  "18016948802743703",
   "18162489022494054",
   "18194507101393325",
   "18092988668186236",
@@ -4068,10 +4057,12 @@
   "17998833810022645",
   "18122661698586010",
   "18654250699006636",
-  "18125413193063034"
+  "18125413193063034",
+  "17973188019200055",
+  "18105541448407945",
+  "18024013649734417"
  ],
  "hashes": [
-  "7c7e881ea043c69be8441f671a86d604",
   "adef2f9f6368d38572baaa1ee65f306c",
   "9d23dc77686e7f872a6f43cd0a6b76f8",
   "08994cbff28b55a24f0ac80374489c23",
@@ -4270,7 +4261,8 @@
   "c61ca657116bdebedb905b03defa648e",
   "b1b278e4e0705475a0d4bb3debbc64f8",
   "1592b813af2691b9ae33d2157b141387",
-  "53e29433ad836ea005ee925929b688cd"
+  "53e29433ad836ea005ee925929b688cd",
+  "0f7b9f48b73344561467d424ed2b3d6e"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4383,7 +4375,6 @@
   "7ba592d22e": 1793403484.6466517,
   "da475bd113": 1793408851.1002078,
   "2096a4fb50": 1793471856.3255594,
-  "00e682aa73": 1793479087.9723935,
   "1e650f09c7": 1793482688.9461372,
   "3a51bc27e7": 1793493489.3505154,
   "4bd21fcc8d": 1793497046.4816182,
@@ -4681,7 +4672,8 @@
   "74bdceb463": 1796562450.8557217,
   "c7f375102c": 1796566092.053259,
   "6ab249fcf7": 1796569647.3993003,
-  "0c6e3aa2e9": 1796571494.4575117
+  "0c6e3aa2e9": 1796571494.4575117,
+  "00e682aa73": 1796575087.8990982
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4720,25 +4712,13 @@
   "4d50bf55b6": 1,
   "2f597cf855": 1,
   "dfeaea9787": 1,
-  "0f0735c4c5": 1
+  "0f0735c4c5": 1,
+  "69704e2689": 1,
+  "9587d4288b": 1,
+  "b90d794832": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "tempo economizado em transito sempre vale ouro",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "ver as pequenas cidades no meio do caminho muda toda a viagem",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "indiferença que economiza o trabalho de escolher",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "verdade, o preço da gasolina hoje em dia assusta mais que viagem longa",
    "p": "concorda",
@@ -4872,6 +4852,21 @@
   {
    "t": "assim fica fácil resolver o problema do calor",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "sorte de quem está com um friozinho desses, aqui a gente tá derretendo",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "parece que o mercado ainda precisa caminhar bastante por aqui",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "liberdade no destino compensa qualquer perrengue na estrada",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6647,14 +6642,16 @@
    "depende muito do",
    "atalho oficial para",
    "trem fora do",
-   "heranca maldita essa"
+   "heranca maldita essa",
+   "liberdade no destino"
   ],
   "18445676707197820": [
    "concordo parece que",
    "esse mercado de",
    "verdade na cidade",
    "estrategia perfeita para",
-   "para quem roda"
+   "para quem roda",
+   "parece que o"
   ],
   "17891681856690478": [
    "ps1 joga a",
@@ -6665,7 +6662,8 @@
   ],
   "18392995963226280": [
    "banho gelado nessa",
-   "assim fica facil"
+   "assim fica facil",
+   "sorte de quem"
   ]
  },
  "shopee_checada": "2026-12-06|1",
