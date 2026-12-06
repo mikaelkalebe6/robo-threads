@@ -39,7 +39,7 @@
    "18:07"
   ],
   "produtos_feitos": 0,
-  "respostas": 80,
+  "respostas": 83,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -56,7 +56,8 @@
    "18088460204530440": 7,
    "17966948706249781": 1,
    "18123502736066262": 1,
-   "18141016390726486": 4
+   "18141016390726486": 4,
+   "18407739772167905": 3
   }
  },
  "posts": [
@@ -1020,9 +1021,6 @@
   }
  ],
  "respondidos": [
-  "17976617907137349",
-  "17963922567237962",
-  "18129013850495121",
   "18108439754577025",
   "18013788317958546",
   "18105835448202360",
@@ -4019,7 +4017,10 @@
   "18168346504493287",
   "18130211777294138",
   "18149267929720820",
-  "18145431457615531"
+  "18145431457615531",
+  "18172151326479385",
+  "18184458013429059",
+  "18354336961252895"
  ],
  "hashes": [
   "53f8e65d19fa624d7ba13f4de1225a96",
@@ -4694,7 +4695,7 @@
   "34b477f005": 1,
   "936108e705": 1,
   "cfc3b3237f": 1,
-  "da07551974": 1,
+  "da07551974": 2,
   "a4204f76a3": 1,
   "9404573080": 1,
   "8e10340e79": 1,
@@ -4708,25 +4709,12 @@
   "e36794ac12": 1,
   "3f215fc3db": 1,
   "270977caab": 1,
-  "a2220daa98": 1
+  "a2220daa98": 1,
+  "5151e6849d": 1,
+  "bef3cab589": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "cozido bem feito com um pirão daqueles ganha o meu respeito na hora",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "doce de batata doce é daqueles que a gente só conhece se alguém de lá avisa",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "cuscuz paulista é uma verdadeira caixa de surpresas kkk",
-   "p": "neutra",
-   "r": 1
-  },
   {
    "t": "comida com cara de que abraça o café da tarde com força",
    "p": "concorda",
@@ -4859,6 +4847,21 @@
   },
   {
    "t": "a maniçoba assusta quem não conhece mas o sabor compensa tudo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "patrimônio que muitas vezes brilha mais que a casa inteira",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "teoria científica dos dias da semana aplicadas ao sabão e à mangueira",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo demais, quem faz a sua parte ganha passe livre pro sábado",
    "p": "concorda",
    "r": 0
   }
@@ -6358,10 +6361,6 @@
   }
  ],
  "aberturas_post": {
-  "18014305499779009": [
-   "sua rotina e",
-   "ai o dia"
-  ],
   "18085211573364549": [
    "esse e o",
    "fonte de fibras",
@@ -6684,6 +6683,11 @@
    "berco virou cabide",
    "esse e classico",
    "naninha e um"
+  ],
+  "18407739772167905": [
+   "patrimonio que muitas",
+   "teoria cientifica dos",
+   "justo demais quem"
   ]
  },
  "shopee_checada": "2026-12-06|1",
