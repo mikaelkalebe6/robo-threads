@@ -36,7 +36,7 @@
    "14:52"
   ],
   "produtos_feitos": 0,
-  "respostas": 58,
+  "respostas": 65,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -48,8 +48,9 @@
    "17891681856690478": 6,
    "18392995963226280": 5,
    "18112534292110735": 4,
-   "18104690525404372": 8,
-   "17917871544287090": 1
+   "18104690525404372": 10,
+   "17917871544287090": 1,
+   "18088460204530440": 5
   }
  },
  "posts": [
@@ -1040,13 +1041,6 @@
   }
  ],
  "respondidos": [
-  "17957187378256405",
-  "18043926629829246",
-  "18467553613144000",
-  "18114199103601336",
-  "18284300278289773",
-  "18114209357329398",
-  "18111922613150484",
   "17992539150022466",
   "18118323859997956",
   "18116931212090802",
@@ -4039,7 +4033,14 @@
   "18080949053759400",
   "17965681935000699",
   "18128778373904738",
-  "17956853238341127"
+  "17956853238341127",
+  "18082062833755430",
+  "18136856374816608",
+  "18224857528355426",
+  "18118259342173946",
+  "18449335438181021",
+  "18091221506528053",
+  "18644764561059530"
  ],
  "hashes": [
   "e978884bcc836bb02b8c3082e6d220f1",
@@ -4709,45 +4710,17 @@
   "525de7cfc5": 1,
   "48eab85c69": 1,
   "fa4ec64ced": 1,
-  "a116866780": 1
+  "a116866780": 1,
+  "916f2f8288": 1,
+  "34b477f005": 1,
+  "936108e705": 1,
+  "cfc3b3237f": 1,
+  "da07551974": 1,
+  "a4204f76a3": 1,
+  "9404573080": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "trem fora do país é um caminho sem volta de tão bom",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "ps1 joga a idade de todo mundo na roda sem avisar",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "quem passou por todas as fases realmente enxerga o peso dessa escolha",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Atari é raiz demais, Kkkkkkkkkkkkk",
-   "p": "ressalva",
-   "r": 5
-  },
-  {
-   "t": "veio forte na escolha portátil kkkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "dreamcast aparecendo para bagunçar a disputa kkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "herança maldita essa de não nascer rica kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "banho gelado nessa hora é o único que traz paz de espírito",
    "p": "concorda",
@@ -4862,6 +4835,41 @@
    "t": "dez horas de ônibus exige uma paz de espírito que eu não tenho kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "esse da motorola tá lindo mesmo, boa escolha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "durou bem né, se tá funcionando é o que importa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "sorte a sua, paz de espírito que chama",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "o sonho de todo mundo kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "o bolso sempre tem uma opinião muito forte sobre os nossos sonhos né kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "acham que é só misturar e pronto mas tem todo um segredo ali kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "feito em casa desse jeito muda de figura completamente",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6359,9 +6367,6 @@
   }
  ],
  "aberturas_post": {
-  "18120160832015600": [
-   "caneca de 1"
-  ],
   "18198390040396421": [
    "se a capivara"
   ],
@@ -6663,10 +6668,19 @@
    "comida com cara",
    "nossa que delicia",
    "essa combinacao divide",
-   "verdade cachorro quente"
+   "verdade cachorro quente",
+   "acham que e",
+   "feito em casa"
   ],
   "17917871544287090": [
    "justo ai depende"
+  ],
+  "18088460204530440": [
+   "esse da motorola",
+   "durou bem ne",
+   "sorte a sua",
+   "o sonho de",
+   "o bolso sempre"
   ]
  },
  "shopee_checada": "2026-12-06|1",
