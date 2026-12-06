@@ -28,12 +28,13 @@
    "08:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 13,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 1,
-   "18646678042026594": 1
+   "18646678042026594": 1,
+   "18213515701365365": 7
   }
  },
  "posts": [
@@ -1113,13 +1114,6 @@
   }
  ],
  "respondidos": [
-  "17959257681251277",
-  "18154017772568577",
-  "18121394683938160",
-  "18161727157522883",
-  "18054895925811871",
-  "18126234892868153",
-  "18107753524921419",
   "18076896380456575",
   "18283205878291612",
   "18117182302975746",
@@ -4112,7 +4106,14 @@
   "18162375271442912",
   "17970402480078292",
   "17872998639660119",
-  "18137296516754353"
+  "18137296516754353",
+  "17952529560067314",
+  "18122405962964696",
+  "18110377232338819",
+  "18120908833820377",
+  "18133208243312478",
+  "18220172899362149",
+  "18110933414209369"
  ],
  "hashes": [
   "85fec8511716f49d511af740ed95df4e",
@@ -4733,45 +4734,17 @@
   "0af1701b18": 3,
   "7f77be59b0": 1,
   "beec11face": 1,
-  "798dbec8d9": 1
+  "798dbec8d9": 1,
+  "130e3976a0": 1,
+  "4d82d461db": 1,
+  "e2949ad962": 1,
+  "7560c71981": 1,
+  "a9da04f729": 1,
+  "92f6f2da2f": 1,
+  "31292919fe": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "economia de paciência e saúde mental",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "jogar torta ruim na garagem era o único protesto possível aos 13 anos kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "caldo de mocotó com brinde indesejado e a planta aguentando tudo kkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "saúde vem primeiro mesmo, melhor prevenir do que passar mal",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esses gastos invisíveis são um perigo mesmo, o cartão assusta a gente todo mês",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "beber isso exigiu mais bravura do que enfrentar a segunda-feira",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "alergia diplomatica salva qualquer estômago kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "intoxicação alimentar estraga qualquer prato para sempre kkk",
    "p": "concorda",
@@ -4886,6 +4859,41 @@
    "t": "KKKK é tipo um encontro, mas com controle na mão e sem conta de restaurante pra te assustar depois",
    "p": "neutra",
    "r": 2
+  },
+  {
+   "t": "ótima saída pra fugir da estrada e ainda ter liberdade lá",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "tempo economizado em transito sempre vale ouro",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "ver as pequenas cidades no meio do caminho muda toda a viagem",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "indiferença que economiza o trabalho de escolher",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "verdade, o preço da gasolina hoje em dia assusta mais que viagem longa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "avião ganha muito tempo mesmo quando a distância é grande",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "desse jeito o destino final vira o menor dos detalhes",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6383,9 +6391,6 @@
   }
  ],
  "aberturas_post": {
-  "18041160593850275": [
-   "700 reais pra"
-  ],
   "18102730655395664": [
    "o nivel de"
   ],
@@ -6664,6 +6669,15 @@
   "18419377357088763": [
    "touca de cetim",
    "esquecer protetor solar"
+  ],
+  "18213515701365365": [
+   "otima saida pra",
+   "tempo economizado em",
+   "ver as pequenas",
+   "indiferenca que economiza",
+   "verdade o preco",
+   "aviao ganha muito",
+   "desse jeito o"
   ]
  },
  "shopee_checada": "2026-12-06|1",
