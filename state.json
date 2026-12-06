@@ -22,7 +22,8 @@
    "12:33",
    "15:06",
    "16:21",
-   "18:57"
+   "18:57",
+   "21:43"
   ],
   "produtos_feitos": 3,
   "respostas": 68,
@@ -40,24 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17993364939087428",
-   "insp": "311cd408b3",
-   "link": "",
-   "texto": "Carro manual é tipo ex tóxico, você sofre, chora na ladeira, mas pelo menos tem total controle de quando vai dar a merda. Automático é a paz de espírito da terapia em dia. Escolhem qual lado do caos?",
-   "quando": "2026-11-30T17:07:08.357980-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 118,
-    "likes": 3,
-    "replies": 14,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-05"
-   }
-  },
   {
    "id": "18118797476155189",
    "insp": "bcecb54c92",
@@ -1067,6 +1050,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e",
     "campanha": ""
    }
+  },
+  {
+   "id": "18419377357088763",
+   "insp": "fb0beb9a45",
+   "link": "",
+   "texto": "PESSOAS QUE VIAJAM MUITO: eu tento ser organizada, mas sempre esqueço algo básico e deixo metade do meu dinheiro na farmácia do aeroporto. Qual foi o maior perrengue que vocês já passaram numa viagem?",
+   "quando": "2026-12-05T22:07:08.071446-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4072,7 +4063,6 @@
   "18061942415567282"
  ],
  "hashes": [
-  "1ff0e849393e899958127bdc6b741823",
   "081680d45be50b32217feef9106c9b19",
   "85fec8511716f49d511af740ed95df4e",
   "e3e8b437ef122d213798d2e9fc05cacc",
@@ -4271,7 +4261,8 @@
   "22309e7014a18d2cac41a5813293934e",
   "5517493613a1c3ebc35c5af22d376453",
   "0e4c450527fc6e92bf5a5fd7a9609ffb",
-  "c3eff181d22b5b7853127d3dfa811ced"
+  "c3eff181d22b5b7853127d3dfa811ced",
+  "aebb56fa7aba0e9f8c6e14749212e98c"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4544,7 +4535,6 @@
   "c638d9ff81": 1795228697.980564,
   "31ea134865": 1795271891.685933,
   "8126542588": 1795277294.7807105,
-  "fb0beb9a45": 1795286286.8641663,
   "607a9f8d64": 1795291650.2599416,
   "cc277cae04": 1795295293.3355992,
   "d9cd77c4a6": 1795302449.4058213,
@@ -4682,7 +4672,8 @@
   "2c97391d6e": 1796436489.9008243,
   "36557e440f": 1796476056.482272,
   "0de75da121": 1796488691.2782722,
-  "e9335aae02": 1796503078.6427784
+  "e9335aae02": 1796503078.6427784,
+  "fb0beb9a45": 1796522877.0976832
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
