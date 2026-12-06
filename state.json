@@ -39,7 +39,7 @@
    "18:07"
   ],
   "produtos_feitos": 0,
-  "respostas": 83,
+  "respostas": 85,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -54,9 +54,9 @@
    "18104690525404372": 13,
    "17917871544287090": 1,
    "18088460204530440": 7,
-   "17966948706249781": 1,
+   "17966948706249781": 2,
    "18123502736066262": 1,
-   "18141016390726486": 4,
+   "18141016390726486": 5,
    "18407739772167905": 3
   }
  },
@@ -1021,8 +1021,6 @@
   }
  ],
  "respondidos": [
-  "18108439754577025",
-  "18013788317958546",
   "18105835448202360",
   "18139430986628713",
   "17997825645032412",
@@ -4020,7 +4018,9 @@
   "18145431457615531",
   "18172151326479385",
   "18184458013429059",
-  "18354336961252895"
+  "18354336961252895",
+  "18020527013966493",
+  "18026488724948136"
  ],
  "hashes": [
   "53f8e65d19fa624d7ba13f4de1225a96",
@@ -4711,20 +4711,11 @@
   "270977caab": 1,
   "a2220daa98": 1,
   "5151e6849d": 1,
-  "bef3cab589": 1
+  "bef3cab589": 2,
+  "6ff5237503": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "comida com cara de que abraça o café da tarde com força",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Nossa, que delícia! Moqueca capixaba entrou na minha lista, obrigada 🙏🏻",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "essa combinação divide opiniões mas tem seus defensores fieis",
    "p": "concorda",
@@ -4862,6 +4853,16 @@
   },
   {
    "t": "justo demais, quem faz a sua parte ganha passe livre pro sábado",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "o boleto chega e a gente finge demência",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "pesado e ocupa espaco que não acaba mais",
    "p": "concorda",
    "r": 0
   }
@@ -6673,7 +6674,8 @@
    "xiaomi guerreiro que"
   ],
   "17966948706249781": [
-   "o estrago e"
+   "o estrago e",
+   "o boleto chega"
   ],
   "18123502736066262": [
    "esse combo ai"
@@ -6682,7 +6684,8 @@
    "essa criatura decide",
    "berco virou cabide",
    "esse e classico",
-   "naninha e um"
+   "naninha e um",
+   "pesado e ocupa"
   ],
   "18407739772167905": [
    "patrimonio que muitas",
