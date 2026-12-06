@@ -27,39 +27,22 @@
   "feitos": [
    "08:03",
    "08:50",
-   "10:01"
+   "10:01",
+   "10:45"
   ],
   "produtos_feitos": 0,
-  "respostas": 25,
+  "respostas": 29,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 12,
-   "18445676707197820": 4,
+   "18213515701365365": 15,
+   "18445676707197820": 5,
    "18419377357088763": 2
   }
  },
  "posts": [
-  {
-   "id": "18657420016049819",
-   "insp": "b8bafc8bd6",
-   "link": "",
-   "texto": "SEM MENTIR: você prefere ganhar um salário mínimo fazendo o que ama ou ganhar trinta mil por mês num escritório onde a única distração é a briga da xerox com o capacho? A minha alma já foi vendida por boleto vencido faz tempo, mas o boleto atual tá exigindo até os meus órgãos vitais em bom estado de",
-   "quando": "2026-11-30T21:07:09.911317-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-11-30T23:37:09.296337-04:00",
-   "metricas": {
-    "views": 25,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18042304487847913",
    "insp": "3b58803009",
@@ -1081,13 +1064,17 @@
    "texto": "Homem que cozinha bem ganha quantos pontos?\n\n[ ] Nota 10, já quero casar\n[ ] Nota 0, cozinha é o mínimo",
    "quando": "2026-12-06T10:07:08.024587-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17891681856690478",
+   "insp": "6ab249fcf7",
+   "link": "",
+   "texto": "PS2 ou Xbox 360: qual foi o melhor console da história? Pode brigar.",
+   "quando": "2026-12-06T11:07:08.537219-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18029215559911060",
-  "18168154468474660",
-  "18125174620681400",
-  "18145341259573719",
   "18030332411855895",
   "18101165936056716",
   "17965889283198108",
@@ -4083,10 +4070,13 @@
   "18111862031198939",
   "18117358760145625",
   "18650382721053125",
-  "18658409734001869"
+  "18658409734001869",
+  "18111007862314657",
+  "17960539230268952",
+  "17986434650907654",
+  "18106584458417444"
  ],
  "hashes": [
-  "3cc7ef3cda2c3f271cab397d81565f9e",
   "1bc21e38a2c6ee25a12a65e0352e4e51",
   "7c7e881ea043c69be8441f671a86d604",
   "adef2f9f6368d38572baaa1ee65f306c",
@@ -4285,7 +4275,8 @@
   "aebb56fa7aba0e9f8c6e14749212e98c",
   "09868ed6dbd06a76ada2a00ce56b141c",
   "c61ca657116bdebedb905b03defa648e",
-  "b1b278e4e0705475a0d4bb3debbc64f8"
+  "b1b278e4e0705475a0d4bb3debbc64f8",
+  "1592b813af2691b9ae33d2157b141387"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4324,7 +4315,6 @@
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
   "c23c34d690": 1791563875.9416332,
-  "6ab249fcf7": 1791580080.9198704,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
@@ -4696,7 +4686,8 @@
   "fb0beb9a45": 1796522877.0976832,
   "b69825cad0": 1796558889.4336827,
   "74bdceb463": 1796562450.8557217,
-  "c7f375102c": 1796566092.053259
+  "c7f375102c": 1796566092.053259,
+  "6ab249fcf7": 1796569647.3993003
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4723,30 +4714,14 @@
   "e44baff5fc": 1,
   "5d9005ba46": 1,
   "b3cc10203d": 1,
-  "0a7d56e789": 1
+  "0a7d56e789": 1,
+  "1b0e1c24eb": 1,
+  "3aeb7ecc82": 1,
+  "46772ec1d3": 1,
+  "ed6b024d46": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "diplomacia infantil no almoço exige muito talento kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "doce de melancia parece invenção de quem tentou salvar a fruta da pior forma possível",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "touca de cetim no ônibus e estrategia de quem viaja pronta para a foto kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esquecer protetor solar e a passagem expressa para virar um camarão humano kkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "pelo menos poupou o paladar e foi direto ao ponto kkk",
    "p": "concorda",
@@ -4876,6 +4851,26 @@
    "t": "aeroporto consegue mesmo acabar com a paz de qualquer um kkk",
    "p": "ressalva",
    "r": 1
+  },
+  {
+   "t": "para quem roda o dia todo na rua o cálculo com certeza é outro mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "depende muito do destino e da pressa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "atalho oficial para chegar logo sem sofrimento no caminho",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "trem fora do país é um caminho sem volta de tão bom",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6664,13 +6659,17 @@
    "ganha tempo precioso",
    "economia de tempo",
    "dividir assim faz",
-   "aeroporto consegue mesmo"
+   "aeroporto consegue mesmo",
+   "depende muito do",
+   "atalho oficial para",
+   "trem fora do"
   ],
   "18445676707197820": [
    "concordo parece que",
    "esse mercado de",
    "verdade na cidade",
-   "estrategia perfeita para"
+   "estrategia perfeita para",
+   "para quem roda"
   ]
  },
  "shopee_checada": "2026-12-06|1",
