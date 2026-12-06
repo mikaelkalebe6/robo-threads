@@ -29,13 +29,15 @@
    "08:50"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 20,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
-   "18145924057626246": 1,
+   "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 7
+   "18213515701365365": 9,
+   "18445676707197820": 3,
+   "18419377357088763": 1
   }
  },
  "posts": [
@@ -1091,13 +1093,6 @@
   }
  ],
  "respondidos": [
-  "18076896380456575",
-  "18283205878291612",
-  "18117182302975746",
-  "18421776331158610",
-  "18059089868578677",
-  "18151057474557091",
-  "18116606071800110",
   "18115447787078227",
   "18114234002464516",
   "18115375988044659",
@@ -4090,7 +4085,14 @@
   "18120908833820377",
   "18133208243312478",
   "18220172899362149",
-  "18110933414209369"
+  "18110933414209369",
+  "17900686110415332",
+  "17873096955659826",
+  "17980373828938020",
+  "18140214103677368",
+  "18037952420673077",
+  "18155943412544073",
+  "18024045656767926"
  ],
  "hashes": [
   "e3e8b437ef122d213798d2e9fc05cacc",
@@ -4718,45 +4720,17 @@
   "7560c71981": 1,
   "a9da04f729": 1,
   "92f6f2da2f": 1,
-  "31292919fe": 1
+  "31292919fe": 1,
+  "1ac1b27fe7": 1,
+  "0ca6bbd349": 1,
+  "271d9c44c8": 1,
+  "a6b95b1426": 1,
+  "5347d632a7": 1,
+  "71e5e3541d": 1,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "intoxicação alimentar estraga qualquer prato para sempre kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "banho demorado é um perigo pro horário de qualquer compromisso kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "quem tem coragem de falar a verdade assim perde a chance de inventar uma novela",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "diplomacia estomacal salva vidas e evita tragédias à mesa kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "dobradinha exige um grau de coragem que nem todo mundo tem na mesa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "moela exige uma mastigação de respeito que nem todo mundo tem paciência kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "café requentado de dias e o tipo de teste que afasta qualquer visita kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "essa combinação aí não tem erro, só falta combinar o cardápio",
    "p": "concorda",
@@ -4869,6 +4843,41 @@
   },
   {
    "t": "desse jeito o destino final vira o menor dos detalhes",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "concordo, parece que a gente ainda está assistindo os primeiros capítulos dessa novela",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "lista pronta é a paz de espírito mas a comprinha extra sempre acha um jeito de acontecer kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse mercado de usados até que segura bem o valor dependendo do modelo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "diplomacia conjugal em dia, o marido foi o herói da noite kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "verdade, na cidade a autonomia rende bem mais e compensa bastante",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "praticidade pura, resolve o problema rapidinho",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "ganha tempo precioso que a estrada nunca entrega",
    "p": "concorda",
    "r": 0
   }
@@ -6368,9 +6377,6 @@
   }
  ],
  "aberturas_post": {
-  "18102730655395664": [
-   "o nivel de"
-  ],
   "18078578132751687": [
    "a tecnologia que"
   ],
@@ -6590,7 +6596,8 @@
    "diplomacia infantil no",
    "doce de melancia",
    "pelo menos poupou",
-   "justo demais tem"
+   "justo demais tem",
+   "diplomacia conjugal em"
   ],
   "17935131159167678": [
    "a pior cilada",
@@ -6645,7 +6652,8 @@
   ],
   "18419377357088763": [
    "touca de cetim",
-   "esquecer protetor solar"
+   "esquecer protetor solar",
+   "lista pronta e"
   ],
   "18213515701365365": [
    "otima saida pra",
@@ -6654,7 +6662,14 @@
    "indiferenca que economiza",
    "verdade o preco",
    "aviao ganha muito",
-   "desse jeito o"
+   "desse jeito o",
+   "praticidade pura resolve",
+   "ganha tempo precioso"
+  ],
+  "18445676707197820": [
+   "concordo parece que",
+   "esse mercado de",
+   "verdade na cidade"
   ]
  },
  "shopee_checada": "2026-12-06|1",
