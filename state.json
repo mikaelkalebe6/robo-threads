@@ -36,10 +36,11 @@
    "14:52",
    "15:53",
    "17:14",
-   "18:07"
+   "18:07",
+   "19:16"
   ],
   "produtos_feitos": 0,
-  "respostas": 85,
+  "respostas": 89,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -47,37 +48,20 @@
    "18646678042026594": 1,
    "18213515701365365": 21,
    "18445676707197820": 6,
-   "18419377357088763": 2,
+   "18419377357088763": 3,
    "17891681856690478": 7,
    "18392995963226280": 5,
    "18112534292110735": 5,
-   "18104690525404372": 13,
+   "18104690525404372": 14,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 2,
    "18123502736066262": 1,
-   "18141016390726486": 5,
+   "18141016390726486": 7,
    "18407739772167905": 3
   }
  },
  "posts": [
-  {
-   "id": "18135532781495365",
-   "insp": "9251fb6a0d",
-   "link": "",
-   "texto": "A pior traição que existe no Brasil não é nem descobrir mensagem no direct, é você morder uma suposta bergamota e descobrir que ela é seca, fedida, tem trinta caroços e o gosto exato de uma borracha escolar derretida. O pior é que a vizinha ainda jurou que era mexerica doce. Quem inventou de dar trê",
-   "quando": "2026-12-01T18:07:15.977251-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 104,
-    "likes": 4,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18090670157686844",
    "insp": "e5954341f1",
@@ -1018,13 +1002,17 @@
    "texto": "DÚVIDA SINCERA: homem que lava o carro sábado de manhã tá fugindo de alguma coisa em casa?",
    "quando": "2026-12-06T18:07:09.549621-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17947009209385115",
+   "insp": "648ff7fceb",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: O cara tava dirigindo super bem até que começou a xingar cada motoqueiro na rua gesticulando com as duas mãos no volante, e a paquera morreu ali mesmo. Qual detalhe pequeno numa pessoa já fez você perder o interesse na hora?",
+   "quando": "2026-12-06T19:37:09.376969-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18105835448202360",
-  "18139430986628713",
-  "17997825645032412",
-  "18096481067217186",
   "18137137699653538",
   "18384969631225725",
   "18411888586091963",
@@ -4020,10 +4008,13 @@
   "18184458013429059",
   "18354336961252895",
   "18020527013966493",
-  "18026488724948136"
+  "18026488724948136",
+  "18034628588857165",
+  "18034302524913213",
+  "18121605739802595",
+  "18125557724286358"
  ],
  "hashes": [
-  "53f8e65d19fa624d7ba13f4de1225a96",
   "c8163640e5a6741900b896e684e54482",
   "7fdd31e782e90c7be8187c674d42abb8",
   "f3b674bb210d76d01843708a3aabca04",
@@ -4222,7 +4213,8 @@
   "9d933c50db2914207a02b1c7d660895a",
   "58ffed6e7e8b0eb9115463671654f9e1",
   "46ef276027bfc16553de0ccae36f8d8e",
-  "023e6980cf78eaa38e9a30cdb037e14c"
+  "023e6980cf78eaa38e9a30cdb037e14c",
+  "fe2b7d7b1f4baecd48b0fe73727725ad"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4336,7 +4328,6 @@
   "4bd21fcc8d": 1793497046.4816182,
   "4176f68ac7": 1793554670.193656,
   "2abbca2759": 1793561891.0220225,
-  "648ff7fceb": 1793572639.0643594,
   "ddecfa5388": 1793585294.626591,
   "362b6ca4e3": 1793624898.7144878,
   "ae61b38dfd": 1793637447.2890615,
@@ -4633,7 +4624,8 @@
   "d8d17a2688": 1796584043.6336877,
   "3d3928277d": 1796587699.0211334,
   "4b99e3a872": 1796593088.9776895,
-  "d25c82e639": 1796594889.58219
+  "d25c82e639": 1796594889.58219,
+  "648ff7fceb": 1796600286.219383
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4712,30 +4704,14 @@
   "a2220daa98": 1,
   "5151e6849d": 1,
   "bef3cab589": 2,
-  "6ff5237503": 1
+  "6ff5237503": 1,
+  "6edb75bf00": 1,
+  "03c9698647": 1,
+  "4bea399016": 1,
+  "fa09f52401": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "essa combinação divide opiniões mas tem seus defensores fieis",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Verdade, cachorro quente de Osasco merece mais hype 😋",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "dez horas de ônibus exige uma paz de espírito que eu não tenho kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "esse da motorola tá lindo mesmo, boa escolha",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "durou bem né, se tá funcionando é o que importa",
    "p": "concorda",
@@ -4863,6 +4839,26 @@
   },
   {
    "t": "pesado e ocupa espaco que não acaba mais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "checklist salva vidas mesmo, precisando adotar essa organização",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "lenço umedecido acaba salvando a sanidade de qualquer um kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "coleção de naninha que servem para tudo menos para dormir kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse aí é covardia de tão bom",
    "p": "concorda",
    "r": 0
   }
@@ -6590,7 +6586,8 @@
    "touca de cetim",
    "esquecer protetor solar",
    "lista pronta e",
-   "na malasia e"
+   "na malasia e",
+   "checklist salva vidas"
   ],
   "18213515701365365": [
    "otima saida pra",
@@ -6659,7 +6656,8 @@
    "feito em casa",
    "barreado e maravilhoso",
    "arroz com pequi",
-   "a manicoba assusta"
+   "a manicoba assusta",
+   "esse ai e"
   ],
   "17917871544287090": [
    "justo ai depende"
@@ -6685,7 +6683,9 @@
    "berco virou cabide",
    "esse e classico",
    "naninha e um",
-   "pesado e ocupa"
+   "pesado e ocupa",
+   "lenco umedecido acaba",
+   "colecao de naninha"
   ],
   "18407739772167905": [
    "patrimonio que muitas",
