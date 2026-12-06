@@ -28,38 +28,23 @@
    "08:03",
    "08:50",
    "10:01",
-   "10:45"
+   "10:45",
+   "11:29"
   ],
   "produtos_feitos": 0,
-  "respostas": 29,
+  "respostas": 35,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 15,
+   "18213515701365365": 16,
    "18445676707197820": 5,
-   "18419377357088763": 2
+   "18419377357088763": 2,
+   "17891681856690478": 5
   }
  },
  "posts": [
-  {
-   "id": "18042304487847913",
-   "insp": "3b58803009",
-   "link": "",
-   "texto": "queria ter amnésia pra assistir o extrato da minha conta bancária zerada pela primeira vez de novo, aquela sensação de puro suspense e morte súbita é incomparável. qual foi a última vez que um filme de terror te deu tanta taquicardia quanto abrir o app do banco no dia dez?",
-   "quando": "2026-12-01T09:07:10.948565-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 171,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18110190863203837",
    "insp": "927cd87598",
@@ -1072,15 +1057,17 @@
    "texto": "PS2 ou Xbox 360: qual foi o melhor console da história? Pode brigar.",
    "quando": "2026-12-06T11:07:08.537219-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18392995963226280",
+   "insp": "0c6e3aa2e9",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: esse calor tá impossível e o ventilador só joga ar quente na cara, qual o truque real de vocês pra conseguir dormir numa noite dessas?",
+   "quando": "2026-12-06T11:37:07.596572-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18030332411855895",
-  "18101165936056716",
-  "17965889283198108",
-  "18412016104093954",
-  "18464273251186145",
-  "17902273776669862",
   "17965679556206405",
   "18102662564561919",
   "18110142089265956",
@@ -4074,10 +4061,15 @@
   "18111007862314657",
   "17960539230268952",
   "17986434650907654",
-  "18106584458417444"
+  "18106584458417444",
+  "18112549949352927",
+  "18196418509403283",
+  "18172869742470606",
+  "18135645944481949",
+  "17998833810022645",
+  "18122661698586010"
  ],
  "hashes": [
-  "1bc21e38a2c6ee25a12a65e0352e4e51",
   "7c7e881ea043c69be8441f671a86d604",
   "adef2f9f6368d38572baaa1ee65f306c",
   "9d23dc77686e7f872a6f43cd0a6b76f8",
@@ -4276,7 +4268,8 @@
   "09868ed6dbd06a76ada2a00ce56b141c",
   "c61ca657116bdebedb905b03defa648e",
   "b1b278e4e0705475a0d4bb3debbc64f8",
-  "1592b813af2691b9ae33d2157b141387"
+  "1592b813af2691b9ae33d2157b141387",
+  "53e29433ad836ea005ee925929b688cd"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4306,7 +4299,6 @@
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
   "59c16f2082": 1791403651.236615,
-  "0c6e3aa2e9": 1791418053.3214092,
   "6d05f48de0": 1791421663.0746691,
   "ab0f309ba0": 1791423493.1508825,
   "29649aab34": 1791497253.2238147,
@@ -4687,7 +4679,8 @@
   "b69825cad0": 1796558889.4336827,
   "74bdceb463": 1796562450.8557217,
   "c7f375102c": 1796566092.053259,
-  "6ab249fcf7": 1796569647.3993003
+  "6ab249fcf7": 1796569647.3993003,
+  "0c6e3aa2e9": 1796571494.4575117
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4718,40 +4711,16 @@
   "1b0e1c24eb": 1,
   "3aeb7ecc82": 1,
   "46772ec1d3": 1,
-  "ed6b024d46": 1
+  "ed6b024d46": 1,
+  "9101427140": 1,
+  "e1bf0d4578": 1,
+  "385eed4dc3": 1,
+  "0f8caf7a65": 1,
+  "4d50bf55b6": 1,
+  "2f597cf855": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "pelo menos poupou o paladar e foi direto ao ponto kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "estratégia perfeita, assim sobra comida e paz kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Verdade, bom demais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "justo demais, tem limite para o sofrimento estomacal",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "15 gotas? Só se for desligar a cabeça, kkkk 🙏",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "isso é muito honesto, a falta de grana muda completamente a vibe do date",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "KKKK é tipo um encontro, mas com controle na mão e sem conta de restaurante pra te assustar depois",
    "p": "neutra",
@@ -4871,6 +4840,36 @@
    "t": "trem fora do país é um caminho sem volta de tão bom",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "ps1 joga a idade de todo mundo na roda sem avisar",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "quem passou por todas as fases realmente enxerga o peso dessa escolha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Atari é raiz demais, Kkkkkkkkkkkkk",
+   "p": "ressalva",
+   "r": 5
+  },
+  {
+   "t": "veio forte na escolha portátil kkkk",
+   "p": "ressalva",
+   "r": 1
+  },
+  {
+   "t": "dreamcast aparecendo para bagunçar a disputa kkk",
+   "p": "ressalva",
+   "r": 1
+  },
+  {
+   "t": "herança maldita essa de não nascer rica kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6368,9 +6367,6 @@
   }
  ],
  "aberturas_post": {
-  "18078578132751687": [
-   "a tecnologia que"
-  ],
   "18103654568435492": [
    "trocou o trauma",
    "motor 1 6",
@@ -6662,7 +6658,8 @@
    "aeroporto consegue mesmo",
    "depende muito do",
    "atalho oficial para",
-   "trem fora do"
+   "trem fora do",
+   "heranca maldita essa"
   ],
   "18445676707197820": [
    "concordo parece que",
@@ -6670,6 +6667,13 @@
    "verdade na cidade",
    "estrategia perfeita para",
    "para quem roda"
+  ],
+  "17891681856690478": [
+   "ps1 joga a",
+   "quem passou por",
+   "atari e raiz",
+   "veio forte na",
+   "dreamcast aparecendo para"
   ]
  },
  "shopee_checada": "2026-12-06|1",
