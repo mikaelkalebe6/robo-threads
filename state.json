@@ -41,7 +41,7 @@
    "20:25"
   ],
   "produtos_feitos": 0,
-  "respostas": 97,
+  "respostas": 101,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -52,15 +52,16 @@
    "18419377357088763": 3,
    "17891681856690478": 7,
    "18392995963226280": 5,
-   "18112534292110735": 7,
-   "18104690525404372": 15,
+   "18112534292110735": 9,
+   "18104690525404372": 16,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 2,
    "18123502736066262": 1,
    "18141016390726486": 8,
    "18407739772167905": 4,
-   "17947009209385115": 2
+   "17947009209385115": 2,
+   "18162359014445591": 1
   }
  },
  "posts": [
@@ -1006,10 +1007,6 @@
   }
  ],
  "respondidos": [
-  "18112226966141939",
-  "18124844527918617",
-  "18478029739118976",
-  "18384629452233617",
   "17982905924897950",
   "18092121554470691",
   "18111930296587592",
@@ -4005,7 +4002,11 @@
   "18421290100086869",
   "18125050732995824",
   "17946198282403018",
-  "18137051446790644"
+  "18137051446790644",
+  "18196190422408406",
+  "18123971908967802",
+  "18340239607263696",
+  "18110431565350782"
  ],
  "hashes": [
   "7fdd31e782e90c7be8187c674d42abb8",
@@ -4709,30 +4710,14 @@
   "6586b6c980": 1,
   "78c73cb3ce": 1,
   "d5516e23bd": 1,
-  "2b8b1f4f1e": 1
+  "2b8b1f4f1e": 1,
+  "76c300d33b": 1,
+  "41abd9f5db": 1,
+  "9264980b87": 1,
+  "fa023f4ac3": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "xiaomi guerreiro que vai de f é um clássico moderno kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Barreado é maravilhoso mesmo, cozido lento daquele jeito é bom demais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "arroz com pequi é um evento, quem morde errado aprende da pior forma kkk",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse combo aí garante a viagem inteira kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "imbatível, biblioteca gigante e marcou uma época inteira",
    "p": "concorda",
@@ -4860,6 +4845,26 @@
   },
   {
    "t": "justo demais, eles merecem ir junto na aventura",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "gramado e bonito entram fácil em qualquer lista",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "dois testes de paciência oficiais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse aí testava a paciência de qualquer ser humano kkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "esse divide opiniões fortes em qualquer mesa do país",
    "p": "concorda",
    "r": 0
   }
@@ -6359,27 +6364,6 @@
   }
  ],
  "aberturas_post": {
-  "18137630281751371": [
-   "boa sacada esses",
-   "verdade o autoatendimento",
-   "esse posto ja",
-   "o algoritmo ja",
-   "trabalho burocratico ta",
-   "autoatendimento chegou com",
-   "a automacao digital",
-   "tecnologia chegando forte",
-   "seria o sonho",
-   "quem ta no",
-   "essa fragmentacao das",
-   "justo nesse ritmo",
-   "verdade o preco",
-   "boa lista ja",
-   "politico decidir acabar",
-   "criador de conteudo",
-   "com a inteligencia",
-   "esse tem vaga",
-   "exato o que"
-  ],
   "17886842262652252": [
    "dividiu a casa",
    "pesado mas honesto",
@@ -6640,7 +6624,9 @@
    "minecraft e stardew",
    "esse ai destroi",
    "um mes de",
-   "o ciclo sem"
+   "o ciclo sem",
+   "dois testes de",
+   "esse ai testava"
   ],
   "18104690525404372": [
    "bolo de rolo",
@@ -6657,7 +6643,8 @@
    "arroz com pequi",
    "a manicoba assusta",
    "esse ai e",
-   "xis desse tamanho"
+   "xis desse tamanho",
+   "esse divide opinioes"
   ],
   "17917871544287090": [
    "justo ai depende"
@@ -6697,6 +6684,9 @@
   "17947009209385115": [
    "crueldade gratuita e",
    "incoerencia desse tipo"
+  ],
+  "18162359014445591": [
+   "gramado e bonito"
   ]
  },
  "shopee_checada": "2026-12-06|1",
