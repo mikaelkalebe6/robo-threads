@@ -42,7 +42,7 @@
    "21:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 108,
+  "respostas": 112,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -52,9 +52,9 @@
    "18445676707197820": 6,
    "18419377357088763": 3,
    "17891681856690478": 7,
-   "18392995963226280": 5,
+   "18392995963226280": 6,
    "18112534292110735": 9,
-   "18104690525404372": 16,
+   "18104690525404372": 17,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 2,
@@ -62,7 +62,8 @@
    "18141016390726486": 9,
    "18407739772167905": 4,
    "17947009209385115": 3,
-   "18162359014445591": 5
+   "18162359014445591": 5,
+   "18093837569313465": 2
   }
  },
  "posts": [
@@ -999,10 +1000,6 @@
   }
  ],
  "respondidos": [
-  "17986785983882379",
-  "18002333801806713",
-  "18083548007510646",
-  "18033601580891747",
   "18112026788466045",
   "18123768709708736",
   "18625690942018784",
@@ -3998,7 +3995,11 @@
   "18228134719349757",
   "17926797192452116",
   "17919231561509560",
-  "18142603075649165"
+  "18142603075649165",
+  "18083769908556092",
+  "18013582334778130",
+  "18132600529896589",
+  "18034858559916615"
  ],
  "hashes": [
   "f3b674bb210d76d01843708a3aabca04",
@@ -4616,7 +4617,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-06",
-  "0af1701b18": 7,
+  "0af1701b18": 8,
   "7f77be59b0": 1,
   "beec11face": 1,
   "798dbec8d9": 1,
@@ -4711,30 +4712,13 @@
   "879cd72917": 1,
   "8b13fde964": 1,
   "6c01438611": 1,
-  "3f94d50a2e": 1
+  "3f94d50a2e": 1,
+  "094bfe709c": 1,
+  "0f2d8b5fcd": 1,
+  "fe6a9259dc": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "esse aí destrói a paz de espírito de qualquer um KKKKKKK",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "a maniçoba assusta quem não conhece mas o sabor compensa tudo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "patrimônio que muitas vezes brilha mais que a casa inteira",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "teoria científica dos dias da semana aplicadas ao sabão e à mangueira",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "justo demais, quem faz a sua parte ganha passe livre pro sábado",
    "p": "concorda",
@@ -4864,6 +4848,26 @@
    "t": "quatorze horas é teste de resistência mesmo kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Verdade cada carro tem seu ixiii especial kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "já sai do bolso antes de terminar a frase kkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "KKKKKKKKKKKKKKKKK o único jeito útil de apagar nesse calor",
+   "p": "concorda",
+   "r": 3
+  },
+  {
+   "t": "nunca ouvi falar, oq é isso?",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6361,13 +6365,6 @@
   }
  ],
  "aberturas_post": {
-  "17886842262652252": [
-   "dividiu a casa",
-   "pesado mas honesto",
-   "sorte de ouro",
-   "herdeiros legitimos de",
-   "ser filho unico"
-  ],
   "18138777628676214": [
    "essa paciencia toda",
    "filtro de saude",
@@ -6613,7 +6610,8 @@
    "assim fica facil",
    "sorte de quem",
    "essa tatica da",
-   "esse e o"
+   "esse e o",
+   "o unico jeito"
   ],
   "18112534292110735": [
    "pelo menos poupa",
@@ -6642,7 +6640,8 @@
    "a manicoba assusta",
    "esse ai e",
    "xis desse tamanho",
-   "esse divide opinioes"
+   "esse divide opinioes",
+   "nunca ouvi falar"
   ],
   "17917871544287090": [
    "justo ai depende"
@@ -6691,6 +6690,10 @@
    "essa lista esta",
    "para viajar a",
    "ilha de marajo"
+  ],
+  "18093837569313465": [
+   "verdade cada carro",
+   "ja sai do"
   ]
  },
  "shopee_checada": "2026-12-06|1",
