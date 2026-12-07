@@ -30,7 +30,8 @@
    "12:06",
    "13:48",
    "15:47",
-   "17:01"
+   "17:01",
+   "17:53"
   ],
   "produtos_feitos": 2,
   "respostas": 25,
@@ -48,23 +49,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18119865959081400",
-   "insp": "880c48c090",
-   "link": "",
-   "texto": "ME CONTA: qual hábito pequeno mudou sua vida de verdade? Porque o meu foi começar a ignorar boleto fingindo que sou herdeira de uma tia rica na Suíça. Ontem mesmo o banco ligou e eu jurei em alemão que a titular faleceu em um acidente de iate. O pior é que o atendente pediu os comprovantes em luto. ",
-   "quando": "2026-12-02T16:07:11.280405-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 56,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18139899748637189",
    "insp": "1fa67b78db",
@@ -1080,10 +1064,17 @@
    "texto": "DÚVIDA SINCERA: mineiro fala trem, gaúcho fala bah, baiano fala oxe. Qual palavra da sua região ninguém de fora entende?",
    "quando": "2026-12-07T17:37:09.971461-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17944115130395751",
+   "insp": "482ab880e4",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: grupo da família no WhatsApp, vocês silenciam pra sempre ou lêem tudo?",
+   "quando": "2026-12-07T18:07:09.987355-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18105640394207724",
   "17884549356512415",
   "17995128873023965",
   "18022784297710841",
@@ -4082,10 +4073,10 @@
   "18137116603826511",
   "17873472060640624",
   "17895415869454771",
-  "17939591136409591"
+  "17939591136409591",
+  "18493943407104881"
  ],
  "hashes": [
-  "765cdafd7111f7d09cd00f39516d0617",
   "9534847fbd1b7c966b77fa3a32a63eaf",
   "e2175af763aa7d028a2f8aeb612bdfdd",
   "a03ade98adbfdafaabb637967fa8055f",
@@ -4284,7 +4275,8 @@
   "92804a94672d7f577de0965989447583",
   "eb7b8931a94f5c91e7159bc6b430cc06",
   "5cd52cb954b1ab3154b095fcd2a6bb01",
-  "8449bbc8a982905b7573307425fc690b"
+  "8449bbc8a982905b7573307425fc690b",
+  "e5d4684917d20cd3b49b4c6b3b2fc686"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4449,7 +4441,6 @@
   "8914f039e6": 1794254891.8294091,
   "90d676888d": 1794260296.5456269,
   "e968b60bcc": 1794263891.4078858,
-  "482ab880e4": 1794269287.5389795,
   "7f63cfaf2e": 1794276496.9818194,
   "e287619658": 1794314284.9861703,
   "0c1b7902c1": 1794321451.8171608,
@@ -4695,7 +4686,8 @@
   "134d436301": 1796657850.2196145,
   "9f951d595e": 1796659647.1319168,
   "c71e576931": 1796666853.4642794,
-  "1a4df9fa8d": 1796679488.2871444
+  "1a4df9fa8d": 1796679488.2871444,
+  "482ab880e4": 1796681292.2226777
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
