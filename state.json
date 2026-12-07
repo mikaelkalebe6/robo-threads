@@ -38,7 +38,8 @@
    "17:14",
    "18:07",
    "19:16",
-   "20:25"
+   "20:25",
+   "21:38"
   ],
   "produtos_feitos": 0,
   "respostas": 108,
@@ -65,23 +66,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18227622634340640",
-   "insp": "2b14999174",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Ser a boazinha só me rende boleto emocional e figurinha de bom dia às sete da manhã. Se eu acordar virando a própria encarnação do caos com taxa de juros alta, será que o universo respeita mais ou só me manda direto pra delegacia?",
-   "quando": "2026-12-01T19:37:08.739498-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 38,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18131549215853002",
    "insp": "dce953f387",
@@ -1003,6 +987,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual lugar do Brasil vocês ainda querem conhecer antes dos 40?",
    "quando": "2026-12-06T20:37:08.114301-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18093837569313465",
+   "insp": "54cb923235",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o mecânico faz aquele barulho com a boca olhando pro motor só pra assustar a gente ou pra justificar o valor da peça?",
+   "quando": "2026-12-06T22:07:09.333306-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4009,7 +4001,6 @@
   "18142603075649165"
  ],
  "hashes": [
-  "7fdd31e782e90c7be8187c674d42abb8",
   "f3b674bb210d76d01843708a3aabca04",
   "c56a265bddccc57211c935307e2565d5",
   "a6d8f12983d59347344b8a649bdffd55",
@@ -4208,7 +4199,8 @@
   "46ef276027bfc16553de0ccae36f8d8e",
   "023e6980cf78eaa38e9a30cdb037e14c",
   "fe2b7d7b1f4baecd48b0fe73727725ad",
-  "3ee3b1db819cbc7af6248f4234aba6a0"
+  "3ee3b1db819cbc7af6248f4234aba6a0",
+  "e83e9ee8d113643d1b26e13c224d60b6"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4253,7 +4245,6 @@
   "834ef38ad5": 1791839248.1884155,
   "c256239fef": 1791853676.4890728,
   "1ad1290613": 1791914896.075832,
-  "54cb923235": 1791925655.3801472,
   "c192019942": 1791943733.6456878,
   "e849a7e6a9": 1791985050.7143126,
   "89cdd01f02": 1792006647.4343123,
@@ -4619,7 +4610,8 @@
   "4b99e3a872": 1796593088.9776895,
   "d25c82e639": 1796594889.58219,
   "648ff7fceb": 1796600286.219383,
-  "3d41eeda62": 1796603845.0235603
+  "3d41eeda62": 1796603845.0235603,
+  "54cb923235": 1796609292.2547846
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
