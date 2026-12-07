@@ -28,14 +28,15 @@
    "10:27"
   ],
   "produtos_feitos": 1,
-  "respostas": 8,
+  "respostas": 9,
   "por_post": {
    "18162359014445591": 1,
    "17947009209385115": 1,
    "18407739772167905": 2,
    "18104690525404372": 2,
    "18213515701365365": 1,
-   "18093837569313465": 1
+   "18093837569313465": 1,
+   "18122628574962973": 1
   }
  },
  "posts": [
@@ -1104,7 +1105,6 @@
   }
  ],
  "respondidos": [
-  "17914549620469187",
   "18015851732748456",
   "17871266034649126",
   "18077422562433781",
@@ -4103,7 +4103,8 @@
   "18126611767951640",
   "18119102264595282",
   "18031074413704104",
-  "18056004317816653"
+  "18056004317816653",
+  "18096715619212618"
  ],
  "hashes": [
   "a6d8f12983d59347344b8a649bdffd55",
@@ -4728,15 +4729,11 @@
   "b6041806d5": 1,
   "f8e4cb2d08": 1,
   "15438d2f50": 1,
-  "9fbfa13fbb": 1
+  "9fbfa13fbb": 1,
+  "542d7ddb6f": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "medo constante de algo desnecessário",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "xis desse tamanho vale por três refeições mesmo kkk",
    "p": "concorda",
@@ -4881,6 +4878,11 @@
    "t": "hahaha verdade, até lavar carro virou trending 😂",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "Verdade nada como esperar o sofá e o silêncio pra curtir o console kkkk 🙏🏼",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6393,20 +6395,6 @@
   }
  ],
  "aberturas_post": {
-  "18138777628676214": [
-   "essa paciencia toda",
-   "filtro de saude",
-   "esse encaixe leve",
-   "normal manual de",
-   "esse e um",
-   "base firme para",
-   "dialogo limpo poupa",
-   "verdade quem e",
-   "ah sinal verde",
-   "quem cuida de",
-   "torcer pro fluminense",
-   "transparencia poupa um"
-  ],
   "18232489393334146": [
    "nossa esses videos",
    "queria ter essa",
@@ -6731,6 +6719,9 @@
    "verdade cada carro",
    "ja sai do",
    "dependendo do ano"
+  ],
+  "18122628574962973": [
+   "verdade nada como"
   ]
  },
  "shopee_checada": "2026-12-07|1",
