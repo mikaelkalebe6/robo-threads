@@ -31,7 +31,7 @@
    "13:48"
   ],
   "produtos_feitos": 1,
-  "respostas": 20,
+  "respostas": 23,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -40,7 +40,9 @@
    "18213515701365365": 1,
    "18093837569313465": 1,
    "18122628574962973": 1,
-   "18109184534578026": 1
+   "18109184534578026": 1,
+   "18224069617344942": 2,
+   "18035824613681023": 1
   }
  },
  "posts": [
@@ -1082,9 +1084,6 @@
   }
  ],
  "respondidos": [
-  "18137917102652370",
-  "18089281607251897",
-  "17965715282983271",
   "18080336240380249",
   "18129697942779561",
   "18105640394207724",
@@ -4081,7 +4080,10 @@
   "18037270532913808",
   "18399934084227281",
   "18110512868257104",
-  "18009537218991038"
+  "18009537218991038",
+  "18154573054576482",
+  "18137116603826511",
+  "17873472060640624"
  ],
  "hashes": [
   "c308cb7e8aa96918e4c82e10f3b21264",
@@ -4699,7 +4701,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-07",
-  "f0d83c611f": 1,
+  "f0d83c611f": 2,
   "5a4f6559c6": 1,
   "24fd420c70": 1,
   "a08d5b88dd": 1,
@@ -4718,25 +4720,12 @@
   "0b5aa7feef": 1,
   "3cf84ad782": 1,
   "daf05832c1": 1,
-  "805bdbf0c3": 1
+  "805bdbf0c3": 1,
+  "b04e28762f": 1,
+  "a92754ff40": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "maldade com quem tá na pior acaba com qualquer clima na hora",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "para viajar a idade nunca devia ser regra",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "ilha de Marajó e Jalapão entram fácil em qualquer lista boa",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "gabinetes de inutilidades oficiais que todo mundo tem",
    "p": "concorda",
@@ -4869,6 +4858,21 @@
   },
   {
    "t": "quase na reta final então, falta pouco para completar a meta",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "tarefa que só serve para deixar a gente irritada com as manchas",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Com certeza, planejamento e promoções ajudam a atravessar a baixa, já anotei sua dica",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "clube dos desesperados com o ponto do arroz",
    "p": "concorda",
    "r": 0
   }
@@ -6383,41 +6387,6 @@
   }
  ],
  "aberturas_post": {
-  "18117433691604777": [
-   "carta de intencoes",
-   "o pix na",
-   "economia de energia",
-   "entendo vc nao",
-   "concordo energia ruim",
-   "frieza e silencio",
-   "pediu dinheiro logo",
-   "ah conheco parece",
-   "e quem ja",
-   "isso e um",
-   "isso e sinal",
-   "concordo a burrice",
-   "entendo pessoas que",
-   "tentar impressionar a",
-   "essa e a",
-   "verdade julgar uma"
-  ],
-  "18141558628727144": [
-   "verdade 8k parece",
-   "15k em ubatuba",
-   "floripa cobra caro",
-   "ser arrimo de",
-   "sampa cobra caro",
-   "com esse valor",
-   "filho em sao",
-   "7k pra lavinia",
-   "cidade linda mas",
-   "pelo menos o",
-   "justo esse e",
-   "buzios cobra caro",
-   "aluguel ta pedindo",
-   "cem mil por",
-   "cartao intacto e"
-  ],
   "18444542407148336": [
    "quem dera ter"
   ],
@@ -6711,6 +6680,13 @@
   ],
   "18109184534578026": [
    "trabalho invisivel que"
+  ],
+  "18224069617344942": [
+   "tarefa que so",
+   "clube dos desesperados"
+  ],
+  "18035824613681023": [
+   "com certeza planejamento"
   ]
  },
  "shopee_checada": "2026-12-07|1",
