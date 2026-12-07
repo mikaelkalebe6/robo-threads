@@ -26,14 +26,15 @@
    "08:34",
    "09:37",
    "10:27",
-   "11:16"
+   "11:16",
+   "12:06"
   ],
   "produtos_feitos": 1,
-  "respostas": 11,
+  "respostas": 14,
   "por_post": {
    "18162359014445591": 1,
    "17947009209385115": 1,
-   "18407739772167905": 4,
+   "18407739772167905": 7,
    "18104690525404372": 2,
    "18213515701365365": 1,
    "18093837569313465": 1,
@@ -41,23 +42,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17902485411393338",
-   "insp": "16918d1a30",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: imagine acordar cedo com áudio de bom dia da voz do Cid Moreira narrando que o boleto do IPVA venceu ontem e que a pessoa que você tá trocando ideia foi vista no motel com a vizinha. Vocês continuavam o date ou só jogavam o celular no micro-ondas?",
-   "quando": "2026-12-02T11:37:10.895087-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 35,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18102730655395664",
    "insp": "546540780d",
@@ -1094,12 +1078,17 @@
    "texto": "DÚVIDA SINCERA: qual profissão é muito mais difícil do que parece?",
    "quando": "2026-12-07T11:37:07.871914-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18141980890643379",
+   "insp": "9f951d595e",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: te enganaram dizendo que carro velho dá mais trabalho ou você só nunca aprendeu a rir quando ele morre no meio da ladeira?",
+   "quando": "2026-12-07T12:07:09.509227-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18077422562433781",
-  "17912939337535734",
-  "18111575029881093",
   "18139816060570006",
   "18102000473640961",
   "17870816061644096",
@@ -4096,10 +4085,12 @@
   "18056004317816653",
   "18096715619212618",
   "17950879470382082",
-  "18041092589894122"
+  "18041092589894122",
+  "18013422701782168",
+  "18646851157006743",
+  "18139450054710227"
  ],
  "hashes": [
-  "0b51c8f04cc98c2c4eb9cdaa0081c4bc",
   "700563a645eee9b0259da8fc697e24a5",
   "c308cb7e8aa96918e4c82e10f3b21264",
   "765cdafd7111f7d09cd00f39516d0617",
@@ -4298,7 +4289,8 @@
   "e83e9ee8d113643d1b26e13c224d60b6",
   "2848bdd02c0e59b090a2455e5d366101",
   "1d5de1e22f73cba91f07b2444fffdb08",
-  "92804a94672d7f577de0965989447583"
+  "92804a94672d7f577de0965989447583",
+  "eb7b8931a94f5c91e7159bc6b430cc06"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4422,7 +4414,6 @@
   "35da4326cb": 1793812060.853649,
   "db72a20743": 1793830093.6415808,
   "a31c102c39": 1793835454.8069456,
-  "9f951d595e": 1793884092.7530274,
   "69ff1de9c3": 1793896661.0702653,
   "79dfd69787": 1793902044.3623226,
   "4a3ce15183": 1793912894.1850026,
@@ -4709,7 +4700,8 @@
   "54cb923235": 1796609292.2547846,
   "5267cbb0dc": 1796647096.6975577,
   "f0670ff0d7": 1796650645.3725946,
-  "134d436301": 1796657850.2196145
+  "134d436301": 1796657850.2196145,
+  "9f951d595e": 1796659647.1319168
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4724,25 +4716,13 @@
   "9fbfa13fbb": 1,
   "542d7ddb6f": 1,
   "775c92ce0c": 1,
-  "1d416e7a79": 1
+  "1d416e7a79": 1,
+  "a908c4518e": 1,
+  "91a0446f21": 1,
+  "953d437af1": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "precaução nível avançado pra garantir a paz",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "o ciclo sem fim, apaga jurando que nunca mais e na semana seguinte tá lá baixando de novo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "justo demais, eles merecem ir junto na aventura",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "gramado e bonito entram fácil em qualquer lista",
    "p": "concorda",
@@ -4877,6 +4857,21 @@
    "t": "segredo de estado guardado a sete chaves kkk",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Kkkkkkk então a faxina virou missão secreta de fim de semana 😅",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "esse argumento faz todo sentido kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "paz em formato de sabão automotivo kkk",
+   "p": "ressalva",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6695,7 +6690,10 @@
    "horario estrategico pra",
    "verdade ate lavar",
    "metodo exclusivo de",
-   "segredo de estado"
+   "segredo de estado",
+   "entao a faxina",
+   "esse argumento faz",
+   "paz em formato"
   ],
   "17947009209385115": [
    "crueldade gratuita e",
