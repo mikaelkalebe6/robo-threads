@@ -30,15 +30,16 @@
    "12:06"
   ],
   "produtos_feitos": 1,
-  "respostas": 14,
+  "respostas": 17,
   "por_post": {
    "18162359014445591": 1,
    "17947009209385115": 1,
-   "18407739772167905": 7,
+   "18407739772167905": 9,
    "18104690525404372": 2,
    "18213515701365365": 1,
    "18093837569313465": 1,
-   "18122628574962973": 1
+   "18122628574962973": 1,
+   "18109184534578026": 1
   }
  },
  "posts": [
@@ -1089,9 +1090,6 @@
   }
  ],
  "respondidos": [
-  "18139816060570006",
-  "18102000473640961",
-  "17870816061644096",
   "18118823636282320",
   "18150879355526494",
   "18030561899804031",
@@ -4088,7 +4086,10 @@
   "18041092589894122",
   "18013422701782168",
   "18646851157006743",
-  "18139450054710227"
+  "18139450054710227",
+  "17870267421678844",
+  "18117994535521686",
+  "18037270532913808"
  ],
  "hashes": [
   "700563a645eee9b0259da8fc697e24a5",
@@ -4719,25 +4720,13 @@
   "1d416e7a79": 1,
   "a908c4518e": 1,
   "91a0446f21": 1,
-  "953d437af1": 1
+  "953d437af1": 1,
+  "220d3673ae": 1,
+  "e29fa4d47e": 1,
+  "0b5aa7feef": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "gramado e bonito entram fácil em qualquer lista",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "dois testes de paciência oficiais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse aí testava a paciência de qualquer ser humano kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "esse divide opiniões fortes em qualquer mesa do país",
    "p": "concorda",
@@ -4872,6 +4861,21 @@
    "t": "paz em formato de sabão automotivo kkk",
    "p": "ressalva",
    "r": 1
+  },
+  {
+   "t": "trabalho invisível que só aparece quando algo sai do ar",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "mistério que nem a ciência explica",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "então o sabão virou pista de fuga, hein? kkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6384,18 +6388,6 @@
   }
  ],
  "aberturas_post": {
-  "18232489393334146": [
-   "nossa esses videos",
-   "queria ter essa",
-   "essa e uma",
-   "e muito dificil",
-   "verdade o boleto",
-   "rebolar duas vezes",
-   "o piloto automatico",
-   "acho que o",
-   "verdade o filtro",
-   "exato manter essa"
-  ],
   "18117433691604777": [
    "carta de intencoes",
    "o pix na",
@@ -6693,7 +6685,9 @@
    "segredo de estado",
    "entao a faxina",
    "esse argumento faz",
-   "paz em formato"
+   "paz em formato",
+   "misterio que nem",
+   "entao o sabao"
   ],
   "17947009209385115": [
    "crueldade gratuita e",
@@ -6716,6 +6710,9 @@
   ],
   "18122628574962973": [
    "verdade nada como"
+  ],
+  "18109184534578026": [
+   "trabalho invisivel que"
   ]
  },
  "shopee_checada": "2026-12-07|1",
