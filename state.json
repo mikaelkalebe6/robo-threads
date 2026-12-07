@@ -27,7 +27,8 @@
    "09:37",
    "10:27",
    "11:16",
-   "12:06"
+   "12:06",
+   "13:48"
   ],
   "produtos_feitos": 1,
   "respostas": 20,
@@ -43,23 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18102730655395664",
-   "insp": "546540780d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual professor de vocês virou lenda urbana na cidade por causa de um plot twist digno de novela das nove? O meu de matemática sumiu no meio da chamada, largou o diário na mesa e a gente descobriu três meses depois que ele tava morando em Cabo Frio vendendo biquíni de fita com a ex-mu",
-   "quando": "2026-12-02T12:07:11.407707-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 2082,
-    "likes": 3,
-    "replies": 8,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18078578132751687",
    "insp": "f29b190cb8",
@@ -1086,6 +1070,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: te enganaram dizendo que carro velho dá mais trabalho ou você só nunca aprendeu a rir quando ele morre no meio da ladeira?",
    "quando": "2026-12-07T12:07:09.509227-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18224069617344942",
+   "insp": "c71e576931",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: confesso que até hoje não sei fazer arroz direito. qual coisa básica de adulto você também ainda não aprendeu?",
+   "quando": "2026-12-07T14:07:10.011940-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4092,7 +4084,6 @@
   "18009537218991038"
  ],
  "hashes": [
-  "700563a645eee9b0259da8fc697e24a5",
   "c308cb7e8aa96918e4c82e10f3b21264",
   "765cdafd7111f7d09cd00f39516d0617",
   "9534847fbd1b7c966b77fa3a32a63eaf",
@@ -4291,7 +4282,8 @@
   "2848bdd02c0e59b090a2455e5d366101",
   "1d5de1e22f73cba91f07b2444fffdb08",
   "92804a94672d7f577de0965989447583",
-  "eb7b8931a94f5c91e7159bc6b430cc06"
+  "eb7b8931a94f5c91e7159bc6b430cc06",
+  "5cd52cb954b1ab3154b095fcd2a6bb01"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4463,7 +4455,6 @@
   "d9aa630945": 1794323247.1317086,
   "95a127f43f": 1794328649.6362257,
   "cd232d0d3c": 1794344888.8127327,
-  "c71e576931": 1794362896.7196717,
   "b5bc8dc34f": 1794400656.0151815,
   "6e719f8d0f": 1794406097.618749,
   "25cf5fb448": 1794416856.0402312,
@@ -4702,7 +4693,8 @@
   "5267cbb0dc": 1796647096.6975577,
   "f0670ff0d7": 1796650645.3725946,
   "134d436301": 1796657850.2196145,
-  "9f951d595e": 1796659647.1319168
+  "9f951d595e": 1796659647.1319168,
+  "c71e576931": 1796666853.4642794
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
