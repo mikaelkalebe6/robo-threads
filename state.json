@@ -41,13 +41,13 @@
    "20:25"
   ],
   "produtos_feitos": 0,
-  "respostas": 101,
+  "respostas": 108,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 22,
+   "18213515701365365": 23,
    "18445676707197820": 6,
    "18419377357088763": 3,
    "17891681856690478": 7,
@@ -58,10 +58,10 @@
    "18088460204530440": 7,
    "17966948706249781": 2,
    "18123502736066262": 1,
-   "18141016390726486": 8,
+   "18141016390726486": 9,
    "18407739772167905": 4,
-   "17947009209385115": 2,
-   "18162359014445591": 1
+   "17947009209385115": 3,
+   "18162359014445591": 5
   }
  },
  "posts": [
@@ -1007,13 +1007,6 @@
   }
  ],
  "respondidos": [
-  "17982905924897950",
-  "18092121554470691",
-  "18111930296587592",
-  "17973474600144685",
-  "18093819818391010",
-  "17997686837835311",
-  "18114313211115031",
   "17986785983882379",
   "18002333801806713",
   "18083548007510646",
@@ -4006,7 +3999,14 @@
   "18196190422408406",
   "18123971908967802",
   "18340239607263696",
-  "18110431565350782"
+  "18110431565350782",
+  "18123973087997545",
+  "18156500758556428",
+  "17947845888384653",
+  "18228134719349757",
+  "17926797192452116",
+  "17919231561509560",
+  "18142603075649165"
  ],
  "hashes": [
   "7fdd31e782e90c7be8187c674d42abb8",
@@ -4624,7 +4624,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-06",
-  "0af1701b18": 6,
+  "0af1701b18": 7,
   "7f77be59b0": 1,
   "beec11face": 1,
   "798dbec8d9": 1,
@@ -4672,7 +4672,7 @@
   "7cd1910435": 1,
   "86b2680856": 1,
   "7f9d8406be": 1,
-  "66a1e9ed57": 1,
+  "66a1e9ed57": 2,
   "525de7cfc5": 1,
   "48eab85c69": 1,
   "fa4ec64ced": 1,
@@ -4714,45 +4714,15 @@
   "76c300d33b": 1,
   "41abd9f5db": 1,
   "9264980b87": 1,
-  "fa023f4ac3": 1
+  "fa023f4ac3": 1,
+  "0e0b0274dc": 1,
+  "879cd72917": 1,
+  "8b13fde964": 1,
+  "6c01438611": 1,
+  "3f94d50a2e": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "imbatível, biblioteca gigante e marcou uma época inteira",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "trem é bom demais mesmo, pena que por aqui ficou só no sonho",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "em cima do muro hein",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "essa criatura decide tudo no grito né kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "berço virou cabide de roupa ou só enfeite no quarto kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "esse é clássico, a criança acaba dormindo em qualquer outro lugar menos nele",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "naninha é um clássico que às vezes ganha mais função de enfeite do que de uso kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "esse aí destrói a paz de espírito de qualquer um KKKKKKK",
    "p": "concorda",
@@ -4867,6 +4837,41 @@
    "t": "esse divide opiniões fortes em qualquer mesa do país",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "duas viagens que exigem preparo físico e dão uma paz enorme",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa lista está gigante e cheia de lugares incríveis",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "maldade com quem tá na pior acaba com qualquer clima na hora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "para viajar a idade nunca devia ser regra",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "ilha de Marajó e Jalapão entram fácil em qualquer lista boa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "gabinetes de inutilidades oficiais que todo mundo tem",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quatorze horas é teste de resistência mesmo kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6591,7 +6596,8 @@
    "dez horas de",
    "trem e bom",
    "em cima do",
-   "justo demais eles"
+   "justo demais eles",
+   "quatorze horas e"
   ],
   "18445676707197820": [
    "concordo parece que",
@@ -6673,7 +6679,8 @@
    "pesado e ocupa",
    "lenco umedecido acaba",
    "colecao de naninha",
-   "medo constante de"
+   "medo constante de",
+   "gabinetes de inutilidades"
   ],
   "18407739772167905": [
    "patrimonio que muitas",
@@ -6683,10 +6690,15 @@
   ],
   "17947009209385115": [
    "crueldade gratuita e",
-   "incoerencia desse tipo"
+   "incoerencia desse tipo",
+   "maldade com quem"
   ],
   "18162359014445591": [
-   "gramado e bonito"
+   "gramado e bonito",
+   "duas viagens que",
+   "essa lista esta",
+   "para viajar a",
+   "ilha de marajo"
   ]
  },
  "shopee_checada": "2026-12-06|1",
