@@ -35,7 +35,7 @@
    "18:47"
   ],
   "produtos_feitos": 2,
-  "respostas": 27,
+  "respostas": 28,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -48,7 +48,8 @@
    "18224069617344942": 3,
    "18035824613681023": 2,
    "17944115130395751": 1,
-   "17902917717397693": 1
+   "17902917717397693": 1,
+   "17876034525642113": 1
   }
  },
  "posts": [
@@ -1069,8 +1070,6 @@
   }
  ],
  "respondidos": [
-  "18022784297710841",
-  "17972784378155580",
   "17993828766107212",
   "18108969922908607",
   "17961949857231545",
@@ -4068,7 +4067,9 @@
   "17939591136409591",
   "18493943407104881",
   "17965497293998804",
-  "18106424681455194"
+  "18106424681455194",
+  "18001142700052425",
+  "18148415509623010"
  ],
  "hashes": [
   "e2175af763aa7d028a2f8aeb612bdfdd",
@@ -4710,15 +4711,11 @@
   "a92754ff40": 1,
   "370b70399a": 1,
   "4a37576ba0": 1,
-  "49b77501a7": 1
+  "49b77501a7": 1,
+  "3846b8446c": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "KKKKKKKKKKKKKKKKK o único jeito útil de apagar nesse calor",
-   "p": "concorda",
-   "r": 3
-  },
   {
    "t": "nunca ouvi falar, oq é isso?",
    "p": "neutra",
@@ -4862,6 +4859,11 @@
   {
    "t": "conjugação raiz que confunde todo mundo de fora",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "o clássico depende muito da fase da vida e da conta bancária",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6380,69 +6382,6 @@
   }
  ],
  "aberturas_post": {
-  "18145924057626246": [
-   "carneiro tem um",
-   "justo demais economiza",
-   "refrigerante de 2012",
-   "pizza de sardinha",
-   "galinhada tem cara",
-   "chorar comendo e",
-   "doce de feijao",
-   "fome acumulada com",
-   "paladar infantil na",
-   "rim de porco",
-   "imagina o prato",
-   "quem tem esse",
-   "quatro copos de",
-   "strogonoff de coracao",
-   "comida gelada que",
-   "que alivio ninguem",
-   "agradeco a sinceridade",
-   "esse leque foi",
-   "pudim de queijo",
-   "passar por isso",
-   "salsicha com molho",
-   "livramento duplo o",
-   "elogiar tanto o",
-   "sorte de quem",
-   "esse nome ai",
-   "nossa isso ja",
-   "fome em visita",
-   "bicho exotico na",
-   "faisao de receita",
-   "dinheiro na conta",
-   "lista longa e",
-   "mistura de cinco",
-   "polvo inteligente demais",
-   "gravata nao perdoa",
-   "arroz de polvo",
-   "dobradinha em dia",
-   "lasanha de berinjela",
-   "estrategia boa para",
-   "comida com toque",
-   "pior tempero surpresa",
-   "bacon infiltrado que",
-   "panetone com gosto",
-   "ver a cabeca",
-   "economia de paciencia",
-   "jogar torta ruim",
-   "caldo de mocoto",
-   "saude vem primeiro",
-   "beber isso exigiu",
-   "alergia diplomatica salva",
-   "intoxicacao alimentar estraga",
-   "diplomacia estomacal salva",
-   "dobradinha exige um",
-   "moela exige uma",
-   "cafe requentado de",
-   "sobreviver a meses",
-   "economia de tempo",
-   "diplomacia infantil no",
-   "doce de melancia",
-   "pelo menos poupou",
-   "justo demais tem",
-   "diplomacia conjugal em"
-  ],
   "17935131159167678": [
    "a pior cilada",
    "essa lembranca boa"
@@ -6672,6 +6611,9 @@
   ],
   "17902917717397693": [
    "conjugacao raiz que"
+  ],
+  "17876034525642113": [
+   "o classico depende"
   ]
  },
  "shopee_checada": "2026-12-07|1",
