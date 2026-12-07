@@ -42,13 +42,13 @@
    "21:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 112,
+  "respostas": 113,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 23,
+   "18213515701365365": 24,
    "18445676707197820": 6,
    "18419377357088763": 3,
    "17891681856690478": 7,
@@ -1000,7 +1000,6 @@
   }
  ],
  "respondidos": [
-  "18112026788466045",
   "18123768709708736",
   "18625690942018784",
   "17881276923626987",
@@ -3999,7 +3998,8 @@
   "18083769908556092",
   "18013582334778130",
   "18132600529896589",
-  "18034858559916615"
+  "18034858559916615",
+  "17919268434513744"
  ],
  "hashes": [
   "f3b674bb210d76d01843708a3aabca04",
@@ -4715,15 +4715,11 @@
   "3f94d50a2e": 1,
   "094bfe709c": 1,
   "0f2d8b5fcd": 1,
-  "fe6a9259dc": 1
+  "fe6a9259dc": 1,
+  "8252122a88": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "justo demais, quem faz a sua parte ganha passe livre pro sábado",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "o boleto chega e a gente finge demência",
    "p": "concorda",
@@ -4868,6 +4864,11 @@
    "t": "nunca ouvi falar, oq é isso?",
    "p": "neutra",
    "r": 0
+  },
+  {
+   "t": "plano de fuga imediato kkkkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6586,7 +6587,8 @@
    "trem e bom",
    "em cima do",
    "justo demais eles",
-   "quatorze horas e"
+   "quatorze horas e",
+   "plano de fuga"
   ],
   "18445676707197820": [
    "concordo parece que",
