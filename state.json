@@ -34,7 +34,7 @@
    "17:53"
   ],
   "produtos_feitos": 2,
-  "respostas": 25,
+  "respostas": 27,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -45,7 +45,9 @@
    "18122628574962973": 1,
    "18109184534578026": 1,
    "18224069617344942": 3,
-   "18035824613681023": 2
+   "18035824613681023": 2,
+   "17944115130395751": 1,
+   "17902917717397693": 1
   }
  },
  "posts": [
@@ -1075,8 +1077,6 @@
   }
  ],
  "respondidos": [
-  "17884549356512415",
-  "17995128873023965",
   "18022784297710841",
   "17972784378155580",
   "17993828766107212",
@@ -4074,7 +4074,9 @@
   "17873472060640624",
   "17895415869454771",
   "17939591136409591",
-  "18493943407104881"
+  "18493943407104881",
+  "17965497293998804",
+  "18106424681455194"
  ],
  "hashes": [
   "9534847fbd1b7c966b77fa3a32a63eaf",
@@ -4714,20 +4716,12 @@
   "805bdbf0c3": 1,
   "b04e28762f": 1,
   "a92754ff40": 1,
-  "370b70399a": 1
+  "370b70399a": 1,
+  "4a37576ba0": 1,
+  "49b77501a7": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "Verdade cada carro tem seu ixiii especial kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "já sai do bolso antes de terminar a frase kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "KKKKKKKKKKKKKKKKK o único jeito útil de apagar nesse calor",
    "p": "concorda",
@@ -4867,6 +4861,16 @@
    "t": "essa conta de oitocentos reais em dezembro assusta qualquer um kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "justo o meio termo que evita a loucura mas mantem a informação",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "conjugação raiz que confunde todo mundo de fora",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6384,22 +6388,6 @@
   }
  ],
  "aberturas_post": {
-  "18444542407148336": [
-   "quem dera ter"
-  ],
-  "18646678042026594": [
-   "pelo menos o",
-   "esse metodo e",
-   "musica alta e",
-   "pesado demais a",
-   "parece missao impossivel",
-   "o ciclo vicioso",
-   "a unica solucao",
-   "corpo cansado e",
-   "missao quase impossivel",
-   "som bom ajuda",
-   "15 gotas so"
-  ],
   "18145924057626246": [
    "carneiro tem um",
    "justo demais economiza",
@@ -6686,6 +6674,12 @@
   "18035824613681023": [
    "com certeza planejamento",
    "essa conta de"
+  ],
+  "17944115130395751": [
+   "justo o meio"
+  ],
+  "17902917717397693": [
+   "conjugacao raiz que"
   ]
  },
  "shopee_checada": "2026-12-07|1",
