@@ -31,7 +31,8 @@
    "13:48",
    "15:47",
    "17:01",
-   "17:53"
+   "17:53",
+   "18:47"
   ],
   "produtos_feitos": 2,
   "respostas": 27,
@@ -51,23 +52,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18139899748637189",
-   "insp": "1fa67b78db",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Meu cérebro de trinta anos acha que negocia com o boleto do aluguel igualzinho eu negociava com a minha mãe pra jogar mais dez minutinhos de videogame. Só que agora o monstro final é a fatura do cartão vencendo às 23h59 e eu tô sem poção de mana nenhuma. Alguém mais presa nessa fa",
-   "quando": "2026-12-02T16:37:17.113899-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 36,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18275303338305372",
    "insp": "6d7d2f32e2",
@@ -1073,6 +1057,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: grupo da família no WhatsApp, vocês silenciam pra sempre ou lêem tudo?",
    "quando": "2026-12-07T18:07:09.987355-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17876034525642113",
+   "insp": "4176f68ac7",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês já largaram um emprego estável por um sonho? Deu certo?",
+   "quando": "2026-12-07T19:07:08.013626-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4079,7 +4071,6 @@
   "18106424681455194"
  ],
  "hashes": [
-  "9534847fbd1b7c966b77fa3a32a63eaf",
   "e2175af763aa7d028a2f8aeb612bdfdd",
   "a03ade98adbfdafaabb637967fa8055f",
   "463c2dd36e8a32670d1cdd1ffca0e783",
@@ -4278,7 +4269,8 @@
   "eb7b8931a94f5c91e7159bc6b430cc06",
   "5cd52cb954b1ab3154b095fcd2a6bb01",
   "8449bbc8a982905b7573307425fc690b",
-  "e5d4684917d20cd3b49b4c6b3b2fc686"
+  "e5d4684917d20cd3b49b4c6b3b2fc686",
+  "fc5950f1f8a75d0cc2b4a8e9d473f189"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4386,7 +4378,6 @@
   "1e650f09c7": 1793482688.9461372,
   "3a51bc27e7": 1793493489.3505154,
   "4bd21fcc8d": 1793497046.4816182,
-  "4176f68ac7": 1793554670.193656,
   "2abbca2759": 1793561891.0220225,
   "ddecfa5388": 1793585294.626591,
   "362b6ca4e3": 1793624898.7144878,
@@ -4689,7 +4680,8 @@
   "9f951d595e": 1796659647.1319168,
   "c71e576931": 1796666853.4642794,
   "1a4df9fa8d": 1796679488.2871444,
-  "482ab880e4": 1796681292.2226777
+  "482ab880e4": 1796681292.2226777,
+  "4176f68ac7": 1796684839.595426
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
