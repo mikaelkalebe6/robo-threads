@@ -24,9 +24,10 @@
   ],
   "feitos": [
    "08:34",
-   "09:37"
+   "09:37",
+   "10:27"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 8,
   "por_post": {
    "18162359014445591": 1,
@@ -38,23 +39,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18041160593850275",
-   "insp": "7d5fd436ee",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: pedir prato novo em restaurante é só um atalho gourmet pra gastar quarenta reais em depressão com gosto de mato. eu não tenho essa resiliência emocional pra arriscar a janta e acabar comendo uma telha com emulsão de vento. o parmegiana de sempre nunca me traiu, nunca veio com text",
-   "quando": "2026-12-02T09:07:10.637673-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 242,
-    "likes": 3,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18098753996161876",
    "insp": "179d442b7d",
@@ -1097,6 +1081,26 @@
    "texto": "DÚVIDA SINCERA: como hotel sobrevive à baixa temporada com quase zero hóspede e as contas de luz, funcionários e manutenção chegando do mesmo jeito?",
    "quando": "2026-12-07T09:37:08.829484-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18131279162491509",
+   "insp": "prod_22794271989",
+   "link": "",
+   "texto": "#publi\nLigar o celular no som do carro antigo dá uma dor de cabeça danada, né? 😂 Descobri esse headphone Bluetooth que resolveu minha vida na estrada para escutar minhas músicas sem cabo atrapalhando. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-07T10:37:11.163347-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "22794271989",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "22794271989",
+    "nome": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
+    "offerLink": "https://s.shopee.com.br/4qHnEwgLyn",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mctjrn6q55a16e",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -7123,7 +7127,8 @@
   "55459889327": "2026-12-05T07:07:08.932497-04:00",
   "23492920424": "2026-12-05T15:07:07.900962-04:00",
   "21399069053": "2026-12-06T07:07:07.816349-04:00",
-  "23593627700": "2026-12-07T07:07:07.977121-04:00"
+  "23593627700": "2026-12-07T07:07:07.977121-04:00",
+  "22794271989": "2026-12-07T10:37:11.163347-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
