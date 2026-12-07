@@ -23,37 +23,21 @@
    "19:48"
   ],
   "feitos": [
-   "08:34"
+   "08:34",
+   "09:37"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "18162359014445591": 1,
    "17947009209385115": 1,
    "18407739772167905": 1,
-   "18104690525404372": 1,
+   "18104690525404372": 2,
    "18213515701365365": 1,
    "18093837569313465": 1
   }
  },
  "posts": [
-  {
-   "id": "18206999557372595",
-   "insp": "a43cbb8320",
-   "link": "",
-   "texto": "Eu: amor, pedi o rango do imperador. \nMeu cérebro 50 minutos depois: poxa, e aquela couve-flor crua na geladeira que vai estragar amanhã? \nA campainha toca. \nEu aceito a derrota e finjo que a minha fome era só um grito de socorro emocional. \nQuem mais sabota o próprio Pix desse jeito?",
-   "quando": "2026-12-02T08:37:11.806346-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 48,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18041160593850275",
    "insp": "7d5fd436ee",
@@ -1105,10 +1089,17 @@
    "texto": "DÚVIDA SINCERA: vocês ainda têm paciência pra jogo de videogame de console ou só conseguem jogar joguinho rápido de celular no trânsito e antes de dormir?",
    "quando": "2026-12-07T08:37:07.596983-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18035824613681023",
+   "insp": "f0670ff0d7",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: como hotel sobrevive à baixa temporada com quase zero hóspede e as contas de luz, funcionários e manutenção chegando do mesmo jeito?",
+   "quando": "2026-12-07T09:37:08.829484-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18114276476039149",
   "18640553767024353",
   "17914549620469187",
   "18015851732748456",
@@ -4107,10 +4098,10 @@
   "18155516395557617",
   "18611303827065891",
   "18126611767951640",
-  "18119102264595282"
+  "18119102264595282",
+  "18031074413704104"
  ],
  "hashes": [
-  "c56a265bddccc57211c935307e2565d5",
   "a6d8f12983d59347344b8a649bdffd55",
   "0b51c8f04cc98c2c4eb9cdaa0081c4bc",
   "700563a645eee9b0259da8fc697e24a5",
@@ -4309,7 +4300,8 @@
   "fe2b7d7b1f4baecd48b0fe73727725ad",
   "3ee3b1db819cbc7af6248f4234aba6a0",
   "e83e9ee8d113643d1b26e13c224d60b6",
-  "2848bdd02c0e59b090a2455e5d366101"
+  "2848bdd02c0e59b090a2455e5d366101",
+  "1d5de1e22f73cba91f07b2444fffdb08"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4349,7 +4341,6 @@
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
-  "f0670ff0d7": 1791752839.976383,
   "ff36dce57b": 1791812301.1103742,
   "834ef38ad5": 1791839248.1884155,
   "c256239fef": 1791853676.4890728,
@@ -4720,7 +4711,8 @@
   "648ff7fceb": 1796600286.219383,
   "3d41eeda62": 1796603845.0235603,
   "54cb923235": 1796609292.2547846,
-  "5267cbb0dc": 1796647096.6975577
+  "5267cbb0dc": 1796647096.6975577,
+  "f0670ff0d7": 1796650645.3725946
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4730,15 +4722,11 @@
   "24fd420c70": 1,
   "a08d5b88dd": 1,
   "b6041806d5": 1,
-  "f8e4cb2d08": 1
+  "f8e4cb2d08": 1,
+  "15438d2f50": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "crueldade gratuita é um repelente instantâneo mesmo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "um mês de abstinência forçada por puro ódio kkkk",
    "p": "concorda",
@@ -4881,6 +4869,11 @@
   },
   {
    "t": "dependendo do ano do veículo a nota fiscal já vem com emoção inclusa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa combinação aí já veio com o cardápio completo pra acabar com a dieta de qualquer um",
    "p": "concorda",
    "r": 0
   }
@@ -6674,7 +6667,8 @@
    "xis desse tamanho",
    "esse divide opinioes",
    "nunca ouvi falar",
-   "mineiro jogando com"
+   "mineiro jogando com",
+   "essa combinacao ai"
   ],
   "17917871544287090": [
    "justo ai depende"
