@@ -37,49 +37,33 @@
    "15:53",
    "17:14",
    "18:07",
-   "19:16"
+   "19:16",
+   "20:25"
   ],
   "produtos_feitos": 0,
-  "respostas": 93,
+  "respostas": 97,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
    "18145924057626246": 2,
    "18646678042026594": 1,
-   "18213515701365365": 21,
+   "18213515701365365": 22,
    "18445676707197820": 6,
    "18419377357088763": 3,
    "17891681856690478": 7,
    "18392995963226280": 5,
-   "18112534292110735": 6,
+   "18112534292110735": 7,
    "18104690525404372": 15,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 2,
    "18123502736066262": 1,
    "18141016390726486": 8,
-   "18407739772167905": 3,
-   "17947009209385115": 1
+   "18407739772167905": 4,
+   "17947009209385115": 2
   }
  },
  "posts": [
-  {
-   "id": "18090670157686844",
-   "insp": "e5954341f1",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: Nenhuma mulher flerta tão bem quanto uma mulher casada que resolveu testar o limite do universo no mercado sabendo que o marido esqueceu a lista no carro. O nível de elegância é tanto que ela consegue comprar três abobrinhas e trocar a chave do meu apartamento mentalmente usando s",
-   "quando": "2026-12-01T18:37:10.001277-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 22,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-06"
-   }
-  },
   {
    "id": "18227622634340640",
    "insp": "2b14999174",
@@ -1011,13 +995,17 @@
    "texto": "DÚVIDA SINCERA: O cara tava dirigindo super bem até que começou a xingar cada motoqueiro na rua gesticulando com as duas mãos no volante, e a paquera morreu ali mesmo. Qual detalhe pequeno numa pessoa já fez você perder o interesse na hora?",
    "quando": "2026-12-06T19:37:09.376969-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18162359014445591",
+   "insp": "3d41eeda62",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual lugar do Brasil vocês ainda querem conhecer antes dos 40?",
+   "quando": "2026-12-06T20:37:08.114301-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17952974349277958",
-  "18030996569684029",
-  "17956360521255908",
-  "17874904989587442",
   "18112226966141939",
   "18124844527918617",
   "18478029739118976",
@@ -4013,10 +4001,13 @@
   "18043588307850752",
   "17987932140125103",
   "18150454771570566",
-  "18081798455737431"
+  "18081798455737431",
+  "18421290100086869",
+  "18125050732995824",
+  "17946198282403018",
+  "18137051446790644"
  ],
  "hashes": [
-  "c8163640e5a6741900b896e684e54482",
   "7fdd31e782e90c7be8187c674d42abb8",
   "f3b674bb210d76d01843708a3aabca04",
   "c56a265bddccc57211c935307e2565d5",
@@ -4215,7 +4206,8 @@
   "58ffed6e7e8b0eb9115463671654f9e1",
   "46ef276027bfc16553de0ccae36f8d8e",
   "023e6980cf78eaa38e9a30cdb037e14c",
-  "fe2b7d7b1f4baecd48b0fe73727725ad"
+  "fe2b7d7b1f4baecd48b0fe73727725ad",
+  "3ee3b1db819cbc7af6248f4234aba6a0"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4235,7 +4227,6 @@
   "d26d8b821e": 1791032846.9219635,
   "9c1e78bb9a": 1791038248.3376563,
   "143d9cb236": 1791045474.23247,
-  "3d41eeda62": 1791117448.2717893,
   "4e6f1fb18b": 1791122845.40371,
   "5d46bb3702": 1791131871.1175742,
   "7e797582de": 1791216456.696685,
@@ -4626,7 +4617,8 @@
   "3d3928277d": 1796587699.0211334,
   "4b99e3a872": 1796593088.9776895,
   "d25c82e639": 1796594889.58219,
-  "648ff7fceb": 1796600286.219383
+  "648ff7fceb": 1796600286.219383,
+  "3d41eeda62": 1796603845.0235603
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4713,30 +4705,14 @@
   "eab1b2ecbe": 1,
   "a6c34c5761": 1,
   "50b2f45425": 1,
-  "57362bf501": 1
+  "57362bf501": 1,
+  "6586b6c980": 1,
+  "78c73cb3ce": 1,
+  "d5516e23bd": 1,
+  "2b8b1f4f1e": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "acham que é só misturar e pronto mas tem todo um segredo ali kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "feito em casa desse jeito muda de figura completamente",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "o estrago é grande mas a gente continua fingindo que tá tudo bem",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "justo, a realidade dos boletos já toma conta de todo o resto mesmo",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "xiaomi guerreiro que vai de f é um clássico moderno kkk",
    "p": "concorda",
@@ -4866,6 +4842,26 @@
    "t": "xis desse tamanho vale por três refeições mesmo kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "incoerência desse tipo broxa mais que muita coisa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "precaução nível avançado pra garantir a paz",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "o ciclo sem fim, apaga jurando que nunca mais e na semana seguinte tá lá baixando de novo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo demais, eles merecem ir junto na aventura",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6610,7 +6606,8 @@
    "realmente o tempo",
    "dez horas de",
    "trem e bom",
-   "em cima do"
+   "em cima do",
+   "justo demais eles"
   ],
   "18445676707197820": [
    "concordo parece que",
@@ -6642,7 +6639,8 @@
    "esse e classico",
    "minecraft e stardew",
    "esse ai destroi",
-   "um mes de"
+   "um mes de",
+   "o ciclo sem"
   ],
   "18104690525404372": [
    "bolo de rolo",
@@ -6693,10 +6691,12 @@
   "18407739772167905": [
    "patrimonio que muitas",
    "teoria cientifica dos",
-   "justo demais quem"
+   "justo demais quem",
+   "precaucao nivel avancado"
   ],
   "17947009209385115": [
-   "crueldade gratuita e"
+   "crueldade gratuita e",
+   "incoerencia desse tipo"
   ]
  },
  "shopee_checada": "2026-12-06|1",
