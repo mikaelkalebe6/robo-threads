@@ -25,14 +25,15 @@
   "feitos": [
    "08:34",
    "09:37",
-   "10:27"
+   "10:27",
+   "11:16"
   ],
   "produtos_feitos": 1,
-  "respostas": 9,
+  "respostas": 11,
   "por_post": {
    "18162359014445591": 1,
    "17947009209385115": 1,
-   "18407739772167905": 2,
+   "18407739772167905": 4,
    "18104690525404372": 2,
    "18213515701365365": 1,
    "18093837569313465": 1,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18098753996161876",
-   "insp": "179d442b7d",
-   "link": "",
-   "texto": "Consertei a torneira da pia com um Silver Tape, um grampo de cabelo e muita fé, e agora estou andando pela casa em câmera lenta esperando alguém me contratar pra NASA. O pior é que o único espectador foi o meu gato e ele me olhou com uma cara de julgamento profundo, como se soubesse que a qualquer m",
-   "quando": "2026-12-02T10:37:24.178283-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 20,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "17902485411393338",
    "insp": "16918d1a30",
@@ -1102,11 +1086,17 @@
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mctjrn6q55a16e",
     "campanha": ""
    }
+  },
+  {
+   "id": "18109184534578026",
+   "insp": "134d436301",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual profissão é muito mais difícil do que parece?",
+   "quando": "2026-12-07T11:37:07.871914-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18015851732748456",
-  "17871266034649126",
   "18077422562433781",
   "17912939337535734",
   "18111575029881093",
@@ -4104,10 +4094,11 @@
   "18119102264595282",
   "18031074413704104",
   "18056004317816653",
-  "18096715619212618"
+  "18096715619212618",
+  "17950879470382082",
+  "18041092589894122"
  ],
  "hashes": [
-  "a6d8f12983d59347344b8a649bdffd55",
   "0b51c8f04cc98c2c4eb9cdaa0081c4bc",
   "700563a645eee9b0259da8fc697e24a5",
   "c308cb7e8aa96918e4c82e10f3b21264",
@@ -4306,7 +4297,8 @@
   "3ee3b1db819cbc7af6248f4234aba6a0",
   "e83e9ee8d113643d1b26e13c224d60b6",
   "2848bdd02c0e59b090a2455e5d366101",
-  "1d5de1e22f73cba91f07b2444fffdb08"
+  "1d5de1e22f73cba91f07b2444fffdb08",
+  "92804a94672d7f577de0965989447583"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4426,7 +4418,6 @@
   "a97ae3ae12": 1793657276.5510592,
   "3c191ef8b8": 1793666242.5047946,
   "43ee3055b5": 1793718474.3212643,
-  "134d436301": 1793738289.3725514,
   "db1e9eddc7": 1793803052.0079184,
   "35da4326cb": 1793812060.853649,
   "db72a20743": 1793830093.6415808,
@@ -4717,7 +4708,8 @@
   "3d41eeda62": 1796603845.0235603,
   "54cb923235": 1796609292.2547846,
   "5267cbb0dc": 1796647096.6975577,
-  "f0670ff0d7": 1796650645.3725946
+  "f0670ff0d7": 1796650645.3725946,
+  "134d436301": 1796657850.2196145
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4730,20 +4722,12 @@
   "f8e4cb2d08": 1,
   "15438d2f50": 1,
   "9fbfa13fbb": 1,
-  "542d7ddb6f": 1
+  "542d7ddb6f": 1,
+  "775c92ce0c": 1,
+  "1d416e7a79": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "xis desse tamanho vale por três refeições mesmo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "incoerência desse tipo broxa mais que muita coisa",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "precaução nível avançado pra garantir a paz",
    "p": "concorda",
@@ -4883,6 +4867,16 @@
    "t": "Verdade nada como esperar o sofá e o silêncio pra curtir o console kkkk 🙏🏼",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "método exclusivo de terapia da mente kkk",
+   "p": "neutra",
+   "r": 1
+  },
+  {
+   "t": "segredo de estado guardado a sete chaves kkk",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6699,7 +6693,9 @@
    "justo demais quem",
    "precaucao nivel avancado",
    "horario estrategico pra",
-   "verdade ate lavar"
+   "verdade ate lavar",
+   "metodo exclusivo de",
+   "segredo de estado"
   ],
   "17947009209385115": [
    "crueldade gratuita e",
