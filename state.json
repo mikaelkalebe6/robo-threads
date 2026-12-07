@@ -40,7 +40,7 @@
    "19:16"
   ],
   "produtos_feitos": 0,
-  "respostas": 89,
+  "respostas": 93,
   "por_post": {
    "17999664207048631": 1,
    "18114561584245355": 3,
@@ -51,14 +51,15 @@
    "18419377357088763": 3,
    "17891681856690478": 7,
    "18392995963226280": 5,
-   "18112534292110735": 5,
-   "18104690525404372": 14,
+   "18112534292110735": 6,
+   "18104690525404372": 15,
    "17917871544287090": 1,
    "18088460204530440": 7,
    "17966948706249781": 2,
    "18123502736066262": 1,
-   "18141016390726486": 7,
-   "18407739772167905": 3
+   "18141016390726486": 8,
+   "18407739772167905": 3,
+   "17947009209385115": 1
   }
  },
  "posts": [
@@ -1013,10 +1014,6 @@
   }
  ],
  "respondidos": [
-  "18137137699653538",
-  "18384969631225725",
-  "18411888586091963",
-  "17884375014510912",
   "17952974349277958",
   "18030996569684029",
   "17956360521255908",
@@ -4012,7 +4009,11 @@
   "18034628588857165",
   "18034302524913213",
   "18121605739802595",
-  "18125557724286358"
+  "18125557724286358",
+  "18043588307850752",
+  "17987932140125103",
+  "18150454771570566",
+  "18081798455737431"
  ],
  "hashes": [
   "c8163640e5a6741900b896e684e54482",
@@ -4708,30 +4709,14 @@
   "6edb75bf00": 1,
   "03c9698647": 1,
   "4bea399016": 1,
-  "fa09f52401": 1
+  "fa09f52401": 1,
+  "eab1b2ecbe": 1,
+  "a6c34c5761": 1,
+  "50b2f45425": 1,
+  "57362bf501": 1
  },
  "reservas_checadas": "2026-12-06",
  "ultimas_respostas": [
-  {
-   "t": "durou bem né, se tá funcionando é o que importa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "sorte a sua, paz de espírito que chama",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "o sonho de todo mundo kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "o bolso sempre tem uma opinião muito forte sobre os nossos sonhos né kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "acham que é só misturar e pronto mas tem todo um segredo ali kkk",
    "p": "concorda",
@@ -4861,6 +4846,26 @@
    "t": "esse aí é covardia de tão bom",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "crueldade gratuita é um repelente instantâneo mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "um mês de abstinência forçada por puro ódio kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "medo constante de algo desnecessário",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "xis desse tamanho vale por três refeições mesmo kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6358,11 +6363,6 @@
   }
  ],
  "aberturas_post": {
-  "18085211573364549": [
-   "esse e o",
-   "fonte de fibras",
-   "comer sem enrolacao"
-  ],
   "18137630281751371": [
    "boa sacada esses",
    "verdade o autoatendimento",
@@ -6641,7 +6641,8 @@
    "dupla de respeito",
    "esse e classico",
    "minecraft e stardew",
-   "esse ai destroi"
+   "esse ai destroi",
+   "um mes de"
   ],
   "18104690525404372": [
    "bolo de rolo",
@@ -6657,7 +6658,8 @@
    "barreado e maravilhoso",
    "arroz com pequi",
    "a manicoba assusta",
-   "esse ai e"
+   "esse ai e",
+   "xis desse tamanho"
   ],
   "17917871544287090": [
    "justo ai depende"
@@ -6685,12 +6687,16 @@
    "naninha e um",
    "pesado e ocupa",
    "lenco umedecido acaba",
-   "colecao de naninha"
+   "colecao de naninha",
+   "medo constante de"
   ],
   "18407739772167905": [
    "patrimonio que muitas",
    "teoria cientifica dos",
    "justo demais quem"
+  ],
+  "17947009209385115": [
+   "crueldade gratuita e"
   ]
  },
  "shopee_checada": "2026-12-06|1",
