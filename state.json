@@ -30,9 +30,9 @@
    "12:06"
   ],
   "produtos_feitos": 1,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
-   "18162359014445591": 1,
+   "18162359014445591": 2,
    "17947009209385115": 1,
    "18407739772167905": 11,
    "18104690525404372": 2,
@@ -1090,7 +1090,6 @@
   }
  ],
  "respondidos": [
-  "18030561899804031",
   "18137917102652370",
   "18089281607251897",
   "17965715282983271",
@@ -4089,7 +4088,8 @@
   "18117994535521686",
   "18037270532913808",
   "18399934084227281",
-  "18110512868257104"
+  "18110512868257104",
+  "18009537218991038"
  ],
  "hashes": [
   "700563a645eee9b0259da8fc697e24a5",
@@ -4725,15 +4725,11 @@
   "e29fa4d47e": 1,
   "0b5aa7feef": 1,
   "3cf84ad782": 1,
-  "daf05832c1": 1
+  "daf05832c1": 1,
+  "805bdbf0c3": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "essa lista está gigante e cheia de lugares incríveis",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "maldade com quem tá na pior acaba com qualquer clima na hora",
    "p": "concorda",
@@ -4876,6 +4872,11 @@
   },
   {
    "t": "Verdade, o carro vira parte da identidade, cada um no seu ritmo 😉",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quase na reta final então, falta pouco para completar a meta",
    "p": "concorda",
    "r": 0
   }
@@ -6705,7 +6706,8 @@
    "essa lista esta",
    "para viajar a",
    "ilha de marajo",
-   "destino classico que"
+   "destino classico que",
+   "quase na reta"
   ],
   "18093837569313465": [
    "verdade cada carro",
