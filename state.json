@@ -28,10 +28,11 @@
    "10:27",
    "11:16",
    "12:06",
-   "13:48"
+   "13:48",
+   "15:47"
   ],
-  "produtos_feitos": 1,
-  "respostas": 23,
+  "produtos_feitos": 2,
+  "respostas": 24,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -41,28 +42,11 @@
    "18093837569313465": 1,
    "18122628574962973": 1,
    "18109184534578026": 1,
-   "18224069617344942": 2,
+   "18224069617344942": 3,
    "18035824613681023": 1
   }
  },
  "posts": [
-  {
-   "id": "18078578132751687",
-   "insp": "f29b190cb8",
-   "link": "",
-   "texto": "O carro começa a andar sozinho e a primeira coisa que eu penso é se o GPS vai julgar meu histórico de rotas indo comprar coxinha às três da manhã. Se for pra ser abduzida por inteligência artificial, que pelo menos o bluetooth toque minhas braba dos anos 2000. Vocês confiariam a vida de vocês a um r",
-   "quando": "2026-12-02T13:07:12.833642-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 67,
-    "likes": 1,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18103654568435492",
    "insp": "bcc0c20424",
@@ -1081,10 +1065,29 @@
    "texto": "DÚVIDA SINCERA: confesso que até hoje não sei fazer arroz direito. qual coisa básica de adulto você também ainda não aprendeu?",
    "quando": "2026-12-07T14:07:10.011940-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18658183387045735",
+   "insp": "prod_58214853079",
+   "link": "",
+   "texto": "#publi\nManter o som do carro alinhado sem gastar uma fortuna é um achado raro. Descobri esse fone bluetooth com display led que carrega rápido e não deixa na mão no trânsito. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-07T16:07:08.044719-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "58214853079",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "58214853079",
+    "nome": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+    "offerLink": "https://s.shopee.com.br/3VmPeUlQgP",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
-  "18080336240380249",
   "18129697942779561",
   "18105640394207724",
   "17884549356512415",
@@ -4083,7 +4086,8 @@
   "18009537218991038",
   "18154573054576482",
   "18137116603826511",
-  "17873472060640624"
+  "17873472060640624",
+  "17895415869454771"
  ],
  "hashes": [
   "c308cb7e8aa96918e4c82e10f3b21264",
@@ -4722,15 +4726,11 @@
   "daf05832c1": 1,
   "805bdbf0c3": 1,
   "b04e28762f": 1,
-  "a92754ff40": 1
+  "a92754ff40": 1,
+  "370b70399a": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "gabinetes de inutilidades oficiais que todo mundo tem",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "quatorze horas é teste de resistência mesmo kkk",
    "p": "concorda",
@@ -4875,6 +4875,11 @@
    "t": "clube dos desesperados com o ponto do arroz",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "o combo do desespero na cozinha kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6683,7 +6688,8 @@
   ],
   "18224069617344942": [
    "tarefa que so",
-   "clube dos desesperados"
+   "clube dos desesperados",
+   "o combo do"
   ],
   "18035824613681023": [
    "com certeza planejamento"
@@ -7084,7 +7090,8 @@
   "23492920424": "2026-12-05T15:07:07.900962-04:00",
   "21399069053": "2026-12-06T07:07:07.816349-04:00",
   "23593627700": "2026-12-07T07:07:07.977121-04:00",
-  "22794271989": "2026-12-07T10:37:11.163347-04:00"
+  "22794271989": "2026-12-07T10:37:11.163347-04:00",
+  "58214853079": "2026-12-07T16:07:08.044719-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
