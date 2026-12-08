@@ -32,11 +32,12 @@
    "15:31"
   ],
   "produtos_feitos": 2,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 1,
-   "18144572176724171": 1
+   "18144572176724171": 1,
+   "17915913444328070": 1
   }
  },
  "posts": [
@@ -1131,7 +1132,6 @@
   }
  ],
  "respondidos": [
-  "18158195686538314",
   "18419707627155226",
   "18028728620691403",
   "18416070418085953",
@@ -4130,7 +4130,8 @@
   "17959091964289884",
   "18114391837925797",
   "17979536949169885",
-  "17983327895924403"
+  "17983327895924403",
+  "17969789457231479"
  ],
  "hashes": [
   "0d5076c05f05d2642724a76edae86628",
@@ -4749,15 +4750,10 @@
  "por_pessoa": {
   "_data": "2026-12-08",
   "3ca1a9f70d": 1,
-  "69e076738e": 2
+  "69e076738e": 3
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "dependendo do ano do veículo a nota fiscal já vem com emoção inclusa",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa combinação aí já veio com o cardápio completo pra acabar com a dieta de qualquer um",
    "p": "concorda",
@@ -4900,6 +4896,11 @@
   },
   {
    "t": "verdade, a gente esquece que não é robô",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "escutar passarinho em vez de buzina realmente muda tudo na rotina",
    "p": "concorda",
    "r": 0
   }
@@ -6444,11 +6445,6 @@
   }
  ],
  "aberturas_post": {
-  "17999664207048631": [
-   "churrasco em casa",
-   "escolher os dois",
-   "estrategia perfeita assim"
-  ],
   "18120590168014671": [
    "melhor nem olhar",
    "esses gastos invisiveis",
@@ -6654,6 +6650,9 @@
   ],
   "18144572176724171": [
    "verdade a gente"
+  ],
+  "17915913444328070": [
+   "escutar passarinho em"
   ]
  },
  "shopee_checada": "2026-12-08|1",
