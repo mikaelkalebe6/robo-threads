@@ -1262,7 +1262,8 @@ def produto_e_texto_dor(s, agora):
     prods = _lista_para_ia(s, agora)
     if not prods:
         return None, ""
-    lista = "\n".join(f"{i}. {p.get('nome', '')[:90]} (R$ {float(p.get('preco') or 0):.0f}, nota {p.get('nota', '')})"
+    lista = "\n".join(f"{i}. {p.get('nome', '')[:90]} (R$ {float(p.get('preco') or 0):.0f}, nota {p.get('nota', '')}, "
+                      f"comissão ~R$ {float(p.get('preco') or 0) * float(p.get('comissao') or 0):.2f}/venda)"
                       for i, p in enumerate(prods))
     tema = tema_do_dia(s)
     prompt = f"""{PERSONA}
@@ -1272,7 +1273,7 @@ Tema do dia: {tema or "o tema do produto"}. A historia tem que ser do mesmo tema
 Produtos da Shopee disponiveis:
 {lista}
 
-1) Escolha o produto que esse publico mais compraria (util no dia a dia, carro, casa, ferramenta, lazer). Evite item de nicho estreito.
+1) Escolha o produto que esse publico mais compraria (util no dia a dia, carro, casa, ferramenta, lazer). Evite item de nicho estreito. Entre produtos parecidos, prefira o de maior comissão por venda (indicada na lista).
 2) Escreva um post curto para o Threads no formato ACHADINHO (descoberta contada por quem achou e indica, nunca diga que usou o produto):
 - primeira linha: o perrengue do dia a dia que esse produto resolve, com humor leve e do jeito que a pessoa fala (ex.: "X da um trabalhao, ne? 😂");
 - depois: "descobri esse..." contando o que ele faz e para que serve, como quem mostra para um amigo, nunca como anuncio;
