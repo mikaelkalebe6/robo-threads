@@ -32,10 +32,11 @@
    "15:47",
    "17:01",
    "17:53",
-   "18:47"
+   "18:47",
+   "19:48"
   ],
-  "produtos_feitos": 2,
-  "respostas": 28,
+  "produtos_feitos": 3,
+  "respostas": 29,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -48,28 +49,11 @@
    "18224069617344942": 3,
    "18035824613681023": 2,
    "17944115130395751": 1,
-   "17902917717397693": 1,
+   "17902917717397693": 2,
    "17876034525642113": 1
   }
  },
  "posts": [
-  {
-   "id": "18275303338305372",
-   "insp": "6d7d2f32e2",
-   "link": "",
-   "texto": "SEJAM SINCEROS: eu tentei ver aquela série que todo mundo jurava que era a oitava maravilha do mundo e fiquei dez minutos olhando pra TV pensando se o boleto do IPVA já venceu. Meu namorado ainda soltou o clássico amor, você só não entendeu a profundidade, e eu quase cancelei o PIX dele da pizza. Qu",
-   "quando": "2026-12-02T17:37:14.889599-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 63,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18050497580835081",
    "insp": "30cb84bf04",
@@ -1067,10 +1051,29 @@
    "texto": "DÚVIDA SINCERA: vocês já largaram um emprego estável por um sonho? Deu certo?",
    "quando": "2026-12-07T19:07:08.013626-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18657788086049754",
+   "insp": "prod_22494456015",
+   "link": "",
+   "texto": "#publi\nAndar de carro escutando música sem fio boa por vinte e cinco conto parecia impossível. Descobri esse headphone Bluetooth P9 que encaixa super bem e resolve o som da viagem inteira. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-07T20:07:08.338466-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "22494456015",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "22494456015",
+    "nome": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+    "offerLink": "https://s.shopee.com.br/3LSzSBm41M",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
-  "17993828766107212",
   "18108969922908607",
   "17961949857231545",
   "18092967536479429",
@@ -4069,7 +4072,8 @@
   "17965497293998804",
   "18106424681455194",
   "18001142700052425",
-  "18148415509623010"
+  "18148415509623010",
+  "18050712842820916"
  ],
  "hashes": [
   "e2175af763aa7d028a2f8aeb612bdfdd",
@@ -4712,15 +4716,11 @@
   "370b70399a": 1,
   "4a37576ba0": 1,
   "49b77501a7": 1,
-  "3846b8446c": 1
+  "3846b8446c": 1,
+  "98daa51d67": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "nunca ouvi falar, oq é isso?",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "plano de fuga imediato kkkkkkk",
    "p": "concorda",
@@ -4865,6 +4865,11 @@
    "t": "o clássico depende muito da fase da vida e da conta bancária",
    "p": "ressalva",
    "r": 0
+  },
+  {
+   "t": "capaz de resumir qualquer situação em uma palavra só kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6610,7 +6615,8 @@
    "justo o meio"
   ],
   "17902917717397693": [
-   "conjugacao raiz que"
+   "conjugacao raiz que",
+   "capaz de resumir"
   ],
   "17876034525642113": [
    "o classico depende"
@@ -7012,7 +7018,8 @@
   "21399069053": "2026-12-06T07:07:07.816349-04:00",
   "23593627700": "2026-12-07T07:07:07.977121-04:00",
   "22794271989": "2026-12-07T17:37:09.971461-04:00",
-  "58214853079": "2026-12-07T16:07:08.044719-04:00"
+  "58214853079": "2026-12-07T16:07:08.044719-04:00",
+  "22494456015": "2026-12-07T20:07:08.338466-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
