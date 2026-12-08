@@ -30,8 +30,10 @@
    "13:25"
   ],
   "produtos_feitos": 1,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "18582715711078548": 1
+  }
  },
  "posts": [
   {
@@ -1131,7 +1133,6 @@
   }
  ],
  "respondidos": [
-  "17913259578514741",
   "18096383333426093",
   "18345671347269337",
   "18158195686538314",
@@ -4130,7 +4131,8 @@
   "18050712842820916",
   "18131335645884811",
   "18160393234584074",
-  "17959091964289884"
+  "17959091964289884",
+  "18114391837925797"
  ],
  "hashes": [
   "5b9a963ae3cdbba6cdcfdd5819097c71",
@@ -4747,15 +4749,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-08"
+  "_data": "2026-12-08",
+  "3ca1a9f70d": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "horário estratégico pra ter um tempinho em silêncio",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "mineiro jogando com vantagem injusta nessa disputa kkk",
    "p": "concorda",
@@ -4900,6 +4898,11 @@
    "t": "vício coletivo garantido até o lançamento da próxima geração kkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "exato, pra usar uma vez por ano dói pagar caro mesmo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6442,14 +6445,6 @@
   }
  ],
  "aberturas_post": {
-  "17958978456274691": [
-   "paixao chega chutando",
-   "amor exclusivo por",
-   "desse jeito o",
-   "o transito so",
-   "cada dia a",
-   "pelo menos no"
-  ],
   "17920218498500478": [
    "focada na sobrevivencia",
    "salva tanto que",
@@ -6676,6 +6671,9 @@
   "18103428206413002": [
    "entao voce ja",
    "quem joga nao"
+  ],
+  "18582715711078548": [
+   "exato pra usar"
   ]
  },
  "shopee_checada": "2026-12-08|1",
