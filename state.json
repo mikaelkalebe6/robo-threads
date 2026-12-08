@@ -23,30 +23,14 @@
    "19:37"
   ],
   "feitos": [
-   "08:00"
+   "08:00",
+   "09:03"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18000438321114087",
-   "insp": "120d39bc61",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual foi a amizade que evaporou da sua vida do nada e até hoje a única explicação plausível é abdução alienígena? O ser sumiu e o último vestígio foi um story de açaí em 2019. Alguém avisa se foi o Pix que não caiu ou se virou planta?",
-   "quando": "2026-12-02T21:07:09.045379-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 441,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   }
-  },
   {
    "id": "18198390040396421",
    "insp": "e55cc2488b",
@@ -1155,6 +1139,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: casa pequena pertinho do trabalho ou casa grande longe de tudo?",
    "quando": "2026-12-08T08:07:09.865984-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18582715711078548",
+   "insp": "70192e2aab",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês também insistem em comprar a ferramenta mais barata até que ela estrague no meio do trabalho e você tenha que gastar o dobro na certa?",
+   "quando": "2026-12-08T09:07:14.816318-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4161,7 +4153,6 @@
   "17959091964289884"
  ],
  "hashes": [
-  "c0634cc426855ae944980565baaf0ccf",
   "db3e46de67c625094564bba41cb620d0",
   "b185815933318635e9186183d168d4d6",
   "5b9a963ae3cdbba6cdcfdd5819097c71",
@@ -4360,7 +4351,8 @@
   "fc5950f1f8a75d0cc2b4a8e9d473f189",
   "4b66595dc564235a7d6b36502d1646de",
   "8b87d6f6ebc544c2050c5929797a89de",
-  "5f2f66354f9345db9684f638f9b2b417"
+  "5f2f66354f9345db9684f638f9b2b417",
+  "3f9bc18f426ab63306112114a26f5404"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4445,7 +4437,6 @@
   "fc5634c543": 1793020059.729484,
   "6a712ecbe9": 1793034538.0364904,
   "3473fe5200": 1793043451.7551863,
-  "70192e2aab": 1793050646.2488854,
   "2605ac3685": 1793106470.5231354,
   "1c1d414be8": 1793119065.6566234,
   "5760d94547": 1793144294.4001164,
@@ -4771,7 +4762,8 @@
   "4176f68ac7": 1796684839.595426,
   "ff377f4a44": 1796692050.444398,
   "08c5fced1d": 1796693884.9965644,
-  "f31593e501": 1796731647.5946994
+  "f31593e501": 1796731647.5946994,
+  "70192e2aab": 1796735254.3088787
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
