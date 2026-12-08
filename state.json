@@ -34,7 +34,8 @@
    "17:53",
    "18:47",
    "19:48",
-   "20:53"
+   "20:53",
+   "21:36"
   ],
   "produtos_feitos": 3,
   "respostas": 29,
@@ -55,23 +56,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18218079538362510",
-   "insp": "09e842892c",
-   "link": "",
-   "texto": "Coach financeiro: \"O segredo é investir e deixar o dinheiro trabalhar por você.\"\n\nEu: apliquei R$ 25 no CDI semana passada.\n\nO dinheiro trabalhando por mim: rendeu R$ 0,04 e agora entrou de atestado médico.\n\nEnquanto isso, a conta de luz de R$ 380 chegando na velocidade da luz para me humilhar. \n\nQu",
-   "quando": "2026-12-02T19:07:11.870545-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 102,
-    "likes": 2,
-    "replies": 8,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-07"
-   }
-  },
   {
    "id": "18508709272100091",
    "insp": "642c97cc3a",
@@ -1062,6 +1046,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: qual foi o menor sinal de alerta que você ignorou no começo de um relacionamento e que depois virou um problema gigante?",
    "quando": "2026-12-07T21:07:09.291915-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18103428206413002",
+   "insp": "08c5fced1d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual app vocês apagariam do celular se pudessem ficar só com três?",
+   "quando": "2026-12-07T21:37:07.800571-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4068,7 +4060,6 @@
   "18050712842820916"
  ],
  "hashes": [
-  "a03ade98adbfdafaabb637967fa8055f",
   "463c2dd36e8a32670d1cdd1ffca0e783",
   "c0634cc426855ae944980565baaf0ccf",
   "db3e46de67c625094564bba41cb620d0",
@@ -4267,7 +4258,8 @@
   "8449bbc8a982905b7573307425fc690b",
   "e5d4684917d20cd3b49b4c6b3b2fc686",
   "fc5950f1f8a75d0cc2b4a8e9d473f189",
-  "4b66595dc564235a7d6b36502d1646de"
+  "4b66595dc564235a7d6b36502d1646de",
+  "8b87d6f6ebc544c2050c5929797a89de"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4483,7 +4475,6 @@
   "828a5aba09": 1794785891.6323524,
   "a0d83e5ad4": 1794791261.3017795,
   "bc64a2ff13": 1794793096.7968543,
-  "08c5fced1d": 1794839889.979296,
   "41c97f7daf": 1794843453.6286013,
   "d3233367fd": 1794848879.5093079,
   "cadb3d9e75": 1794856058.4282978,
@@ -4678,7 +4669,8 @@
   "1a4df9fa8d": 1796679488.2871444,
   "482ab880e4": 1796681292.2226777,
   "4176f68ac7": 1796684839.595426,
-  "ff377f4a44": 1796692050.444398
+  "ff377f4a44": 1796692050.444398,
+  "08c5fced1d": 1796693884.9965644
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
