@@ -32,10 +32,11 @@
    "15:31"
   ],
   "produtos_feitos": 2,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
    "18582715711078548": 1,
-   "18127436452728960": 1
+   "18127436452728960": 1,
+   "18144572176724171": 1
   }
  },
  "posts": [
@@ -1130,7 +1131,6 @@
   }
  ],
  "respondidos": [
-  "18345671347269337",
   "18158195686538314",
   "18419707627155226",
   "18028728620691403",
@@ -4129,7 +4129,8 @@
   "18160393234584074",
   "17959091964289884",
   "18114391837925797",
-  "17979536949169885"
+  "17979536949169885",
+  "17983327895924403"
  ],
  "hashes": [
   "0d5076c05f05d2642724a76edae86628",
@@ -4748,15 +4749,10 @@
  "por_pessoa": {
   "_data": "2026-12-08",
   "3ca1a9f70d": 1,
-  "69e076738e": 1
+  "69e076738e": 2
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "praticidade ganha quando a distancia aperta",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "dependendo do ano do veículo a nota fiscal já vem com emoção inclusa",
    "p": "concorda",
@@ -4900,6 +4896,11 @@
   {
    "t": "justo, cada caso é um caso mesmo",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "verdade, a gente esquece que não é robô",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6443,24 +6444,6 @@
   }
  ],
  "aberturas_post": {
-  "18114561584245355": [
-   "sozinho tambem conta",
-   "cinema e barzinho",
-   "concordo total alternar",
-   "variar e o",
-   "economia de energia",
-   "procurando com muito",
-   "continuar solteiro pelo",
-   "exato o importante",
-   "pouca gente aguenta",
-   "passar da fase",
-   "dividir as opcoes",
-   "culto de sabado",
-   "essa combinacao ai",
-   "verdade bom demais",
-   "isso e muito",
-   "e tipo um"
-  ],
   "17999664207048631": [
    "churrasco em casa",
    "escolher os dois",
@@ -6668,6 +6651,9 @@
   ],
   "18127436452728960": [
    "justo cada caso"
+  ],
+  "18144572176724171": [
+   "verdade a gente"
   ]
  },
  "shopee_checada": "2026-12-08|1",
