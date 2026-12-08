@@ -32,36 +32,22 @@
    "15:31",
    "16:45",
    "18:03",
-   "18:43"
+   "18:43",
+   "19:37"
   ],
-  "produtos_feitos": 2,
-  "respostas": 9,
+  "produtos_feitos": 3,
+  "respostas": 11,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 2,
    "18144572176724171": 1,
    "17915913444328070": 1,
-   "18131165077860574": 4
+   "18131165077860574": 4,
+   "18005561942811457": 1,
+   "17876034525642113": 1
   }
  },
  "posts": [
-  {
-   "id": "18137630281751371",
-   "insp": "5a9e2b25eb",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual profissão vocês acham que vai sumir de vez nos próximos 10 anos?",
-   "quando": "2026-12-03T20:37:10.344932-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 19283,
-    "likes": 32,
-    "replies": 65,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   }
-  },
   {
    "id": "17886842262652252",
    "insp": "7208b45268",
@@ -1106,11 +1092,29 @@
    "texto": "DÚVIDA SINCERA: um ciuminho bem leve de vez em quando ainda é sinal de interesse ou só dor de cabeça desnecessária na rotina?",
    "quando": "2026-12-08T19:07:08.578625-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18083391704740668",
+   "insp": "prod_22120264436",
+   "link": "",
+   "texto": "#publi\nO celular sempre solto no painel do carro é uma bagunça, né? 😂 Descobri esse suporte universal com ventosa que gruda firme e facilita muito na hora de usar o GPS. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-08T19:37:09.740890-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "22120264436",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "22120264436",
+    "nome": "Suporte Universal de Carro Para Celular com Base de Ventosa Painel Carro Liso GPS Uber Motorista App",
+    "offerLink": "https://s.shopee.com.br/3VmRFOgvYk",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mqdfnd6waigw99",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
-  "18340720588285714",
-  "18118926359062304",
   "18012716297763427",
   "18634797133020169",
   "18123093178730498",
@@ -4108,7 +4112,9 @@
   "17921475150497432",
   "18127714486937416",
   "17920637322498664",
-  "17884618308543144"
+  "17884618308543144",
+  "18116431921887453",
+  "18135145594695794"
  ],
  "hashes": [
   "b12d932a8334bf71115ecb3adbc02e91",
@@ -4727,23 +4733,13 @@
  "por_pessoa": {
   "_data": "2026-12-08",
   "3ca1a9f70d": 1,
-  "69e076738e": 4,
+  "69e076738e": 5,
   "58386dd3df": 1,
-  "5a4f6559c6": 2,
+  "5a4f6559c6": 3,
   "cf19c867bb": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "Kkkkkkk então a faxina virou missão secreta de fim de semana 😅",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "esse argumento faz todo sentido kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "paz em formato de sabão automotivo kkk",
    "p": "ressalva",
@@ -4883,6 +4879,16 @@
    "t": "teste de resistência no transporte público para filtrar o interesse real kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "exato, passar do limite é o que estraga tudo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "mercado tá difícil mesmo, a fase boa passa rápido e o boleto chega pontual",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6425,10 +6431,6 @@
   }
  ],
  "aberturas_post": {
-  "18138417458508050": [
-   "banho demorado e",
-   "quem tem coragem"
-  ],
   "18419377357088763": [
    "touca de cetim",
    "esquecer protetor solar",
@@ -6611,7 +6613,8 @@
    "capaz de resumir"
   ],
   "17876034525642113": [
-   "o classico depende"
+   "o classico depende",
+   "mercado ta dificil"
   ],
   "18103428206413002": [
    "entao voce ja",
@@ -6635,6 +6638,9 @@
    "fones firmes sao",
    "essa paz no",
    "estrategia de defesa"
+  ],
+  "18005561942811457": [
+   "exato passar do"
   ]
  },
  "shopee_checada": "2026-12-08|1",
@@ -7112,7 +7118,8 @@
   "22494456015": "2026-12-08T07:07:08.550813-04:00",
   "23499011933": "2026-12-08T07:07:08.550813-04:00",
   "58252392753": "2026-12-08T07:07:08.550813-04:00",
-  "22093160276": "2026-12-08T10:37:08.917796-04:00"
+  "22093160276": "2026-12-08T10:37:08.917796-04:00",
+  "22120264436": "2026-12-08T19:37:09.740890-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
