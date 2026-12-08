@@ -38,7 +38,7 @@
    "21:36"
   ],
   "produtos_feitos": 3,
-  "respostas": 31,
+  "respostas": 32,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -46,7 +46,7 @@
    "18104690525404372": 2,
    "18213515701365365": 1,
    "18093837569313465": 1,
-   "18122628574962973": 1,
+   "18122628574962973": 2,
    "18109184534578026": 1,
    "18224069617344942": 3,
    "18035824613681023": 2,
@@ -1062,7 +1062,6 @@
   }
  ],
  "respondidos": [
-  "18092967536479429",
   "17913259578514741",
   "18096383333426093",
   "18345671347269337",
@@ -4061,7 +4060,8 @@
   "18148415509623010",
   "18050712842820916",
   "18131335645884811",
-  "18160393234584074"
+  "18160393234584074",
+  "17959091964289884"
  ],
  "hashes": [
   "463c2dd36e8a32670d1cdd1ffca0e783",
@@ -4706,15 +4706,11 @@
   "49b77501a7": 1,
   "3846b8446c": 1,
   "98daa51d67": 1,
-  "a229d919ab": 1
+  "a229d919ab": 1,
+  "e62590659c": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "passar por injustiça assim é revoltante demais",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "horário estratégico pra ter um tempinho em silêncio",
    "p": "concorda",
@@ -4859,6 +4855,11 @@
    "t": "quem joga não sobrevive sem o bichinho digital",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "vício coletivo garantido até o lançamento da próxima geração kkkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6587,7 +6588,8 @@
    "dependendo do ano"
   ],
   "18122628574962973": [
-   "verdade nada como"
+   "verdade nada como",
+   "vicio coletivo garantido"
   ],
   "18109184534578026": [
    "trabalho invisivel que"
