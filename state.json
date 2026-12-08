@@ -31,36 +31,20 @@
    "14:39",
    "15:31",
    "16:45",
-   "18:03"
+   "18:03",
+   "18:43"
   ],
   "produtos_feitos": 2,
-  "respostas": 8,
+  "respostas": 9,
   "por_post": {
    "18582715711078548": 1,
-   "18127436452728960": 1,
+   "18127436452728960": 2,
    "18144572176724171": 1,
    "17915913444328070": 1,
    "18131165077860574": 4
   }
  },
  "posts": [
-  {
-   "id": "18085211573364549",
-   "insp": "0edf5745b6",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quem aí depois de adulto ainda abre o biscoito pra comer o recheio primeiro e deixa o resto pro final?",
-   "quando": "2026-12-03T19:37:09.788841-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 241,
-    "likes": 2,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   }
-  },
   {
    "id": "18137630281751371",
    "insp": "5a9e2b25eb",
@@ -1114,10 +1098,17 @@
    "texto": "DÚVIDA SINCERA: qual é o apelido mais sem sentido que alguém da sua família tem?",
    "quando": "2026-12-08T18:07:08.985717-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18005561942811457",
+   "insp": "b0cef3aaad",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: um ciuminho bem leve de vez em quando ainda é sinal de interesse ou só dor de cabeça desnecessária na rotina?",
+   "quando": "2026-12-08T19:07:08.578625-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18031882469689916",
   "18340720588285714",
   "18118926359062304",
   "18012716297763427",
@@ -4116,10 +4107,10 @@
   "18640322719025793",
   "17921475150497432",
   "18127714486937416",
-  "17920637322498664"
+  "17920637322498664",
+  "17884618308543144"
  ],
  "hashes": [
-  "7215cf9dceac682cc901938adefdc4fd",
   "b12d932a8334bf71115ecb3adbc02e91",
   "b1dbd629d4b9ec599f653c8e993c1420",
   "528079b46bf1ddd26b1be402c551abff",
@@ -4318,7 +4309,8 @@
   "7081f1d7d5dd7f2c3323ce8550771efe",
   "bf307b6d77f22402640acd7412df277b",
   "5ce18f3a8c736abdc310fd4f0727224e",
-  "e62b28c389466b3bc94849b4432ab26a"
+  "e62b28c389466b3bc94849b4432ab26a",
+  "cf12d6249c38a3e8ecfa1bc50673a4f0"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4347,7 +4339,6 @@
   "ab0f309ba0": 1791423493.1508825,
   "29649aab34": 1791497253.2238147,
   "c8a0ab9dff": 1791549494.5057452,
-  "b0cef3aaad": 1791553048.7074025,
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
   "c23c34d690": 1791563875.9416332,
@@ -4729,7 +4720,8 @@
   "69d2f4ea0d": 1796751459.178462,
   "8875ec01b3": 1796756852.4424314,
   "143d9cb236": 1796764095.7123766,
-  "05099d6606": 1796767693.7784836
+  "05099d6606": 1796767693.7784836,
+  "b0cef3aaad": 1796771294.4141698
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4737,16 +4729,11 @@
   "3ca1a9f70d": 1,
   "69e076738e": 4,
   "58386dd3df": 1,
-  "5a4f6559c6": 1,
+  "5a4f6559c6": 2,
   "cf19c867bb": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "segredo de estado guardado a sete chaves kkk",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Kkkkkkk então a faxina virou missão secreta de fim de semana 😅",
    "p": "concorda",
@@ -4891,6 +4878,11 @@
    "t": "estratégia de defesa civil instalada com sucesso",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "teste de resistência no transporte público para filtrar o interesse real kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6629,7 +6621,8 @@
    "exato pra usar"
   ],
   "18127436452728960": [
-   "justo cada caso"
+   "justo cada caso",
+   "teste de resistencia"
   ],
   "18144572176724171": [
    "verdade a gente"
