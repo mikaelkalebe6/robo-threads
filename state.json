@@ -34,13 +34,13 @@
    "18:03"
   ],
   "produtos_feitos": 2,
-  "respostas": 6,
+  "respostas": 8,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 1,
    "18144572176724171": 1,
    "17915913444328070": 1,
-   "18131165077860574": 2
+   "18131165077860574": 4
   }
  },
  "posts": [
@@ -1117,8 +1117,6 @@
   }
  ],
  "respondidos": [
-  "18416070418085953",
-  "17917114410265031",
   "18031882469689916",
   "18340720588285714",
   "18118926359062304",
@@ -4116,7 +4114,9 @@
   "17983327895924403",
   "17969789457231479",
   "18640322719025793",
-  "17921475150497432"
+  "17921475150497432",
+  "18127714486937416",
+  "17920637322498664"
  ],
  "hashes": [
   "7215cf9dceac682cc901938adefdc4fd",
@@ -4736,20 +4736,12 @@
   "_data": "2026-12-08",
   "3ca1a9f70d": 1,
   "69e076738e": 4,
-  "58386dd3df": 1
+  "58386dd3df": 1,
+  "5a4f6559c6": 1,
+  "cf19c867bb": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "Verdade nada como esperar o sofá e o silêncio pra curtir o console kkkk 🙏🏼",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "método exclusivo de terapia da mente kkk",
-   "p": "neutra",
-   "r": 1
-  },
   {
    "t": "segredo de estado guardado a sete chaves kkk",
    "p": "concorda",
@@ -4889,6 +4881,16 @@
    "t": "fones firmes são a única barreira contra o caos alheio kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "essa paz no carro custa caro demais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "estratégia de defesa civil instalada com sucesso",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6637,7 +6639,9 @@
   ],
   "18131165077860574": [
    "contexto muda tudo",
-   "fones firmes sao"
+   "fones firmes sao",
+   "essa paz no",
+   "estrategia de defesa"
   ]
  },
  "shopee_checada": "2026-12-08|1",
