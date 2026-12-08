@@ -27,7 +27,8 @@
    "09:03",
    "10:23",
    "12:01",
-   "13:25"
+   "13:25",
+   "14:39"
   ],
   "produtos_feitos": 1,
   "respostas": 1,
@@ -36,23 +37,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18117330523871059",
-   "insp": "b7ff902af0",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: a pessoa que prefere viajar em grupo de dez pessoas com cronograma de excursão às sete da manhã merece terapia de casal ou já tá internada em regime fechado",
-   "quando": "2026-12-03T12:07:12.785915-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 74,
-    "likes": 3,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   }
-  },
   {
    "id": "18035286182915136",
    "insp": "e9173b96df",
@@ -1129,6 +1113,14 @@
    "link": "",
    "texto": "Tem um detalhe no churrasco que separa o churrasqueiro bom do esforçado e quase ninguém percebe. Ponto da carne ou sal grosso?",
    "quando": "2026-12-08T13:37:08.776367-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18127436452728960",
+   "insp": "8875ec01b3",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: a gente realmente ainda tá perdendo tempo com boy que não paga nem o estacionamento ou já virou consenso que nem vale o estresse?",
+   "quando": "2026-12-08T15:07:09.463477-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4135,7 +4127,6 @@
   "18114391837925797"
  ],
  "hashes": [
-  "5b9a963ae3cdbba6cdcfdd5819097c71",
   "0d5076c05f05d2642724a76edae86628",
   "17fa89ded55a335b5b4d9ab5ab9aecbb",
   "7215cf9dceac682cc901938adefdc4fd",
@@ -4334,7 +4325,8 @@
   "5f2f66354f9345db9684f638f9b2b417",
   "3f9bc18f426ab63306112114a26f5404",
   "e2132888a44baec1a75d613f69751182",
-  "7081f1d7d5dd7f2c3323ce8550771efe"
+  "7081f1d7d5dd7f2c3323ce8550771efe",
+  "bf307b6d77f22402640acd7412df277b"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4424,7 +4416,6 @@
   "3125348bad": 1793153250.330989,
   "a46755f7b9": 1793207258.8348277,
   "1625f98254": 1793209089.0608096,
-  "8875ec01b3": 1793228854.8775113,
   "36f567653d": 1793236086.8599896,
   "1fd8d1a0a2": 1793284700.7855046,
   "6fc3351715": 1793365691.5429385,
@@ -4745,7 +4736,8 @@
   "f31593e501": 1796731647.5946994,
   "70192e2aab": 1796735254.3088787,
   "3ce988f7a6": 1796746055.884103,
-  "69d2f4ea0d": 1796751459.178462
+  "69d2f4ea0d": 1796751459.178462,
+  "8875ec01b3": 1796756852.4424314
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
