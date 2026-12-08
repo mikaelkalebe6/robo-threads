@@ -38,7 +38,7 @@
    "21:36"
   ],
   "produtos_feitos": 3,
-  "respostas": 29,
+  "respostas": 31,
   "por_post": {
    "18162359014445591": 2,
    "17947009209385115": 1,
@@ -52,7 +52,8 @@
    "18035824613681023": 2,
    "17944115130395751": 1,
    "17902917717397693": 2,
-   "17876034525642113": 1
+   "17876034525642113": 1,
+   "18103428206413002": 2
   }
  },
  "posts": [
@@ -987,14 +988,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "58214853079",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "58214853079",
     "nome": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
     "offerLink": "https://s.shopee.com.br/3VmPeUlQgP",
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/3VmPeUlQgP",
+   "link_em": "2026-12-07T22:07:09.236505-04:00",
+   "link_views": 0
   },
   {
    "id": "17902917717397693",
@@ -1058,8 +1062,6 @@
   }
  ],
  "respondidos": [
-  "18108969922908607",
-  "17961949857231545",
   "18092967536479429",
   "17913259578514741",
   "18096383333426093",
@@ -4057,7 +4059,9 @@
   "18106424681455194",
   "18001142700052425",
   "18148415509623010",
-  "18050712842820916"
+  "18050712842820916",
+  "18131335645884811",
+  "18160393234584074"
  ],
  "hashes": [
   "463c2dd36e8a32670d1cdd1ffca0e783",
@@ -4697,24 +4701,15 @@
   "805bdbf0c3": 1,
   "b04e28762f": 1,
   "a92754ff40": 1,
-  "370b70399a": 1,
+  "370b70399a": 2,
   "4a37576ba0": 1,
   "49b77501a7": 1,
   "3846b8446c": 1,
-  "98daa51d67": 1
+  "98daa51d67": 1,
+  "a229d919ab": 1
  },
  "reservas_checadas": "2026-12-07",
  "ultimas_respostas": [
-  {
-   "t": "plano de fuga imediato kkkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "destino clássico que todo mundo ama visitar",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "passar por injustiça assim é revoltante demais",
    "p": "concorda",
@@ -4854,6 +4849,16 @@
    "t": "capaz de resumir qualquer situação em uma palavra só kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "kkk, então você já era vintage antes de apps existirem",
+   "p": "neutra",
+   "r": 2
+  },
+  {
+   "t": "quem joga não sobrevive sem o bichinho digital",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5641,6 +5646,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-07T17:37:09.971461-04:00"
+  },
+  "18119164268132903": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-07T22:07:09.236505-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6371,10 +6381,6 @@
   }
  ],
  "aberturas_post": {
-  "17935131159167678": [
-   "a pior cilada",
-   "essa lembranca boa"
-  ],
   "17958978456274691": [
    "paixao chega chutando",
    "amor exclusivo por",
@@ -6604,6 +6610,10 @@
   ],
   "17876034525642113": [
    "o classico depende"
+  ],
+  "18103428206413002": [
+   "entao voce ja",
+   "quem joga nao"
   ]
  },
  "shopee_checada": "2026-12-07|1",
@@ -7002,7 +7012,7 @@
   "21399069053": "2026-12-06T07:07:07.816349-04:00",
   "23593627700": "2026-12-07T07:07:07.977121-04:00",
   "22794271989": "2026-12-07T17:37:09.971461-04:00",
-  "58214853079": "2026-12-07T16:07:08.044719-04:00",
+  "58214853079": "2026-12-07T22:07:09.236505-04:00",
   "22494456015": "2026-12-07T20:07:08.338466-04:00"
  },
  "teste_comentario_produto": {
