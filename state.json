@@ -30,36 +30,20 @@
    "13:25",
    "14:39",
    "15:31",
-   "16:45"
+   "16:45",
+   "18:03"
   ],
   "produtos_feitos": 2,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 1,
    "18144572176724171": 1,
    "17915913444328070": 1,
-   "18131165077860574": 1
+   "18131165077860574": 2
   }
  },
  "posts": [
-  {
-   "id": "18014305499779009",
-   "insp": "a05db3f0dd",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quem inventou que acordar às cinco da manhã é o segredo da felicidade nunca teve que trabalhar até tarde, né?",
-   "quando": "2026-12-03T18:37:08.767139-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 398,
-    "likes": 8,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   }
-  },
   {
    "id": "18085211573364549",
    "insp": "0edf5745b6",
@@ -1122,10 +1106,17 @@
    "texto": "DÚVIDA SINCERA: vcs puxam papo com estranho no ônibus ou colocam o fone e fingem que dormem?",
    "quando": "2026-12-08T17:07:10.320920-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18030208325925656",
+   "insp": "05099d6606",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual é o apelido mais sem sentido que alguém da sua família tem?",
+   "quando": "2026-12-08T18:07:08.985717-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18028728620691403",
   "18416070418085953",
   "17917114410265031",
   "18031882469689916",
@@ -4124,10 +4115,10 @@
   "17979536949169885",
   "17983327895924403",
   "17969789457231479",
-  "18640322719025793"
+  "18640322719025793",
+  "17921475150497432"
  ],
  "hashes": [
-  "17fa89ded55a335b5b4d9ab5ab9aecbb",
   "7215cf9dceac682cc901938adefdc4fd",
   "b12d932a8334bf71115ecb3adbc02e91",
   "b1dbd629d4b9ec599f653c8e993c1420",
@@ -4326,7 +4317,8 @@
   "e2132888a44baec1a75d613f69751182",
   "7081f1d7d5dd7f2c3323ce8550771efe",
   "bf307b6d77f22402640acd7412df277b",
-  "5ce18f3a8c736abdc310fd4f0727224e"
+  "5ce18f3a8c736abdc310fd4f0727224e",
+  "e62b28c389466b3bc94849b4432ab26a"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4388,7 +4380,6 @@
   "693cca0994": 1792526849.6093185,
   "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
-  "05099d6606": 1792600645.28981,
   "07943be66b": 1792609666.9940557,
   "041d158196": 1792618645.1492493,
   "304d0a9ace": 1792631296.153229,
@@ -4737,21 +4728,18 @@
   "3ce988f7a6": 1796746055.884103,
   "69d2f4ea0d": 1796751459.178462,
   "8875ec01b3": 1796756852.4424314,
-  "143d9cb236": 1796764095.7123766
+  "143d9cb236": 1796764095.7123766,
+  "05099d6606": 1796767693.7784836
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-08",
   "3ca1a9f70d": 1,
-  "69e076738e": 4
+  "69e076738e": 4,
+  "58386dd3df": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "hahaha verdade, até lavar carro virou trending 😂",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Verdade nada como esperar o sofá e o silêncio pra curtir o console kkkk 🙏🏼",
    "p": "concorda",
@@ -4896,6 +4884,11 @@
    "t": "contexto muda tudo mesmo, o respeito vem antes do fone",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "fones firmes são a única barreira contra o caos alheio kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6643,7 +6636,8 @@
    "escutar passarinho em"
   ],
   "18131165077860574": [
-   "contexto muda tudo"
+   "contexto muda tudo",
+   "fones firmes sao"
   ]
  },
  "shopee_checada": "2026-12-08|1",
