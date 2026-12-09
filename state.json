@@ -35,7 +35,7 @@
    "16:42"
   ],
   "produtos_feitos": 2,
-  "respostas": 23,
+  "respostas": 25,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -45,7 +45,8 @@
    "18116034338240305": 1,
    "17884507434553897": 3,
    "17898355311528296": 2,
-   "17914241634657464": 1
+   "17914241634657464": 2,
+   "17970028599238312": 1
   }
  },
  "posts": [
@@ -1163,8 +1164,6 @@
   }
  ],
  "respondidos": [
-  "18108187535362232",
-  "18114172433025341",
   "18152468863527033",
   "17999373836820709",
   "18106945172210153",
@@ -4162,7 +4161,9 @@
   "18163606681511385",
   "17998056519115333",
   "18135395839691733",
-  "18164353390507563"
+  "18164353390507563",
+  "18046089902676391",
+  "18184150591442062"
  ],
  "hashes": [
   "95525eab3e6691ea591ca8084b5a997f",
@@ -4791,7 +4792,7 @@
   "e44baff5fc": 1,
   "3952be65ca": 1,
   "9587d4288b": 1,
-  "0af1701b18": 2,
+  "0af1701b18": 3,
   "c238d9a142": 1,
   "18089d15a9": 1,
   "d3bf33e376": 1,
@@ -4801,20 +4802,11 @@
   "8d81d0a087": 1,
   "5a4f6559c6": 1,
   "cc5b5e5263": 1,
-  "a4830ca59e": 1
+  "a4830ca59e": 1,
+  "afdcf68d6e": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "teste de resistência no transporte público para filtrar o interesse real kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "exato, passar do limite é o que estraga tudo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "mercado tá difícil mesmo, a fase boa passa rápido e o boleto chega pontual",
    "p": "ressalva",
@@ -4954,6 +4946,16 @@
    "t": "sim, a conversa já adianta muita coisa",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "estratégia radical mas faz todo sentido kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "caramba, com 8 anos eu só me importava com a cor do suco kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6526,9 +6528,6 @@
   }
  ],
  "aberturas_post": {
-  "17917871544287090": [
-   "justo ai depende"
-  ],
   "18088460204530440": [
    "esse da motorola",
    "durou bem ne",
@@ -6685,7 +6684,11 @@
    "sim a conversa"
   ],
   "17914241634657464": [
-   "trilha sonora de"
+   "trilha sonora de",
+   "caramba com 8"
+  ],
+  "17970028599238312": [
+   "estrategia radical mas"
   ]
  },
  "shopee_checada": "2026-12-09|1",
