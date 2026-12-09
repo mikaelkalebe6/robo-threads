@@ -33,7 +33,8 @@
    "16:45",
    "18:03",
    "18:43",
-   "19:37"
+   "19:37",
+   "20:47"
   ],
   "produtos_feitos": 3,
   "respostas": 11,
@@ -48,29 +49,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17886842262652252",
-   "insp": "7208b45268",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quem era o preferido dos pais na casa de vocês?",
-   "quando": "2026-12-04T08:37:09.285960-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 447,
-    "likes": 2,
-    "replies": 12,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   },
-   "viral_chk": "2026-12-05T07:07:08.932497-04:00",
-   "link_coment": "https://s.shopee.com.br/5qAHEzbagX",
-   "meme_comentado": true,
-   "meme_views": 429,
-   "formato_link": "coment",
-   "produto": "23395063904"
-  },
   {
    "id": "18138777628676214",
    "insp": "41aca0f78d",
@@ -1112,6 +1090,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mqdfnd6waigw99",
     "campanha": ""
    }
+  },
+  {
+   "id": "17923915272461881",
+   "insp": "603114869d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Quanto custa um corte de cabelo na sua cidade? Aqui eu levei um susto.",
+   "quando": "2026-12-08T21:07:09.610016-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4117,7 +4103,6 @@
   "18135145594695794"
  ],
  "hashes": [
-  "b12d932a8334bf71115ecb3adbc02e91",
   "b1dbd629d4b9ec599f653c8e993c1420",
   "528079b46bf1ddd26b1be402c551abff",
   "1cb59b373d86bdc8505ba040d4501479",
@@ -4316,7 +4301,8 @@
   "bf307b6d77f22402640acd7412df277b",
   "5ce18f3a8c736abdc310fd4f0727224e",
   "e62b28c389466b3bc94849b4432ab26a",
-  "cf12d6249c38a3e8ecfa1bc50673a4f0"
+  "cf12d6249c38a3e8ecfa1bc50673a4f0",
+  "a879d110c1c58bfd4d5f673fc3f88892"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4566,7 +4552,6 @@
   "c2d56efe9f": 1795361896.520552,
   "8f2f1c9592": 1795376298.3687613,
   "e69b61516f": 1795378050.3335407,
-  "603114869d": 1795381679.1835365,
   "39b02ce282": 1795390646.5894046,
   "380b00e24d": 1795394254.6707392,
   "5ffe3dfd2e": 1795397889.294439,
@@ -4727,7 +4712,8 @@
   "8875ec01b3": 1796756852.4424314,
   "143d9cb236": 1796764095.7123766,
   "05099d6606": 1796767693.7784836,
-  "b0cef3aaad": 1796771294.4141698
+  "b0cef3aaad": 1796771294.4141698,
+  "603114869d": 1796778447.4858267
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
