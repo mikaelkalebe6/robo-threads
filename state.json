@@ -34,7 +34,7 @@
    "16:01"
   ],
   "produtos_feitos": 2,
-  "respostas": 21,
+  "respostas": 23,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -43,7 +43,8 @@
    "18133745983881410": 3,
    "18116034338240305": 1,
    "17884507434553897": 3,
-   "17898355311528296": 1
+   "17898355311528296": 2,
+   "17914241634657464": 1
   }
  },
  "posts": [
@@ -1167,8 +1168,6 @@
   }
  ],
  "respondidos": [
-  "17877557088566638",
-  "18413358142081503",
   "18108187535362232",
   "18114172433025341",
   "18152468863527033",
@@ -4166,7 +4165,9 @@
   "18105212870066209",
   "18238837729325112",
   "18163606681511385",
-  "17998056519115333"
+  "17998056519115333",
+  "18135395839691733",
+  "18164353390507563"
  ],
  "hashes": [
   "bcd47cbafb38df245e574c98b5c54fad",
@@ -4803,20 +4804,12 @@
   "3e3e17308a": 1,
   "96516158b5": 1,
   "8d81d0a087": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "cc5b5e5263": 1,
+  "a4830ca59e": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "essa paz no carro custa caro demais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "estratégia de defesa civil instalada com sucesso",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "teste de resistência no transporte público para filtrar o interesse real kkkk",
    "p": "concorda",
@@ -4954,6 +4947,16 @@
   },
   {
    "t": "total, o filtro do whatsapp faz milagre até a hora do café",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk trilha sonora de respeito muda tudo na nossa percepção",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "sim, a conversa já adianta muita coisa",
    "p": "concorda",
    "r": 0
   }
@@ -6523,27 +6526,6 @@
   }
  ],
  "aberturas_post": {
-  "18104690525404372": [
-   "bolo de rolo",
-   "cozido bem feito",
-   "doce de batata",
-   "cuscuz paulista e",
-   "comida com cara",
-   "nossa que delicia",
-   "essa combinacao divide",
-   "verdade cachorro quente",
-   "acham que e",
-   "feito em casa",
-   "barreado e maravilhoso",
-   "arroz com pequi",
-   "a manicoba assusta",
-   "esse ai e",
-   "xis desse tamanho",
-   "esse divide opinioes",
-   "nunca ouvi falar",
-   "mineiro jogando com",
-   "essa combinacao ai"
-  ],
   "17917871544287090": [
    "justo ai depende"
   ],
@@ -6699,7 +6681,11 @@
    "adorei nada como"
   ],
   "17898355311528296": [
-   "total o filtro"
+   "total o filtro",
+   "sim a conversa"
+  ],
+  "17914241634657464": [
+   "trilha sonora de"
   ]
  },
  "shopee_checada": "2026-12-09|1",
