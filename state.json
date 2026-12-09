@@ -29,7 +29,8 @@
    "11:24",
    "12:40",
    "13:26",
-   "14:26"
+   "14:26",
+   "15:20"
   ],
   "produtos_feitos": 2,
   "respostas": 20,
@@ -44,23 +45,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18145924057626246",
-   "insp": "9a79b11d92",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual foi a pior comida que já te serviram na casa de alguém e você teve que comer inteiro só por educação?",
-   "quando": "2026-12-04T17:37:08.040601-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 17019,
-    "likes": 95,
-    "replies": 157,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 1,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17935131159167678",
    "insp": "c5cc27e19f",
@@ -1179,6 +1163,14 @@
    "formato": "fio",
    "produto": "40331456554",
    "link_coment": "https://s.shopee.com.br/3g5pqnknLS"
+  },
+  {
+   "id": "17898355311528296",
+   "insp": "6e719f8d0f",
+   "link": "",
+   "texto": "VAMOS SER HONESTOS: o primeiro encontro já começa no jeito que a pessoa responde mensagem, ou a ilusão começa ali?",
+   "quando": "2026-12-09T15:37:09.652374-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4184,7 +4176,6 @@
   "18163606681511385"
  ],
  "hashes": [
-  "b06f0f4cc0f155268e65d2e727b7be21",
   "fec199f597eeb60ca16502fe00912c57",
   "bcd47cbafb38df245e574c98b5c54fad",
   "95525eab3e6691ea591ca8084b5a997f",
@@ -4383,7 +4374,8 @@
   "d9c815eeea43f5cef3be1a20e33e22fa",
   "99224bd994e872a2264421a7c6198653",
   "87c4060069fbf6fce95ba25f5e85574b",
-  "8b95030d2dd7902ee44244892e9ff64e"
+  "8b95030d2dd7902ee44244892e9ff64e",
+  "71e8eee08f3cfacb089cc4fa9fa01fc7"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4540,7 +4532,6 @@
   "95a127f43f": 1794328649.6362257,
   "cd232d0d3c": 1794344888.8127327,
   "b5bc8dc34f": 1794400656.0151815,
-  "6e719f8d0f": 1794406097.618749,
   "25cf5fb448": 1794416856.0402312,
   "c05528a8e3": 1794420450.6618483,
   "d6497bdd55": 1794424060.460397,
@@ -4794,7 +4785,8 @@
   "2832d4baf6": 1796823439.8114667,
   "e287619658": 1796830694.308426,
   "feb6e197f0": 1796836056.144461,
-  "d256f4ea39": 1796837855.0347424
+  "d256f4ea39": 1796837855.0347424,
+  "6e719f8d0f": 1796845090.1707218
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
