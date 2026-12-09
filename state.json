@@ -30,10 +30,11 @@
    "12:40",
    "13:26",
    "14:26",
-   "15:20"
+   "15:20",
+   "16:01"
   ],
   "produtos_feitos": 2,
-  "respostas": 20,
+  "respostas": 21,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -41,27 +42,11 @@
    "18131165077860574": 2,
    "18133745983881410": 3,
    "18116034338240305": 1,
-   "17884507434553897": 3
+   "17884507434553897": 3,
+   "17898355311528296": 1
   }
  },
  "posts": [
-  {
-   "id": "17935131159167678",
-   "insp": "c5cc27e19f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual foi a compra que você deixou passar pra \"pensar com calma\" e se arrepende até hoje?",
-   "quando": "2026-12-04T19:07:07.664135-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 1265,
-    "likes": 1,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17958978456274691",
    "insp": "383fb2ad25",
@@ -1171,10 +1156,17 @@
    "texto": "VAMOS SER HONESTOS: o primeiro encontro já começa no jeito que a pessoa responde mensagem, ou a ilusão começa ali?",
    "quando": "2026-12-09T15:37:09.652374-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17914241634657464",
+   "insp": "07943be66b",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: a gente só envelhece de verdade no dia em que começa a reparar no consumo do carro antes de olhar para a cor. Qual foi o momento exato em que você percebeu que virou adulto?",
+   "quando": "2026-12-09T16:07:09.380747-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18118357606919350",
   "17877557088566638",
   "18413358142081503",
   "18108187535362232",
@@ -4173,10 +4165,10 @@
   "18145088233742609",
   "18105212870066209",
   "18238837729325112",
-  "18163606681511385"
+  "18163606681511385",
+  "17998056519115333"
  ],
  "hashes": [
-  "fec199f597eeb60ca16502fe00912c57",
   "bcd47cbafb38df245e574c98b5c54fad",
   "95525eab3e6691ea591ca8084b5a997f",
   "b433f78d4680556e8e793fef165a0f00",
@@ -4375,7 +4367,8 @@
   "99224bd994e872a2264421a7c6198653",
   "87c4060069fbf6fce95ba25f5e85574b",
   "8b95030d2dd7902ee44244892e9ff64e",
-  "71e8eee08f3cfacb089cc4fa9fa01fc7"
+  "71e8eee08f3cfacb089cc4fa9fa01fc7",
+  "7286df1b45f9dd2b74379197dd3f9285"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4432,7 +4425,6 @@
   "693cca0994": 1792526849.6093185,
   "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
-  "07943be66b": 1792609666.9940557,
   "041d158196": 1792618645.1492493,
   "304d0a9ace": 1792631296.153229,
   "55ef5ab4ee": 1792683447.603377,
@@ -4786,7 +4778,8 @@
   "e287619658": 1796830694.308426,
   "feb6e197f0": 1796836056.144461,
   "d256f4ea39": 1796837855.0347424,
-  "6e719f8d0f": 1796845090.1707218
+  "6e719f8d0f": 1796845090.1707218,
+  "07943be66b": 1796846895.1035278
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4809,15 +4802,11 @@
   "aec9c8f368": 1,
   "3e3e17308a": 1,
   "96516158b5": 1,
-  "8d81d0a087": 1
+  "8d81d0a087": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "fones firmes são a única barreira contra o caos alheio kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "essa paz no carro custa caro demais",
    "p": "concorda",
@@ -4962,6 +4951,11 @@
    "t": "Adorei, nada como um Bowie de última hora kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "total, o filtro do whatsapp faz milagre até a hora do café",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6529,17 +6523,6 @@
   }
  ],
  "aberturas_post": {
-  "18112534292110735": [
-   "pelo menos poupa",
-   "dupla de respeito",
-   "esse e classico",
-   "minecraft e stardew",
-   "esse ai destroi",
-   "um mes de",
-   "o ciclo sem",
-   "dois testes de",
-   "esse ai testava"
-  ],
   "18104690525404372": [
    "bolo de rolo",
    "cozido bem feito",
@@ -6714,6 +6697,9 @@
    "shiryu adorei conta",
    "verdade com uma",
    "adorei nada como"
+  ],
+  "17898355311528296": [
+   "total o filtro"
   ]
  },
  "shopee_checada": "2026-12-09|1",
