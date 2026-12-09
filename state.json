@@ -31,7 +31,7 @@
    "13:26"
   ],
   "produtos_feitos": 1,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -39,7 +39,7 @@
    "18131165077860574": 2,
    "18133745983881410": 3,
    "18116034338240305": 1,
-   "17884507434553897": 2
+   "17884507434553897": 3
   }
  },
  "posts": [
@@ -1186,8 +1186,6 @@
   }
  ],
  "respondidos": [
-  "18010935752995760",
-  "18110981588140130",
   "18118357606919350",
   "17877557088566638",
   "18413358142081503",
@@ -4185,7 +4183,9 @@
   "18132160513656368",
   "18125465410961641",
   "18145088233742609",
-  "18105212870066209"
+  "18105212870066209",
+  "18238837729325112",
+  "18163606681511385"
  ],
  "hashes": [
   "b06f0f4cc0f155268e65d2e727b7be21",
@@ -4820,15 +4820,11 @@
   "d3bf33e376": 1,
   "aec9c8f368": 1,
   "3e3e17308a": 1,
-  "96516158b5": 1
+  "96516158b5": 1,
+  "8d81d0a087": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "contexto muda tudo mesmo, o respeito vem antes do fone",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "fones firmes são a única barreira contra o caos alheio kkk",
    "p": "concorda",
@@ -4973,6 +4969,11 @@
    "t": "verdade, com uma blusa preta e um pó de arroz já resolve",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Adorei, nada como um Bowie de última hora kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6723,7 +6724,8 @@
   ],
   "17884507434553897": [
    "shiryu adorei conta",
-   "verdade com uma"
+   "verdade com uma",
+   "adorei nada como"
   ]
  },
  "shopee_checada": "2026-12-09|1",
