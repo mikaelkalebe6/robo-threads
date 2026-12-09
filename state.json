@@ -34,44 +34,23 @@
    "18:03",
    "18:43",
    "19:37",
-   "20:47"
+   "20:47",
+   "21:28"
   ],
   "produtos_feitos": 3,
-  "respostas": 11,
+  "respostas": 13,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 2,
    "18144572176724171": 1,
    "17915913444328070": 1,
    "18131165077860574": 4,
-   "18005561942811457": 1,
-   "17876034525642113": 1
+   "18005561942811457": 2,
+   "17876034525642113": 1,
+   "17923915272461881": 1
   }
  },
  "posts": [
-  {
-   "id": "18138777628676214",
-   "insp": "41aca0f78d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual sinal verde numa pessoa faz você pensar que essa relação tem futuro?",
-   "quando": "2026-12-04T09:07:09.280954-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 8056,
-    "likes": 23,
-    "replies": 30,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-08"
-   },
-   "viral_chk": "2026-12-05T07:07:08.932497-04:00",
-   "link_coment": "https://s.shopee.com.br/2qWffVMDaB",
-   "meme_comentado": true,
-   "meme_views": 6565,
-   "formato_link": "coment",
-   "produto": "55459889327"
-  },
   {
    "id": "18232489393334146",
    "insp": "639172332f",
@@ -1038,14 +1017,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "20999580796",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "20999580796",
     "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
     "offerLink": "https://s.shopee.com.br/4fyOdXcUBr",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/4fyOdXcUBr",
+   "link_em": "2026-12-08T21:37:09.170725-04:00",
+   "link_views": 0
   },
   {
    "id": "18131165077860574",
@@ -1098,11 +1080,17 @@
    "texto": "DÚVIDA SINCERA: Quanto custa um corte de cabelo na sua cidade? Aqui eu levei um susto.",
    "quando": "2026-12-08T21:07:09.610016-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17926844175452695",
+   "insp": "e849a7e6a9",
+   "link": "",
+   "texto": "Meu primeiro carro tinha mais fita isolante do que peça original, mas eu era a pessoa mais feliz da rua. Qual foi a maior gambiarra que você já teve que fazer no seu?",
+   "quando": "2026-12-08T21:37:09.170725-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18012716297763427",
-  "18634797133020169",
   "18123093178730498",
   "18126591775860584",
   "17978875394925206",
@@ -4100,10 +4088,11 @@
   "17920637322498664",
   "17884618308543144",
   "18116431921887453",
-  "18135145594695794"
+  "18135145594695794",
+  "18327080332303445",
+  "18082747880433845"
  ],
  "hashes": [
-  "b1dbd629d4b9ec599f653c8e993c1420",
   "528079b46bf1ddd26b1be402c551abff",
   "1cb59b373d86bdc8505ba040d4501479",
   "436f812470f6b08f394513779c4de8ba",
@@ -4302,7 +4291,8 @@
   "5ce18f3a8c736abdc310fd4f0727224e",
   "e62b28c389466b3bc94849b4432ab26a",
   "cf12d6249c38a3e8ecfa1bc50673a4f0",
-  "a879d110c1c58bfd4d5f673fc3f88892"
+  "a879d110c1c58bfd4d5f673fc3f88892",
+  "a5e7e52219aca1f8c802f3efef5e0255"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4342,7 +4332,6 @@
   "c256239fef": 1791853676.4890728,
   "1ad1290613": 1791914896.075832,
   "c192019942": 1791943733.6456878,
-  "e849a7e6a9": 1791985050.7143126,
   "89cdd01f02": 1792006647.4343123,
   "ee7378f2f0": 1792165044.1035805,
   "30e1771c4d": 1792172245.717424,
@@ -4713,7 +4702,8 @@
   "143d9cb236": 1796764095.7123766,
   "05099d6606": 1796767693.7784836,
   "b0cef3aaad": 1796771294.4141698,
-  "603114869d": 1796778447.4858267
+  "603114869d": 1796778447.4858267,
+  "e849a7e6a9": 1796780258.380258
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4722,20 +4712,12 @@
   "69e076738e": 5,
   "58386dd3df": 1,
   "5a4f6559c6": 3,
-  "cf19c867bb": 1
+  "cf19c867bb": 1,
+  "f9b4437e46": 1,
+  "3b39e133df": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "paz em formato de sabão automotivo kkk",
-   "p": "ressalva",
-   "r": 1
-  },
-  {
-   "t": "trabalho invisível que só aparece quando algo sai do ar",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "mistério que nem a ciência explica",
    "p": "neutra",
@@ -4874,6 +4856,16 @@
   {
    "t": "mercado tá difícil mesmo, a fase boa passa rápido e o boleto chega pontual",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "esse preço aí está bem convidativo comparado com o choque que levei",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "economia de energia mental é prioridade",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -5682,6 +5674,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-08T07:07:08.550813-04:00"
+  },
+  "17944605747385409": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-08T21:37:09.170725-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6417,13 +6414,6 @@
   }
  ],
  "aberturas_post": {
-  "18419377357088763": [
-   "touca de cetim",
-   "esquecer protetor solar",
-   "lista pronta e",
-   "na malasia e",
-   "checklist salva vidas"
-  ],
   "18213515701365365": [
    "otima saida pra",
    "tempo economizado em",
@@ -6626,7 +6616,11 @@
    "estrategia de defesa"
   ],
   "18005561942811457": [
-   "exato passar do"
+   "exato passar do",
+   "economia de energia"
+  ],
+  "17923915272461881": [
+   "esse preco ai"
   ]
  },
  "shopee_checada": "2026-12-08|1",
@@ -7023,7 +7017,7 @@
   "22094428849": "2026-10-19T20:07:07.981408-04:00",
   "41333563009": "2026-10-20T07:07:09.630325-04:00",
   "23199020709": "2026-11-17T07:07:09.478781-04:00",
-  "20999580796": "2026-12-08T15:37:08.394225-04:00",
+  "20999580796": "2026-12-08T21:37:09.170725-04:00",
   "22794532849": "2026-10-21T07:07:11.384114-04:00",
   "58205929037": "2026-10-21T07:07:11.384114-04:00",
   "58208944738": "2026-11-05T15:07:09.089426-04:00",
