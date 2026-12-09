@@ -26,7 +26,8 @@
    "08:10",
    "09:20",
    "10:19",
-   "11:24"
+   "11:24",
+   "12:40"
   ],
   "produtos_feitos": 1,
   "respostas": 17,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18141558628727144",
-   "insp": "00c9530901",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quanto você acha que precisa ganhar por mês pra viver tranquilo na sua cidade? Comenta a cidade.",
-   "quando": "2026-12-04T13:37:09.870943-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 3675,
-    "likes": 12,
-    "replies": 38,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "18444542407148336",
    "insp": "da2a07512c",
@@ -966,7 +950,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18127436452728960",
@@ -984,7 +968,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18073197422508642",
@@ -1034,7 +1018,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18030208325925656",
@@ -1052,7 +1036,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18005561942811457",
@@ -1070,7 +1054,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18083391704740668",
@@ -1143,7 +1127,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18144497344742096",
@@ -1152,7 +1136,7 @@
    "texto": "DÚVIDA SINCERA: carro automático deixou o motorista brasileiro mais preguiçoso ou é só evolução? #carro",
    "quando": "2026-12-09T08:37:08.117171-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18133745983881410",
@@ -1161,7 +1145,7 @@
    "texto": "DÚVIDA SINCERA: vocês dormem quantas horas por noite de verdade?",
    "quando": "2026-12-09T09:37:08.633670-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   },
   {
    "id": "18082059539445400",
@@ -1190,7 +1174,16 @@
    "texto": "DÚVIDA SINCERA: em que momento exato vocês perceberam que viraram os próprios pais?",
    "quando": "2026-12-09T11:37:10.450554-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T12:37:09.716407-04:00"
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+  },
+  {
+   "id": "17884507434553897",
+   "insp": "feb6e197f0",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual a fantasia mais improvisada que vocês já usaram numa festa de última hora?",
+   "quando": "2026-12-09T13:07:18.817763-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
   }
  ],
  "respondidos": [
@@ -4196,7 +4189,6 @@
   "18125465410961641"
  ],
  "hashes": [
-  "c65c5919c6c1b034578ab4f0ab8d94b0",
   "30ab4389cb9eb4f20b91929f59a9c833",
   "b06f0f4cc0f155268e65d2e727b7be21",
   "fec199f597eeb60ca16502fe00912c57",
@@ -4395,7 +4387,8 @@
   "a5e7e52219aca1f8c802f3efef5e0255",
   "33ca496e862810f018cc6d2324cf3cf2",
   "d9c815eeea43f5cef3be1a20e33e22fa",
-  "99224bd994e872a2264421a7c6198653"
+  "99224bd994e872a2264421a7c6198653",
+  "87c4060069fbf6fce95ba25f5e85574b"
  ],
  "uso": {
   "d256f4ea39": 1790526608.4119065,
@@ -4460,7 +4453,6 @@
   "bcd56c55f6": 1792688850.6268787,
   "2b3a6a81d7": 1792701496.5239007,
   "da8ab25023": 1792706895.8525548,
-  "feb6e197f0": 1792715844.1856916,
   "35da8217ed": 1792759082.5340042,
   "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
@@ -4806,7 +4798,8 @@
   "e849a7e6a9": 1796780258.380258,
   "9baa29373a": 1796819842.5218406,
   "2832d4baf6": 1796823439.8114667,
-  "e287619658": 1796830694.308426
+  "e287619658": 1796830694.308426,
+  "feb6e197f0": 1796836056.144461
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
