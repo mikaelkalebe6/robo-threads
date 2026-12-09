@@ -27,37 +27,22 @@
    "09:20",
    "10:19",
    "11:24",
-   "12:40"
+   "12:40",
+   "13:26"
   ],
   "produtos_feitos": 1,
-  "respostas": 17,
+  "respostas": 19,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
    "17915913444328070": 2,
    "18131165077860574": 2,
    "18133745983881410": 3,
-   "18116034338240305": 1
+   "18116034338240305": 1,
+   "17884507434553897": 2
   }
  },
  "posts": [
-  {
-   "id": "18444542407148336",
-   "insp": "da2a07512c",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vcs também têm aquela amiga que some do mapa por meses e reaparece do nada só com fofoca nova?",
-   "quando": "2026-12-04T14:37:10.010709-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 339,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "18646678042026594",
    "insp": "3394e0a232",
@@ -968,7 +953,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18073197422508642",
@@ -1018,7 +1003,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18030208325925656",
@@ -1036,7 +1021,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18005561942811457",
@@ -1054,7 +1039,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18083391704740668",
@@ -1127,7 +1112,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18144497344742096",
@@ -1136,7 +1121,7 @@
    "texto": "DÚVIDA SINCERA: carro automático deixou o motorista brasileiro mais preguiçoso ou é só evolução? #carro",
    "quando": "2026-12-09T08:37:08.117171-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18133745983881410",
@@ -1145,7 +1130,7 @@
    "texto": "DÚVIDA SINCERA: vocês dormem quantas horas por noite de verdade?",
    "quando": "2026-12-09T09:37:08.633670-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   },
   {
    "id": "18082059539445400",
@@ -1174,7 +1159,12 @@
    "texto": "DÚVIDA SINCERA: em que momento exato vocês perceberam que viraram os próprios pais?",
    "quando": "2026-12-09T11:37:10.450554-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00",
+   "link_coment": "https://s.shopee.com.br/9AQpahH3Da",
+   "meme_comentado": true,
+   "meme_views": 151,
+   "formato_link": "coment",
+   "produto": "22494400811"
   },
   {
    "id": "17884507434553897",
@@ -1184,11 +1174,18 @@
    "quando": "2026-12-09T13:07:18.817763-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-12-09T13:07:18.817763-04:00"
+  },
+  {
+   "id": "17970028599238312",
+   "insp": "d256f4ea39",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: pessoas que acordam às cinco da manhã com disposição, qual o segredo de vocês? Eu acordo parecendo que fui atropelada por um caminhão.",
+   "quando": "2026-12-09T13:37:09.165528-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
   }
  ],
  "respondidos": [
-  "18103173416525887",
-  "18103677644308163",
   "18010935752995760",
   "18110981588140130",
   "18118357606919350",
@@ -4186,10 +4183,11 @@
   "17961044688320955",
   "18163991539508344",
   "18132160513656368",
-  "18125465410961641"
+  "18125465410961641",
+  "18145088233742609",
+  "18105212870066209"
  ],
  "hashes": [
-  "30ab4389cb9eb4f20b91929f59a9c833",
   "b06f0f4cc0f155268e65d2e727b7be21",
   "fec199f597eeb60ca16502fe00912c57",
   "bcd47cbafb38df245e574c98b5c54fad",
@@ -4388,10 +4386,10 @@
   "33ca496e862810f018cc6d2324cf3cf2",
   "d9c815eeea43f5cef3be1a20e33e22fa",
   "99224bd994e872a2264421a7c6198653",
-  "87c4060069fbf6fce95ba25f5e85574b"
+  "87c4060069fbf6fce95ba25f5e85574b",
+  "8b95030d2dd7902ee44244892e9ff64e"
  ],
  "uso": {
-  "d256f4ea39": 1790526608.4119065,
   "7d71edeab3": 1790620679.9542685,
   "d12059d204": 1790636883.6793935,
   "4c34f415ce": 1790690916.9672582,
@@ -4799,7 +4797,8 @@
   "9baa29373a": 1796819842.5218406,
   "2832d4baf6": 1796823439.8114667,
   "e287619658": 1796830694.308426,
-  "feb6e197f0": 1796836056.144461
+  "feb6e197f0": 1796836056.144461,
+  "d256f4ea39": 1796837855.0347424
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4819,20 +4818,12 @@
   "c238d9a142": 1,
   "18089d15a9": 1,
   "d3bf33e376": 1,
-  "aec9c8f368": 1
+  "aec9c8f368": 1,
+  "3e3e17308a": 1,
+  "96516158b5": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "verdade, a gente esquece que não é robô",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "escutar passarinho em vez de buzina realmente muda tudo na rotina",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "contexto muda tudo mesmo, o respeito vem antes do fone",
    "p": "concorda",
@@ -4970,6 +4961,16 @@
   },
   {
    "t": "É, parece que virou mini‑pai/mãe quando o espelho reflete a gente 🙏🏼",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Shiryu, adorei! Conta mais como improvisou essa fantasia",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "verdade, com uma blusa preta e um pó de arroz já resolve",
    "p": "concorda",
    "r": 0
   }
@@ -5794,6 +5795,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-09T07:07:10.087234-04:00"
+  },
+  "18151276999571049": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-09T13:37:09.165528-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6534,14 +6540,6 @@
   }
  ],
  "aberturas_post": {
-  "18392995963226280": [
-   "banho gelado nessa",
-   "assim fica facil",
-   "sorte de quem",
-   "essa tatica da",
-   "esse e o",
-   "o unico jeito"
-  ],
   "18112534292110735": [
    "pelo menos poupa",
    "dupla de respeito",
@@ -6722,6 +6720,10 @@
   ],
   "18116034338240305": [
    "e parece que"
+  ],
+  "17884507434553897": [
+   "shiryu adorei conta",
+   "verdade com uma"
   ]
  },
  "shopee_checada": "2026-12-09|1",
@@ -7172,7 +7174,8 @@
   "22093160276": "2026-12-08T10:37:08.917796-04:00",
   "22120264436": "2026-12-09T07:07:10.087234-04:00",
   "42515045410": "2026-12-09T07:07:10.087234-04:00",
-  "23598083863": "2026-12-09T10:37:10.016460-04:00"
+  "23598083863": "2026-12-09T10:37:10.016460-04:00",
+  "22494400811": "2026-12-09T13:37:09.165528-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7182,7 +7185,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-09",
-  "qtd": 1
+  "qtd": 2
  },
  "carrosseis_usados": [
   "car-20261010-1",
