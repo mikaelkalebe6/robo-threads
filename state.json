@@ -24,36 +24,20 @@
   ],
   "feitos": [
    "08:10",
-   "09:20"
+   "09:20",
+   "10:19"
   ],
-  "produtos_feitos": 0,
-  "respostas": 14,
+  "produtos_feitos": 1,
+  "respostas": 16,
   "por_post": {
    "17926844175452695": 2,
-   "17923915272461881": 6,
+   "17923915272461881": 7,
    "17915913444328070": 2,
    "18131165077860574": 2,
-   "18133745983881410": 2
+   "18133745983881410": 3
   }
  },
  "posts": [
-  {
-   "id": "18117670409618033",
-   "insp": "9511ce0bfa",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: Qual cantinho da casa a diarista sempre diz que limpou, mas ainda tem poeira? 👀 #diaristas",
-   "quando": "2026-12-04T12:07:10.383789-04:00",
-   "ia": "Groq openai/gpt-oss-120b",
-   "metricas": {
-    "views": 812,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17963268954258233",
    "insp": "a6880f3186",
@@ -979,7 +963,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "17907846003674380",
@@ -997,7 +981,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18127436452728960",
@@ -1015,7 +999,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18073197422508642",
@@ -1065,7 +1049,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18030208325925656",
@@ -1083,7 +1067,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18005561942811457",
@@ -1101,7 +1085,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18083391704740668",
@@ -1174,7 +1158,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18144497344742096",
@@ -1183,7 +1167,7 @@
    "texto": "DÚVIDA SINCERA: carro automático deixou o motorista brasileiro mais preguiçoso ou é só evolução? #carro",
    "quando": "2026-12-09T08:37:08.117171-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
   },
   {
    "id": "18133745983881410",
@@ -1192,12 +1176,30 @@
    "texto": "DÚVIDA SINCERA: vocês dormem quantas horas por noite de verdade?",
    "quando": "2026-12-09T09:37:08.633670-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T10:07:11.491120-04:00"
+   "viral_chk": "2026-12-09T10:37:10.016460-04:00"
+  },
+  {
+   "id": "18082059539445400",
+   "insp": "prod_23598083863",
+   "link": "",
+   "texto": "#publi\nFresta na porta e vento frio batendo dentro de casa é dose, né? Descobri essa fita de vedação de esponja que bloqueia tudo e deixa o ambiente muito mais silencioso. O link tá no primeiro comentário, dá uma olhada com calma.",
+   "quando": "2026-12-09T10:37:10.016460-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "23598083863",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "23598083863",
+    "nome": "5/10 Metros Fita de Vedação de Esponja à Prova de Choque Carro Anti-Ruído Reduzir o Som",
+    "offerLink": "https://s.shopee.com.br/8fUYzmIxET",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-moe79ldiw16r9c",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
-  "18341633707257786",
-  "18097725038397040",
   "18641039638045782",
   "18103173416525887",
   "18103677644308163",
@@ -4195,7 +4197,9 @@
   "18035638847684175",
   "17933275398429691",
   "18187255534439957",
-  "17961044688320955"
+  "17961044688320955",
+  "18163991539508344",
+  "18132160513656368"
  ],
  "hashes": [
   "436f812470f6b08f394513779c4de8ba",
@@ -4825,20 +4829,12 @@
   "3952be65ca": 1,
   "9587d4288b": 1,
   "0af1701b18": 2,
-  "c238d9a142": 1
+  "c238d9a142": 1,
+  "18089d15a9": 1,
+  "d3bf33e376": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "vício coletivo garantido até o lançamento da próxima geração kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "exato, pra usar uma vez por ano dói pagar caro mesmo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "justo, cada caso é um caso mesmo",
    "p": "ressalva",
@@ -4976,6 +4972,16 @@
   },
   {
    "t": "verdade, menos espaço pra acumular bagunça e poeira",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "nessa faixa aí o dia seguinte parece uma eternidade",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "cinquentão já começa a pesar no orçamento da semana",
    "p": "concorda",
    "r": 0
   }
@@ -6723,7 +6729,8 @@
    "bem mais em",
    "caramba ta bem",
    "nossa 40 pra",
-   "obrigada 25 reais"
+   "obrigada 25 reais",
+   "cinquentao ja comeca"
   ],
   "17926844175452695": [
    "moto assim tem",
@@ -6731,7 +6738,8 @@
   ],
   "18133745983881410": [
    "entendi entao tem",
-   "matematica exata pra"
+   "matematica exata pra",
+   "nessa faixa ai"
   ]
  },
  "shopee_checada": "2026-12-09|1",
@@ -7181,7 +7189,8 @@
   "58252392753": "2026-12-08T07:07:08.550813-04:00",
   "22093160276": "2026-12-08T10:37:08.917796-04:00",
   "22120264436": "2026-12-09T07:07:10.087234-04:00",
-  "42515045410": "2026-12-09T07:07:10.087234-04:00"
+  "42515045410": "2026-12-09T07:07:10.087234-04:00",
+  "23598083863": "2026-12-09T10:37:10.016460-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
