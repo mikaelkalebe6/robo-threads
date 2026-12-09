@@ -28,9 +28,10 @@
    "10:19",
    "11:24",
    "12:40",
-   "13:26"
+   "13:26",
+   "14:26"
   ],
-  "produtos_feitos": 1,
+  "produtos_feitos": 2,
   "respostas": 20,
   "por_post": {
    "17926844175452695": 2,
@@ -43,23 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18646678042026594",
-   "insp": "3394e0a232",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: como vocês conseguem desligar a cabeça depois de um dia cheio sem jogar nem ver série até tarde?",
-   "quando": "2026-12-04T16:07:08.601866-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 966,
-    "likes": 6,
-    "replies": 26,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "18145924057626246",
    "insp": "9a79b11d92",
@@ -1183,6 +1167,18 @@
    "quando": "2026-12-09T13:37:09.165528-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
    "viral_chk": "2026-12-09T13:37:09.165528-04:00"
+  },
+  {
+   "id": "18034987787687165",
+   "insp": "fio_afiliado_40331456554",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o que na casa de vocês vive bagunçado e ninguém arruma?",
+   "quando": "2026-12-09T14:37:09.373397-04:00",
+   "ia": "fio_afiliado",
+   "estrategia": "fio",
+   "formato": "fio",
+   "produto": "40331456554",
+   "link_coment": "https://s.shopee.com.br/3g5pqnknLS"
   }
  ],
  "respondidos": [
@@ -7177,7 +7173,8 @@
   "22120264436": "2026-12-09T07:07:10.087234-04:00",
   "42515045410": "2026-12-09T07:07:10.087234-04:00",
   "23598083863": "2026-12-09T10:37:10.016460-04:00",
-  "22494400811": "2026-12-09T13:37:09.165528-04:00"
+  "22494400811": "2026-12-09T13:37:09.165528-04:00",
+  "40331456554": "2026-12-09T14:37:09.373397-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7307,7 +7304,8 @@
   "fio-20261011-3",
   "fio-20261011-4",
   "afiliado_2026-12-05_23492920424",
-  "afiliado_2026-12-08_22093160276"
+  "afiliado_2026-12-08_22093160276",
+  "afiliado_2026-12-09_40331456554"
  ],
  "videos_usados": {
   "6ccf4171d8": "2026-10-12T15:07:08.795491-04:00",
