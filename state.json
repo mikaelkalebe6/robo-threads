@@ -32,9 +32,10 @@
    "14:26",
    "15:20",
    "16:01",
-   "16:42"
+   "16:42",
+   "18:16"
   ],
-  "produtos_feitos": 2,
+  "produtos_feitos": 3,
   "respostas": 25,
   "por_post": {
    "17926844175452695": 2,
@@ -50,23 +51,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17998179032847706",
-   "insp": "c77e24d709",
-   "link": "",
-   "texto": "ME CONTA: conheci meu namorado na firma porque a gente dividia o mesmo ódio pela planilha de fechamento do mês. Como foi que você conheceu a pessoa que está com você hoje?",
-   "quando": "2026-12-04T21:07:08.265674-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 406,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17920218498500478",
    "insp": "2c97391d6e",
@@ -1161,6 +1145,18 @@
    "texto": "Quem mais já chorou com comercial de margarina e depois ficou bravo consigo mesmo?",
    "quando": "2026-12-09T17:07:10.298210-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18033877697875044",
+   "insp": "fio_afiliado_23399193375",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o que vocês compraram barato para casa e valeu muito a pena?",
+   "quando": "2026-12-09T18:37:10.692971-04:00",
+   "ia": "fio_afiliado",
+   "estrategia": "fio",
+   "formato": "fio",
+   "produto": "23399193375",
+   "link_coment": "https://s.shopee.com.br/1gKn41Vxqh"
   }
  ],
  "respondidos": [
@@ -7141,7 +7137,8 @@
   "42515045410": "2026-12-09T07:07:10.087234-04:00",
   "23598083863": "2026-12-09T17:07:10.298210-04:00",
   "22494400811": "2026-12-09T13:37:09.165528-04:00",
-  "40331456554": "2026-12-09T14:37:09.373397-04:00"
+  "40331456554": "2026-12-09T14:37:09.373397-04:00",
+  "23399193375": "2026-12-09T18:37:10.692971-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7272,7 +7269,8 @@
   "fio-20261011-4",
   "afiliado_2026-12-05_23492920424",
   "afiliado_2026-12-08_22093160276",
-  "afiliado_2026-12-09_40331456554"
+  "afiliado_2026-12-09_40331456554",
+  "afiliado_2026-12-09_23399193375"
  ],
  "videos_usados": {
   "6ccf4171d8": "2026-10-12T15:07:08.795491-04:00",
