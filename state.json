@@ -38,7 +38,7 @@
    "21:28"
   ],
   "produtos_feitos": 3,
-  "respostas": 13,
+  "respostas": 15,
   "por_post": {
    "18582715711078548": 1,
    "18127436452728960": 2,
@@ -47,7 +47,7 @@
    "18131165077860574": 4,
    "18005561942811457": 2,
    "17876034525642113": 1,
-   "17923915272461881": 1
+   "17923915272461881": 3
   }
  },
  "posts": [
@@ -1091,8 +1091,6 @@
   }
  ],
  "respondidos": [
-  "18123093178730498",
-  "18126591775860584",
   "17978875394925206",
   "17955627699082130",
   "17912114226557300",
@@ -4090,7 +4088,9 @@
   "18116431921887453",
   "18135145594695794",
   "18327080332303445",
-  "18082747880433845"
+  "18082747880433845",
+  "18122917928082035",
+  "18029760833934144"
  ],
  "hashes": [
   "528079b46bf1ddd26b1be402c551abff",
@@ -4714,20 +4714,12 @@
   "5a4f6559c6": 3,
   "cf19c867bb": 1,
   "f9b4437e46": 1,
-  "3b39e133df": 1
+  "3b39e133df": 1,
+  "5dc9fa7cac": 1,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-08",
  "ultimas_respostas": [
-  {
-   "t": "mistério que nem a ciência explica",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "então o sabão virou pista de fuga, hein? kkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Acordar cedo já é fuga, mas lavar tudo no sábado vira maratona kkkk",
    "p": "concorda",
@@ -4865,6 +4857,16 @@
   },
   {
    "t": "economia de energia mental é prioridade",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "caramba, o valor subiu bastante",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "valor bem mais amigavel que o choque daqui",
    "p": "concorda",
    "r": 0
   }
@@ -6620,7 +6622,9 @@
    "economia de energia"
   ],
   "17923915272461881": [
-   "esse preco ai"
+   "esse preco ai",
+   "caramba o valor",
+   "valor bem mais"
   ]
  },
  "shopee_checada": "2026-12-08|1",
