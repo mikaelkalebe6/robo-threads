@@ -29,13 +29,14 @@
    "11:24"
   ],
   "produtos_feitos": 1,
-  "respostas": 16,
+  "respostas": 17,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
    "17915913444328070": 2,
    "18131165077860574": 2,
-   "18133745983881410": 3
+   "18133745983881410": 3,
+   "18116034338240305": 1
   }
  },
  "posts": [
@@ -965,7 +966,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18127436452728960",
@@ -983,7 +984,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18073197422508642",
@@ -1033,7 +1034,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18030208325925656",
@@ -1051,7 +1052,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18005561942811457",
@@ -1069,7 +1070,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18083391704740668",
@@ -1142,7 +1143,7 @@
     "shares": 0,
     "em": "2026-12-09"
    },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18144497344742096",
@@ -1151,7 +1152,7 @@
    "texto": "DÚVIDA SINCERA: carro automático deixou o motorista brasileiro mais preguiçoso ou é só evolução? #carro",
    "quando": "2026-12-09T08:37:08.117171-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18133745983881410",
@@ -1160,7 +1161,7 @@
    "texto": "DÚVIDA SINCERA: vocês dormem quantas horas por noite de verdade?",
    "quando": "2026-12-09T09:37:08.633670-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   },
   {
    "id": "18082059539445400",
@@ -1189,11 +1190,10 @@
    "texto": "DÚVIDA SINCERA: em que momento exato vocês perceberam que viraram os próprios pais?",
    "quando": "2026-12-09T11:37:10.450554-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
+   "viral_chk": "2026-12-09T12:07:10.856178-04:00"
   }
  ],
  "respondidos": [
-  "18641039638045782",
   "18103173416525887",
   "18103677644308163",
   "18010935752995760",
@@ -4192,7 +4192,8 @@
   "18187255534439957",
   "17961044688320955",
   "18163991539508344",
-  "18132160513656368"
+  "18132160513656368",
+  "18125465410961641"
  ],
  "hashes": [
   "c65c5919c6c1b034578ab4f0ab8d94b0",
@@ -4824,15 +4825,11 @@
   "0af1701b18": 2,
   "c238d9a142": 1,
   "18089d15a9": 1,
-  "d3bf33e376": 1
+  "d3bf33e376": 1,
+  "aec9c8f368": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "justo, cada caso é um caso mesmo",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "verdade, a gente esquece que não é robô",
    "p": "concorda",
@@ -4975,6 +4972,11 @@
   },
   {
    "t": "cinquentão já começa a pesar no orçamento da semana",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "É, parece que virou mini‑pai/mãe quando o espelho reflete a gente 🙏🏼",
    "p": "concorda",
    "r": 0
   }
@@ -6539,15 +6541,6 @@
   }
  ],
  "aberturas_post": {
-  "17891681856690478": [
-   "ps1 joga a",
-   "quem passou por",
-   "atari e raiz",
-   "veio forte na",
-   "dreamcast aparecendo para",
-   "esse tem a",
-   "imbativel biblioteca gigante"
-  ],
   "18392995963226280": [
    "banho gelado nessa",
    "assim fica facil",
@@ -6733,6 +6726,9 @@
    "entendi entao tem",
    "matematica exata pra",
    "nessa faixa ai"
+  ],
+  "18116034338240305": [
+   "e parece que"
   ]
  },
  "shopee_checada": "2026-12-09|1",
