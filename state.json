@@ -31,7 +31,8 @@
    "13:26",
    "14:26",
    "15:20",
-   "16:01"
+   "16:01",
+   "16:42"
   ],
   "produtos_feitos": 2,
   "respostas": 23,
@@ -48,23 +49,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17958978456274691",
-   "insp": "383fb2ad25",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: amor à primeira vista existe de verdade ou a gente só confunde tudo quando cruza com alguém bonito no trânsito?",
-   "quando": "2026-12-04T20:07:08.176521-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 670,
-    "likes": 4,
-    "replies": 14,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17998179032847706",
    "insp": "c77e24d709",
@@ -1097,14 +1081,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "23598083863",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "23598083863",
     "nome": "5/10 Metros Fita de Vedação de Esponja à Prova de Choque Carro Anti-Ruído Reduzir o Som",
     "offerLink": "https://s.shopee.com.br/8fUYzmIxET",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-moe79ldiw16r9c",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/8fUYzmIxET",
+   "link_em": "2026-12-09T17:07:10.298210-04:00",
+   "link_views": 0
   },
   {
    "id": "18116034338240305",
@@ -1164,6 +1151,14 @@
    "link": "",
    "texto": "OPINIÃO IMPOPULAR: a gente só envelhece de verdade no dia em que começa a reparar no consumo do carro antes de olhar para a cor. Qual foi o momento exato em que você percebeu que virou adulto?",
    "quando": "2026-12-09T16:07:09.380747-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18122169221588208",
+   "insp": "c0031ddd0f",
+   "link": "",
+   "texto": "Quem mais já chorou com comercial de margarina e depois ficou bravo consigo mesmo?",
+   "quando": "2026-12-09T17:07:10.298210-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4170,7 +4165,6 @@
   "18164353390507563"
  ],
  "hashes": [
-  "bcd47cbafb38df245e574c98b5c54fad",
   "95525eab3e6691ea591ca8084b5a997f",
   "b433f78d4680556e8e793fef165a0f00",
   "babb4391b9352275e4bd880381d9ea59",
@@ -4369,7 +4363,8 @@
   "87c4060069fbf6fce95ba25f5e85574b",
   "8b95030d2dd7902ee44244892e9ff64e",
   "71e8eee08f3cfacb089cc4fa9fa01fc7",
-  "7286df1b45f9dd2b74379197dd3f9285"
+  "7286df1b45f9dd2b74379197dd3f9285",
+  "11589588f5e2fa0724758e0a33a06f60"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4588,7 +4583,6 @@
   "2f5da7a997": 1795025289.3249052,
   "4fb1c220f3": 1795036047.963534,
   "1025b0cd16": 1795041496.3015172,
-  "c0031ddd0f": 1795045094.7490833,
   "6112a4e17f": 1795050453.3074417,
   "e1d097044c": 1795093658.1640792,
   "fa26296fcf": 1795113454.666821,
@@ -4780,7 +4774,8 @@
   "feb6e197f0": 1796836056.144461,
   "d256f4ea39": 1796837855.0347424,
   "6e719f8d0f": 1796845090.1707218,
-  "07943be66b": 1796846895.1035278
+  "07943be66b": 1796846895.1035278,
+  "c0031ddd0f": 1796850494.49916
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -5786,6 +5781,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-09T13:37:09.165528-04:00"
+  },
+  "18134831917750423": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-09T17:07:10.298210-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -7136,7 +7136,7 @@
   "22093160276": "2026-12-08T10:37:08.917796-04:00",
   "22120264436": "2026-12-09T07:07:10.087234-04:00",
   "42515045410": "2026-12-09T07:07:10.087234-04:00",
-  "23598083863": "2026-12-09T10:37:10.016460-04:00",
+  "23598083863": "2026-12-09T17:07:10.298210-04:00",
   "22494400811": "2026-12-09T13:37:09.165528-04:00",
   "40331456554": "2026-12-09T14:37:09.373397-04:00"
  },
