@@ -21,7 +21,8 @@
   ],
   "feitos": [
    "09:44",
-   "11:59"
+   "11:59",
+   "12:58"
   ],
   "produtos_feitos": 0,
   "respostas": 4,
@@ -31,27 +32,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18120590168014671",
-   "insp": "fio_afiliado_23492920424",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quanto vocês gastam com besteira sem perceber no mês?",
-   "quando": "2026-12-05T15:07:07.900962-04:00",
-   "ia": "fio_afiliado",
-   "estrategia": "fio",
-   "formato": "fio",
-   "produto": "23492920424",
-   "link_coment": "https://s.shopee.com.br/2VtpGrJtaK",
-   "metricas": {
-    "views": 394,
-    "likes": 3,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   }
-  },
   {
    "id": "18138417458508050",
    "insp": "e9335aae02",
@@ -1202,6 +1182,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: Qual era a sua aposta favorita antes de toda essa febre de casas de apostas?",
    "quando": "2026-12-10T12:07:09.728579-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18123915577990629",
+   "insp": "d0c13e0048",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Dia do Saci ou Halloween, qual festa vocês preferem no fim do mês?",
+   "quando": "2026-12-10T13:07:09.773482-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4208,7 +4196,6 @@
   "17900957658418257"
  ],
  "hashes": [
-  "96d11b64c4883a6b174ee3bef74ad8cc",
   "4451ada6782cc82846f7a7117ea9aa9c",
   "7ff1fcc30d26675d7758709d8afa9d75",
   "01b23d028df19fa48057b61e4be1d1f4",
@@ -4407,7 +4394,8 @@
   "61a520410c66e03f60f5fe36a8e1486c",
   "0bd7d8f00b993ae37bfca0e3b7946908",
   "c79a00522cdc57d53b1f7586ad04bc60",
-  "003643abb8494cd2c292c002ab356fb0"
+  "003643abb8494cd2c292c002ab356fb0",
+  "21c6b1360308e4bdbd5272de5517350a"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4533,7 +4521,6 @@
   "e6849630fe": 1794056839.9159582,
   "da0bcb8dad": 1794082048.1856525,
   "a6bd76aea8": 1794092891.9429147,
-  "d0c13e0048": 1794096444.7129052,
   "66f806d7b8": 1794141490.8668044,
   "01d9d1e7d7": 1794145037.9918373,
   "0c2c19145c": 1794152244.940416,
@@ -4818,7 +4805,8 @@
   "24564d0f1b": 1796861290.6110833,
   "6d05f48de0": 1796864854.2418215,
   "d5e042b763": 1796911641.1022131,
-  "e55cc2488b": 1796918845.0922837
+  "e55cc2488b": 1796918845.0922837,
+  "d0c13e0048": 1796922449.2816749
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
