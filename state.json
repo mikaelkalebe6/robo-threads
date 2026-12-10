@@ -22,33 +22,17 @@
   "feitos": [
    "09:44",
    "11:59",
-   "12:58"
+   "12:58",
+   "13:54"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "18117411923165452": 1,
-   "17917655175667223": 4
+   "17917655175667223": 5
   }
  },
  "posts": [
-  {
-   "id": "18138417458508050",
-   "insp": "e9335aae02",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês também já mandaram mensagem dizendo que \"estavam no trânsito\" quando na verdade nem tinham achado a chave do carro?",
-   "quando": "2026-12-05T16:37:09.385499-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 301,
-    "likes": 1,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   }
-  },
   {
    "id": "18029439362946957",
    "insp": "prod_21399069053",
@@ -1191,10 +1175,17 @@
    "texto": "DÚVIDA SINCERA: Dia do Saci ou Halloween, qual festa vocês preferem no fim do mês?",
    "quando": "2026-12-10T13:07:09.773482-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17893145931479257",
+   "insp": "87c4f84770",
+   "link": "",
+   "texto": "DUVIDA SINCERA: por que a carne do churrasco sempre acaba mas o pão de alho nunca é suficiente?",
+   "quando": "2026-12-10T14:07:11.437196-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18074208302762324",
   "18087227867317253",
   "18124353058917870",
   "18193507450399551",
@@ -4193,10 +4184,10 @@
   "18141054745661144",
   "17916252219309132",
   "17900957658418257",
-  "18122365168799604"
+  "18122365168799604",
+  "17990932710089972"
  ],
  "hashes": [
-  "4451ada6782cc82846f7a7117ea9aa9c",
   "7ff1fcc30d26675d7758709d8afa9d75",
   "01b23d028df19fa48057b61e4be1d1f4",
   "eda9899f040394b7785314c6f3f69180",
@@ -4395,7 +4386,8 @@
   "0bd7d8f00b993ae37bfca0e3b7946908",
   "c79a00522cdc57d53b1f7586ad04bc60",
   "003643abb8494cd2c292c002ab356fb0",
-  "21c6b1360308e4bdbd5272de5517350a"
+  "21c6b1360308e4bdbd5272de5517350a",
+  "c666ee8e733cbb5352eda06fbde9947b"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4446,7 +4438,6 @@
   "1918758b46": 1792420653.077342,
   "5a11d3ea8d": 1792438695.5831506,
   "bf80c2c0a0": 1792458487.7854679,
-  "87c4f84770": 1792503448.3913825,
   "693cca0994": 1792526849.6093185,
   "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
@@ -4806,7 +4797,8 @@
   "6d05f48de0": 1796864854.2418215,
   "d5e042b763": 1796911641.1022131,
   "e55cc2488b": 1796918845.0922837,
-  "d0c13e0048": 1796922449.2816749
+  "d0c13e0048": 1796922449.2816749,
+  "87c4f84770": 1796926047.5607803
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4815,15 +4807,11 @@
   "cffe9d5847": 1,
   "ce0b110e25": 1,
   "9587d4288b": 1,
-  "248e95f57f": 1
+  "248e95f57f": 1,
+  "26cfa4413f": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "ganhar tempo no trajeto facilita demais o dia a dia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "kkkkk o carro virou um Frankenstein funcional",
    "p": "concorda",
@@ -4966,6 +4954,11 @@
   },
   {
    "t": "Também faço assim, à vista nas compras dia a dia e parcelo as caras",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "acima de quinhentos reais já merece uma negociada boa pra não doer",
    "p": "concorda",
    "r": 0
   }
@@ -6702,7 +6695,8 @@
    "quase aposentando antes",
    "faz todo sentido",
    "economia boa quando",
-   "tambem faco assim"
+   "tambem faco assim",
+   "acima de quinhentos"
   ]
  },
  "shopee_checada": "2026-12-10|1",
