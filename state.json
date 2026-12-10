@@ -25,41 +25,19 @@
    "12:58",
    "13:54",
    "14:46",
-   "15:43"
+   "15:43",
+   "18:57"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 14,
   "por_post": {
    "18117411923165452": 1,
    "17917655175667223": 6,
-   "18124049719955758": 5,
+   "18124049719955758": 6,
    "17916723105571468": 1
   }
  },
  "posts": [
-  {
-   "id": "18213515701365365",
-   "insp": "b69825cad0",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês preferem viajar de carro ou de avião, mesmo sendo longe?",
-   "quando": "2026-12-06T08:07:13.280589-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 853,
-    "likes": 7,
-    "replies": 63,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   },
-   "viral_chk": "2026-12-07T07:07:07.977121-04:00",
-   "link_coment": "https://s.shopee.com.br/3qPG36kA0V",
-   "meme_comentado": true,
-   "meme_views": 814,
-   "formato_link": "coment",
-   "produto": "58208889792"
-  },
   {
    "id": "18445676707197820",
    "insp": "74bdceb463",
@@ -1154,10 +1132,17 @@
    "texto": "DÚVIDA SINCERA: na cidade de vocês também tem aquela tradição de todo carro velho ter um apelido famoso e todo mundo saber de quem é?",
    "quando": "2026-12-10T16:07:10.690481-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18142982758637655",
+   "insp": "9c493df816",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem coloca nome no carro realmente conversa com ele sozinho no trânsito ou é só zoeira? Qual é o nome do de vocês?",
+   "quando": "2026-12-10T19:07:10.522078-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18346252486266354",
   "18480754243117717",
   "17878344621635259",
   "18122646163884005",
@@ -4156,10 +4141,10 @@
   "18148377817721196",
   "18137304250775731",
   "18121483174791728",
-  "17971193721206278"
+  "17971193721206278",
+  "18649645420035873"
  ],
  "hashes": [
-  "eda9899f040394b7785314c6f3f69180",
   "b77e0e2e797135d3d6cb1a40d95c8574",
   "d6f80bfd665dcf2f947f8dfc466687a1",
   "1dbcf84542ba3e284bcd005764864477",
@@ -4358,7 +4343,8 @@
   "21c6b1360308e4bdbd5272de5517350a",
   "c666ee8e733cbb5352eda06fbde9947b",
   "ef237e19b140deb6eb2efb3c5ac02377",
-  "c1f6fe68840d918a4125b4cce9a06e66"
+  "c1f6fe68840d918a4125b4cce9a06e66",
+  "7a4bb999f85ce2bbab156760243f1163"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4474,7 +4460,6 @@
   "9c1aee7436": 1793986696.720882,
   "74e3ec90e5": 1793990289.2466378,
   "7245fe690e": 1793993847.487118,
-  "9c493df816": 1794004693.5780976,
   "6fb64f3b74": 1794010070.2160158,
   "fc00b47dce": 1794011894.5493534,
   "048fecc76e": 1794017284.4860115,
@@ -4769,7 +4754,8 @@
   "d0c13e0048": 1796922449.2816749,
   "87c4f84770": 1796926047.5607803,
   "0b861e4943": 1796929685.3783185,
-  "ba30bb89b0": 1796933294.8980021
+  "ba30bb89b0": 1796933294.8980021,
+  "9c493df816": 1796944055.5318081
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4786,15 +4772,11 @@
   "a70053b848": 1,
   "ce9c50465a": 1,
   "0af1701b18": 1,
-  "8595de4f52": 1
+  "8595de4f52": 1,
+  "293b630273": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "kkk, eu também finjo dormir, mas leio tudo que dá pra esconder 😜",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Entendi, então tem noites de 4h e outras de 9h?",
    "p": "neutra",
@@ -4938,6 +4920,11 @@
   {
    "t": "parece que a resposta sincera veio em forma de emoji",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "lógica faz sentido, mas o filtro tá exigindo curso superior viu",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6672,7 +6659,8 @@
    "ja e meio",
    "pelo menos alguem",
    "acumular carga pesada",
-   "parece que a"
+   "parece que a",
+   "logica faz sentido"
   ]
  },
  "shopee_checada": "2026-12-10|1",
