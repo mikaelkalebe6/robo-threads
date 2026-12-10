@@ -28,11 +28,11 @@
    "15:43"
   ],
   "produtos_feitos": 0,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
    "18117411923165452": 1,
    "17917655175667223": 6,
-   "18124049719955758": 3
+   "18124049719955758": 4
   }
  },
  "posts": [
@@ -1156,7 +1156,6 @@
   }
  ],
  "respondidos": [
-  "18338425222302987",
   "18465752389188605",
   "18640410196040504",
   "18346252486266354",
@@ -4155,7 +4154,8 @@
   "18204029827390573",
   "18445375810176753",
   "18654323824015248",
-  "18148377817721196"
+  "18148377817721196",
+  "18137304250775731"
  ],
  "hashes": [
   "eda9899f040394b7785314c6f3f69180",
@@ -4782,15 +4782,11 @@
   "07a3224a3f": 1,
   "a08ec57e87": 1,
   "44f4860f07": 1,
-  "a70053b848": 1
+  "a70053b848": 1,
+  "ce9c50465a": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "nem com quem a gente conhece às vezes dá vontade né kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Nossa, 40 pra raiz e 120 pros demais, meu bolso já sentiu o susto kkk",
    "p": "concorda",
@@ -4933,6 +4929,11 @@
   },
   {
    "t": "pelo menos alguém com esperança ainda",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "acumular carga pesada desanima mesmo quem quer tentar fazer certo",
    "p": "concorda",
    "r": 0
   }
@@ -6665,7 +6666,8 @@
   "18124049719955758": [
    "entao ainda esperanca",
    "ja e meio",
-   "pelo menos alguem"
+   "pelo menos alguem",
+   "acumular carga pesada"
   ]
  },
  "shopee_checada": "2026-12-10|1",
