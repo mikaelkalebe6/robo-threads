@@ -130,6 +130,9 @@ PADRAO = {
     # Serie do fio afiliado: chance de continuar o assunto do capitulo anterior quando ha
     # produto novo dele no dia; teto de capitulos por serie; janela em dias para continuar.
     "FIO_SERIE_CHANCE": "0.5", "FIO_SERIE_MAX_CAP": "10", "FIO_SERIE_DIAS": "7",
+    # Link do fio afiliado: horas desde o inicio da serie ate o link poder aparecer
+    # (so a partir do capitulo 2, como resposta ao fio, nunca no primeiro fio).
+    "FIO_LINK_HORAS": "24",
 }
 _USOU_PADRAO = []
 
@@ -2009,8 +2012,14 @@ def publicar_fio(s, agora):
 # uma jornada em varias etapas, e um fio pode ser so um capitulo. A serie
 # continua no state (mesmo assunto, proximo passo) enquanto houver produto
 # novo do assunto e o capitulo nao passar do teto.
-# Sem #publi em fio (decisao do dono, 09/12/2026, risco assumido por ele) e
-# sem falar de link no texto: o link vive na bio, fora do fio.
+# Sem #publi em fio (decisao do dono, 09/12/2026, risco assumido por ele).
+# Diretriz do link (decisao do dono, 09/12/2026): o primeiro fio da jornada
+# NUNCA traz link nem mencao a link. Historia primeiro, link depois, no
+# capitulo certo, nunca no gancho. O link so aparece a partir do capitulo 2,
+# quando a serie chega no passo do produto e ja passou um dia desde o inicio
+# da serie, de preferencia quando o capitulo anterior gerou engajamento
+# (resposta ou views). Ele sai como resposta ao primeiro post do fio, nunca
+# dentro do texto do fio.
 # A Lorena INDICA para os meninos, nunca diz que usou produto masculino;
 # produto unissex ela conta em primeira pessoa no feminino. Maximo 1 piada
 # por fio. O assunto nasce do produto (produto primeiro): so entra produto
@@ -2187,13 +2196,52 @@ def _serie_fio_ativa(s, agora):
     return serie
 
 
+# Frases da resposta com link (so depois do capitulo 1, nunca no texto do fio):
+# apresentam o produto, sem falar de link, sem CTA e sem #publi.
+FIO_LINK_FRASES = [
+    "o que eu uso e esse aqui",
+    "esse e o que ta na minha rotina",
+    "foi esse aqui que entrou na minha rotina",
+]
+
+
+def _fio_anterior_engajado(s, serie):
+    """Engajamento do capitulo anterior da serie (post fio_afiliado mais
+    recente dela no state). Devolve (tem_metrica, engajado): engajado quando
+    o post tem resposta ou views no patamar de link. Sem metrica ainda,
+    devolve (False, False) e quem chama decide."""
+    produtos = [str(x) for x in (serie.get("produtos") or [])]
+    if not produtos:
+        return False, False
+    alvos = [p for p in (s or {}).get("posts", [])
+             if str(p.get("produto")) in produtos and str(p.get("insp", "")).startswith("fio_afiliado_")]
+    if not alvos:
+        return False, False
+    anterior = sorted(alvos, key=lambda p: str(p.get("quando", "")))[-1]
+    m = anterior.get("metricas") or {}
+    if isinstance(m, str):
+        try:
+            import ast
+            m = ast.literal_eval(m)
+        except Exception:
+            m = {}
+    if not isinstance(m, dict) or not m:
+        return False, False
+    try:
+        engajado = int(m.get("replies") or 0) >= 1 or int(m.get("views") or 0) >= int(cfg("ACHADINHO_VIEWS_LINK"))
+    except Exception:
+        engajado = False
+    return True, engajado
+
+
 def publicar_fio_afiliado(s, agora):
     """Publica o fio afiliado autonomo. Devolve o id do primeiro post ou None.
     Falha nunca derruba a rodada. Foto do produto so as vezes, e nunca na parte
-    com link (aqui nao ha parte com link: o link vive na bio). O formato roda
-    em rotacao (rapido, medio, complexo) para nunca repetir o mesmo tamanho;
-    a serie continua o assunto do capitulo anterior quando ha produto novo
-    dele no dia."""
+    com link (aqui nao ha parte com link). O formato roda em rotacao (rapido,
+    medio, complexo) para nunca repetir o mesmo tamanho; a serie continua o
+    assunto do capitulo anterior quando ha produto novo dele no dia. O link
+    nunca sai no primeiro fio da jornada: so a partir do capitulo 2, com um
+    dia desde o inicio da serie, como resposta ao primeiro post do fio."""
     if cfg("MODO_AFILIADO") != "1":
         return None
     if random.random() >= float(cfg("FIO_AFILIADO_CHANCE")):
@@ -2252,8 +2300,45 @@ def publicar_fio_afiliado(s, agora):
             if idx == 0:
                 return None
             break
+    # Link depois: o primeiro fio da jornada nunca traz link. A partir do
+    # capitulo 2, com um dia desde o inicio da serie e sem link postado nela,
+    # o link sai como resposta ao primeiro post do fio, de preferencia quando
+    # o capitulo anterior gerou engajamento. Sem metrica ainda, o link sai
+    # mesmo assim (nao da para esperar uma medicao que pode nao chegar).
+    fio_link = ""
+    if continua and serie:
+        inicio_serie = serie.get("inicio") or serie.get("ultimo") or agora.isoformat()
+        ja_link = bool(serie.get("link_postado"))
+    else:
+        inicio_serie, ja_link = agora.isoformat(), False
+    try:
+        horas_serie = (agora - dt.datetime.fromisoformat(str(inicio_serie))).total_seconds() / 3600
+    except Exception:
+        horas_serie = 0
+    if (capitulo >= 2 and primeiro_id and not ja_link
+            and horas_serie >= float(cfg("FIO_LINK_HORAS"))):
+        tem_metrica, engajado = _fio_anterior_engajado(s, serie)
+        if tem_metrica and not engajado:
+            log("Fio afiliado: link adiado (capitulo anterior sem engajamento ainda).")
+        else:
+            try:
+                import shopee
+                link = shopee.link_afiliado(prod.get("offerLink"), marcadores("fio", "fio", agora, primeiro_id))
+            except Exception as e:
+                log("Shopee: link curto do fio afiliado falhou, usando o link da oferta:", str(e)[:150])
+                link = ""
+            link = link or prod.get("offerLink")
+            if link:
+                try:
+                    publicar(texto_link(random.choice(FIO_LINK_FRASES), link), responder_a=primeiro_id)
+                    fio_link = link
+                    log("Fio afiliado: link postado como resposta ao fio (capitulo da serie).")
+                except Exception as e:
+                    log("Fio afiliado: resposta com link falhou:", str(e)[:150])
     s["serie_fio"] = {"assunto": assunto_id, "capitulo": capitulo,
                       "ultimo": agora.isoformat(),
+                      "inicio": inicio_serie,
+                      "link_postado": bool(ja_link or fio_link),
                       "produtos": ([str(x) for x in (serie.get("produtos") or [])] if continua and serie else []) + [str(prod.get("itemId"))]}
     s.setdefault("fios_usados", []).append(f"afiliado_{agora.strftime('%Y-%m-%d')}_{prod.get('itemId')}")
     s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
@@ -2267,6 +2352,7 @@ def publicar_fio_afiliado(s, agora):
         "estrategia": "fio",
         "formato": f"fio_{formato}",
         "produto": prod.get("itemId"),
+        **({"link_coment": fio_link} if fio_link else {}),
     })
     salvar_estado(s)
     log(f"Fio afiliado publicado. Post principal: {primeiro_id}")
