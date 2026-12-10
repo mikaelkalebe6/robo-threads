@@ -37,7 +37,7 @@
    "20:07"
   ],
   "produtos_feitos": 3,
-  "respostas": 25,
+  "respostas": 26,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -48,7 +48,8 @@
    "17884507434553897": 3,
    "17898355311528296": 2,
    "17914241634657464": 2,
-   "17970028599238312": 1
+   "17970028599238312": 1,
+   "18117411923165452": 1
   }
  },
  "posts": [
@@ -1152,7 +1153,6 @@
   }
  ],
  "respondidos": [
-  "18152468863527033",
   "17999373836820709",
   "18106945172210153",
   "18185779918418621",
@@ -4151,7 +4151,8 @@
   "18135395839691733",
   "18164353390507563",
   "18046089902676391",
-  "18184150591442062"
+  "18184150591442062",
+  "17940095406413089"
  ],
  "hashes": [
   "b433f78d4680556e8e793fef165a0f00",
@@ -4791,15 +4792,11 @@
   "5a4f6559c6": 1,
   "cc5b5e5263": 1,
   "a4830ca59e": 1,
-  "afdcf68d6e": 1
+  "afdcf68d6e": 1,
+  "69e076738e": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "mercado tá difícil mesmo, a fase boa passa rápido e o boleto chega pontual",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "esse preço aí está bem convidativo comparado com o choque que levei",
    "p": "neutra",
@@ -4944,6 +4941,11 @@
    "t": "caramba, com 8 anos eu só me importava com a cor do suco kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "verdade, a pessoa esquece completamente que existe vida fora da própria cabeça",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6516,15 +6518,6 @@
   }
  ],
  "aberturas_post": {
-  "18088460204530440": [
-   "esse da motorola",
-   "durou bem ne",
-   "sorte a sua",
-   "o sonho de",
-   "o bolso sempre",
-   "justo a realidade",
-   "xiaomi guerreiro que"
-  ],
   "17966948706249781": [
    "o estrago e",
    "o boleto chega"
@@ -6677,6 +6670,9 @@
   ],
   "17970028599238312": [
    "estrategia radical mas"
+  ],
+  "18117411923165452": [
+   "verdade a pessoa"
   ]
  },
  "shopee_checada": "2026-12-09|1",
