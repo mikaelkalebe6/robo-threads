@@ -23,9 +23,10 @@
    "09:44"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18117411923165452": 1
+   "18117411923165452": 1,
+   "17917655175667223": 1
   }
  },
  "posts": [
@@ -1213,7 +1214,6 @@
   }
  ],
  "respondidos": [
-  "18185779918418621",
   "18626177299008649",
   "18112692752035505",
   "18132381787686306",
@@ -4212,7 +4212,8 @@
   "18184150591442062",
   "17940095406413089",
   "18079161119780920",
-  "17978433714164790"
+  "17978433714164790",
+  "18141054745661144"
  ],
  "hashes": [
   "1e42aa4b35c13ca0292761b0e014df9f",
@@ -4830,15 +4831,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-10",
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "cffe9d5847": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "caramba, o valor subiu bastante",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "valor bem mais amigavel que o choque daqui",
    "p": "concorda",
@@ -4983,6 +4980,11 @@
    "t": "dez minutos ainda é um bom limite de paciência",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "quase aposentando antes de terminar de pagar kkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6560,9 +6562,6 @@
   }
  ],
  "aberturas_post": {
-  "18123502736066262": [
-   "esse combo ai"
-  ],
   "18141016390726486": [
    "essa criatura decide",
    "berco virou cabide",
@@ -6715,6 +6714,9 @@
   ],
   "17916723105571468": [
    "correr no interior"
+  ],
+  "17917655175667223": [
+   "quase aposentando antes"
   ]
  },
  "shopee_checada": "2026-12-10|1",
