@@ -24,10 +24,10 @@
    "11:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "18117411923165452": 1,
-   "17917655175667223": 2
+   "17917655175667223": 3
   }
  },
  "posts": [
@@ -1206,7 +1206,6 @@
   }
  ],
  "respondidos": [
-  "18112692752035505",
   "18132381787686306",
   "18074208302762324",
   "18087227867317253",
@@ -4205,7 +4204,8 @@
   "18079161119780920",
   "17978433714164790",
   "18141054745661144",
-  "17916252219309132"
+  "17916252219309132",
+  "17900957658418257"
  ],
  "hashes": [
   "96d11b64c4883a6b174ee3bef74ad8cc",
@@ -4825,15 +4825,11 @@
   "_data": "2026-12-10",
   "5a4f6559c6": 1,
   "cffe9d5847": 1,
-  "ce0b110e25": 1
+  "ce0b110e25": 1,
+  "9587d4288b": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "moto assim tem personalidade própria kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "nossa, aqui o susto foi bem maior",
    "p": "neutra",
@@ -4976,6 +4972,11 @@
   },
   {
    "t": "faz todo sentido, evitar ao máximo poupa muita dor de cabeça",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia boa quando da para pagar a vista",
    "p": "concorda",
    "r": 0
   }
@@ -6710,7 +6711,8 @@
   ],
   "17917655175667223": [
    "quase aposentando antes",
-   "faz todo sentido"
+   "faz todo sentido",
+   "economia boa quando"
   ]
  },
  "shopee_checada": "2026-12-10|1",
