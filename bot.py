@@ -122,10 +122,14 @@ PADRAO = {
     # Hashtag no Threads: no maximo quantas por post, sempre no fim, nunca no gancho.
     # Pesquisa 2026: o Threads aceita 1 tag de topico por post e hashtag nao aumenta o alcance sozinha.
     "HASHTAG_MAX": "1",
-    # Fio afiliado autonomo: chance de um horario de produto virar fio de 3 a 5 partes (quando nao ha fio aprovado na fila).
+    # Fio afiliado autonomo: chance de um horario de produto virar fio de conversa humana
+    # (formatos rapido, medio e complexo em rotacao; serie em jornada quando o assunto pede).
     "FIO_AFILIADO_CHANCE": "0.5",
     # Fio afiliado: chance de a parte do meio levar a foto do produto (a parte com link nunca leva foto).
     "FIO_FOTO_CHANCE": "0.33",
+    # Serie do fio afiliado: chance de continuar o assunto do capitulo anterior quando ha
+    # produto novo dele no dia; teto de capitulos por serie; janela em dias para continuar.
+    "FIO_SERIE_CHANCE": "0.5", "FIO_SERIE_MAX_CAP": "10", "FIO_SERIE_DIAS": "7",
 }
 _USOU_PADRAO = []
 
@@ -601,7 +605,7 @@ TEMAS_AUTONOMOS = [
 # que faz quem le querer responder. Sem trocadilho forcado e sem historia inventada.
 # Fontes da pesquisa: afiliados que vendem usam 80% valor e 20% venda, um produto por
 # conteudo com uma promessa clara, e pergunta aberta no fim; no Threads, resposta
-# vale mais que curtida e fio de 3 a 5 partes rende mais impressoes, salvamentos e seguidores.
+# vale mais que curtida e fio em partes rende mais impressoes, salvamentos e seguidores.
 GANCHOS_VENDA = {
     "carro": [
         "DÚVIDA SINCERA: quanto vocês gastam por mês só para manter o carro rodando?",
@@ -1911,7 +1915,7 @@ def publicar_fio(s, agora):
             if fid in usados or not dados.get("aprovado"):
                 continue
             partes = dados.get("partes", [])
-            if len(partes) < 3 or len(partes) > 5:
+            if len(partes) < 5 or len(partes) > 8:
                 continue
             fio_escolhido = dados
             caminho_fio = caminho
@@ -1936,9 +1940,9 @@ def publicar_fio(s, agora):
         texto = parte.get("texto", "")
         midia = parte.get("midia", "nenhuma")
         tem_link = bool(parte.get("link"))
-        # fio com produto abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
-        if idx == 0 and prod_fio.get("offerLink"):
-            texto = por_publi_na_frente(texto)
+        # fio nunca leva #publi (decisao do dono, 09/12/2026, risco assumido por ele).
+        # O link da parte aprovada continua como esta na fila; o fio autonomo nao
+        # tem parte com link (o link vive na bio, fora do texto do fio).
 
         foto_url = None
         # parte com link que e resposta (comentario) sai sem foto do produto (decisao do dono, 12/10/2026)
@@ -1953,7 +1957,7 @@ def publicar_fio(s, agora):
                 link = ""
             if not link:
                 link = prod_fio.get("offerLink")
-            texto = com_publi(texto_link(texto, link))
+            texto = texto_link(texto, link)
             fio_link = link
 
         if idx > 0:
@@ -1992,72 +1996,250 @@ def publicar_fio(s, agora):
 
 
 # ---------------------------------------------------------------- fio afiliado autonomo (modo afiliado)
-# Quando nao ha fio aprovado na fila, o robo monta sozinho um fio de 3 a 5 partes
-# no modelo gancho, valor e CTA (fio curto rende mais impressoes, salvamentos e seguidores
-# que post solto). A Lorena INDICA para os meninos, nunca diz que usou produto masculino.
-def fio_afiliado_partes(prod, tema):
-    """Monta as partes do fio sem chamar IA: gancho do tema, dor, virada com o produto e CTA."""
-    nome = (prod.get("nome") or "produto").strip()
-    curto = re.sub(r"\s+", " ", nome)[:45].rstrip(" ,.-")
-    frase = frase_produto(nome, prod.get("campanha", ""))
-    ganchos = GANCHOS_VENDA.get(tema) or GANCHOS_VENDA["carro"]
-    gancho = random.choice(ganchos)
-    dores = {
-        "carro": "Todo carro tem um canto que vira bagunça: cabo, papel, moeda, tudo misturado.",
-        "dinheiro": "No fim do mês todo mundo sente: o dinheiro some e ninguém sabe bem com o quê.",
-        "casa": "Toda casa tem um canto que vira depósito sem querer, e ninguém arruma.",
-        "trabalho": "No trabalho todo dia tem uma coisinha que atrapalha e ninguém resolve.",
-    }
-    partes = [
-        {"texto": gancho, "midia": "nenhuma", "link": False},
-        {"texto": dores.get(tema, dores["carro"]), "midia": "nenhuma", "link": False},
-        {"texto": f"{frase}.", "midia": "produto", "link": False},
-        {"texto": random.choice(CTA_MODELOS), "midia": "nenhuma", "link": True},
-    ]
+# Quando nao ha fio aprovado na fila, o robo monta sozinho um fio de conversa
+# humana. Regras de escrita (decisao do dono, 09/12/2026, com as skills
+# humanizer, no-ai-slop e direct-response-copy instaladas no workspace):
+# nada de "nao era X, era Y", nada de fechamento de uma linha repetido no fim
+# de cada parte, nada de triade forcada, nada de abertura encenada, nada de
+# palavra de vendedor, ritmo variado (frase curta e depois uma longa que
+# respira), detalhe concreto com numero ou valor, opiniao propria.
+# Cada assunto tem um gatilho dominante do Sexy Canvas (sete pecados capitais
+# mais crianca interior) que guia o tom do fio e nunca aparece no texto.
+# O produto nunca e o assunto: ele entra como um passo da rotina dentro de
+# uma jornada em varias etapas, e um fio pode ser so um capitulo. A serie
+# continua no state (mesmo assunto, proximo passo) enquanto houver produto
+# novo do assunto e o capitulo nao passar do teto.
+# Sem #publi em fio (decisao do dono, 09/12/2026, risco assumido por ele) e
+# sem falar de link no texto: o link vive na bio, fora do fio.
+# A Lorena INDICA para os meninos, nunca diz que usou produto masculino;
+# produto unissex ela conta em primeira pessoa no feminino. Maximo 1 piada
+# por fio. O assunto nasce do produto (produto primeiro): so entra produto
+# com assunto claro; sem assunto claro, nao publica fio afiliado na rodada.
+# beats: [gancho, espelho, erro com custo, soco curto, virada, rotina,
+# produto como passo]. loop: fecho do fio complexo quando a serie continua;
+# pergunta: fecho quando ela termina.
+ASSUNTOS_FIO_AFILIADO = {
+    "fone": {
+        "chaves": ("fone", "earphone", "tws", "air pro", "podspro", "headphone"),
+        "gatilho": "ira",
+        "beats": [
+            "Ontem eu fiquei presa no transito e o fio do fone enrolou no cinto pela terceira vez na mesma viagem, e eu so queria ouvir uma musica em paz.",
+            "Fio enrolado me tira do serio mais rapido do que transito parado.",
+            "Eu ja comprei fone com fio tres vezes esse ano achando que era so azar, e os tres morreram do mesmo jeito, um lado mudo e o outro chiando.",
+            "Cansei.",
+            "Ai eu peguei um sem fio emprestado por uma semana, e no terceiro dia eu percebi que nao sentia mais falta de nada, nem do fio.",
+            "Hoje eu entro no carro, coloco o fone, e a musica comeca antes de eu sair da vaga.",
+            "Na minha rotina agora tem um fone sem fio, do mesmo jeito que tem cafe de manha.",
+        ],
+        "loop": "Amanha eu conto o que aconteceu quando a bateria dele acabou no meio da melhor parte da musica.",
+        "pergunta": "Qual foi a ultima coisa que te irritou tanto que voce trocou de vez?",
+    },
+    "smartwatch": {
+        "chaves": ("smartwatch", "relogio inteligente"),
+        "gatilho": "inveja",
+        "beats": [
+            "Ontem eu acordei as 3h da manha com o coracao acelerado, olhei pro teto por uns 20 minutos, e quando o despertador tocou eu ja tava cansada antes do dia comecar.",
+            "Tem gente que acorda descansada. Eu olho pra essas pessoas e fico pensando o que elas sabem que eu nao sei.",
+            "Eu ja gastei R$ 180 em cha e spray de lavanda, e no fim eu continuava acordando no meio da noite do mesmo jeito.",
+            "Nada funcionava.",
+            "Ai eu comecei a olhar meus numeros de sono e batimento num relogio, e pela primeira vez eu vi o padrao: eu dormia pouco nas noites em que passava o dia inteiro no celular.",
+            "Hoje eu acordo e ja sei como foi minha noite antes de levantar da cama, e isso mudou ate a hora que eu vou dormir.",
+            "O relogio que eu uso virou parte da minha noite, ele fica no meu pulso e eu nem lembro que ele ta la.",
+        ],
+        "loop": "Amanha eu conto o numero que me assustou de verdade quando eu vi meu sono da semana passada.",
+        "pergunta": "Voce acorda cansada mesmo dormindo a noite toda?",
+    },
+    "suporte": {
+        "chaves": ("suporte",),
+        "gatilho": "ira",
+        "beats": [
+            "O celular escorregou do painel bem na hora de virar, o GPS sumiu da tela, e eu passei reto na rua que eu precisava entrar.",
+            "Dirigir olhando pro colo pra ver o mapa e pedir pra dar errado, e eu ja fiz isso mais vezes do que eu admito.",
+            "Eu ja tentei deixar o celular no banco e no colo, e nos dois lugares ele escorregava na primeira curva mais fechada.",
+            "Serio, cansei de buscar celular no chao do carro.",
+            "Um suporte no painel resolveu isso de um jeito tao simples que eu fiquei brava por nao ter feito antes, porque agora o GPS fica na minha frente o tempo todo.",
+            "Hoje eu entro no carro, encaixo o celular, e saio dirigindo sem pensar duas vezes no mapa.",
+            "O suporte que eu uso fica no painel e segura o celular ate em lombada, e eu nem percebo mais que ele ta la.",
+        ],
+        "loop": "Amanha eu conto o dia em que o suporte salvou meu celular de cair no meio de uma freada brusca.",
+        "pergunta": "Onde e que o seu celular fica no carro quando voce dirige?",
+    },
+    "vedacao": {
+        "chaves": ("vedacao", "fita"),
+        "gatilho": "ira",
+        "beats": [
+            "De noite eu senti um vento frio entrando pela janela do quarto, levantei pra procurar de onde vinha, e nao achei nada, so o vento.",
+            "Vento gelado entrando em casa no meio da noite e uma das coisas mais irritantes que eu conheco.",
+            "Eu ja coloquei toalha na fresta e mudei a cama de lugar, e o vento continuava entrando pelo mesmo canto.",
+            "Eu so queria dormir sem vento na cara.",
+            "A fresta tava na lateral da janela, um vao fininho que eu nunca tinha reparado, e foi so tapar ele que o quarto ficou quieto de novo.",
+            "Hoje eu durmo com a janela fechada e o quarto fica quentinho a noite toda, sem aquele ventinho chato.",
+            "Eu passei uma fita de vedacao na fresta da janela, e agora o vento frio nao entra mais.",
+        ],
+        "loop": "Amanha eu conto o que eu achei quando fui procurar outras frestas na casa e vi que tinha mais duas.",
+        "pergunta": "Qual e o cantinho da sua casa que sempre deixa entrar vento ou barulho?",
+    },
+    "cheirinho": {
+        "chaves": ("cheirinho", "aromatizador"),
+        "gatilho": "luxuria",
+        "beats": [
+            "Eu abri a porta do carro de manha e o cheiro de ontem ainda tava la dentro, aquele cheiro de carro fechado o dia todo no sol.",
+            "Cheiro muda meu humor antes de eu perceber, e um carro com cheiro ruim ja comeca meu dia errado.",
+            "Eu ja deixei a janela aberta, ja borrifei perfume no banco, e o cheiro de carro fechado voltava no dia seguinte do mesmo jeito.",
+            "Eu tava cansada de entrar no carro e torcer o nariz.",
+            "Um cheirinho pendurado no retrovisor mudou isso, porque agora eu abro a porta e sinto um cheiro bom antes de qualquer outra coisa.",
+            "Hoje eu entro no carro de manha e o cheiro me acalma, e eu nem lembro mais como era antes.",
+            "O cheirinho que eu uso fica no retrovisor e dura semanas, e eu troco a essencia quando enjoo do cheiro.",
+        ],
+        "loop": "Amanha eu conto qual essencia eu escolhi dessa vez e por que a outra me deu dor de cabeca.",
+        "pergunta": "Que cheiro te faz sentir em casa, mesmo fora de casa?",
+    },
+    "ponto_cego": {
+        "chaves": ("espelho retrovisor", "ponto cego", "retrovisor"),
+        "gatilho": "crianca interior",
+        "beats": [
+            "Eu fui trocar de faixa, olhei no retrovisor, tava livre, e quando comecei a virar tinha um carro do meu lado que eu nao tinha visto.",
+            "Meu coracao parou por um segundo, e eu voltei pra faixa tao rapido que nem lembro de ter pensado.",
+            "Eu ja tentei olhar duas vezes e virar o pescoco, e o ponto cego continuava la, esperando o pior momento.",
+            "Nunca mais eu confiei so no retrovisor.",
+            "Um espelhinho pequeno no canto do retrovisor mostra o que o espelho grande nao mostra, e agora eu vejo o carro do lado antes de virar.",
+            "Hoje eu troco de faixa olhando pro espelhinho, e o susto daquele dia nao se repetiu.",
+            "O espelhinho que eu uso fica no retrovisor e custou menos que um lanche, e eu coloquei em dois minutos.",
+        ],
+        "loop": "Amanha eu conto o dia em que o espelhinho me avisou de uma moto que eu nao tinha visto de jeito nenhum.",
+        "pergunta": "Voce confia no seu retrovisor ou sempre da aquela olhadinha a mais?",
+    },
+    "sol_painel": {
+        "chaves": ("guarda sol", "protetor solar", "para-brisa", "parabrisa"),
+        "gatilho": "ira",
+        "beats": [
+            "Eu abri a porta do carro depois de horas no sol e o bafo quente me acertou na cara, e o volante tava tao quente que eu nao consegui segurar.",
+            "Carro no sol vira forno, e eu ja desisti de sentar direto no banco sem antes abrir tudo.",
+            "Eu ja deixei a janela um pouco aberta, ja coloquei pano no volante, e nada disso segurava o calor do painel no meio da tarde.",
+            "Eu so queria entrar no carro sem queimar a mao.",
+            "Um protetor no para-brisa segura o sol antes dele entrar, e quando eu volto o painel ta morno e da pra encostar a mao.",
+            "Hoje eu chego no carro, tiro o protetor, e sento sem esperar o ar gelar tudo antes.",
+            "O protetor que eu uso fica dobrado atras do banco e eu abro em dez segundos quando estaciono no sol.",
+        ],
+        "loop": "Amanha eu conto o dia em que eu esqueci o protetor em casa e o carro virou sauna de novo.",
+        "pergunta": "O que voce faz quando o carro virou um forno no estacionamento?",
+    },
+}
+
+FORMATOS_FIO = ("rapido", "medio", "complexo")
+
+
+def _assunto_do_produto(prod):
+    """Assunto do fio a partir do nome do produto (produto primeiro). Devolve
+    (id, assunto) ou None quando o produto nao tem assunto claro (pulseira,
+    item infantil etc)."""
+    n = _sem_acento(prod.get("nome") or "")
+    if not n or n.startswith("pulseira") or "crianca" in n or "infantil" in n:
+        return None
+    for assunto_id, assunto in ASSUNTOS_FIO_AFILIADO.items():
+        if any(chave in n for chave in assunto["chaves"]):
+            return assunto_id, assunto
+    return None
+
+
+def _partes_por_formato(assunto, formato, continua_serie):
+    """Monta as partes do fio no formato pedido, a partir dos beats do assunto.
+    Rapido pega gancho, virada e produto como passo; medio soma espelho e erro;
+    complexo usa todos os beats e fecha com loop (serie continua) ou pergunta.
+    Nenhuma parte tem link e nenhuma fala de link: o link vive na bio."""
+    beats = assunto["beats"]
+    if formato == "rapido":
+        idxs = [0, 4, 6]
+    elif formato == "medio":
+        idxs = [0, 1, 2, 4, 6]
+    else:
+        idxs = [0, 1, 2, 3, 4, 5, 6]
+    partes = [{"texto": beats[i], "midia": "produto" if i == 6 else "nenhuma", "link": False} for i in idxs]
+    if formato == "complexo":
+        fecho = assunto["loop"] if continua_serie else assunto["pergunta"]
+        partes.append({"texto": fecho, "midia": "nenhuma", "link": False})
     return partes
+
+
+def fio_afiliado_partes(prod, formato="medio", continua_serie=False):
+    """Monta as partes do fio a partir do produto e do formato. Sem assunto
+    claro para o produto, devolve None."""
+    achado = _assunto_do_produto(prod)
+    if not achado:
+        return None
+    _id, assunto = achado
+    return _partes_por_formato(assunto, formato, continua_serie)
+
+
+def _serie_fio_ativa(s, agora):
+    """Serie ativa no state: mesmo assunto, capitulo abaixo do teto e capitulo
+    anterior recente. Devolve o dict da serie ou None."""
+    serie = (s or {}).get("serie_fio") or {}
+    if not serie.get("assunto") or not serie.get("capitulo"):
+        return None
+    try:
+        ultimo = dt.datetime.fromisoformat(str(serie.get("ultimo", "")))
+        dias = (agora - ultimo).days
+    except Exception:
+        return None
+    if int(serie["capitulo"]) >= int(cfg("FIO_SERIE_MAX_CAP")) or dias > int(cfg("FIO_SERIE_DIAS")):
+        return None
+    return serie
 
 
 def publicar_fio_afiliado(s, agora):
     """Publica o fio afiliado autonomo. Devolve o id do primeiro post ou None.
-    Falha nunca derruba a rodada. Foto do produto so as vezes, e nunca na parte com link."""
+    Falha nunca derruba a rodada. Foto do produto so as vezes, e nunca na parte
+    com link (aqui nao ha parte com link: o link vive na bio). O formato roda
+    em rotacao (rapido, medio, complexo) para nunca repetir o mesmo tamanho;
+    a serie continua o assunto do capitulo anterior quando ha produto novo
+    dele no dia."""
     if cfg("MODO_AFILIADO") != "1":
         return None
     if random.random() >= float(cfg("FIO_AFILIADO_CHANCE")):
         return None
-    prods = produtos_do_dia(s, agora)
-    prod = sortear_produto(prods, s, agora) if prods else None
-    if not prod or not prod.get("offerLink"):
+    # Produto primeiro: embaralha os produtos do dia ainda nao usados e fica com o
+    # primeiro que tem assunto claro para o fio. Sem assunto claro, nao publica.
+    candidatos = [p for p in produtos_do_dia(s, agora)
+                  if p.get("offerLink") and not produto_usado_recente(s, p.get("itemId"), agora)]
+    random.shuffle(candidatos)
+    prod, assunto_id, continua = None, "", False
+    serie = _serie_fio_ativa(s, agora)
+    if serie and random.random() < float(cfg("FIO_SERIE_CHANCE")):
+        usados_serie = set(str(x) for x in (serie.get("produtos") or []))
+        for cand in candidatos:
+            achado = _assunto_do_produto(cand)
+            if achado and achado[0] == serie["assunto"] and str(cand.get("itemId")) not in usados_serie:
+                prod, assunto_id, continua = cand, achado[0], True
+                break
+        if not prod:
+            log("Fio afiliado: serie encerrada (sem produto novo do assunto no dia).")
+            s["serie_fio"] = {}
+    if not prod:
+        for cand in candidatos:
+            achado = _assunto_do_produto(cand)
+            if achado:
+                prod, assunto_id = cand, achado[0]
+                break
+    if not prod:
+        log("Fio afiliado: nenhum produto do dia com assunto claro (sem fio nesta rodada).")
         return None
-    tema = tema_do_dia(s) or "carro"
-    partes = fio_afiliado_partes(prod, tema)
-    if len(partes) < 3 or len(partes) > 5:
+    formato = FORMATOS_FIO[int(s.get("fio_formato_idx", 0)) % len(FORMATOS_FIO)]
+    s["fio_formato_idx"] = int(s.get("fio_formato_idx", 0)) + 1
+    capitulo = (int(serie["capitulo"]) + 1) if continua else 1
+    segue_serie = continua and capitulo < int(cfg("FIO_SERIE_MAX_CAP"))
+    partes = fio_afiliado_partes(prod, formato, segue_serie)
+    if not partes:
         return None
     com_foto = random.random() < float(cfg("FIO_FOTO_CHANCE"))
-    log(f"Fio afiliado autonomo: tema {tema}, produto {prod.get('itemId')}, foto {'sim' if com_foto else 'nao'}.")
+    log(f"Fio afiliado autonomo: formato {formato}, assunto {assunto_id}, capitulo {capitulo} da serie, produto {prod.get('itemId')}, foto {'sim' if com_foto else 'nao'}.")
     ultimo_id = None
     primeiro_id = None
-    fio_link = ""
     for idx, parte in enumerate(partes):
         texto = parte.get("texto", "")
-        # fio afiliado abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
-        if idx == 0:
-            texto = por_publi_na_frente(texto)
         foto_url = None
-        if parte.get("midia") == "produto" and com_foto and prod.get("imageUrl") and not parte.get("link"):
+        if parte.get("midia") == "produto" and com_foto and prod.get("imageUrl"):
             foto_url = prod.get("imageUrl")
-        if parte.get("link"):
-            try:
-                import shopee
-                link = shopee.link_afiliado(prod.get("offerLink"), marcadores("fio", "fio", agora, primeiro_id))
-            except Exception as e:
-                log("Shopee: link curto do fio afiliado falhou, usando o link da oferta:", str(e)[:150])
-                link = ""
-            link = link or prod.get("offerLink")
-            if not link:
-                log("Fio afiliado: sem link, cancelando.")
-                return None
-            texto = com_publi(texto_link(texto, link))
-            fio_link = link
         if idx > 0:
             time.sleep(random.randint(*PAUSA_RESP))
         try:
@@ -2070,6 +2252,9 @@ def publicar_fio_afiliado(s, agora):
             if idx == 0:
                 return None
             break
+    s["serie_fio"] = {"assunto": assunto_id, "capitulo": capitulo,
+                      "ultimo": agora.isoformat(),
+                      "produtos": ([str(x) for x in (serie.get("produtos") or [])] if continua and serie else []) + [str(prod.get("itemId"))]}
     s.setdefault("fios_usados", []).append(f"afiliado_{agora.strftime('%Y-%m-%d')}_{prod.get('itemId')}")
     s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
     s.setdefault("posts", []).append({
@@ -2080,15 +2265,12 @@ def publicar_fio_afiliado(s, agora):
         "quando": agora.isoformat(),
         "ia": "fio_afiliado",
         "estrategia": "fio",
-        "formato": "fio",
+        "formato": f"fio_{formato}",
         "produto": prod.get("itemId"),
-        **({"link_coment": fio_link} if fio_link else {}),
     })
     salvar_estado(s)
     log(f"Fio afiliado publicado. Post principal: {primeiro_id}")
     return primeiro_id
-
-
 def plano_do_dia(s, agora):
     hoje = agora.strftime("%Y-%m-%d")
     p = s.get("plano")
@@ -2313,7 +2495,7 @@ def postar_produto(s, p, h, agora):
                 p["produtos_feitos"] = p.get("produtos_feitos", 0) + 1
                 salvar_estado(s)
                 return True
-            # Sem fio aprovado na fila: tenta o fio afiliado autonomo (monta sozinho, 3 a 5 partes).
+            # Sem fio aprovado na fila: tenta o fio afiliado autonomo (monta sozinho, formatos rapido, medio e complexo em rotacao).
             try:
                 pid_afiliado = publicar_fio_afiliado(s, agora)
             except Exception as e:
