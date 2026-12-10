@@ -20,33 +20,17 @@
    "20:30"
   ],
   "feitos": [
-   "09:44"
+   "09:44",
+   "11:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
    "18117411923165452": 1,
-   "17917655175667223": 1
+   "17917655175667223": 2
   }
  },
  "posts": [
-  {
-   "id": "17999664207048631",
-   "insp": "0de75da121",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só pode escolher um",
-   "quando": "2026-12-05T12:37:07.735939-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 83,
-    "likes": 3,
-    "replies": 7,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   }
-  },
   {
    "id": "18120590168014671",
    "insp": "fio_afiliado_23492920424",
@@ -1211,10 +1195,17 @@
    "texto": "DÚVIDA SINCERA: vocês ainda pagam à vista ou parcelam tudo em 10x sem juros?",
    "quando": "2026-12-10T10:07:09.593009-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18003633617826032",
+   "insp": "e55cc2488b",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Qual era a sua aposta favorita antes de toda essa febre de casas de apostas?",
+   "quando": "2026-12-10T12:07:09.728579-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18626177299008649",
   "18112692752035505",
   "18132381787686306",
   "18074208302762324",
@@ -4213,10 +4204,10 @@
   "17940095406413089",
   "18079161119780920",
   "17978433714164790",
-  "18141054745661144"
+  "18141054745661144",
+  "17916252219309132"
  ],
  "hashes": [
-  "1e42aa4b35c13ca0292761b0e014df9f",
   "96d11b64c4883a6b174ee3bef74ad8cc",
   "4451ada6782cc82846f7a7117ea9aa9c",
   "7ff1fcc30d26675d7758709d8afa9d75",
@@ -4415,7 +4406,8 @@
   "11589588f5e2fa0724758e0a33a06f60",
   "61a520410c66e03f60f5fe36a8e1486c",
   "0bd7d8f00b993ae37bfca0e3b7946908",
-  "c79a00522cdc57d53b1f7586ad04bc60"
+  "c79a00522cdc57d53b1f7586ad04bc60",
+  "003643abb8494cd2c292c002ab356fb0"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4754,7 +4746,6 @@
   "09e842892c": 1796252860.2942176,
   "642c97cc3a": 1796258246.4688792,
   "120d39bc61": 1796260045.6626022,
-  "e55cc2488b": 1796261849.1702938,
   "613abd5c08": 1796263687.9748113,
   "927cd87598": 1796306847.8725917,
   "b7ff902af0": 1796314064.2160563,
@@ -4826,21 +4817,18 @@
   "c0031ddd0f": 1796850494.49916,
   "24564d0f1b": 1796861290.6110833,
   "6d05f48de0": 1796864854.2418215,
-  "d5e042b763": 1796911641.1022131
+  "d5e042b763": 1796911641.1022131,
+  "e55cc2488b": 1796918845.0922837
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-10",
   "5a4f6559c6": 1,
-  "cffe9d5847": 1
+  "cffe9d5847": 1,
+  "ce0b110e25": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "valor bem mais amigavel que o choque daqui",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "moto assim tem personalidade própria kkk",
    "p": "concorda",
@@ -4985,6 +4973,11 @@
    "t": "quase aposentando antes de terminar de pagar kkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "faz todo sentido, evitar ao máximo poupa muita dor de cabeça",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6716,7 +6709,8 @@
    "correr no interior"
   ],
   "17917655175667223": [
-   "quase aposentando antes"
+   "quase aposentando antes",
+   "faz todo sentido"
   ]
  },
  "shopee_checada": "2026-12-10|1",
