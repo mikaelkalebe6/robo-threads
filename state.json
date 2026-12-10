@@ -25,10 +25,10 @@
    "12:58"
   ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
    "18117411923165452": 1,
-   "17917655175667223": 3
+   "17917655175667223": 4
   }
  },
  "posts": [
@@ -1194,7 +1194,6 @@
   }
  ],
  "respondidos": [
-  "18132381787686306",
   "18074208302762324",
   "18087227867317253",
   "18124353058917870",
@@ -4193,7 +4192,8 @@
   "17978433714164790",
   "18141054745661144",
   "17916252219309132",
-  "17900957658418257"
+  "17900957658418257",
+  "18122365168799604"
  ],
  "hashes": [
   "4451ada6782cc82846f7a7117ea9aa9c",
@@ -4814,15 +4814,11 @@
   "5a4f6559c6": 1,
   "cffe9d5847": 1,
   "ce0b110e25": 1,
-  "9587d4288b": 1
+  "9587d4288b": 1,
+  "248e95f57f": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "nossa, aqui o susto foi bem maior",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "ganhar tempo no trajeto facilita demais o dia a dia",
    "p": "concorda",
@@ -4965,6 +4961,11 @@
   },
   {
    "t": "economia boa quando da para pagar a vista",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Também faço assim, à vista nas compras dia a dia e parcelo as caras",
    "p": "concorda",
    "r": 0
   }
@@ -6700,7 +6701,8 @@
   "17917655175667223": [
    "quase aposentando antes",
    "faz todo sentido",
-   "economia boa quando"
+   "economia boa quando",
+   "tambem faco assim"
   ]
  },
  "shopee_checada": "2026-12-10|1",
