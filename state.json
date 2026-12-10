@@ -33,7 +33,8 @@
    "15:20",
    "16:01",
    "16:42",
-   "18:16"
+   "18:16",
+   "20:07"
   ],
   "produtos_feitos": 3,
   "respostas": 25,
@@ -51,23 +52,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17920218498500478",
-   "insp": "2c97391d6e",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: ir pro barzinho tomar uma cerveja depois do trabalho realmente salva a semana de vocês ou o cansaço do dia seguinte não compensa?",
-   "quando": "2026-12-04T22:07:07.846447-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 1040,
-    "likes": 5,
-    "replies": 11,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "18114561584245355",
    "insp": "36557e440f",
@@ -1157,6 +1141,14 @@
    "formato": "fio",
    "produto": "23399193375",
    "link_coment": "https://s.shopee.com.br/1gKn41Vxqh"
+  },
+  {
+   "id": "18117411923165452",
+   "insp": "24564d0f1b",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: por que tem gente que acha bonito fazer os outros esperar meia hora na rua como se o tempo dos outros não valesse nada?",
+   "quando": "2026-12-09T20:07:10.246538-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4162,7 +4154,6 @@
   "18184150591442062"
  ],
  "hashes": [
-  "95525eab3e6691ea591ca8084b5a997f",
   "b433f78d4680556e8e793fef165a0f00",
   "babb4391b9352275e4bd880381d9ea59",
   "1e42aa4b35c13ca0292761b0e014df9f",
@@ -4361,7 +4352,8 @@
   "8b95030d2dd7902ee44244892e9ff64e",
   "71e8eee08f3cfacb089cc4fa9fa01fc7",
   "7286df1b45f9dd2b74379197dd3f9285",
-  "11589588f5e2fa0724758e0a33a06f60"
+  "11589588f5e2fa0724758e0a33a06f60",
+  "61a520410c66e03f60f5fe36a8e1486c"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4496,7 +4488,6 @@
   "03269f6c0e": 1794157663.8763182,
   "c4388fbfd7": 1794161293.453224,
   "0dc0e78f0f": 1794170281.688949,
-  "24564d0f1b": 1794172059.140711,
   "5215f6a807": 1794179288.4326837,
   "ba00af7a13": 1794182886.1541488,
   "bffa429f4f": 1794188249.790483,
@@ -4772,7 +4763,8 @@
   "d256f4ea39": 1796837855.0347424,
   "6e719f8d0f": 1796845090.1707218,
   "07943be66b": 1796846895.1035278,
-  "c0031ddd0f": 1796850494.49916
+  "c0031ddd0f": 1796850494.49916,
+  "24564d0f1b": 1796861290.6110833
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
