@@ -29,12 +29,13 @@
    "18:57"
   ],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 16,
   "por_post": {
    "18117411923165452": 1,
    "17917655175667223": 6,
-   "18124049719955758": 6,
-   "17916723105571468": 1
+   "18124049719955758": 7,
+   "17916723105571468": 1,
+   "18142982758637655": 1
   }
  },
  "posts": [
@@ -1143,8 +1144,6 @@
   }
  ],
  "respondidos": [
-  "18480754243117717",
-  "17878344621635259",
   "18122646163884005",
   "18119146792948669",
   "17919175119448932",
@@ -4142,7 +4141,9 @@
   "18137304250775731",
   "18121483174791728",
   "17971193721206278",
-  "18649645420035873"
+  "18649645420035873",
+  "18001708149043618",
+  "18657863992029985"
  ],
  "hashes": [
   "b77e0e2e797135d3d6cb1a40d95c8574",
@@ -4773,20 +4774,12 @@
   "ce9c50465a": 1,
   "0af1701b18": 1,
   "8595de4f52": 1,
-  "293b630273": 1
+  "293b630273": 1,
+  "4c90618535": 1,
+  "85ef0aa622": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "Entendi, então tem noites de 4h e outras de 9h?",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "matemática exata pra garantir a saúde kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "verdade, menos espaço pra acumular bagunça e poeira",
    "p": "concorda",
@@ -4926,6 +4919,16 @@
    "t": "lógica faz sentido, mas o filtro tá exigindo curso superior viu",
    "p": "ressalva",
    "r": 0
+  },
+  {
+   "t": "Astra Robalo é forte demais kkkkk",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "morador de verdade foi ótimo kkkk, agora falta só achar quem aceite o pacote completo",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6503,23 +6506,6 @@
   }
  ],
  "aberturas_post": {
-  "18407739772167905": [
-   "patrimonio que muitas",
-   "teoria cientifica dos",
-   "justo demais quem",
-   "precaucao nivel avancado",
-   "horario estrategico pra",
-   "verdade ate lavar",
-   "metodo exclusivo de",
-   "segredo de estado",
-   "entao a faxina",
-   "esse argumento faz",
-   "paz em formato",
-   "misterio que nem",
-   "entao o sabao",
-   "acordar cedo ja",
-   "verdade o carro"
-  ],
   "17947009209385115": [
    "crueldade gratuita e",
    "incoerencia desse tipo",
@@ -6660,7 +6646,11 @@
    "pelo menos alguem",
    "acumular carga pesada",
    "parece que a",
-   "logica faz sentido"
+   "logica faz sentido",
+   "morador de verdade"
+  ],
+  "18142982758637655": [
+   "astra robalo e"
   ]
  },
  "shopee_checada": "2026-12-10|1",
