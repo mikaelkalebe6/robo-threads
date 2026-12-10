@@ -34,7 +34,8 @@
    "16:01",
    "16:42",
    "18:16",
-   "20:07"
+   "20:07",
+   "20:54"
   ],
   "produtos_feitos": 3,
   "respostas": 26,
@@ -53,23 +54,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18114561584245355",
-   "insp": "36557e440f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: videogame em dupla no sofá numa sexta à noite ainda é o melhor date que existe ou vocês preferem gastar dinheiro e paciência saindo de casa?",
-   "quando": "2026-12-05T09:07:09.075154-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 559,
-    "likes": 14,
-    "replies": 39,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-09"
-   }
-  },
   {
    "id": "17872743837658940",
    "insp": "prod_22694227037",
@@ -1149,6 +1133,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: por que tem gente que acha bonito fazer os outros esperar meia hora na rua como se o tempo dos outros não valesse nada?",
    "quando": "2026-12-09T20:07:10.246538-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17916723105571468",
+   "insp": "6d05f48de0",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o que virou luxo na rotina de vocês que antigamente era super normal?",
+   "quando": "2026-12-09T21:07:10.178513-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4155,7 +4147,6 @@
   "17940095406413089"
  ],
  "hashes": [
-  "b433f78d4680556e8e793fef165a0f00",
   "babb4391b9352275e4bd880381d9ea59",
   "1e42aa4b35c13ca0292761b0e014df9f",
   "96d11b64c4883a6b174ee3bef74ad8cc",
@@ -4354,7 +4345,8 @@
   "71e8eee08f3cfacb089cc4fa9fa01fc7",
   "7286df1b45f9dd2b74379197dd3f9285",
   "11589588f5e2fa0724758e0a33a06f60",
-  "61a520410c66e03f60f5fe36a8e1486c"
+  "61a520410c66e03f60f5fe36a8e1486c",
+  "0bd7d8f00b993ae37bfca0e3b7946908"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4377,7 +4369,6 @@
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
   "59c16f2082": 1791403651.236615,
-  "6d05f48de0": 1791421663.0746691,
   "ab0f309ba0": 1791423493.1508825,
   "29649aab34": 1791497253.2238147,
   "c8a0ab9dff": 1791549494.5057452,
@@ -4765,7 +4756,8 @@
   "6e719f8d0f": 1796845090.1707218,
   "07943be66b": 1796846895.1035278,
   "c0031ddd0f": 1796850494.49916,
-  "24564d0f1b": 1796861290.6110833
+  "24564d0f1b": 1796861290.6110833,
+  "6d05f48de0": 1796864854.2418215
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7294,6 +7286,6 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "casa",
- "tendencia_data": "2026-12-08",
+ "tendencia_data": "2026-12-09",
  "tendencia_texto": ""
 }
