@@ -38,7 +38,7 @@
    "20:54"
   ],
   "produtos_feitos": 3,
-  "respostas": 26,
+  "respostas": 27,
   "por_post": {
    "17926844175452695": 2,
    "17923915272461881": 7,
@@ -50,7 +50,8 @@
    "17898355311528296": 2,
    "17914241634657464": 2,
    "17970028599238312": 1,
-   "18117411923165452": 1
+   "18117411923165452": 1,
+   "17916723105571468": 1
   }
  },
  "posts": [
@@ -1145,7 +1146,6 @@
   }
  ],
  "respondidos": [
-  "17999373836820709",
   "18106945172210153",
   "18185779918418621",
   "18626177299008649",
@@ -4144,7 +4144,8 @@
   "18164353390507563",
   "18046089902676391",
   "18184150591442062",
-  "17940095406413089"
+  "17940095406413089",
+  "18079161119780920"
  ],
  "hashes": [
   "babb4391b9352275e4bd880381d9ea59",
@@ -4785,15 +4786,11 @@
   "cc5b5e5263": 1,
   "a4830ca59e": 1,
   "afdcf68d6e": 1,
-  "69e076738e": 1
+  "69e076738e": 1,
+  "1d06969815": 1
  },
  "reservas_checadas": "2026-12-09",
  "ultimas_respostas": [
-  {
-   "t": "esse preço aí está bem convidativo comparado com o choque que levei",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "economia de energia mental é prioridade",
    "p": "concorda",
@@ -4938,6 +4935,11 @@
    "t": "verdade, a pessoa esquece completamente que existe vida fora da própria cabeça",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "correr no interior já exige planejamento kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6510,10 +6512,6 @@
   }
  ],
  "aberturas_post": {
-  "17966948706249781": [
-   "o estrago e",
-   "o boleto chega"
-  ],
   "18123502736066262": [
    "esse combo ai"
   ],
@@ -6665,6 +6663,9 @@
   ],
   "18117411923165452": [
    "verdade a pessoa"
+  ],
+  "17916723105571468": [
+   "correr no interior"
   ]
  },
  "shopee_checada": "2026-12-09|1",
