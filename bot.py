@@ -1257,8 +1257,9 @@ Responda so em JSON: {{"indice": numero}}"""
 
 
 def produto_e_texto_dor(s, agora):
-    """Post de produto com foto: a IA escolhe o produto que mais combina com o publico e escreve o post
-    no roteiro dor -> solucao (briefing 10/10). Sem IA: sorteio entre os melhores e texto simples."""
+    """Post de produto com foto: a IA escolhe o produto que mais combina com o publico e escreve a raiz
+    como pergunta DÚVIDA SINCERA sobre o perrengue (teste 09/12/2026: raiz limpa, sem pitch; o produto
+    so aparece na resposta com o link). Sem IA: sorteio entre os melhores e texto simples."""
     prods = _lista_para_ia(s, agora)
     if not prods:
         return None, ""
@@ -1274,11 +1275,9 @@ Produtos da Shopee disponiveis:
 {lista}
 
 1) Escolha o produto que esse publico mais compraria (util no dia a dia, carro, casa, ferramenta, lazer). Evite item de nicho estreito. Entre produtos parecidos, prefira o de maior comissão por venda (indicada na lista).
-2) Escreva um post curto para o Threads no formato ACHADINHO (descoberta contada por quem achou e indica, nunca diga que usou o produto):
-- primeira linha: o perrengue do dia a dia que esse produto resolve, com humor leve e do jeito que a pessoa fala (ex.: "X da um trabalhao, ne? 😂");
-- depois: "descobri esse..." contando o que ele faz e para que serve, como quem mostra para um amigo, nunca como anuncio;
-- feche com uma frase de CTA clara, dizendo que o link esta no primeiro comentario (ex.: "O link tá no primeiro comentário, dá uma olhada com calma."). Nada de clickbait e nada de urgencia falsa ("só hoje", "vai acabar").
-Ate 3 linhas, portugues do dia a dia, no maximo 2 emojis, sem link, sem preco, sem hashtag, sem nome de marca, sem travessao.
+2) Escreva a raiz do post como uma pergunta DÚVIDA SINCERA sobre o perrengue do dia a dia que esse produto resolve (o mesmo formato dos posts que mais viralizam aqui): uma pergunta real, que faca quem le querer responder. Comece com "DÚVIDA SINCERA: ".
+NAO mencione o produto, nao diga "descobri", nao faca pitch, nao ponha CTA nem fale do link: o produto so aparece depois, na resposta com o link.
+Ate 2 linhas, portugues do dia a dia, no maximo 1 emoji, sem link, sem preco, sem hashtag, sem nome de marca, sem travessao.
 Responda so em JSON: {{"indice": numero, "texto": "o post"}}"""
     try:
         r = ia(prompt, json_mode=True)
@@ -2340,7 +2339,7 @@ def postar_produto(s, p, h, agora):
             log("Produto do dia indisponivel ou ja divulgado.")
             continue
         nome_p = prod.get("nome", "produto")
-        txt_prod = txt_prod or f"Olha isso que eu achei: {nome_p[:60]}"
+        txt_prod = txt_prod or "DÚVIDA SINCERA: quem mais aí sofre com isso no dia a dia?"
         # post de venda abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
         txt_prod = por_publi_na_frente(txt_prod)
         time.sleep(random.randint(0, ATRASO_POST_MAX))
