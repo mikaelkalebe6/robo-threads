@@ -28,11 +28,12 @@
    "15:43"
   ],
   "produtos_feitos": 0,
-  "respostas": 11,
+  "respostas": 13,
   "por_post": {
    "18117411923165452": 1,
    "17917655175667223": 6,
-   "18124049719955758": 4
+   "18124049719955758": 5,
+   "17916723105571468": 1
   }
  },
  "posts": [
@@ -1156,8 +1157,6 @@
   }
  ],
  "respondidos": [
-  "18465752389188605",
-  "18640410196040504",
   "18346252486266354",
   "18480754243117717",
   "17878344621635259",
@@ -4155,7 +4154,9 @@
   "18445375810176753",
   "18654323824015248",
   "18148377817721196",
-  "18137304250775731"
+  "18137304250775731",
+  "18121483174791728",
+  "17971193721206278"
  ],
  "hashes": [
   "eda9899f040394b7785314c6f3f69180",
@@ -4783,20 +4784,12 @@
   "a08ec57e87": 1,
   "44f4860f07": 1,
   "a70053b848": 1,
-  "ce9c50465a": 1
+  "ce9c50465a": 1,
+  "0af1701b18": 1,
+  "8595de4f52": 1
  },
  "reservas_checadas": "2026-12-10",
  "ultimas_respostas": [
-  {
-   "t": "Nossa, 40 pra raiz e 120 pros demais, meu bolso já sentiu o susto kkk",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Obrigada! 25 reais parece justo, aqui o corte me assustou ainda mais 😅 kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "kkk, eu também finjo dormir, mas leio tudo que dá pra esconder 😜",
    "p": "concorda",
@@ -4935,6 +4928,16 @@
   {
    "t": "acumular carga pesada desanima mesmo quem quer tentar fazer certo",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, montar um pc ou console hoje em dia dói no bolso kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "parece que a resposta sincera veio em forma de emoji",
+   "p": "neutra",
    "r": 0
   }
  ],
@@ -6653,7 +6656,8 @@
    "dez minutos ainda"
   ],
   "17916723105571468": [
-   "correr no interior"
+   "correr no interior",
+   "verdade montar um"
   ],
   "17917655175667223": [
    "quase aposentando antes",
@@ -6667,7 +6671,8 @@
    "entao ainda esperanca",
    "ja e meio",
    "pelo menos alguem",
-   "acumular carga pesada"
+   "acumular carga pesada",
+   "parece que a"
   ]
  },
  "shopee_checada": "2026-12-10|1",
