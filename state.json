@@ -19,7 +19,9 @@
    "15:43",
    "20:30"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:44"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -27,38 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17872743837658940",
-   "insp": "prod_22694227037",
-   "link": "",
-   "texto": "#publi\nPlástico do carro ficando esbranquiçado dá uma agonia danada, né? 😂 Descobri esse revitalizador que deixa o parachoque com cara de novo rapidinho. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-05T10:07:09.547016-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "22694227037",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "22694227037",
-    "nome": "Revitalizador De Plástico Automotivo Matrix Cera Moto E Carro Para Choque Original",
-    "offerLink": "https://s.shopee.com.br/2LaP4YKWvJ",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/2LaP4YKWvJ",
-   "link_em": "2026-12-05T16:07:14.978195-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 101,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   }
-  },
   {
    "id": "17999664207048631",
    "insp": "0de75da121",
@@ -1232,6 +1202,14 @@
     "shares": 0,
     "em": "2026-12-10"
    }
+  },
+  {
+   "id": "17917655175667223",
+   "insp": "d5e042b763",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês ainda pagam à vista ou parcelam tudo em 10x sem juros?",
+   "quando": "2026-12-10T10:07:09.593009-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4237,7 +4215,6 @@
   "17978433714164790"
  ],
  "hashes": [
-  "babb4391b9352275e4bd880381d9ea59",
   "1e42aa4b35c13ca0292761b0e014df9f",
   "96d11b64c4883a6b174ee3bef74ad8cc",
   "4451ada6782cc82846f7a7117ea9aa9c",
@@ -4436,7 +4413,8 @@
   "7286df1b45f9dd2b74379197dd3f9285",
   "11589588f5e2fa0724758e0a33a06f60",
   "61a520410c66e03f60f5fe36a8e1486c",
-  "0bd7d8f00b993ae37bfca0e3b7946908"
+  "0bd7d8f00b993ae37bfca0e3b7946908",
+  "c79a00522cdc57d53b1f7586ad04bc60"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4482,7 +4460,6 @@
   "92d6999031": 1792330647.7168002,
   "a78254bf8a": 1792336043.8635733,
   "0e810ea820": 1792339650.9835525,
-  "d5e042b763": 1792350456.4683714,
   "63b327e43d": 1792363057.593114,
   "a998017f2f": 1792413453.4373097,
   "1918758b46": 1792420653.077342,
@@ -4847,7 +4824,8 @@
   "07943be66b": 1796846895.1035278,
   "c0031ddd0f": 1796850494.49916,
   "24564d0f1b": 1796861290.6110833,
-  "6d05f48de0": 1796864854.2418215
+  "6d05f48de0": 1796864854.2418215,
+  "d5e042b763": 1796911641.1022131
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7072,6 +7050,6 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "trabalho",
- "tendencia_data": "2026-12-09",
+ "tendencia_data": "2026-12-10",
  "tendencia_texto": ""
 }
