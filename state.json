@@ -23,7 +23,8 @@
    "09:44",
    "11:59",
    "12:58",
-   "13:54"
+   "13:54",
+   "14:46"
   ],
   "produtos_feitos": 0,
   "respostas": 6,
@@ -33,38 +34,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18029439362946957",
-   "insp": "prod_21399069053",
-   "link": "",
-   "texto": "#publi\nQualquer risquinho bobo no carro e a oficina já quer cobrar uma nota, né? 😂\nDescobri essa caneta reparadora que ajuda a disfarçar esses arranhões na lataria sem gastar quase nada.\nO link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-05T19:07:08.041698-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "21399069053",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "21399069053",
-    "nome": "Caneta Paint Original Reparadora Pintura Automotiva Permanente Não Sai Na Água Tira Riscos Carro Moto Retoque de Placa Tênis Pneus para Ferro Metal Madeira Plástico Gesso Vidro Couro Tecido Cores Preto Branco Prata (Cinza) Dourado Azul Vermelha",
-    "offerLink": "https://s.shopee.com.br/8VB2Psx3PQ",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 104,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   },
-   "link_coment": "https://s.shopee.com.br/8VB2Psx3PQ",
-   "link_em": "2026-12-06T07:07:07.816349-04:00",
-   "link_views": 0
-  },
   {
    "id": "18419377357088763",
    "insp": "fb0beb9a45",
@@ -1183,6 +1152,14 @@
    "texto": "DUVIDA SINCERA: por que a carne do churrasco sempre acaba mas o pão de alho nunca é suficiente?",
    "quando": "2026-12-10T14:07:11.437196-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18124049719955758",
+   "insp": "0b861e4943",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: ainda existe homem querendo construir um relacionamento sério e planejar a vida junto, ou virou padrão ficar no \"vamos deixar acontecer\" até 2035?",
+   "quando": "2026-12-10T15:07:09.967145-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4188,7 +4165,6 @@
   "17990932710089972"
  ],
  "hashes": [
-  "7ff1fcc30d26675d7758709d8afa9d75",
   "01b23d028df19fa48057b61e4be1d1f4",
   "eda9899f040394b7785314c6f3f69180",
   "b77e0e2e797135d3d6cb1a40d95c8574",
@@ -4387,7 +4363,8 @@
   "c79a00522cdc57d53b1f7586ad04bc60",
   "003643abb8494cd2c292c002ab356fb0",
   "21c6b1360308e4bdbd5272de5517350a",
-  "c666ee8e733cbb5352eda06fbde9947b"
+  "c666ee8e733cbb5352eda06fbde9947b",
+  "ef237e19b140deb6eb2efb3c5ac02377"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4439,7 +4416,6 @@
   "5a11d3ea8d": 1792438695.5831506,
   "bf80c2c0a0": 1792458487.7854679,
   "693cca0994": 1792526849.6093185,
-  "0b861e4943": 1792588055.3040116,
   "211ca1e405": 1792597051.3653948,
   "041d158196": 1792618645.1492493,
   "304d0a9ace": 1792631296.153229,
@@ -4798,7 +4774,8 @@
   "d5e042b763": 1796911641.1022131,
   "e55cc2488b": 1796918845.0922837,
   "d0c13e0048": 1796922449.2816749,
-  "87c4f84770": 1796926047.5607803
+  "87c4f84770": 1796926047.5607803,
+  "0b861e4943": 1796929685.3783185
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
