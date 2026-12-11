@@ -26,7 +26,8 @@
    "08:27",
    "10:13",
    "11:06",
-   "12:26"
+   "12:26",
+   "13:39"
   ],
   "produtos_feitos": 1,
   "respostas": 8,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18088460204530440",
-   "insp": "d8d17a2688",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual o celular dos seus sonhos e qual está no seu bolso agora?",
-   "quando": "2026-12-06T15:07:09.741368-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 364,
-    "likes": 4,
-    "replies": 17,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18123502736066262",
    "insp": "3d3928277d",
@@ -1190,6 +1174,14 @@
    "texto": "DÚVIDA SINCERA: primeiro encontro e não vale responder que depende. A conta chegou na mesa: divide no meio a meio, paga quem convidou ou o homem sempre assume?",
    "quando": "2026-12-11T12:37:08.827083-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18120224672010932",
+   "insp": "ae61b38dfd",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês têm coragem de deixar o date escolher o lugar do encontro ou preferem garantir que o lugar é bom?",
+   "quando": "2026-12-11T14:07:11.512234-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4195,7 +4187,6 @@
   "18141620500731462"
  ],
  "hashes": [
-  "6b5020d7bb032bd5f4fe6271c3f5ced8",
   "bfb26ad120cc1a3bca2ea3566fac28a2",
   "80f3002c9e0f3625755c24c1f0c6674b",
   "9d61074fb330999e2c1a37c718f8b47a",
@@ -4394,7 +4385,8 @@
   "482ac73be401c106099fd57140812404",
   "5c15da6cd489ed75794af67b38f24d4a",
   "6557a4df4c58686b10f3787f7a4df2a2",
-  "9142fe96b65c227a8711045ecaec98ff"
+  "9142fe96b65c227a8711045ecaec98ff",
+  "74e5949375f8334f94536fcbe50d4e75"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4484,7 +4476,6 @@
   "2abbca2759": 1793561891.0220225,
   "ddecfa5388": 1793585294.626591,
   "362b6ca4e3": 1793624898.7144878,
-  "ae61b38dfd": 1793637447.2890615,
   "b8d04ab1d5": 1793642845.0202954,
   "9bbd821472": 1793644650.9983938,
   "19d5dbcfc8": 1793651890.7374792,
@@ -4805,7 +4796,8 @@
   "da0bcb8dad": 1796953085.5622618,
   "de9bf80054": 1796992698.9860466,
   "a998017f2f": 1796999839.8102999,
-  "95a127f43f": 1797007059.8953378
+  "95a127f43f": 1797007059.8953378,
+  "ae61b38dfd": 1797012494.741333
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
