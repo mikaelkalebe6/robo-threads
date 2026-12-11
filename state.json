@@ -28,9 +28,10 @@
    "11:06",
    "12:26",
    "13:39",
-   "14:30"
+   "14:30",
+   "15:14"
   ],
-  "produtos_feitos": 1,
+  "produtos_feitos": 2,
   "respostas": 9,
   "por_post": {
    "18121266593025869": 2,
@@ -43,23 +44,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18141016390726486",
-   "insp": "4b99e3a872",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual item de bebê vocês compraram e no fim das contas nunca usaram?",
-   "quando": "2026-12-06T17:37:08.974174-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 1084,
-    "likes": 6,
-    "replies": 22,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18407739772167905",
    "insp": "d25c82e639",
@@ -1175,6 +1159,26 @@
    "texto": "Quem mais já mandou mensagem pro crush e ficou olhando o celular a cada dois minutos como se fosse mudar sozinho?",
    "quando": "2026-12-11T14:37:09.215783-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17998165365078813",
+   "insp": "prod_22993693932",
+   "link": "",
+   "texto": "#publi\nDÚVIDA SINCERA: como vocês fazem para olhar o GPS no celular sem o aparelho ficar balançando ou caindo do painel toda vez que passa em uma lombada 🚗",
+   "quando": "2026-12-11T15:37:09.492291-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "22993693932",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "22993693932",
+    "nome": "H'Maston CJ-02 Suporte Celular GPS Veicular Carro Universal 360° Trava Automática Ajustável",
+    "offerLink": "https://s.shopee.com.br/9KkIym8yaZ",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblf-m5z7dbop1eji56",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -7152,7 +7156,8 @@
   "40331456554": "2026-12-09T14:37:09.373397-04:00",
   "23399193375": "2026-12-09T18:37:10.692971-04:00",
   "58200448338": "2026-12-11T07:07:15.262925-04:00",
-  "17380238967": "2026-12-11T07:07:15.262925-04:00"
+  "17380238967": "2026-12-11T07:07:15.262925-04:00",
+  "22993693932": "2026-12-11T15:37:09.492291-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
