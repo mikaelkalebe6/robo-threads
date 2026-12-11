@@ -30,7 +30,8 @@
    "13:39",
    "14:30",
    "15:14",
-   "15:57"
+   "15:57",
+   "16:52"
   ],
   "produtos_feitos": 2,
   "respostas": 9,
@@ -45,23 +46,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17947009209385115",
-   "insp": "648ff7fceb",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: O cara tava dirigindo super bem até que começou a xingar cada motoqueiro na rua gesticulando com as duas mãos no volante, e a paquera morreu ali mesmo. Qual detalhe pequeno numa pessoa já fez você perder o interesse na hora?",
-   "quando": "2026-12-06T19:37:09.376969-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 737,
-    "likes": 8,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18162359014445591",
    "insp": "3d41eeda62",
@@ -1171,6 +1155,14 @@
    "texto": "DÚVIDA SINCERA: alguém aqui realmente já leu o manual do carro inteiro ou todo mundo só abre quando acende aquela luz misteriosa no painel?",
    "quando": "2026-12-11T16:07:09.135185-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18133224982860999",
+   "insp": "f4861a96cb",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quantos mil km vocês já passaram do prazo antes de finalmente tomar vergonha e trocar o óleo do carro?",
+   "quando": "2026-12-11T17:07:08.758834-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4176,7 +4168,6 @@
   "18227887003356601"
  ],
  "hashes": [
-  "9d61074fb330999e2c1a37c718f8b47a",
   "661463a01f1dc60c417d7ac2bc220975",
   "c8e2485e8b6cc044af04174187ce6877",
   "38fcf42fe580e0516898f19865b57a99",
@@ -4375,7 +4366,8 @@
   "9142fe96b65c227a8711045ecaec98ff",
   "74e5949375f8334f94536fcbe50d4e75",
   "994112127fe7c132fdacfa8eed76a3b2",
-  "d4b01df60345ac28363c7c7d6d734560"
+  "d4b01df60345ac28363c7c7d6d734560",
+  "80b28b1e8aac2538a13b483292915f17"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4415,7 +4407,6 @@
   "ee7378f2f0": 1792165044.1035805,
   "30e1771c4d": 1792172245.717424,
   "993899e22c": 1792264088.3358436,
-  "f4861a96cb": 1792278445.6304848,
   "b8060c0c5a": 1792285646.3168828,
   "92d6999031": 1792330647.7168002,
   "a78254bf8a": 1792336043.8635733,
@@ -4786,7 +4777,8 @@
   "95a127f43f": 1797007059.8953378,
   "ae61b38dfd": 1797012494.741333,
   "f784c8426a": 1797014295.47053,
-  "cc277cae04": 1797019690.7354562
+  "cc277cae04": 1797019690.7354562,
+  "f4861a96cb": 1797023249.8979676
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
