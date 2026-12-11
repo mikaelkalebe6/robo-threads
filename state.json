@@ -23,12 +23,13 @@
    "19:14"
   ],
   "feitos": [
-   "08:27"
+   "08:27",
+   "10:13"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
-   "18121266593025869": 1,
+   "18121266593025869": 2,
    "18005592546029943": 1,
    "18118144355146237": 1,
    "18124049719955758": 2,
@@ -36,23 +37,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17966948706249781",
-   "insp": "00e682aa73",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: você já comprou alguma coisa só porque estava em promoção e nunca usou?",
-   "quando": "2026-12-06T12:37:09.151715-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 299,
-    "likes": 2,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18112534292110735",
    "insp": "239781c6f2",
@@ -1201,10 +1185,17 @@
    "texto": "DÚVIDA SINCERA: entre um elogio do chefe e um dia de folga surpresa na segunda-feira, o que faz mais diferença na sanidade mental?",
    "quando": "2026-12-11T08:37:15.451010-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18119107151269653",
+   "insp": "a998017f2f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: reunião de duas horas que podia ser um e-mail de três linhas não deveria ser crime inafiançável?",
+   "quando": "2026-12-11T10:37:09.077520-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18350745037271823",
   "18129744670790307",
   "17883149031528854",
   "18117441952791569",
@@ -4203,10 +4194,10 @@
   "17897659185617653",
   "18139171204778533",
   "18100035281259130",
-  "17922518571495827"
+  "17922518571495827",
+  "18197306776398898"
  ],
  "hashes": [
-  "783d2a3fa106c32dd5c354268ace77fd",
   "7892041223b6245db259366b30a5ad3c",
   "6b5020d7bb032bd5f4fe6271c3f5ced8",
   "bfb26ad120cc1a3bca2ea3566fac28a2",
@@ -4405,7 +4396,8 @@
   "e94b8f01c7fe87dcf5c3cb51d8d202ab",
   "dbcfa38a1623e682eff6f96b292b2fba",
   "482ac73be401c106099fd57140812404",
-  "5c15da6cd489ed75794af67b38f24d4a"
+  "5c15da6cd489ed75794af67b38f24d4a",
+  "6557a4df4c58686b10f3787f7a4df2a2"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4451,7 +4443,6 @@
   "a78254bf8a": 1792336043.8635733,
   "0e810ea820": 1792339650.9835525,
   "63b327e43d": 1792363057.593114,
-  "a998017f2f": 1792413453.4373097,
   "1918758b46": 1792420653.077342,
   "5a11d3ea8d": 1792438695.5831506,
   "bf80c2c0a0": 1792458487.7854679,
@@ -4816,7 +4807,8 @@
   "607a9f8d64": 1796947693.172711,
   "41c97f7daf": 1796949456.0196152,
   "da0bcb8dad": 1796953085.5622618,
-  "de9bf80054": 1796992698.9860466
+  "de9bf80054": 1796992698.9860466,
+  "a998017f2f": 1796999839.8102999
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4824,15 +4816,11 @@
   "cc5b5e5263": 1,
   "5a4f6559c6": 3,
   "093c031a01": 1,
-  "3b2193bdba": 1
+  "3b2193bdba": 1,
+  "78f6659a94": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "estratégia radical mas faz todo sentido kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "caramba, com 8 anos eu só me importava com a cor do suco kkkkk",
    "p": "concorda",
@@ -4977,6 +4965,11 @@
    "t": "ainda tem quem busca, mas é difícil encontrar na correria 🙏🏼",
    "p": "neutra",
    "r": 0
+  },
+  {
+   "t": "sim, o tema do desenho acaba contando muito mais que a tattoo em si kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6701,7 +6694,8 @@
    "e quem nunca"
   ],
   "18121266593025869": [
-   "entendo ainda tem"
+   "entendo ainda tem",
+   "sim o tema"
   ],
   "18005592546029943": [
    "que coincidencia ne"
