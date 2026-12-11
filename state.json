@@ -31,14 +31,15 @@
    "14:30"
   ],
   "produtos_feitos": 1,
-  "respostas": 8,
+  "respostas": 9,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
    "18118144355146237": 1,
    "18124049719955758": 2,
    "18003633617826032": 1,
-   "18121987322116808": 1
+   "18121987322116808": 1,
+   "18120224672010932": 1
   }
  },
  "posts": [
@@ -1177,7 +1178,6 @@
   }
  ],
  "respondidos": [
-  "17883149031528854",
   "18117441952791569",
   "18009222122778858",
   "18102655949625439",
@@ -4176,7 +4176,8 @@
   "18100035281259130",
   "17922518571495827",
   "18197306776398898",
-  "18141620500731462"
+  "18141620500731462",
+  "18227887003356601"
  ],
  "hashes": [
   "80f3002c9e0f3625755c24c1f0c6674b",
@@ -4795,18 +4796,13 @@
  "por_pessoa": {
   "_data": "2026-12-11",
   "cc5b5e5263": 2,
-  "5a4f6559c6": 3,
+  "5a4f6559c6": 4,
   "093c031a01": 1,
   "3b2193bdba": 1,
   "78f6659a94": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "verdade, a pessoa esquece completamente que existe vida fora da própria cabeça",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "correr no interior já exige planejamento kkk",
    "p": "concorda",
@@ -4949,6 +4945,11 @@
   },
   {
    "t": "Exato, deixa a gente decidir na hora, kkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "parece roteiro de comédia romântica que deu errado kkkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6543,11 +6544,6 @@
   }
  ],
  "aberturas_post": {
-  "18224069617344942": [
-   "tarefa que so",
-   "clube dos desesperados",
-   "o combo do"
-  ],
   "18035824613681023": [
    "com certeza planejamento",
    "essa conta de"
@@ -6683,6 +6679,9 @@
   ],
   "18121987322116808": [
    "exato deixa a"
+  ],
+  "18120224672010932": [
+   "parece roteiro de"
   ]
  },
  "shopee_checada": "2026-12-11|1",
