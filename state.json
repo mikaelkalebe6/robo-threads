@@ -24,9 +24,10 @@
   ],
   "feitos": [
    "08:27",
-   "10:13"
+   "10:13",
+   "11:06"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 7,
   "por_post": {
    "18121266593025869": 2,
@@ -37,23 +38,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18112534292110735",
-   "insp": "239781c6f2",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual jogo de celular vocês viciaram a ponto de passar raiva e apagar no mesmo dia?",
-   "quando": "2026-12-06T13:37:09.246855-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 865,
-    "likes": 6,
-    "replies": 22,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18104690525404372",
    "insp": "17f68f2d68",
@@ -1193,6 +1177,26 @@
    "texto": "DÚVIDA SINCERA: reunião de duas horas que podia ser um e-mail de três linhas não deveria ser crime inafiançável?",
    "quando": "2026-12-11T10:37:09.077520-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17916777822596079",
+   "insp": "prod_23993565028",
+   "link": "",
+   "texto": "#publi\nDÚVIDA SINCERA: vocês também passam raiva com o celular voando longe toda vez que passam num buraco ou só eu?",
+   "quando": "2026-12-11T11:07:10.432767-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "23993565028",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "23993565028",
+    "nome": "Suporte Celular Carro Veicular Trava Automática anti queda",
+    "offerLink": "https://s.shopee.com.br/AKcqAc5AYn",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3m7hftjtxp779",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -7041,7 +7045,7 @@
   "22393525887": "2026-10-11T12:07:09.276302-04:00",
   "58214462678": "2026-10-11T15:37:09.556759-04:00",
   "58204067039": "2026-11-18T14:37:08.991745-04:00",
-  "23993565028": "2026-11-18T08:37:18.343238-04:00",
+  "23993565028": "2026-12-11T11:07:10.432767-04:00",
   "21898099575": "2026-10-27T21:07:08.589314-04:00",
   "58257654101": "2026-10-28T20:07:08.471996-04:00",
   "58250519029": "2026-10-31T12:37:07.469660-04:00",
