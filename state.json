@@ -29,13 +29,14 @@
    "12:26"
   ],
   "produtos_feitos": 1,
-  "respostas": 7,
+  "respostas": 8,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
    "18118144355146237": 1,
    "18124049719955758": 2,
-   "18003633617826032": 1
+   "18003633617826032": 1,
+   "18121987322116808": 1
   }
  },
  "posts": [
@@ -1192,7 +1193,6 @@
   }
  ],
  "respondidos": [
-  "18129744670790307",
   "17883149031528854",
   "18117441952791569",
   "18009222122778858",
@@ -4191,7 +4191,8 @@
   "18139171204778533",
   "18100035281259130",
   "17922518571495827",
-  "18197306776398898"
+  "18197306776398898",
+  "18141620500731462"
  ],
  "hashes": [
   "6b5020d7bb032bd5f4fe6271c3f5ced8",
@@ -4809,7 +4810,7 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-11",
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "5a4f6559c6": 3,
   "093c031a01": 1,
   "3b2193bdba": 1,
@@ -4817,11 +4818,6 @@
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "caramba, com 8 anos eu só me importava com a cor do suco kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "verdade, a pessoa esquece completamente que existe vida fora da própria cabeça",
    "p": "concorda",
@@ -4966,6 +4962,11 @@
    "t": "sim, o tema do desenho acaba contando muito mais que a tattoo em si kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Exato, deixa a gente decidir na hora, kkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6558,9 +6559,6 @@
   }
  ],
  "aberturas_post": {
-  "18109184534578026": [
-   "trabalho invisivel que"
-  ],
   "18224069617344942": [
    "tarefa que so",
    "clube dos desesperados",
@@ -6698,6 +6696,9 @@
   ],
   "18003633617826032": [
    "essa distancia e"
+  ],
+  "18121987322116808": [
+   "exato deixa a"
   ]
  },
  "shopee_checada": "2026-12-11|1",
