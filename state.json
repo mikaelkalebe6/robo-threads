@@ -29,7 +29,8 @@
    "12:26",
    "13:39",
    "14:30",
-   "15:14"
+   "15:14",
+   "15:57"
   ],
   "produtos_feitos": 2,
   "respostas": 9,
@@ -44,23 +45,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18407739772167905",
-   "insp": "d25c82e639",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: homem que lava o carro sábado de manhã tá fugindo de alguma coisa em casa?",
-   "quando": "2026-12-06T18:07:09.549621-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 15492,
-    "likes": 13,
-    "replies": 36,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "17947009209385115",
    "insp": "648ff7fceb",
@@ -1179,6 +1163,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblf-m5z7dbop1eji56",
     "campanha": ""
    }
+  },
+  {
+   "id": "18021342380969024",
+   "insp": "cc277cae04",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: alguém aqui realmente já leu o manual do carro inteiro ou todo mundo só abre quando acende aquela luz misteriosa no painel?",
+   "quando": "2026-12-11T16:07:09.135185-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4184,7 +4176,6 @@
   "18227887003356601"
  ],
  "hashes": [
-  "80f3002c9e0f3625755c24c1f0c6674b",
   "9d61074fb330999e2c1a37c718f8b47a",
   "661463a01f1dc60c417d7ac2bc220975",
   "c8e2485e8b6cc044af04174187ce6877",
@@ -4383,7 +4374,8 @@
   "6557a4df4c58686b10f3787f7a4df2a2",
   "9142fe96b65c227a8711045ecaec98ff",
   "74e5949375f8334f94536fcbe50d4e75",
-  "994112127fe7c132fdacfa8eed76a3b2"
+  "994112127fe7c132fdacfa8eed76a3b2",
+  "d4b01df60345ac28363c7c7d6d734560"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4602,7 +4594,6 @@
   "c638d9ff81": 1795228697.980564,
   "31ea134865": 1795271891.685933,
   "8126542588": 1795277294.7807105,
-  "cc277cae04": 1795295293.3355992,
   "d9cd77c4a6": 1795302449.4058213,
   "a5b0a002b5": 1795360091.367442,
   "c2d56efe9f": 1795361896.520552,
@@ -4794,7 +4785,8 @@
   "a998017f2f": 1796999839.8102999,
   "95a127f43f": 1797007059.8953378,
   "ae61b38dfd": 1797012494.741333,
-  "f784c8426a": 1797014295.47053
+  "f784c8426a": 1797014295.47053,
+  "cc277cae04": 1797019690.7354562
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
