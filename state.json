@@ -27,7 +27,8 @@
    "14:46",
    "15:43",
    "18:57",
-   "19:49"
+   "19:49",
+   "20:30"
   ],
   "produtos_feitos": 0,
   "respostas": 19,
@@ -40,23 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17917871544287090",
-   "insp": "c7f375102c",
-   "link": "",
-   "texto": "Homem que cozinha bem ganha quantos pontos?\n\n[ ] Nota 10, já quero casar\n[ ] Nota 0, cozinha é o mínimo",
-   "quando": "2026-12-06T10:07:08.024587-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 112,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-10"
-   }
-  },
   {
    "id": "17891681856690478",
    "insp": "6ab249fcf7",
@@ -1126,6 +1110,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: alguém aqui já leu os termos de uso de algum aplicativo até o fim, ou todo mundo só clica em aceitar e torce pelo melhor?",
    "quando": "2026-12-10T20:07:08.829309-04:00",
+   "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18005592546029943",
+   "insp": "41c97f7daf",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: alguém aqui conheceu o parceiro numa situação totalmente aleatória da rotina, tipo no trânsito, no trabalho ou na fila do mercado? Como vocês se conheceram?",
+   "quando": "2026-12-10T20:37:08.872041-04:00",
    "ia": "Gemini gemini-flash-latest"
   }
  ],
@@ -4132,7 +4124,6 @@
   "18121747976470471"
  ],
  "hashes": [
-  "d6f80bfd665dcf2f947f8dfc466687a1",
   "1dbcf84542ba3e284bcd005764864477",
   "fada0cf76acafe4ecd83531f8ed0b5cb",
   "783d2a3fa106c32dd5c354268ace77fd",
@@ -4331,7 +4322,8 @@
   "ef237e19b140deb6eb2efb3c5ac02377",
   "c1f6fe68840d918a4125b4cce9a06e66",
   "7a4bb999f85ce2bbab156760243f1163",
-  "e94b8f01c7fe87dcf5c3cb51d8d202ab"
+  "e94b8f01c7fe87dcf5c3cb51d8d202ab",
+  "dbcfa38a1623e682eff6f96b292b2fba"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4524,7 +4516,6 @@
   "828a5aba09": 1794785891.6323524,
   "a0d83e5ad4": 1794791261.3017795,
   "bc64a2ff13": 1794793096.7968543,
-  "41c97f7daf": 1794843453.6286013,
   "d3233367fd": 1794848879.5093079,
   "cadb3d9e75": 1794856058.4282978,
   "fb4677367c": 1794859696.6385975,
@@ -4742,7 +4733,8 @@
   "0b861e4943": 1796929685.3783185,
   "ba30bb89b0": 1796933294.8980021,
   "9c493df816": 1796944055.5318081,
-  "607a9f8d64": 1796947693.172711
+  "607a9f8d64": 1796947693.172711,
+  "41c97f7daf": 1796949456.0196152
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
