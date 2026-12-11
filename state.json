@@ -22,7 +22,9 @@
    "15:14",
    "19:14"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:27"
+  ],
   "produtos_feitos": 0,
   "respostas": 6,
   "por_post": {
@@ -34,23 +36,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18392995963226280",
-   "insp": "0c6e3aa2e9",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: esse calor tá impossível e o ventilador só joga ar quente na cara, qual o truque real de vocês pra conseguir dormir numa noite dessas?",
-   "quando": "2026-12-06T11:37:07.596572-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 314,
-    "likes": 2,
-    "replies": 14,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "17966948706249781",
    "insp": "00e682aa73",
@@ -1208,6 +1193,14 @@
     "shares": 0,
     "em": "2026-12-11"
    }
+  },
+  {
+   "id": "17984021712138060",
+   "insp": "de9bf80054",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: entre um elogio do chefe e um dia de folga surpresa na segunda-feira, o que faz mais diferença na sanidade mental?",
+   "quando": "2026-12-11T08:37:15.451010-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4213,7 +4206,6 @@
   "17922518571495827"
  ],
  "hashes": [
-  "fada0cf76acafe4ecd83531f8ed0b5cb",
   "783d2a3fa106c32dd5c354268ace77fd",
   "7892041223b6245db259366b30a5ad3c",
   "6b5020d7bb032bd5f4fe6271c3f5ced8",
@@ -4412,7 +4404,8 @@
   "7a4bb999f85ce2bbab156760243f1163",
   "e94b8f01c7fe87dcf5c3cb51d8d202ab",
   "dbcfa38a1623e682eff6f96b292b2fba",
-  "482ac73be401c106099fd57140812404"
+  "482ac73be401c106099fd57140812404",
+  "5c15da6cd489ed75794af67b38f24d4a"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4430,7 +4423,6 @@
   "4e6f1fb18b": 1791122845.40371,
   "5d46bb3702": 1791131871.1175742,
   "7e797582de": 1791216456.696685,
-  "de9bf80054": 1791220047.5941434,
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
   "5a57ea2b34": 1791329841.1190572,
@@ -4823,7 +4815,8 @@
   "9c493df816": 1796944055.5318081,
   "607a9f8d64": 1796947693.172711,
   "41c97f7daf": 1796949456.0196152,
-  "da0bcb8dad": 1796953085.5622618
+  "da0bcb8dad": 1796953085.5622618,
+  "de9bf80054": 1796992698.9860466
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
