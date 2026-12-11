@@ -32,9 +32,10 @@
    "15:14",
    "15:57",
    "16:52",
-   "18:25"
+   "18:25",
+   "19:14"
   ],
-  "produtos_feitos": 2,
+  "produtos_feitos": 3,
   "respostas": 9,
   "por_post": {
    "18121266593025869": 2,
@@ -47,23 +48,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18093837569313465",
-   "insp": "54cb923235",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: o mecânico faz aquele barulho com a boca olhando pro motor só pra assustar a gente ou pra justificar o valor da peça?",
-   "quando": "2026-12-06T22:07:09.333306-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 233,
-    "likes": 2,
-    "replies": 8,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18122628574962973",
    "insp": "5267cbb0dc",
@@ -1158,6 +1142,26 @@
    "texto": "DÚVIDA SINCERA: o que você jurava que ia ser quando crescesse e com o que você realmente trabalha hoje pra pagar as contas?",
    "quando": "2026-12-11T18:37:12.043908-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18025854284955252",
+   "insp": "prod_19098752815",
+   "link": "",
+   "texto": "#publi\nDÚVIDA SINCERA: como vocês fazem para o celular não voar do painel toda vez que pega uma rua esburacada 🚗",
+   "quando": "2026-12-11T19:37:09.297163-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "19098752815",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "19098752815",
+    "nome": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal Multifuncional Ventilacao Ar",
+    "offerLink": "https://s.shopee.com.br/AUwGMv4XDo",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljg30etzu9ibac",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -7036,7 +7040,7 @@
   "58255737985": "2026-11-04T12:37:08.343067-04:00",
   "58254074073": "2026-11-05T07:07:09.689824-04:00",
   "58269029568": "2026-11-02T09:07:08.741895-04:00",
-  "19098752815": "2026-11-17T10:07:07.993973-04:00",
+  "19098752815": "2026-12-11T19:37:09.297163-04:00",
   "23193620740": "2026-11-02T14:37:09.876861-04:00",
   "58215032790": "2026-10-18T14:37:07.316029-04:00",
   "20999068051": "2026-10-18T16:37:07.393472-04:00",
