@@ -31,7 +31,8 @@
    "14:30",
    "15:14",
    "15:57",
-   "16:52"
+   "16:52",
+   "18:25"
   ],
   "produtos_feitos": 2,
   "respostas": 9,
@@ -46,23 +47,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18162359014445591",
-   "insp": "3d41eeda62",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual lugar do Brasil vocês ainda querem conhecer antes dos 40?",
-   "quando": "2026-12-06T20:37:08.114301-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 1107,
-    "likes": 4,
-    "replies": 17,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   }
-  },
   {
    "id": "18093837569313465",
    "insp": "54cb923235",
@@ -1165,6 +1149,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: quantos mil km vocês já passaram do prazo antes de finalmente tomar vergonha e trocar o óleo do carro?",
    "quando": "2026-12-11T17:07:08.758834-04:00",
+   "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18367952398301954",
+   "insp": "c2d56efe9f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o que você jurava que ia ser quando crescesse e com o que você realmente trabalha hoje pra pagar as contas?",
+   "quando": "2026-12-11T18:37:12.043908-04:00",
    "ia": "Gemini gemini-flash-latest"
   }
  ],
@@ -4171,7 +4163,6 @@
   "18227887003356601"
  ],
  "hashes": [
-  "661463a01f1dc60c417d7ac2bc220975",
   "c8e2485e8b6cc044af04174187ce6877",
   "38fcf42fe580e0516898f19865b57a99",
   "a11fa7d1a46c233a799a83ec2d4396f9",
@@ -4370,7 +4361,8 @@
   "74e5949375f8334f94536fcbe50d4e75",
   "994112127fe7c132fdacfa8eed76a3b2",
   "d4b01df60345ac28363c7c7d6d734560",
-  "80b28b1e8aac2538a13b483292915f17"
+  "80b28b1e8aac2538a13b483292915f17",
+  "0c1166735a40f226dfbc68dc2c53dad7"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4590,7 +4582,6 @@
   "8126542588": 1795277294.7807105,
   "d9cd77c4a6": 1795302449.4058213,
   "a5b0a002b5": 1795360091.367442,
-  "c2d56efe9f": 1795361896.520552,
   "8f2f1c9592": 1795376298.3687613,
   "e69b61516f": 1795378050.3335407,
   "39b02ce282": 1795390646.5894046,
@@ -4781,7 +4772,8 @@
   "ae61b38dfd": 1797012494.741333,
   "f784c8426a": 1797014295.47053,
   "cc277cae04": 1797019690.7354562,
-  "f4861a96cb": 1797023249.8979676
+  "f4861a96cb": 1797023249.8979676,
+  "c2d56efe9f": 1797028685.904042
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
