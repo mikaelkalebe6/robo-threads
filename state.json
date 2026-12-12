@@ -23,41 +23,20 @@
    "19:34"
   ],
   "feitos": [
-   "08:11"
+   "08:11",
+   "08:51"
   ],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 16,
   "por_post": {
    "17919022599663863": 7,
-   "18021342380969024": 2,
+   "18021342380969024": 3,
    "18119107151269653": 1,
-   "18133224982860999": 4
+   "18133224982860999": 4,
+   "18367952398301954": 1
   }
  },
  "posts": [
-  {
-   "id": "18109184534578026",
-   "insp": "134d436301",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual profissão é muito mais difícil do que parece?",
-   "quando": "2026-12-07T11:37:07.871914-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 226,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   },
-   "viral_chk": "2026-12-08T07:07:08.550813-04:00",
-   "link_coment": "https://s.shopee.com.br/5fqvpMzTsf",
-   "meme_comentado": true,
-   "meme_views": 213,
-   "formato_link": "coment",
-   "produto": "58252392753"
-  },
   {
    "id": "18141980890643379",
    "insp": "9f951d595e",
@@ -1243,11 +1222,17 @@
    "texto": "VAMOS SER HONESTOS: quem foi que inventou que coxinha de festa tem limite de idade?",
    "quando": "2026-12-12T08:37:08.619496-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17918025927490621",
+   "insp": "0de75da121",
+   "link": "",
+   "texto": "Acordei querendo fazer render o único dia de folga da semana, mas meu grupo rachou entre duas programações. Se você só pudesse escolher um, iria pro futebol com os amigos ou pro churrasco em casa?",
+   "quando": "2026-12-12T09:07:09.434041-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18169121509482399",
-  "17954120979281554",
   "18452493193127857",
   "18105159908574907",
   "18058333802637375",
@@ -4245,10 +4230,11 @@
   "18122942846086042",
   "18118509097866085",
   "18027139355936160",
-  "17985800742134839"
+  "17985800742134839",
+  "18122691308003562",
+  "18106386443175588"
  ],
  "hashes": [
-  "7e8d39653681f687b1e6b68e77e64245",
   "4d031d9ce44d291ae0f04fc3701ee708",
   "e387ce73b3ff1b4b8aa1f80285f71ad2",
   "edd91731eb1d2d0f57aa5b7082740ad5",
@@ -4447,7 +4433,8 @@
   "0c1166735a40f226dfbc68dc2c53dad7",
   "3ce6fc723d82a27bed641525b6e5e8e0",
   "8148ebb7f86c26fd47e6930b625817a7",
-  "50f05fc3cba772fed25ab70f6343b541"
+  "50f05fc3cba772fed25ab70f6343b541",
+  "900694832943e47f7954515fc6e70323"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4790,7 +4777,6 @@
   "c77e24d709": 1796432873.0397522,
   "2c97391d6e": 1796436489.9008243,
   "36557e440f": 1796476056.482272,
-  "0de75da121": 1796488691.2782722,
   "e9335aae02": 1796503078.6427784,
   "fb0beb9a45": 1796522877.0976832,
   "b69825cad0": 1796558889.4336827,
@@ -4858,7 +4844,8 @@
   "c2d56efe9f": 1797028685.904042,
   "9c1aee7436": 1797035863.4244685,
   "dded827567": 1797041251.8682969,
-  "fb3aa2715c": 1797079055.1472785
+  "fb3aa2715c": 1797079055.1472785,
+  "0de75da121": 1797080881.6659002
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4875,20 +4862,12 @@
   "44cdbfda27": 1,
   "4dcbaa36d3": 1,
   "18219e84d4": 1,
-  "42c90055e3": 1
+  "42c90055e3": 1,
+  "288322aaf9": 1,
+  "c1fc32e0b7": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "Exato, deixa a gente decidir na hora, kkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "parece roteiro de comédia romântica que deu errado kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "trabalho diário com os boletos voando kkkkkk",
    "p": "concorda",
@@ -5028,6 +5007,16 @@
    "t": "essa combinação aí não tem erro, vinagrete geladinho faz toda diferença",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "força, dias difíceis pesam demais",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "pelo menos com o manual da vida a gente tem desculpa pra errar kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6771,7 +6760,8 @@
    "parece roteiro de"
   ],
   "18367952398301954": [
-   "trabalho diario com"
+   "trabalho diario com",
+   "forca dias dificeis"
   ],
   "18133224982860999": [
    "pelo menos alguem",
@@ -6803,7 +6793,8 @@
   ],
   "18021342380969024": [
    "nossa coragem para",
-   "caramba vc e"
+   "caramba vc e",
+   "pelo menos com"
   ],
   "18119107151269653": [
    "deixa eles se"
@@ -7223,6 +7214,6 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "relacionamento",
- "tendencia_data": "2026-12-11",
+ "tendencia_data": "2026-12-12",
  "tendencia_texto": ""
 }
