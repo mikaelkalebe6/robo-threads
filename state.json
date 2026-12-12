@@ -38,7 +38,7 @@
    "21:41"
   ],
   "produtos_feitos": 3,
-  "respostas": 11,
+  "respostas": 17,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
@@ -48,7 +48,8 @@
    "18121987322116808": 1,
    "18120224672010932": 1,
    "18367952398301954": 1,
-   "18133224982860999": 1
+   "18133224982860999": 1,
+   "17919022599663863": 6
   }
  },
  "posts": [
@@ -1147,12 +1148,6 @@
   }
  ],
  "respondidos": [
-  "18102655949625439",
-  "17885542449653254",
-  "18060113834544800",
-  "18052768460807191",
-  "17933960862404144",
-  "17911721838500494",
   "18126128500862889",
   "17990234673099636",
   "18119744113946714",
@@ -4146,7 +4141,13 @@
   "18141620500731462",
   "18227887003356601",
   "18101826728669811",
-  "18583392835073487"
+  "18583392835073487",
+  "18112157570260306",
+  "17917380303478750",
+  "18197072482357359",
+  "18134260610510458",
+  "18007449158993533",
+  "18420840112086362"
  ],
  "hashes": [
   "a11fa7d1a46c233a799a83ec2d4396f9",
@@ -4764,46 +4765,21 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-11",
-  "cc5b5e5263": 2,
+  "cc5b5e5263": 3,
   "5a4f6559c6": 4,
   "093c031a01": 1,
   "3b2193bdba": 1,
   "78f6659a94": 1,
   "502e5f4aa4": 1,
-  "1d06969815": 1
+  "1d06969815": 1,
+  "1b89933091": 1,
+  "db60c00f56": 1,
+  "2c751b7f0c": 1,
+  "6cb32596fc": 1,
+  "a4830ca59e": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "quase aposentando antes de terminar de pagar kkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "faz todo sentido, evitar ao máximo poupa muita dor de cabeça",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "economia boa quando da para pagar a vista",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Também faço assim, à vista nas compras dia a dia e parcelo as caras",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "acima de quinhentos reais já merece uma negociada boa pra não doer",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "então ainda há esperança por aí 🙏🏼",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "já é meio caminho andado ter essa vontade de evoluir",
    "p": "concorda",
@@ -4923,6 +4899,36 @@
    "t": "pelo menos alguém faz direitinho kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "provolone à milanesa ganha muito ponto pela crocância",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa mistura de costela com queijo já ganhou pontos",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "com limão espremido na hora fica bom demais",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "bolinho de carne bem quentinho não tem erro nunca",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "batata frita bem sequinha resolve qualquer rodada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa escolha aí tem que vir com aquela pururuca bem crocante",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6525,10 +6531,6 @@
   }
  ],
  "aberturas_post": {
-  "17902917717397693": [
-   "conjugacao raiz que",
-   "capaz de resumir"
-  ],
   "17876034525642113": [
    "o classico depende",
    "mercado ta dificil"
@@ -6662,6 +6664,14 @@
   ],
   "18133224982860999": [
    "pelo menos alguem"
+  ],
+  "17919022599663863": [
+   "provolone a milanesa",
+   "essa mistura de",
+   "com limao espremido",
+   "bolinho de carne",
+   "batata frita bem",
+   "essa escolha ai"
   ]
  },
  "shopee_checada": "2026-12-11|1",
