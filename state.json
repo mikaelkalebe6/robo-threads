@@ -38,7 +38,7 @@
    "21:41"
   ],
   "produtos_feitos": 3,
-  "respostas": 20,
+  "respostas": 23,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
@@ -48,8 +48,8 @@
    "18121987322116808": 1,
    "18120224672010932": 1,
    "18367952398301954": 1,
-   "18133224982860999": 1,
-   "17919022599663863": 9
+   "18133224982860999": 2,
+   "17919022599663863": 11
   }
  },
  "posts": [
@@ -1148,9 +1148,6 @@
   }
  ],
  "respondidos": [
-  "18199285912380507",
-  "18165745936492674",
-  "18585366223069985",
   "17888575347479532",
   "17912014086545387",
   "18638224288002293",
@@ -4147,7 +4144,10 @@
   "18420840112086362",
   "18135922228877338",
   "18103980467208252",
-  "18124510184600237"
+  "18124510184600237",
+  "17941808160409419",
+  "17900918136415710",
+  "18191979091416416"
  ],
  "hashes": [
   "a11fa7d1a46c233a799a83ec2d4396f9",
@@ -4779,25 +4779,13 @@
   "a4830ca59e": 1,
   "7ce1005f6b": 1,
   "66d7a54bb4": 1,
-  "c30548cb18": 1
+  "c30548cb18": 1,
+  "a1bd230919": 1,
+  "26f82edb8f": 1,
+  "e74fcde8fa": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "acumular carga pesada desanima mesmo quem quer tentar fazer certo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "verdade, montar um pc ou console hoje em dia dói no bolso kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "parece que a resposta sincera veio em forma de emoji",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "lógica faz sentido, mas o filtro tá exigindo curso superior viu",
    "p": "ressalva",
@@ -4932,6 +4920,21 @@
    "t": "torresmo vale cada tapinha nas costas do cardiologista kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "o motor foi de base junto com a carteira kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "com um bom limãozinho espremido fica perfeito",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "com um torresmo desse tamanho o limão é obrigatório kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6666,7 +6669,8 @@
    "trabalho diario com"
   ],
   "18133224982860999": [
-   "pelo menos alguem"
+   "pelo menos alguem",
+   "o motor foi"
   ],
   "17919022599663863": [
    "provolone a milanesa",
@@ -6677,7 +6681,9 @@
    "essa escolha ai",
    "essa opcao ai",
    "essa classica nunca",
-   "torresmo vale cada"
+   "torresmo vale cada",
+   "com um bom",
+   "com um torresmo"
   ]
  },
  "shopee_checada": "2026-12-11|1",
