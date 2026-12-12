@@ -28,9 +28,10 @@
    "10:11",
    "11:13",
    "11:57",
-   "13:32"
+   "13:32",
+   "14:34"
   ],
-  "produtos_feitos": 1,
+  "produtos_feitos": 2,
   "respostas": 22,
   "por_post": {
    "17919022599663863": 7,
@@ -45,23 +46,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17944115130395751",
-   "insp": "482ab880e4",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: grupo da família no WhatsApp, vocês silenciam pra sempre ou lêem tudo?",
-   "quando": "2026-12-07T18:07:09.987355-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 30,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "17876034525642113",
    "insp": "4176f68ac7",
@@ -1190,6 +1174,17 @@
    "texto": "DÚVIDA SINCERA: quem tá dirigindo tem direito absoluto sobre a playlist da viagem ou o carona tem passe livre pra ser o DJ?",
    "quando": "2026-12-12T13:37:11.590126-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18025972904948331",
+   "insp": "fio_afiliado_19798129678",
+   "link": "",
+   "texto": "De noite eu senti um vento frio entrando pela janela do quarto, levantei pra procurar de onde vinha, e nao achei nada, so o vento.",
+   "quando": "2026-12-12T14:37:15.623990-04:00",
+   "ia": "fio_afiliado",
+   "estrategia": "fio",
+   "formato": "fio_medio",
+   "produto": "19798129678"
   }
  ],
  "respondidos": [
@@ -7009,7 +7004,8 @@
   "22993693932": "2026-12-11T22:07:09.222124-04:00",
   "23798382448": "2026-12-12T07:07:09.094566-04:00",
   "58204640867": "2026-12-12T07:07:09.094566-04:00",
-  "18997733881": "2026-12-12T10:37:08.419484-04:00"
+  "18997733881": "2026-12-12T10:37:08.419484-04:00",
+  "19798129678": "2026-12-12T14:37:15.623990-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7142,7 +7138,8 @@
   "afiliado_2026-12-08_22093160276",
   "afiliado_2026-12-09_40331456554",
   "afiliado_2026-12-09_23399193375",
-  "afiliado_2026-12-12_18997733881"
+  "afiliado_2026-12-12_18997733881",
+  "afiliado_2026-12-12_19798129678"
  ],
  "videos_usados": {
   "6ccf4171d8": "2026-10-12T15:07:08.795491-04:00",
@@ -7180,15 +7177,16 @@
  "tema_hoje": "relacionamento",
  "tendencia_data": "2026-12-12",
  "tendencia_texto": "",
- "fio_formato_idx": 1,
+ "fio_formato_idx": 2,
  "serie_fio": {
   "assunto": "vedacao",
-  "capitulo": 1,
-  "ultimo": "2026-12-12T10:37:08.419484-04:00",
+  "capitulo": 2,
+  "ultimo": "2026-12-12T14:37:15.623990-04:00",
   "inicio": "2026-12-12T10:37:08.419484-04:00",
   "link_postado": false,
   "produtos": [
-   "18997733881"
+   "18997733881",
+   "19798129678"
   ]
  }
 }
