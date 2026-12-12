@@ -24,12 +24,12 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 13,
   "por_post": {
-   "17919022599663863": 3,
-   "18021342380969024": 1,
+   "17919022599663863": 6,
+   "18021342380969024": 2,
    "18119107151269653": 1,
-   "18133224982860999": 1
+   "18133224982860999": 4
   }
  },
  "posts": [
@@ -1268,13 +1268,6 @@
   }
  ],
  "respondidos": [
-  "18056385893801415",
-  "18105662333181538",
-  "18095678717238972",
-  "17918603949453470",
-  "17954502339038643",
-  "18080487902383645",
-  "18073809848758371",
   "18125468635930992",
   "18169121509482399",
   "17954120979281554",
@@ -4267,7 +4260,14 @@
   "18130493462475365",
   "18004622940011681",
   "18106212854454922",
-  "18661517473046775"
+  "18661517473046775",
+  "18129180106921653",
+  "18117811304334048",
+  "17992663935115307",
+  "18115121147224814",
+  "18122942846086042",
+  "18118509097866085",
+  "18027139355936160"
  ],
  "hashes": [
   "a11fa7d1a46c233a799a83ec2d4396f9",
@@ -4890,45 +4890,16 @@
   "cc5b5e5263": 1,
   "9882c6b565": 1,
   "4db9571759": 1,
-  "fc3dbe00c0": 1
+  "fc3dbe00c0": 2,
+  "068ceac8da": 1,
+  "db60c00f56": 1,
+  "edb3d168b4": 1,
+  "44cdbfda27": 1,
+  "4dcbaa36d3": 1,
+  "18219e84d4": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "justo, quem tem tempo pra ler aquilo tudo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Entendo, ainda tem muito caminho, mas já dá pra ver mudança 🙏🏼",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "Que coincidência, né? kkkkk agora já tem desculpa pra passar no job mais vezes 😂",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "É, quem nunca clica sem ler 🙏🏼",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "boa, achei que tava só eu sonhando",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa distância e a falta de internet já são um obstáculo enorme, né",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "ainda tem quem busca, mas é difícil encontrar na correria 🙏🏼",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "sim, o tema do desenho acaba contando muito mais que a tattoo em si kkk",
    "p": "concorda",
@@ -5041,6 +5012,41 @@
   },
   {
    "t": "carne de sol com mandioca frita já entrou na minha lista",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, o barato sai caro e o prejuízo assusta",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "caramba, vc é a única pessoa no mundo que tem o tecnico tbm kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "sorte que a tecnologia trabalha por você pq se dependesse de mim tava rodando com graxa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "com um limãozinho do lado fica difícil resistir",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "desse jeito o carro nem lembra mais o cheiro de óleo velho",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "excelente escolha, esse aí salva qualquer tarde de conversa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa é para quem tem o estômago forte mesmo",
    "p": "concorda",
    "r": 0
   }
@@ -6791,7 +6797,10 @@
   "18133224982860999": [
    "pelo menos alguem",
    "o motor foi",
-   "concordo quem faz"
+   "concordo quem faz",
+   "verdade o barato",
+   "sorte que a",
+   "desse jeito o"
   ],
   "17919022599663863": [
    "provolone a milanesa",
@@ -6807,10 +6816,14 @@
    "com um torresmo",
    "duas inegociaveis voce",
    "torresmo de barriga",
-   "carne de sol"
+   "carne de sol",
+   "com um limaozinho",
+   "excelente escolha esse",
+   "essa e para"
   ],
   "18021342380969024": [
-   "nossa coragem para"
+   "nossa coragem para",
+   "caramba vc e"
   ],
   "18119107151269653": [
    "deixa eles se"
