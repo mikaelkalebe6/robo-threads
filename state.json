@@ -24,36 +24,20 @@
   ],
   "feitos": [
    "08:11",
-   "08:51"
+   "08:51",
+   "10:11"
   ],
-  "produtos_feitos": 0,
-  "respostas": 16,
+  "produtos_feitos": 1,
+  "respostas": 17,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 3,
    "18119107151269653": 1,
-   "18133224982860999": 4,
+   "18133224982860999": 5,
    "18367952398301954": 1
   }
  },
  "posts": [
-  {
-   "id": "18141980890643379",
-   "insp": "9f951d595e",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: te enganaram dizendo que carro velho dá mais trabalho ou você só nunca aprendeu a rir quando ele morre no meio da ladeira?",
-   "quando": "2026-12-07T12:07:09.509227-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 119,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "18224069617344942",
    "insp": "c71e576931",
@@ -1230,10 +1214,20 @@
    "texto": "Acordei querendo fazer render o único dia de folga da semana, mas meu grupo rachou entre duas programações. Se você só pudesse escolher um, iria pro futebol com os amigos ou pro churrasco em casa?",
    "quando": "2026-12-12T09:07:09.434041-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17882303727565680",
+   "insp": "fio_afiliado_18997733881",
+   "link": "",
+   "texto": "De noite eu senti um vento frio entrando pela janela do quarto, levantei pra procurar de onde vinha, e nao achei nada, so o vento.",
+   "quando": "2026-12-12T10:37:08.419484-04:00",
+   "ia": "fio_afiliado",
+   "estrategia": "fio",
+   "formato": "fio_rapido",
+   "produto": "18997733881"
   }
  ],
  "respondidos": [
-  "18452493193127857",
   "18105159908574907",
   "18058333802637375",
   "17952141750337178",
@@ -4232,7 +4226,8 @@
   "18027139355936160",
   "17985800742134839",
   "18122691308003562",
-  "18106386443175588"
+  "18106386443175588",
+  "17924334816533331"
  ],
  "hashes": [
   "4d031d9ce44d291ae0f04fc3701ee708",
@@ -4864,15 +4859,11 @@
   "18219e84d4": 1,
   "42c90055e3": 1,
   "288322aaf9": 1,
-  "c1fc32e0b7": 1
+  "c1fc32e0b7": 1,
+  "9f479c118f": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "trabalho diário com os boletos voando kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "pelo menos alguém faz direitinho kkkk",
    "p": "concorda",
@@ -5015,6 +5006,11 @@
   },
   {
    "t": "pelo menos com o manual da vida a gente tem desculpa pra errar kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "essa lâmpada já acende implorando socorro kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6769,7 +6765,8 @@
    "concordo quem faz",
    "verdade o barato",
    "sorte que a",
-   "desse jeito o"
+   "desse jeito o",
+   "essa lampada ja"
   ],
   "17919022599663863": [
    "provolone a milanesa",
@@ -7046,7 +7043,8 @@
   "17380238967": "2026-12-11T07:07:15.262925-04:00",
   "22993693932": "2026-12-11T22:07:09.222124-04:00",
   "23798382448": "2026-12-12T07:07:09.094566-04:00",
-  "58204640867": "2026-12-12T07:07:09.094566-04:00"
+  "58204640867": "2026-12-12T07:07:09.094566-04:00",
+  "18997733881": "2026-12-12T10:37:08.419484-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7178,7 +7176,8 @@
   "afiliado_2026-12-05_23492920424",
   "afiliado_2026-12-08_22093160276",
   "afiliado_2026-12-09_40331456554",
-  "afiliado_2026-12-09_23399193375"
+  "afiliado_2026-12-09_23399193375",
+  "afiliado_2026-12-12_18997733881"
  ],
  "videos_usados": {
   "6ccf4171d8": "2026-10-12T15:07:08.795491-04:00",
@@ -7215,5 +7214,16 @@
  },
  "tema_hoje": "relacionamento",
  "tendencia_data": "2026-12-12",
- "tendencia_texto": ""
+ "tendencia_texto": "",
+ "fio_formato_idx": 1,
+ "serie_fio": {
+  "assunto": "vedacao",
+  "capitulo": 1,
+  "ultimo": "2026-12-12T10:37:08.419484-04:00",
+  "inicio": "2026-12-12T10:37:08.419484-04:00",
+  "link_postado": false,
+  "produtos": [
+   "18997733881"
+  ]
+ }
 }
