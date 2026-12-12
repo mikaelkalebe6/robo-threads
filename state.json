@@ -26,52 +26,22 @@
    "08:11",
    "08:51",
    "10:11",
-   "11:13"
+   "11:13",
+   "11:57"
   ],
   "produtos_feitos": 1,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
    "18119107151269653": 1,
    "18133224982860999": 5,
    "18367952398301954": 1,
-   "17918025927490621": 1
+   "17918025927490621": 1,
+   "18377754700210981": 1
   }
  },
  "posts": [
-  {
-   "id": "18658183387045735",
-   "insp": "prod_58214853079",
-   "link": "",
-   "texto": "#publi\nManter o som do carro alinhado sem gastar uma fortuna é um achado raro. Descobri esse fone bluetooth com display led que carrega rápido e não deixa na mão no trânsito. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-07T16:07:08.044719-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "58214853079",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "58214853079",
-    "nome": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
-    "offerLink": "https://s.shopee.com.br/3VmPeUlQgP",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/3VmPeUlQgP",
-   "link_em": "2026-12-07T22:07:09.236505-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 56,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "17902917717397693",
    "insp": "1a4df9fa8d",
@@ -1218,10 +1188,17 @@
    "texto": "DÚVIDA SINCERA: como vocês chamam aquele pão de padaria, é francês, cacetinho, carioquinha ou pão de sal? Comenta aí de onde você é.",
    "quando": "2026-12-12T11:37:08.733367-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18018923871003835",
+   "insp": "362b6ca4e3",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: churrasco sem farofa é só carne grelhada ou perdeu a graça antes de começar?",
+   "quando": "2026-12-12T12:07:09.645662-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "17952141750337178",
   "18141054784719406",
   "18099512414389142",
   "18127382752855894",
@@ -4220,10 +4197,10 @@
   "18106386443175588",
   "17924334816533331",
   "18140584577504250",
-  "18134337415872782"
+  "18134337415872782",
+  "17981283638995856"
  ],
  "hashes": [
-  "e387ce73b3ff1b4b8aa1f80285f71ad2",
   "edd91731eb1d2d0f57aa5b7082740ad5",
   "aae55da297ccf6f6c019f86227ad726c",
   "5c9fb73c58c1c249a30868c6d4d205fb",
@@ -4422,7 +4399,8 @@
   "8148ebb7f86c26fd47e6930b625817a7",
   "50f05fc3cba772fed25ab70f6343b541",
   "900694832943e47f7954515fc6e70323",
-  "0243056807121bdfd017626df6c589de"
+  "0243056807121bdfd017626df6c589de",
+  "021a36ff4a12902c13ef220c24929d26"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4509,7 +4487,6 @@
   "4bd21fcc8d": 1793497046.4816182,
   "2abbca2759": 1793561891.0220225,
   "ddecfa5388": 1793585294.626591,
-  "362b6ca4e3": 1793624898.7144878,
   "b8d04ab1d5": 1793642845.0202954,
   "9bbd821472": 1793644650.9983938,
   "19d5dbcfc8": 1793651890.7374792,
@@ -4833,7 +4810,8 @@
   "dded827567": 1797041251.8682969,
   "fb3aa2715c": 1797079055.1472785,
   "0de75da121": 1797080881.6659002,
-  "e66fb581d1": 1797089889.393243
+  "e66fb581d1": 1797089889.393243,
+  "362b6ca4e3": 1797091651.1328833
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4854,15 +4832,11 @@
   "288322aaf9": 1,
   "c1fc32e0b7": 1,
   "9f479c118f": 1,
-  "c209e91fb9": 2
+  "c209e91fb9": 2,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "essa mistura de costela com queijo já ganhou pontos",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "com limão espremido na hora fica bom demais",
    "p": "concorda",
@@ -5007,6 +4981,11 @@
    "t": "caramba, ler tudo é para poucos mesmo kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "esse é o clássico de toda padaria, né",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6629,10 +6608,6 @@
   }
  ],
  "aberturas_post": {
-  "18127436452728960": [
-   "justo cada caso",
-   "teste de resistencia"
-  ],
   "18144572176724171": [
    "verdade a gente"
   ],
@@ -6790,6 +6765,9 @@
   ],
   "17918025927490621": [
    "justo churrasco ganha"
+  ],
+  "18377754700210981": [
+   "esse e o"
   ]
  },
  "shopee_checada": "2026-12-12|1",
