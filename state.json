@@ -31,7 +31,8 @@
    "13:32",
    "14:34",
    "16:02",
-   "17:17"
+   "17:17",
+   "18:17"
   ],
   "produtos_feitos": 2,
   "respostas": 24,
@@ -49,23 +50,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18017456003764605",
-   "insp": "ff377f4a44",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual foi o menor sinal de alerta que você ignorou no começo de um relacionamento e que depois virou um problema gigante?",
-   "quando": "2026-12-07T21:07:09.291915-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 68,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "18103428206413002",
    "insp": "08c5fced1d",
@@ -1155,6 +1139,14 @@
    "texto": "DÚVIDA SINCERA: qual hábito vocês largaram e a vida melhorou na hora?",
    "quando": "2026-12-12T17:37:10.631556-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18417874663093945",
+   "insp": "5215f6a807",
+   "link": "",
+   "texto": "Às 9 da manhã meu cérebro opera em modo economia de energia, mas meia-noite eu quero resolver toda a minha vida e trabalhar. Você rende mais de dia ou de madrugada?",
+   "quando": "2026-12-12T18:37:08.603473-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4160,7 +4152,6 @@
   "18141110419804877"
  ],
  "hashes": [
-  "b2bbe519404307f738d1144e8534a473",
   "aef0507b5d145c515cee514c5b160a62",
   "50e0e68972e89cd94ba425ef2bb902cc",
   "41f5f889b8f496ec9985d7ec7f201918",
@@ -4359,7 +4350,8 @@
   "021a36ff4a12902c13ef220c24929d26",
   "6596f43149b708adb0244c2330f6d725",
   "3820aeca9f3367e3c29f082706bcb9ed",
-  "0fd4456ad662dd065360af6497f77009"
+  "0fd4456ad662dd065360af6497f77009",
+  "318ea373c8598856be3e464bbd10d3d3"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4477,7 +4469,6 @@
   "03269f6c0e": 1794157663.8763182,
   "c4388fbfd7": 1794161293.453224,
   "0dc0e78f0f": 1794170281.688949,
-  "5215f6a807": 1794179288.4326837,
   "ba00af7a13": 1794182886.1541488,
   "bffa429f4f": 1794188249.790483,
   "975bd546f5": 1794190090.9738219,
@@ -4770,7 +4761,8 @@
   "362b6ca4e3": 1797091651.1328833,
   "3ef9800d4d": 1797097063.5669842,
   "c23c34d690": 1797106048.8063567,
-  "5a57ea2b34": 1797111449.0840397
+  "5a57ea2b34": 1797111449.0840397,
+  "5215f6a807": 1797115072.769954
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
