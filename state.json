@@ -29,7 +29,8 @@
    "11:13",
    "11:57",
    "13:32",
-   "14:34"
+   "14:34",
+   "16:02"
   ],
   "produtos_feitos": 2,
   "respostas": 22,
@@ -46,23 +47,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17876034525642113",
-   "insp": "4176f68ac7",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês já largaram um emprego estável por um sonho? Deu certo?",
-   "quando": "2026-12-07T19:07:08.013626-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 161,
-    "likes": 1,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "18657788086049754",
    "insp": "prod_22494456015",
@@ -1185,6 +1169,14 @@
    "estrategia": "fio",
    "formato": "fio_medio",
    "produto": "19798129678"
+  },
+  {
+   "id": "18665278126014395",
+   "insp": "c23c34d690",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: para quem casou ou foi morar junto, qual foi o maior gasto inesperado da vida a dois que ninguém tinha avisado?",
+   "quando": "2026-12-12T16:07:09.682606-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4190,7 +4182,6 @@
   "17981449562936030"
  ],
  "hashes": [
-  "aae55da297ccf6f6c019f86227ad726c",
   "5c9fb73c58c1c249a30868c6d4d205fb",
   "b2bbe519404307f738d1144e8534a473",
   "aef0507b5d145c515cee514c5b160a62",
@@ -4389,7 +4380,8 @@
   "900694832943e47f7954515fc6e70323",
   "0243056807121bdfd017626df6c589de",
   "021a36ff4a12902c13ef220c24929d26",
-  "6596f43149b708adb0244c2330f6d725"
+  "6596f43149b708adb0244c2330f6d725",
+  "3820aeca9f3367e3c29f082706bcb9ed"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4415,7 +4407,6 @@
   "c8a0ab9dff": 1791549494.5057452,
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
-  "c23c34d690": 1791563875.9416332,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "a5b40d343a": 1791673648.3117123,
@@ -4800,7 +4791,8 @@
   "0de75da121": 1797080881.6659002,
   "e66fb581d1": 1797089889.393243,
   "362b6ca4e3": 1797091651.1328833,
-  "3ef9800d4d": 1797097063.5669842
+  "3ef9800d4d": 1797097063.5669842,
+  "c23c34d690": 1797106048.8063567
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
