@@ -656,6 +656,15 @@ GANCHOS_VENDA = {
         "DÚVIDA SINCERA: vocês preferem alguém que manda mensagem todo dia ou que aparece quando importa?",
         "DÚVIDA SINCERA: morar junto cedo ajuda o casal ou estraga o que estava bom?",
         "DÚVIDA SINCERA: vocês contariam quanto ganham para quem estão conhecendo, ou isso é assunto proibido?",
+        # Teste 12/12/2026 (formato copiado de perfil real observado hoje no Threads:
+        # @abrahaoluizinho, 65 seguidores, post de confissao de relacionamento com
+        # 2,4 mil views, 159 curtidas e 132 comentarios em 12/12; a Lorena tem 276
+        # seguidores e mediana de 40 views em 11/12). Estrutura copiada: "Confesso:"
+        # + desabafo vulneravel + provocacao sobre o criterio de escolha, sem pergunta
+        # binaria. Adaptado para a voz da Lorena. Medir em 2 dias.
+        "Confesso: procurar alguém pra construir uma vida junto virou missão impossível. A gente diz que quer paz, mas na hora de escolher vai pelo que aparece primeiro. Sou só eu que penso assim?",
+        "Confesso: cansei de ser julgada pela capa antes de alguém conhecer quem eu sou de verdade. Depois reclamam que não acham ninguém sério. Vocês também sentem isso?",
+        "Confesso: tenho muito carinho pra oferecer e mesmo assim fico esquecida, enquanto quem não quer nada sério vive cercado de gente. Onde a gente está errando na escolha?",
     ],
 }
 # relacionamento primeiro: com 5 temas, o rodizio por dia da semana cai nele ja no sabado 12/12,
@@ -1248,10 +1257,38 @@ def sortear_produto(prods, s=None, agora=None):
 PUBLICO_PRODUTO = "maioria homens de 25 a 44 anos, Brasil inteiro"
 
 
+def _familia_produto(nome):
+    """Familia do produto pela primeira palavra util do nome (suporte, fita, fone...).
+    'kit'/'conjunto' sao genericos demais: ai vale a segunda palavra."""
+    palavras = [w for w in re.findall(r"[a-z]+", _sem_acento(nome)) if len(w) > 2]
+    if not palavras:
+        return ""
+    if palavras[0] in ("kit", "conjunto", "jogo") and len(palavras) > 1:
+        return palavras[0] + " " + palavras[1]
+    return palavras[0]
+
+
 def _lista_para_ia(s, agora):
-    """Produtos do dia ainda nao divulgados, os N melhores (SHOPEE_TOP_IA)."""
-    prods = [p for p in produtos_do_dia(s, agora) if not produto_usado_recente(s, p.get("itemId"), agora)]
-    return prods[:max(1, int(cfg("SHOPEE_TOP_IA")))]
+    """Produtos do dia ainda nao divulgados, os N melhores (SHOPEE_TOP_IA), no maximo
+    1 por familia. Em 11/12/2026 os 3 posts de produto repetiram a mesma dor (suporte
+    de celular voando do painel) e fizeram 14, 16 e 34 views; o cache de 12/12 veio
+    dominado por fitas quase iguais. Sem variedade na lista, a IA repete a dor."""
+    todos = produtos_do_dia(s, agora)
+    prods = [p for p in todos if not produto_usado_recente(s, p.get("itemId"), agora)]
+    # Familia ja divulgada HOJE nao volta: outro item da mesma familia repete a mesma
+    # dor no mesmo dia (suporte de celular 3x em 11/12). Sem familia nova, lista vazia
+    # e o horario de produto nao posta, melhor que repetir.
+    hoje = (agora or dt.datetime.now(TZ)).strftime("%Y-%m-%d")
+    usados_hoje = {str(i) for i, q in (s.get("shopee_usados", {}) or {}).items() if str(q).startswith(hoje)}
+    vistos = {_familia_produto(p.get("nome", "")) for p in todos if str(p.get("itemId")) in usados_hoje}
+    variados = []
+    for p in prods:
+        fam = _familia_produto(p.get("nome", ""))
+        if fam and fam in vistos:
+            continue
+        vistos.add(fam)
+        variados.append(p)
+    return variados[:max(1, int(cfg("SHOPEE_TOP_IA")))]
 
 
 def produto_para_post(s, agora, texto_post):
