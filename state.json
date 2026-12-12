@@ -31,7 +31,7 @@
    "13:32"
   ],
   "produtos_feitos": 1,
-  "respostas": 20,
+  "respostas": 22,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
@@ -39,7 +39,9 @@
    "18133224982860999": 5,
    "18367952398301954": 1,
    "17918025927490621": 1,
-   "18377754700210981": 1
+   "18377754700210981": 1,
+   "18177758320457157": 1,
+   "18018923871003835": 1
   }
  },
  "posts": [
@@ -1191,8 +1193,6 @@
   }
  ],
  "respondidos": [
-  "18141054784719406",
-  "18099512414389142",
   "18127382752855894",
   "18129186809498029",
   "18344940490265622",
@@ -4190,7 +4190,9 @@
   "17924334816533331",
   "18140584577504250",
   "18134337415872782",
-  "17981283638995856"
+  "17981283638995856",
+  "18200954713399940",
+  "17981449562936030"
  ],
  "hashes": [
   "aae55da297ccf6f6c019f86227ad726c",
@@ -4825,20 +4827,10 @@
   "c1fc32e0b7": 1,
   "9f479c118f": 1,
   "c209e91fb9": 2,
-  "c238d9a142": 1
+  "c238d9a142": 3
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "com limão espremido na hora fica bom demais",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "bolinho de carne bem quentinho não tem erro nunca",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "batata frita bem sequinha resolve qualquer rodada",
    "p": "concorda",
@@ -4976,6 +4968,16 @@
   },
   {
    "t": "esse é o clássico de toda padaria, né",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "ditadura boa essa, zero estresse com trilha sonora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, sem ela parece que falta a metade da graça do prato",
    "p": "concorda",
    "r": 0
   }
@@ -6600,14 +6602,6 @@
   }
  ],
  "aberturas_post": {
-  "18144572176724171": [
-   "verdade a gente"
-  ],
-  "17915913444328070": [
-   "escutar passarinho em",
-   "ganhar tempo no",
-   "verdade menos espaco"
-  ],
   "18131165077860574": [
    "contexto muda tudo",
    "fones firmes sao",
@@ -6760,6 +6754,12 @@
   ],
   "18377754700210981": [
    "esse e o"
+  ],
+  "18177758320457157": [
+   "ditadura boa essa"
+  ],
+  "18018923871003835": [
+   "verdade sem ela"
   ]
  },
  "shopee_checada": "2026-12-12|1",
