@@ -27,7 +27,8 @@
    "08:51",
    "10:11",
    "11:13",
-   "11:57"
+   "11:57",
+   "13:32"
   ],
   "produtos_feitos": 1,
   "respostas": 20,
@@ -42,23 +43,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17902917717397693",
-   "insp": "1a4df9fa8d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: mineiro fala trem, gaúcho fala bah, baiano fala oxe. Qual palavra da sua região ninguém de fora entende?",
-   "quando": "2026-12-07T17:37:09.971461-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 186,
-    "likes": 3,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "17944115130395751",
    "insp": "482ab880e4",
@@ -1196,6 +1180,14 @@
    "texto": "DÚVIDA SINCERA: churrasco sem farofa é só carne grelhada ou perdeu a graça antes de começar?",
    "quando": "2026-12-12T12:07:09.645662-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18177758320457157",
+   "insp": "3ef9800d4d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem tá dirigindo tem direito absoluto sobre a playlist da viagem ou o carona tem passe livre pra ser o DJ?",
+   "quando": "2026-12-12T13:37:11.590126-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4201,7 +4193,6 @@
   "17981283638995856"
  ],
  "hashes": [
-  "edd91731eb1d2d0f57aa5b7082740ad5",
   "aae55da297ccf6f6c019f86227ad726c",
   "5c9fb73c58c1c249a30868c6d4d205fb",
   "b2bbe519404307f738d1144e8534a473",
@@ -4400,7 +4391,8 @@
   "50f05fc3cba772fed25ab70f6343b541",
   "900694832943e47f7954515fc6e70323",
   "0243056807121bdfd017626df6c589de",
-  "021a36ff4a12902c13ef220c24929d26"
+  "021a36ff4a12902c13ef220c24929d26",
+  "6596f43149b708adb0244c2330f6d725"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4652,7 +4644,6 @@
   "c312178704": 1795729055.0832002,
   "d74ec1b0c0": 1795738094.1215944,
   "a1c2ae306e": 1795741651.2250817,
-  "3ef9800d4d": 1795747047.3618524,
   "5b9cf279c9": 1795783089.2500162,
   "63b1ece74f": 1795788492.7935221,
   "54dc948734": 1795792045.919192,
@@ -4811,7 +4802,8 @@
   "fb3aa2715c": 1797079055.1472785,
   "0de75da121": 1797080881.6659002,
   "e66fb581d1": 1797089889.393243,
-  "362b6ca4e3": 1797091651.1328833
+  "362b6ca4e3": 1797091651.1328833,
+  "3ef9800d4d": 1797097063.5669842
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
