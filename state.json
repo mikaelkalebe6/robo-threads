@@ -33,7 +33,8 @@
    "15:57",
    "16:52",
    "18:25",
-   "19:14"
+   "19:14",
+   "20:33"
   ],
   "produtos_feitos": 3,
   "respostas": 10,
@@ -49,29 +50,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18122628574962973",
-   "insp": "5267cbb0dc",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês ainda têm paciência pra jogo de videogame de console ou só conseguem jogar joguinho rápido de celular no trânsito e antes de dormir?",
-   "quando": "2026-12-07T08:37:07.596983-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 168,
-    "likes": 4,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   },
-   "viral_chk": "2026-12-08T07:07:08.550813-04:00",
-   "link_coment": "https://s.shopee.com.br/3qPHe0fesm",
-   "meme_comentado": true,
-   "meme_views": 166,
-   "formato_link": "coment",
-   "produto": "23499011933"
-  },
   {
    "id": "18035824613681023",
    "insp": "f0670ff0d7",
@@ -1163,6 +1141,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljg30etzu9ibac",
     "campanha": ""
    }
+  },
+  {
+   "id": "18104983037427171",
+   "insp": "9c1aee7436",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem ainda mora com os pais depois dos 25, tirando a grana que sobra no fim do mês, qual é a maior vantagem que ninguém tem coragem de admitir?",
+   "quando": "2026-12-11T20:37:07.891995-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4168,7 +4154,6 @@
   "18101826728669811"
  ],
  "hashes": [
-  "c8e2485e8b6cc044af04174187ce6877",
   "38fcf42fe580e0516898f19865b57a99",
   "a11fa7d1a46c233a799a83ec2d4396f9",
   "7e8d39653681f687b1e6b68e77e64245",
@@ -4367,7 +4352,8 @@
   "994112127fe7c132fdacfa8eed76a3b2",
   "d4b01df60345ac28363c7c7d6d734560",
   "80b28b1e8aac2538a13b483292915f17",
-  "0c1166735a40f226dfbc68dc2c53dad7"
+  "0c1166735a40f226dfbc68dc2c53dad7",
+  "3ce6fc723d82a27bed641525b6e5e8e0"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4476,7 +4462,6 @@
   "1414707c5c": 1793970458.87282,
   "6868d7247a": 1793972287.1141653,
   "2ff9f40b12": 1793983094.37553,
-  "9c1aee7436": 1793986696.720882,
   "74e3ec90e5": 1793990289.2466378,
   "7245fe690e": 1793993847.487118,
   "6fb64f3b74": 1794010070.2160158,
@@ -4778,7 +4763,8 @@
   "f784c8426a": 1797014295.47053,
   "cc277cae04": 1797019690.7354562,
   "f4861a96cb": 1797023249.8979676,
-  "c2d56efe9f": 1797028685.904042
+  "c2d56efe9f": 1797028685.904042,
+  "9c1aee7436": 1797035863.4244685
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
