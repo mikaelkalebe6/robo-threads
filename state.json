@@ -34,7 +34,8 @@
    "16:52",
    "18:25",
    "19:14",
-   "20:33"
+   "20:33",
+   "21:41"
   ],
   "produtos_feitos": 3,
   "respostas": 11,
@@ -51,24 +52,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18035824613681023",
-   "insp": "f0670ff0d7",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: como hotel sobrevive à baixa temporada com quase zero hóspede e as contas de luz, funcionários e manutenção chegando do mesmo jeito?",
-   "quando": "2026-12-07T09:37:08.829484-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 115,
-    "likes": 1,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-11"
-   },
-   "viral_chk": "2026-12-08T07:07:08.550813-04:00"
-  },
   {
    "id": "18131279162491509",
    "insp": "prod_22794271989",
@@ -1090,14 +1073,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "22993693932",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "22993693932",
     "nome": "H'Maston CJ-02 Suporte Celular GPS Veicular Carro Universal 360° Trava Automática Ajustável",
     "offerLink": "https://s.shopee.com.br/9KkIym8yaZ",
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblf-m5z7dbop1eji56",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/9KkIym8yaZ",
+   "link_em": "2026-12-11T22:07:09.222124-04:00",
+   "link_views": 0
   },
   {
    "id": "18021342380969024",
@@ -1149,6 +1135,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: quem ainda mora com os pais depois dos 25, tirando a grana que sobra no fim do mês, qual é a maior vantagem que ninguém tem coragem de admitir?",
    "quando": "2026-12-11T20:37:07.891995-04:00",
+   "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17919022599663863",
+   "insp": "dded827567",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: se vocês só pudessem pedir uma comida de boteco até o fim da vida, qual seria a escolha inegociável de vocês?",
+   "quando": "2026-12-11T22:07:09.222124-04:00",
    "ia": "Gemini gemini-flash-latest"
   }
  ],
@@ -4155,7 +4149,6 @@
   "18583392835073487"
  ],
  "hashes": [
-  "38fcf42fe580e0516898f19865b57a99",
   "a11fa7d1a46c233a799a83ec2d4396f9",
   "7e8d39653681f687b1e6b68e77e64245",
   "4d031d9ce44d291ae0f04fc3701ee708",
@@ -4354,7 +4347,8 @@
   "d4b01df60345ac28363c7c7d6d734560",
   "80b28b1e8aac2538a13b483292915f17",
   "0c1166735a40f226dfbc68dc2c53dad7",
-  "3ce6fc723d82a27bed641525b6e5e8e0"
+  "3ce6fc723d82a27bed641525b6e5e8e0",
+  "8148ebb7f86c26fd47e6930b625817a7"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4601,7 +4595,6 @@
   "58ac2ae535": 1795653446.1286354,
   "7e236666a4": 1795657100.1514072,
   "23a8ecfd7a": 1795703858.524616,
-  "dded827567": 1795705647.3131185,
   "fc172f6e0c": 1795711055.7449536,
   "5efa674a14": 1795718254.0002115,
   "dd26d54eba": 1795720056.2372952,
@@ -4765,7 +4758,8 @@
   "cc277cae04": 1797019690.7354562,
   "f4861a96cb": 1797023249.8979676,
   "c2d56efe9f": 1797028685.904042,
-  "9c1aee7436": 1797035863.4244685
+  "9c1aee7436": 1797035863.4244685,
+  "dded827567": 1797041251.8682969
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -5776,6 +5770,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-11T17:37:09.411587-04:00"
+  },
+  "17923347234462287": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-11T22:07:09.222124-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -7134,7 +7133,7 @@
   "23399193375": "2026-12-09T18:37:10.692971-04:00",
   "58200448338": "2026-12-11T07:07:15.262925-04:00",
   "17380238967": "2026-12-11T07:07:15.262925-04:00",
-  "22993693932": "2026-12-11T15:37:09.492291-04:00"
+  "22993693932": "2026-12-11T22:07:09.222124-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
