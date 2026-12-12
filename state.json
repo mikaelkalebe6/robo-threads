@@ -38,7 +38,7 @@
    "21:41"
   ],
   "produtos_feitos": 3,
-  "respostas": 17,
+  "respostas": 20,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
@@ -49,7 +49,7 @@
    "18120224672010932": 1,
    "18367952398301954": 1,
    "18133224982860999": 1,
-   "17919022599663863": 6
+   "17919022599663863": 9
   }
  },
  "posts": [
@@ -1148,9 +1148,6 @@
   }
  ],
  "respondidos": [
-  "18126128500862889",
-  "17990234673099636",
-  "18119744113946714",
   "18199285912380507",
   "18165745936492674",
   "18585366223069985",
@@ -4147,7 +4144,10 @@
   "18197072482357359",
   "18134260610510458",
   "18007449158993533",
-  "18420840112086362"
+  "18420840112086362",
+  "18135922228877338",
+  "18103980467208252",
+  "18124510184600237"
  ],
  "hashes": [
   "a11fa7d1a46c233a799a83ec2d4396f9",
@@ -4776,25 +4776,13 @@
   "db60c00f56": 1,
   "2c751b7f0c": 1,
   "6cb32596fc": 1,
-  "a4830ca59e": 1
+  "a4830ca59e": 1,
+  "7ce1005f6b": 1,
+  "66d7a54bb4": 1,
+  "c30548cb18": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "já é meio caminho andado ter essa vontade de evoluir",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "no débito a sensação é que o saldo some sozinho",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "pelo menos alguém com esperança ainda",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "acumular carga pesada desanima mesmo quem quer tentar fazer certo",
    "p": "concorda",
@@ -4929,6 +4917,21 @@
    "t": "essa escolha aí tem que vir com aquela pururuca bem crocante",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "essa opção aí exige coragem e um estômago de ferro",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa clássica nunca decepciona na rodada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "torresmo vale cada tapinha nas costas do cardiologista kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6671,7 +6674,10 @@
    "com limao espremido",
    "bolinho de carne",
    "batata frita bem",
-   "essa escolha ai"
+   "essa escolha ai",
+   "essa opcao ai",
+   "essa classica nunca",
+   "torresmo vale cada"
   ]
  },
  "shopee_checada": "2026-12-11|1",
