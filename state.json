@@ -30,7 +30,8 @@
    "11:57",
    "13:32",
    "14:34",
-   "16:02"
+   "16:02",
+   "17:17"
   ],
   "produtos_feitos": 2,
   "respostas": 24,
@@ -48,38 +49,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18657788086049754",
-   "insp": "prod_22494456015",
-   "link": "",
-   "texto": "#publi\nAndar de carro escutando música sem fio boa por vinte e cinco conto parecia impossível. Descobri esse headphone Bluetooth P9 que encaixa super bem e resolve o som da viagem inteira. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-07T20:07:08.338466-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "22494456015",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "22494456015",
-    "nome": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-    "offerLink": "https://s.shopee.com.br/3LSzSBm41M",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 68,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   },
-   "link_coment": "https://s.shopee.com.br/3LSzSBm41M",
-   "link_em": "2026-12-08T07:07:08.550813-04:00",
-   "link_views": 0
-  },
   {
    "id": "18017456003764605",
    "insp": "ff377f4a44",
@@ -1178,6 +1147,14 @@
    "texto": "DÚVIDA SINCERA: para quem casou ou foi morar junto, qual foi o maior gasto inesperado da vida a dois que ninguém tinha avisado?",
    "quando": "2026-12-12T16:07:09.682606-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "17968328487251522",
+   "insp": "5a57ea2b34",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual hábito vocês largaram e a vida melhorou na hora?",
+   "quando": "2026-12-12T17:37:10.631556-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4183,7 +4160,6 @@
   "18141110419804877"
  ],
  "hashes": [
-  "5c9fb73c58c1c249a30868c6d4d205fb",
   "b2bbe519404307f738d1144e8534a473",
   "aef0507b5d145c515cee514c5b160a62",
   "50e0e68972e89cd94ba425ef2bb902cc",
@@ -4382,7 +4358,8 @@
   "0243056807121bdfd017626df6c589de",
   "021a36ff4a12902c13ef220c24929d26",
   "6596f43149b708adb0244c2330f6d725",
-  "3820aeca9f3367e3c29f082706bcb9ed"
+  "3820aeca9f3367e3c29f082706bcb9ed",
+  "0fd4456ad662dd065360af6497f77009"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4401,7 +4378,6 @@
   "7e797582de": 1791216456.696685,
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
-  "5a57ea2b34": 1791329841.1190572,
   "59c16f2082": 1791403651.236615,
   "ab0f309ba0": 1791423493.1508825,
   "29649aab34": 1791497253.2238147,
@@ -4793,7 +4769,8 @@
   "e66fb581d1": 1797089889.393243,
   "362b6ca4e3": 1797091651.1328833,
   "3ef9800d4d": 1797097063.5669842,
-  "c23c34d690": 1797106048.8063567
+  "c23c34d690": 1797106048.8063567,
+  "5a57ea2b34": 1797111449.0840397
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
