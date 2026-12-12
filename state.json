@@ -36,7 +36,7 @@
    "19:14"
   ],
   "produtos_feitos": 3,
-  "respostas": 9,
+  "respostas": 10,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
@@ -44,7 +44,8 @@
    "18124049719955758": 2,
    "18003633617826032": 1,
    "18121987322116808": 1,
-   "18120224672010932": 1
+   "18120224672010932": 1,
+   "18367952398301954": 1
   }
  },
  "posts": [
@@ -1165,7 +1166,6 @@
   }
  ],
  "respondidos": [
-  "18117441952791569",
   "18009222122778858",
   "18102655949625439",
   "17885542449653254",
@@ -4164,7 +4164,8 @@
   "17922518571495827",
   "18197306776398898",
   "18141620500731462",
-  "18227887003356601"
+  "18227887003356601",
+  "18101826728669811"
  ],
  "hashes": [
   "c8e2485e8b6cc044af04174187ce6877",
@@ -4786,15 +4787,11 @@
   "5a4f6559c6": 4,
   "093c031a01": 1,
   "3b2193bdba": 1,
-  "78f6659a94": 1
+  "78f6659a94": 1,
+  "502e5f4aa4": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "correr no interior já exige planejamento kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "dez minutos ainda é um bom limite de paciência",
    "p": "concorda",
@@ -4937,6 +4934,11 @@
   },
   {
    "t": "parece roteiro de comédia romântica que deu errado kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "trabalho diário com os boletos voando kkkkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6536,10 +6538,6 @@
   }
  ],
  "aberturas_post": {
-  "18035824613681023": [
-   "com certeza planejamento",
-   "essa conta de"
-  ],
   "17944115130395751": [
    "justo o meio"
   ],
@@ -6674,6 +6672,9 @@
   ],
   "18120224672010932": [
    "parece roteiro de"
+  ],
+  "18367952398301954": [
+   "trabalho diario com"
   ]
  },
  "shopee_checada": "2026-12-11|1",
