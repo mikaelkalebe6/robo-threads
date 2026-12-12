@@ -22,7 +22,9 @@
    "14:34",
    "19:34"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:11"
+  ],
   "produtos_feitos": 0,
   "respostas": 14,
   "por_post": {
@@ -33,38 +35,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18131279162491509",
-   "insp": "prod_22794271989",
-   "link": "",
-   "texto": "#publi\nLigar o celular no som do carro antigo dá uma dor de cabeça danada, né? 😂 Descobri esse headphone Bluetooth que resolveu minha vida na estrada para escutar minhas músicas sem cabo atrapalhando. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-07T10:37:11.163347-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "22794271989",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "22794271989",
-    "nome": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
-    "offerLink": "https://s.shopee.com.br/4qHnEwgLyn",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mctjrn6q55a16e",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/4qHnEwgLyn",
-   "link_em": "2026-12-07T17:37:09.971461-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 89,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "18109184534578026",
    "insp": "134d436301",
@@ -1265,6 +1235,14 @@
    "meme_views": 910,
    "formato_link": "coment",
    "produto": "58204640867"
+  },
+  {
+   "id": "18040105370906568",
+   "insp": "fb3aa2715c",
+   "link": "",
+   "texto": "VAMOS SER HONESTOS: quem foi que inventou que coxinha de festa tem limite de idade?",
+   "quando": "2026-12-12T08:37:08.619496-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4270,7 +4248,6 @@
   "17985800742134839"
  ],
  "hashes": [
-  "a11fa7d1a46c233a799a83ec2d4396f9",
   "7e8d39653681f687b1e6b68e77e64245",
   "4d031d9ce44d291ae0f04fc3701ee708",
   "e387ce73b3ff1b4b8aa1f80285f71ad2",
@@ -4469,7 +4446,8 @@
   "80b28b1e8aac2538a13b483292915f17",
   "0c1166735a40f226dfbc68dc2c53dad7",
   "3ce6fc723d82a27bed641525b6e5e8e0",
-  "8148ebb7f86c26fd47e6930b625817a7"
+  "8148ebb7f86c26fd47e6930b625817a7",
+  "50f05fc3cba772fed25ab70f6343b541"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4728,7 +4706,6 @@
   "63b1ece74f": 1795788492.7935221,
   "54dc948734": 1795792045.919192,
   "8afd53c3f1": 1795795694.5685878,
-  "fb3aa2715c": 1795799250.3569694,
   "911dee6995": 1795802845.1869116,
   "573ba90908": 1795808290.4604218,
   "ef980ef49f": 1795810044.601295,
@@ -4880,7 +4857,8 @@
   "f4861a96cb": 1797023249.8979676,
   "c2d56efe9f": 1797028685.904042,
   "9c1aee7436": 1797035863.4244685,
-  "dded827567": 1797041251.8682969
+  "dded827567": 1797041251.8682969,
+  "fb3aa2715c": 1797079055.1472785
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
