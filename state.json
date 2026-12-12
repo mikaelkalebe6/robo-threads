@@ -33,7 +33,7 @@
    "16:02"
   ],
   "produtos_feitos": 2,
-  "respostas": 22,
+  "respostas": 23,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
@@ -43,7 +43,8 @@
    "17918025927490621": 1,
    "18377754700210981": 1,
    "18177758320457157": 1,
-   "18018923871003835": 1
+   "18018923871003835": 1,
+   "18665278126014395": 1
   }
  },
  "posts": [
@@ -1180,7 +1181,6 @@
   }
  ],
  "respondidos": [
-  "18127382752855894",
   "18129186809498029",
   "18344940490265622",
   "18140483885200160",
@@ -4179,7 +4179,8 @@
   "18134337415872782",
   "17981283638995856",
   "18200954713399940",
-  "17981449562936030"
+  "17981449562936030",
+  "17912550345597906"
  ],
  "hashes": [
   "5c9fb73c58c1c249a30868c6d4d205fb",
@@ -4814,15 +4815,11 @@
   "c1fc32e0b7": 1,
   "9f479c118f": 1,
   "c209e91fb9": 2,
-  "c238d9a142": 3
+  "c238d9a142": 3,
+  "ea6c78a723": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "batata frita bem sequinha resolve qualquer rodada",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa escolha aí tem que vir com aquela pururuca bem crocante",
    "p": "concorda",
@@ -4967,6 +4964,11 @@
    "t": "verdade, sem ela parece que falta a metade da graça do prato",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "pesado, mas entra fácil na categoria de prejuízo imprevisto kkkkk",
+   "p": "ressalva",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6589,14 +6591,6 @@
   }
  ],
  "aberturas_post": {
-  "18131165077860574": [
-   "contexto muda tudo",
-   "fones firmes sao",
-   "essa paz no",
-   "estrategia de defesa",
-   "nem com quem",
-   "eu tambem finjo"
-  ],
   "18005561942811457": [
    "exato passar do",
    "economia de energia"
@@ -6747,6 +6741,9 @@
   ],
   "18018923871003835": [
    "verdade sem ela"
+  ],
+  "18665278126014395": [
+   "pesado mas entra"
   ]
  },
  "shopee_checada": "2026-12-12|1",
