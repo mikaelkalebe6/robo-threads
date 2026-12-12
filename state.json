@@ -32,7 +32,8 @@
    "14:34",
    "16:02",
    "17:17",
-   "18:17"
+   "18:17",
+   "19:34"
   ],
   "produtos_feitos": 2,
   "respostas": 25,
@@ -51,23 +52,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18103428206413002",
-   "insp": "08c5fced1d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual app vocês apagariam do celular se pudessem ficar só com três?",
-   "quando": "2026-12-07T21:37:07.800571-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 93,
-    "likes": 0,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "17915913444328070",
    "insp": "f31593e501",
@@ -1147,6 +1131,14 @@
    "link": "",
    "texto": "Às 9 da manhã meu cérebro opera em modo economia de energia, mas meia-noite eu quero resolver toda a minha vida e trabalhar. Você rende mais de dia ou de madrugada?",
    "quando": "2026-12-12T18:37:08.603473-04:00",
+   "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18657919186036663",
+   "insp": "048fecc76e",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual comida você odiava com todas as forças quando era criança e hoje paga caro no mercado só pra ter em casa?",
+   "quando": "2026-12-12T19:37:08.710191-04:00",
    "ia": "Gemini gemini-flash-latest"
   }
  ],
@@ -4153,7 +4145,6 @@
   "17994822333077830"
  ],
  "hashes": [
-  "aef0507b5d145c515cee514c5b160a62",
   "50e0e68972e89cd94ba425ef2bb902cc",
   "41f5f889b8f496ec9985d7ec7f201918",
   "167a7c46a33962f6f00bd0e4283eadb3",
@@ -4352,7 +4343,8 @@
   "6596f43149b708adb0244c2330f6d725",
   "3820aeca9f3367e3c29f082706bcb9ed",
   "0fd4456ad662dd065360af6497f77009",
-  "318ea373c8598856be3e464bbd10d3d3"
+  "318ea373c8598856be3e464bbd10d3d3",
+  "80e6f6255f263d2c1a9beff269da9f54"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4461,7 +4453,6 @@
   "7245fe690e": 1793993847.487118,
   "6fb64f3b74": 1794010070.2160158,
   "fc00b47dce": 1794011894.5493534,
-  "048fecc76e": 1794017284.4860115,
   "e6849630fe": 1794056839.9159582,
   "a6bd76aea8": 1794092891.9429147,
   "66f806d7b8": 1794141490.8668044,
@@ -4763,7 +4754,8 @@
   "3ef9800d4d": 1797097063.5669842,
   "c23c34d690": 1797106048.8063567,
   "5a57ea2b34": 1797111449.0840397,
-  "5215f6a807": 1797115072.769954
+  "5215f6a807": 1797115072.769954,
+  "048fecc76e": 1797118659.629619
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
