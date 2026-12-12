@@ -35,7 +35,7 @@
    "18:17"
   ],
   "produtos_feitos": 2,
-  "respostas": 24,
+  "respostas": 25,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
@@ -46,7 +46,8 @@
    "18377754700210981": 1,
    "18177758320457157": 1,
    "18018923871003835": 1,
-   "18665278126014395": 2
+   "18665278126014395": 2,
+   "18417874663093945": 1
   }
  },
  "posts": [
@@ -1150,7 +1151,6 @@
   }
  ],
  "respondidos": [
-  "18344940490265622",
   "18140483885200160",
   "17929842597421465",
   "18020975708730115",
@@ -4149,7 +4149,8 @@
   "18200954713399940",
   "17981449562936030",
   "17912550345597906",
-  "18141110419804877"
+  "18141110419804877",
+  "17994822333077830"
  ],
  "hashes": [
   "aef0507b5d145c515cee514c5b160a62",
@@ -4786,15 +4787,11 @@
   "c209e91fb9": 2,
   "c238d9a142": 3,
   "ea6c78a723": 1,
-  "001d783b7f": 1
+  "001d783b7f": 1,
+  "44f4860f07": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "essa opção aí exige coragem e um estômago de ferro",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa clássica nunca decepciona na rodada",
    "p": "concorda",
@@ -4937,6 +4934,11 @@
   },
   {
    "t": "o susto vem com juros e correção kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "flexao as duas da manha e ótimo pra garantir o cancaco do dia seguinte kkkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6561,10 +6563,6 @@
   }
  ],
  "aberturas_post": {
-  "18005561942811457": [
-   "exato passar do",
-   "economia de energia"
-  ],
   "17923915272461881": [
    "esse preco ai",
    "caramba o valor",
@@ -6715,6 +6713,9 @@
   "18665278126014395": [
    "pesado mas entra",
    "o susto vem"
+  ],
+  "18417874663093945": [
+   "flexao as duas"
   ]
  },
  "shopee_checada": "2026-12-12|1",
