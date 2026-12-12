@@ -25,7 +25,8 @@
   "feitos": [
    "08:11",
    "08:51",
-   "10:11"
+   "10:11",
+   "11:13"
   ],
   "produtos_feitos": 1,
   "respostas": 19,
@@ -39,23 +40,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18224069617344942",
-   "insp": "c71e576931",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: confesso que até hoje não sei fazer arroz direito. qual coisa básica de adulto você também ainda não aprendeu?",
-   "quando": "2026-12-07T14:07:10.011940-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 164,
-    "likes": 1,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   }
-  },
   {
    "id": "18658183387045735",
    "insp": "prod_58214853079",
@@ -1226,6 +1210,14 @@
    "estrategia": "fio",
    "formato": "fio_rapido",
    "produto": "18997733881"
+  },
+  {
+   "id": "18377754700210981",
+   "insp": "e66fb581d1",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: como vocês chamam aquele pão de padaria, é francês, cacetinho, carioquinha ou pão de sal? Comenta aí de onde você é.",
+   "quando": "2026-12-12T11:37:08.733367-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4231,7 +4223,6 @@
   "18134337415872782"
  ],
  "hashes": [
-  "4d031d9ce44d291ae0f04fc3701ee708",
   "e387ce73b3ff1b4b8aa1f80285f71ad2",
   "edd91731eb1d2d0f57aa5b7082740ad5",
   "aae55da297ccf6f6c019f86227ad726c",
@@ -4430,7 +4421,8 @@
   "3ce6fc723d82a27bed641525b6e5e8e0",
   "8148ebb7f86c26fd47e6930b625817a7",
   "50f05fc3cba772fed25ab70f6343b541",
-  "900694832943e47f7954515fc6e70323"
+  "900694832943e47f7954515fc6e70323",
+  "0243056807121bdfd017626df6c589de"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4440,7 +4432,6 @@
   "559f0792a7": 1790820449.309396,
   "52a7f9104a": 1790863692.6714327,
   "cfb5d252d5": 1790885244.5991204,
-  "e66fb581d1": 1790964490.8074522,
   "170d280425": 1790977043.7117248,
   "20526bb3a2": 1790993249.785394,
   "d26d8b821e": 1791032846.9219635,
@@ -4841,7 +4832,8 @@
   "9c1aee7436": 1797035863.4244685,
   "dded827567": 1797041251.8682969,
   "fb3aa2715c": 1797079055.1472785,
-  "0de75da121": 1797080881.6659002
+  "0de75da121": 1797080881.6659002,
+  "e66fb581d1": 1797089889.393243
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
