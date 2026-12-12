@@ -28,13 +28,14 @@
    "10:11"
   ],
   "produtos_feitos": 1,
-  "respostas": 17,
+  "respostas": 19,
   "por_post": {
    "17919022599663863": 7,
-   "18021342380969024": 3,
+   "18021342380969024": 4,
    "18119107151269653": 1,
    "18133224982860999": 5,
-   "18367952398301954": 1
+   "18367952398301954": 1,
+   "17918025927490621": 1
   }
  },
  "posts": [
@@ -1228,8 +1229,6 @@
   }
  ],
  "respondidos": [
-  "18105159908574907",
-  "18058333802637375",
   "17952141750337178",
   "18141054784719406",
   "18099512414389142",
@@ -4227,7 +4226,9 @@
   "17985800742134839",
   "18122691308003562",
   "18106386443175588",
-  "17924334816533331"
+  "17924334816533331",
+  "18140584577504250",
+  "18134337415872782"
  ],
  "hashes": [
   "4d031d9ce44d291ae0f04fc3701ee708",
@@ -4860,20 +4861,11 @@
   "42c90055e3": 1,
   "288322aaf9": 1,
   "c1fc32e0b7": 1,
-  "9f479c118f": 1
+  "9f479c118f": 1,
+  "c209e91fb9": 2
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "pelo menos alguém faz direitinho kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "provolone à milanesa ganha muito ponto pela crocância",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa mistura de costela com queijo já ganhou pontos",
    "p": "concorda",
@@ -5011,6 +5003,16 @@
   },
   {
    "t": "essa lâmpada já acende implorando socorro kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "justo, churrasco ganha fácil quando a meta é paz e comida boa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "caramba, ler tudo é para poucos mesmo kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6635,9 +6637,6 @@
   }
  ],
  "aberturas_post": {
-  "18582715711078548": [
-   "exato pra usar"
-  ],
   "18127436452728960": [
    "justo cada caso",
    "teste de resistencia"
@@ -6791,10 +6790,14 @@
   "18021342380969024": [
    "nossa coragem para",
    "caramba vc e",
-   "pelo menos com"
+   "pelo menos com",
+   "caramba ler tudo"
   ],
   "18119107151269653": [
    "deixa eles se"
+  ],
+  "17918025927490621": [
+   "justo churrasco ganha"
   ]
  },
  "shopee_checada": "2026-12-12|1",
