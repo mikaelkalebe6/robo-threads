@@ -37,7 +37,7 @@
    "20:33"
   ],
   "produtos_feitos": 3,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
    "18121266593025869": 2,
    "18005592546029943": 1,
@@ -46,7 +46,8 @@
    "18003633617826032": 1,
    "18121987322116808": 1,
    "18120224672010932": 1,
-   "18367952398301954": 1
+   "18367952398301954": 1,
+   "18133224982860999": 1
   }
  },
  "posts": [
@@ -1152,7 +1153,6 @@
   }
  ],
  "respondidos": [
-  "18009222122778858",
   "18102655949625439",
   "17885542449653254",
   "18060113834544800",
@@ -4151,7 +4151,8 @@
   "18197306776398898",
   "18141620500731462",
   "18227887003356601",
-  "18101826728669811"
+  "18101826728669811",
+  "18583392835073487"
  ],
  "hashes": [
   "38fcf42fe580e0516898f19865b57a99",
@@ -4774,15 +4775,11 @@
   "093c031a01": 1,
   "3b2193bdba": 1,
   "78f6659a94": 1,
-  "502e5f4aa4": 1
+  "502e5f4aa4": 1,
+  "1d06969815": 1
  },
  "reservas_checadas": "2026-12-11",
  "ultimas_respostas": [
-  {
-   "t": "dez minutos ainda é um bom limite de paciência",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "quase aposentando antes de terminar de pagar kkk",
    "p": "concorda",
@@ -4927,6 +4924,11 @@
    "t": "trabalho diário com os boletos voando kkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "pelo menos alguém faz direitinho kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6524,9 +6526,6 @@
   }
  ],
  "aberturas_post": {
-  "17944115130395751": [
-   "justo o meio"
-  ],
   "17902917717397693": [
    "conjugacao raiz que",
    "capaz de resumir"
@@ -6661,6 +6660,9 @@
   ],
   "18367952398301954": [
    "trabalho diario com"
+  ],
+  "18133224982860999": [
+   "pelo menos alguem"
   ]
  },
  "shopee_checada": "2026-12-11|1",
