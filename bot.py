@@ -600,6 +600,9 @@ TEMAS_AUTONOMOS = [
     "lazer: jogo de futebol com os amigos",
     "celular: aplicativo que mais usa no dia",
     "compras: achado barato que valeu muito a pena",
+    "relacionamento: construir junto ou cada um por si",
+    "relacionamento: dividir a conta do primeiro encontro",
+    "relacionamento: o que faz a pessoa ficar de verdade",
 ]
 
 
@@ -642,8 +645,22 @@ GANCHOS_VENDA = {
         "DÚVIDA SINCERA: o que vocês fazem para o dia no trabalho render mais?",
         "DÚVIDA SINCERA: home office ou presencial, o que vocês preferem e por quê?",
     ],
+    # Teste 11/12/2026: em 10/12 o post de relacionamento serio fez 819 views e 25 respostas,
+    # contra 25-59 views dos posts de carro do mesmo dia (mediana da janela: 51,5).
+    # Pergunta de escolha entre dois lados, vida real, sem piada forcada. Medir em 2 dias:
+    # se o dia de relacionamento ficar abaixo da mediana dos outros temas, tirar do rodizio.
+    "relacionamento": [
+        "DÚVIDA SINCERA: ainda tem gente querendo construir uma vida junto, ou cada um só quer cuidar da própria?",
+        "DÚVIDA SINCERA: primeiro encontro, a conta chegou: divide meio a meio ou paga quem convidou?",
+        "DÚVIDA SINCERA: o que faz vocês ficarem de verdade com alguém: paz ou emoção?",
+        "DÚVIDA SINCERA: vocês preferem alguém que manda mensagem todo dia ou que aparece quando importa?",
+        "DÚVIDA SINCERA: morar junto cedo ajuda o casal ou estraga o que estava bom?",
+        "DÚVIDA SINCERA: vocês contariam quanto ganham para quem estão conhecendo, ou isso é assunto proibido?",
+    ],
 }
-TEMAS_ORDEM = ["carro", "dinheiro", "casa", "trabalho"]
+# relacionamento primeiro: com 5 temas, o rodizio por dia da semana cai nele ja no sabado 12/12,
+# dentro da janela de medicao de 2 dias.
+TEMAS_ORDEM = ["relacionamento", "carro", "dinheiro", "casa", "trabalho"]
 
 # Modelos de CTA do post de produto: o link fica no primeiro comentario, nao no post
 # (post com link rende menos no Threads). Frase clara, sem clickbait e sem urgencia falsa.
