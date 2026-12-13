@@ -27,10 +27,11 @@
    "14:36"
   ],
   "produtos_feitos": 1,
-  "respostas": 2,
+  "respostas": 4,
   "por_post": {
    "18124477363988086": 1,
-   "18118473989157880": 1
+   "18118473989157880": 2,
+   "17935876530163214": 1
   }
  },
  "posts": [
@@ -1183,8 +1184,6 @@
   }
  ],
  "respondidos": [
-  "17905866696656885",
-  "18112271921127830",
   "18122525134729087",
   "18208721530365203",
   "18105475363986532",
@@ -4182,7 +4181,9 @@
   "17879606781638281",
   "17962663668018028",
   "18118492310073553",
-  "18096346295216484"
+  "18096346295216484",
+  "17949060975380255",
+  "18116551085232744"
  ],
  "hashes": [
   "c53e95749c9dc998338133e73f94bc0e",
@@ -4801,20 +4802,12 @@
  "por_pessoa": {
   "_data": "2026-12-13",
   "07876964a0": 1,
-  "a00e15f630": 1
+  "a00e15f630": 1,
+  "9587d4288b": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-13",
  "ultimas_respostas": [
-  {
-   "t": "Nossa, coragem para enfrentar esse trilhão de botões kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "deixa eles se acharem importantes kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Torresmo de barriga, clássico, mas tem que ser bem crocante 😅",
    "p": "concorda",
@@ -4954,6 +4947,16 @@
    "t": "justo, aí nesse caso a desculpa é perfeita e imbatível kkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "investimento de longo prazo que traz paz depois, escolha certeira",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa tática é ótima pra evitar passar vergonha com quem a gente não lembra de onde conhece",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6591,11 +6594,6 @@
   }
  ],
  "aberturas_post": {
-  "17884507434553897": [
-   "shiryu adorei conta",
-   "verdade com uma",
-   "adorei nada como"
-  ],
   "17898355311528296": [
    "total o filtro",
    "sim a conversa"
@@ -6733,7 +6731,11 @@
    "regra de tres"
   ],
   "18118473989157880": [
-   "justo ai nesse"
+   "justo ai nesse",
+   "essa tatica e"
+  ],
+  "17935876530163214": [
+   "investimento de longo"
   ]
  },
  "shopee_checada": "2026-12-13|1",
