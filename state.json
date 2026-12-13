@@ -21,7 +21,8 @@
   ],
   "feitos": [
    "09:11",
-   "10:24"
+   "10:24",
+   "11:59"
   ],
   "produtos_feitos": 1,
   "respostas": 1,
@@ -30,24 +31,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17907846003674380",
-   "insp": "69d2f4ea0d",
-   "link": "",
-   "texto": "Tem um detalhe no churrasco que separa o churrasqueiro bom do esforçado e quase ninguém percebe. Ponto da carne ou sal grosso?",
-   "quando": "2026-12-08T13:37:08.776367-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 30,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   },
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00"
-  },
   {
    "id": "18127436452728960",
    "insp": "8875ec01b3",
@@ -1220,6 +1203,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra3x-m4urcba52h5a70",
     "campanha": ""
    }
+  },
+  {
+   "id": "17953182351365562",
+   "insp": "da8ab25023",
+   "link": "",
+   "texto": "Ir para a academia às 6 da manhã é o auge da disciplina ou só um jeito caro de sofrer mais cedo?",
+   "quando": "2026-12-13T12:07:15.890527-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4225,7 +4216,6 @@
   "18118492310073553"
  ],
  "hashes": [
-  "d4f50c6ace93b6b0291a77f441d13833",
   "83b3d8eef17f767e11b713a2d9b9cde1",
   "f53d02549694d6966cedab1ba315be84",
   "c53e95749c9dc998338133e73f94bc0e",
@@ -4424,7 +4414,8 @@
   "80e6f6255f263d2c1a9beff269da9f54",
   "906792a262d0be801d6a4b716023ef30",
   "f0fabe6a625dba72e5c592cad2d12e1a",
-  "4624f895bcf747b8b238bbe25901d561"
+  "4624f895bcf747b8b238bbe25901d561",
+  "7247d489c80063d81291d98a562c39af"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4475,7 +4466,6 @@
   "55ef5ab4ee": 1792683447.603377,
   "bcd56c55f6": 1792688850.6268787,
   "2b3a6a81d7": 1792701496.5239007,
-  "da8ab25023": 1792706895.8525548,
   "35da8217ed": 1792759082.5340042,
   "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
@@ -4835,7 +4825,8 @@
   "048fecc76e": 1797118659.629619,
   "e287619658": 1797124088.4682918,
   "30e1771c4d": 1797127686.6366374,
-  "574b51f445": 1797169077.8681645
+  "574b51f445": 1797169077.8681645,
+  "da8ab25023": 1797178092.2214246
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
