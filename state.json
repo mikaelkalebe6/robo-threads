@@ -23,7 +23,8 @@
    "09:11",
    "10:24",
    "11:59",
-   "12:52"
+   "12:52",
+   "14:36"
   ],
   "produtos_feitos": 1,
   "respostas": 2,
@@ -33,38 +34,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18073197422508642",
-   "insp": "prod_20999580796",
-   "link": "",
-   "texto": "#publi\nO celular soltando do painel no meio do trânsito é dose, né? 😂 Descobri esse suporte veicular com trava automática que segura o aparelho firme em qualquer buraco da rua. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-08T15:37:08.394225-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "20999580796",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "20999580796",
-    "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
-    "offerLink": "https://s.shopee.com.br/4fyOdXcUBr",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/4fyOdXcUBr",
-   "link_em": "2026-12-08T21:37:09.170725-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   }
-  },
   {
    "id": "18131165077860574",
    "insp": "143d9cb236",
@@ -1202,6 +1171,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: vocês já fingiram que não viram um conhecido na rua pra não ter que conversar?",
    "quando": "2026-12-13T13:07:10.825543-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17935876530163214",
+   "insp": "828a5aba09",
+   "link": "",
+   "texto": "SEJAM SINCEROS: qual foi a melhor decisão que vocês tomaram nos últimos 5 anos?",
+   "quando": "2026-12-13T14:37:08.300692-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
@@ -4208,7 +4185,6 @@
   "18096346295216484"
  ],
  "hashes": [
-  "f53d02549694d6966cedab1ba315be84",
   "c53e95749c9dc998338133e73f94bc0e",
   "04f8251d5a337188ba84a502a892d516",
   "9da7b0f4bb3af436edf1be7f1978901b",
@@ -4407,7 +4383,8 @@
   "f0fabe6a625dba72e5c592cad2d12e1a",
   "4624f895bcf747b8b238bbe25901d561",
   "7247d489c80063d81291d98a562c39af",
-  "dbb4033bb7d91ed40955c89cd479e8a1"
+  "dbb4033bb7d91ed40955c89cd479e8a1",
+  "e5ba65b2cfaad66b878ac1be4c5857cd"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4580,7 +4557,6 @@
   "db597fa355": 1794773294.2520335,
   "fb72b5075b": 1794782292.5138488,
   "3d5b6c562f": 1794784094.3589349,
-  "828a5aba09": 1794785891.6323524,
   "a0d83e5ad4": 1794791261.3017795,
   "bc64a2ff13": 1794793096.7968543,
   "d3233367fd": 1794848879.5093079,
@@ -4818,7 +4794,8 @@
   "30e1771c4d": 1797127686.6366374,
   "574b51f445": 1797169077.8681645,
   "da8ab25023": 1797178092.2214246,
-  "4fcfb095d4": 1797181697.8726513
+  "4fcfb095d4": 1797181697.8726513,
+  "828a5aba09": 1797187091.3735917
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
