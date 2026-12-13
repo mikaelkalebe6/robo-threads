@@ -20,33 +20,16 @@
    "20:31"
   ],
   "feitos": [
-   "09:11"
+   "09:11",
+   "10:24"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 1,
   "por_post": {
    "18124477363988086": 1
   }
  },
  "posts": [
-  {
-   "id": "18144572176724171",
-   "insp": "3ce988f7a6",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quem mais sente culpa de verdade quando finalmente consegue descansar no dia de folga e fica com a impressão de que está perdendo tempo?",
-   "quando": "2026-12-08T12:07:09.446359-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 39,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   },
-   "viral_chk": "2026-12-09T11:37:10.450554-04:00"
-  },
   {
    "id": "17907846003674380",
    "insp": "69d2f4ea0d",
@@ -1217,6 +1200,26 @@
    "texto": "DÚVIDA SINCERA: passei em matemática por pura caridade do professor e hoje só uso número pra calcular juros de cartão. O que da escola você realmente usa no dia a dia?",
    "quando": "2026-12-13T09:37:08.596531-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18001678395056641",
+   "insp": "prod_23998110265",
+   "link": "",
+   "texto": "#publi\nDÚVIDA SINCERA: quem aí também quase tem um mini infarto quando vai mudar de faixa e brota uma moto do nada no ponto cego?",
+   "quando": "2026-12-13T10:37:08.045080-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "estrategia": "produto_foto",
+   "formato": "postfoto",
+   "formato_link": "resp",
+   "produto": "23998110265",
+   "link_pendente": true,
+   "prod_dados": {
+    "itemId": "23998110265",
+    "nome": "1 Par de Espelho Retrovisor Carro Moto Convexo Fixo ou Móvel Auxiliar Externo Para Pontos Cegos 5cm Universal",
+    "offerLink": "https://s.shopee.com.br/AKcqAasNFc",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra3x-m4urcba52h5a70",
+    "campanha": ""
+   }
   }
  ],
  "respondidos": [
@@ -7021,7 +7024,8 @@
   "58204640867": "2026-12-12T07:07:09.094566-04:00",
   "18997733881": "2026-12-12T10:37:08.419484-04:00",
   "19798129678": "2026-12-12T14:37:15.623990-04:00",
-  "21397752178": "2026-12-13T07:07:11.584229-04:00"
+  "21397752178": "2026-12-13T07:07:11.584229-04:00",
+  "23998110265": "2026-12-13T10:37:08.045080-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
