@@ -28,10 +28,10 @@
    "16:14"
   ],
   "produtos_feitos": 2,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
    "18124477363988086": 1,
-   "18118473989157880": 2,
+   "18118473989157880": 3,
    "17935876530163214": 1
   }
  },
@@ -1181,7 +1181,6 @@
   }
  ],
  "respondidos": [
-  "18122525134729087",
   "18208721530365203",
   "18105475363986532",
   "18015007298971159",
@@ -4180,7 +4179,8 @@
   "18118492310073553",
   "18096346295216484",
   "17949060975380255",
-  "18116551085232744"
+  "18116551085232744",
+  "18499281571116197"
  ],
  "hashes": [
   "c53e95749c9dc998338133e73f94bc0e",
@@ -4801,15 +4801,11 @@
   "07876964a0": 1,
   "a00e15f630": 1,
   "9587d4288b": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-13",
  "ultimas_respostas": [
-  {
-   "t": "Torresmo de barriga, clássico, mas tem que ser bem crocante 😅",
-   "p": "concorda",
-   "r": "1"
-  },
   {
    "t": "Concordo, quem faz cedo não tem dor de cabeça depois 😄",
    "p": "concorda",
@@ -4954,6 +4950,11 @@
    "t": "essa tática é ótima pra evitar passar vergonha com quem a gente não lembra de onde conhece",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "olhar pro céu fingindo que avião e prioridade nacional e clássica kkkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6734,7 +6735,8 @@
   ],
   "18118473989157880": [
    "justo ai nesse",
-   "essa tatica e"
+   "essa tatica e",
+   "olhar pro ceu"
   ],
   "17935876530163214": [
    "investimento de longo"
