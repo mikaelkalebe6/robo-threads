@@ -26,9 +26,10 @@
    "12:52"
   ],
   "produtos_feitos": 1,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18124477363988086": 1
+   "18124477363988086": 1,
+   "18118473989157880": 1
   }
  },
  "posts": [
@@ -1205,7 +1206,6 @@
   }
  ],
  "respondidos": [
-  "18082432103520815",
   "17905866696656885",
   "18112271921127830",
   "18122525134729087",
@@ -4204,7 +4204,8 @@
   "18111871889523757",
   "17879606781638281",
   "17962663668018028",
-  "18118492310073553"
+  "18118492310073553",
+  "18096346295216484"
  ],
  "hashes": [
   "f53d02549694d6966cedab1ba315be84",
@@ -4822,15 +4823,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-13",
-  "07876964a0": 1
+  "07876964a0": 1,
+  "a00e15f630": 1
  },
  "reservas_checadas": "2026-12-13",
  "ultimas_respostas": [
-  {
-   "t": "duas inegociáveis? você tá tentando me complicar a vida kkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Nossa, coragem para enfrentar esse trilhão de botões kkkkk",
    "p": "concorda",
@@ -4975,6 +4972,11 @@
    "t": "regra de três ainda me salva nas contas do mercado kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "justo, aí nesse caso a desculpa é perfeita e imbatível kkkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6612,9 +6614,6 @@
   }
  ],
  "aberturas_post": {
-  "18116034338240305": [
-   "e parece que"
-  ],
   "17884507434553897": [
    "shiryu adorei conta",
    "verdade com uma",
@@ -6755,6 +6754,9 @@
   ],
   "18124477363988086": [
    "regra de tres"
+  ],
+  "18118473989157880": [
+   "justo ai nesse"
   ]
  },
  "shopee_checada": "2026-12-13|1",
