@@ -34,10 +34,11 @@
    "17:17",
    "18:17",
    "19:34",
-   "20:51"
+   "20:51",
+   "21:42"
   ],
   "produtos_feitos": 2,
-  "respostas": 25,
+  "respostas": 26,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
@@ -49,28 +50,11 @@
    "18177758320457157": 1,
    "18018923871003835": 1,
    "18665278126014395": 2,
-   "18417874663093945": 1
+   "18417874663093945": 1,
+   "17968328487251522": 1
   }
  },
  "posts": [
-  {
-   "id": "18582715711078548",
-   "insp": "70192e2aab",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês também insistem em comprar a ferramenta mais barata até que ela estrague no meio do trabalho e você tenha que gastar o dobro na certa?",
-   "quando": "2026-12-08T09:07:14.816318-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 37,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-12"
-   },
-   "viral_chk": "2026-12-09T09:07:10.213237-04:00"
-  },
   {
    "id": "18216091972370638",
    "insp": "fio_afiliado_22093160276",
@@ -1131,10 +1115,17 @@
    "texto": "DÚVIDA SINCERA: Pais e mães, em que momento exato vocês perceberam que viraram os próprios pais?",
    "quando": "2026-12-12T21:07:10.073477-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "17969989917250682",
+   "insp": "30e1771c4d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: se alguém te chamasse agora pra tomar um café e desabafar sobre trabalho, boletos e a vida, você aceitaria ou tá na fase de só querer se isolar?",
+   "quando": "2026-12-12T22:07:10.774150-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "18140483885200160",
   "17929842597421465",
   "18020975708730115",
   "18126421621922955",
@@ -4133,10 +4124,10 @@
   "17981449562936030",
   "17912550345597906",
   "18141110419804877",
-  "17994822333077830"
+  "17994822333077830",
+  "17983716536914801"
  ],
  "hashes": [
-  "41f5f889b8f496ec9985d7ec7f201918",
   "167a7c46a33962f6f00bd0e4283eadb3",
   "d4f50c6ace93b6b0291a77f441d13833",
   "83b3d8eef17f767e11b713a2d9b9cde1",
@@ -4335,7 +4326,8 @@
   "0fd4456ad662dd065360af6497f77009",
   "318ea373c8598856be3e464bbd10d3d3",
   "80e6f6255f263d2c1a9beff269da9f54",
-  "906792a262d0be801d6a4b716023ef30"
+  "906792a262d0be801d6a4b716023ef30",
+  "f0fabe6a625dba72e5c592cad2d12e1a"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4370,7 +4362,6 @@
   "c192019942": 1791943733.6456878,
   "89cdd01f02": 1792006647.4343123,
   "ee7378f2f0": 1792165044.1035805,
-  "30e1771c4d": 1792172245.717424,
   "993899e22c": 1792264088.3358436,
   "b8060c0c5a": 1792285646.3168828,
   "92d6999031": 1792330647.7168002,
@@ -4746,7 +4737,8 @@
   "5a57ea2b34": 1797111449.0840397,
   "5215f6a807": 1797115072.769954,
   "048fecc76e": 1797118659.629619,
-  "e287619658": 1797124088.4682918
+  "e287619658": 1797124088.4682918,
+  "30e1771c4d": 1797127686.6366374
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4771,15 +4763,11 @@
   "c238d9a142": 3,
   "ea6c78a723": 1,
   "001d783b7f": 1,
-  "44f4860f07": 1
+  "44f4860f07": 1,
+  "0af1701b18": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "essa clássica nunca decepciona na rodada",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "torresmo vale cada tapinha nas costas do cardiologista kkkkk",
    "p": "concorda",
@@ -4924,6 +4912,11 @@
    "t": "flexao as duas da manha e ótimo pra garantir o cancaco do dia seguinte kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "esse corte aí traz uma paz gigante pra rotina",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6546,18 +6539,6 @@
   }
  ],
  "aberturas_post": {
-  "17923915272461881": [
-   "esse preco ai",
-   "caramba o valor",
-   "valor bem mais",
-   "nossa aqui o",
-   "com a barba",
-   "bem mais em",
-   "caramba ta bem",
-   "nossa 40 pra",
-   "obrigada 25 reais",
-   "cinquentao ja comeca"
-  ],
   "17926844175452695": [
    "moto assim tem",
    "o carro virou"
@@ -6699,6 +6680,9 @@
   ],
   "18417874663093945": [
    "flexao as duas"
+  ],
+  "17968328487251522": [
+   "esse corte ai"
   ]
  },
  "shopee_checada": "2026-12-12|1",
