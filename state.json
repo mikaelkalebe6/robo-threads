@@ -26,7 +26,8 @@
    "12:52",
    "14:36",
    "16:14",
-   "18:12"
+   "18:12",
+   "19:25"
   ],
   "produtos_feitos": 2,
   "respostas": 6,
@@ -38,24 +39,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18005561942811457",
-   "insp": "b0cef3aaad",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: um ciuminho bem leve de vez em quando ainda é sinal de interesse ou só dor de cabeça desnecessária na rotina?",
-   "quando": "2026-12-08T19:07:08.578625-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 55,
-    "likes": 2,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   },
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
-  },
   {
    "id": "18083391704740668",
    "insp": "prod_22120264436",
@@ -1169,6 +1152,14 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: vocês topariam passar uma vergonha absurda na rua se soubessem que o dinheiro da renda extra vai cair certinho na conta?",
    "quando": "2026-12-13T18:37:09.590775-04:00",
+   "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18294003649289900",
+   "insp": "35da8217ed",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual é a primeira coisa que você procura quando vai stalkear o perfil de alguém antes do primeiro encontro?",
+   "quando": "2026-12-13T19:37:08.297044-04:00",
    "ia": "Gemini gemini-flash-latest"
   }
  ],
@@ -4175,7 +4166,6 @@
   "18189270844421570"
  ],
  "hashes": [
-  "04f8251d5a337188ba84a502a892d516",
   "9da7b0f4bb3af436edf1be7f1978901b",
   "00855c6e6e061267f3d06167b3e8eed6",
   "f289e6067bb964f00e56771c3903eb90",
@@ -4374,7 +4364,8 @@
   "7247d489c80063d81291d98a562c39af",
   "dbb4033bb7d91ed40955c89cd479e8a1",
   "e5ba65b2cfaad66b878ac1be4c5857cd",
-  "4594ae2ac4105c15dd42e395be286d85"
+  "4594ae2ac4105c15dd42e395be286d85",
+  "a6e39de047ce81acab85579749b9ac92"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4425,7 +4416,6 @@
   "55ef5ab4ee": 1792683447.603377,
   "bcd56c55f6": 1792688850.6268787,
   "2b3a6a81d7": 1792701496.5239007,
-  "35da8217ed": 1792759082.5340042,
   "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
   "876494bf5b": 1792789682.5346763,
@@ -4785,7 +4775,8 @@
   "da8ab25023": 1797178092.2214246,
   "4fcfb095d4": 1797181697.8726513,
   "828a5aba09": 1797187091.3735917,
-  "0c1b7902c1": 1797201465.8340507
+  "0c1b7902c1": 1797201465.8340507,
+  "35da8217ed": 1797205067.9286845
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
