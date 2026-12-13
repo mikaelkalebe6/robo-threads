@@ -23,8 +23,10 @@
    "09:11"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "18124477363988086": 1
+  }
  },
  "posts": [
   {
@@ -1218,7 +1220,6 @@
   }
  ],
  "respondidos": [
-  "18111855224617939",
   "18082432103520815",
   "17905866696656885",
   "18112271921127830",
@@ -4217,7 +4218,8 @@
   "17983716536914801",
   "18111871889523757",
   "17879606781638281",
-  "17962663668018028"
+  "17962663668018028",
+  "18118492310073553"
  ],
  "hashes": [
   "d4f50c6ace93b6b0291a77f441d13833",
@@ -4834,15 +4836,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-13"
+  "_data": "2026-12-13",
+  "07876964a0": 1
  },
  "reservas_checadas": "2026-12-13",
  "ultimas_respostas": [
-  {
-   "t": "com um torresmo desse tamanho o limão é obrigatório kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "duas inegociáveis? você tá tentando me complicar a vida kkkk",
    "p": "concorda",
@@ -4987,6 +4985,11 @@
    "t": "duas pessoas desabafando ao mesmo tempo economiza tempo e terapia",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "regra de três ainda me salva nas contas do mercado kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6624,11 +6627,6 @@
   }
  ],
  "aberturas_post": {
-  "18133745983881410": [
-   "entendi entao tem",
-   "matematica exata pra",
-   "nessa faixa ai"
-  ],
   "18116034338240305": [
    "e parece que"
   ],
@@ -6769,6 +6767,9 @@
    "ja e um",
    "ja traz o",
    "duas pessoas desabafando"
+  ],
+  "18124477363988086": [
+   "regra de tres"
   ]
  },
  "shopee_checada": "2026-12-13|1",
