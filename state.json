@@ -19,33 +19,14 @@
    "16:14",
    "20:31"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:11"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18216091972370638",
-   "insp": "fio_afiliado_22093160276",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual conta chega todo mês e ainda dói pagar?",
-   "quando": "2026-12-08T10:37:08.917796-04:00",
-   "ia": "fio_afiliado",
-   "estrategia": "fio",
-   "formato": "fio",
-   "produto": "22093160276",
-   "link_coment": "https://s.shopee.com.br/BVzHGbftU",
-   "metricas": {
-    "views": 29,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   }
-  },
   {
    "id": "18144572176724171",
    "insp": "3ce988f7a6",
@@ -1226,6 +1207,14 @@
     "shares": 0,
     "em": "2026-12-13"
    }
+  },
+  {
+   "id": "18124477363988086",
+   "insp": "574b51f445",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: passei em matemática por pura caridade do professor e hoje só uso número pra calcular juros de cartão. O que da escola você realmente usa no dia a dia?",
+   "quando": "2026-12-13T09:37:08.596531-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4231,7 +4220,6 @@
   "17962663668018028"
  ],
  "hashes": [
-  "167a7c46a33962f6f00bd0e4283eadb3",
   "d4f50c6ace93b6b0291a77f441d13833",
   "83b3d8eef17f767e11b713a2d9b9cde1",
   "f53d02549694d6966cedab1ba315be84",
@@ -4430,7 +4418,8 @@
   "318ea373c8598856be3e464bbd10d3d3",
   "80e6f6255f263d2c1a9beff269da9f54",
   "906792a262d0be801d6a4b716023ef30",
-  "f0fabe6a625dba72e5c592cad2d12e1a"
+  "f0fabe6a625dba72e5c592cad2d12e1a",
+  "4624f895bcf747b8b238bbe25901d561"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4686,7 +4675,6 @@
   "ef980ef49f": 1795810044.601295,
   "0046da4da8": 1795819088.1197355,
   "aa28edd6a1": 1795820886.6931822,
-  "574b51f445": 1795824497.6100063,
   "4af53e8178": 1795828042.2119846,
   "5d187cad11": 1795831696.6370752,
   "c5b66c6c5b": 1795833486.4361985,
@@ -4841,7 +4829,8 @@
   "5215f6a807": 1797115072.769954,
   "048fecc76e": 1797118659.629619,
   "e287619658": 1797124088.4682918,
-  "30e1771c4d": 1797127686.6366374
+  "30e1771c4d": 1797127686.6366374,
+  "574b51f445": 1797169077.8681645
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7201,7 +7190,7 @@
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
  },
  "tema_hoje": "carro",
- "tendencia_data": "2026-12-12",
+ "tendencia_data": "2026-12-13",
  "tendencia_texto": "",
  "fio_formato_idx": 2,
  "serie_fio": {
