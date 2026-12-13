@@ -54,6 +54,9 @@ PAUSADO = env("PAUSADO", "0") == "1"
 # Mudou uma regra do robo? Mude a Variable e, se for o novo normal, mude AQUI tambem.
 PADRAO = {
     "POSTS_MIN": "4", "POSTS_MAX": "8", "HORA_INICIO": "8", "HORA_FIM": "22", "INTERVALO_MINIMO_MIN": "40",
+    # Teto de posts no teste de frequencia (13/12/2026): mediana de 28 views em
+    # 13 posts no dia 12/12, terceira janela abaixo de 100. 0 desliga o teto.
+    "POSTS_TETO_TESTE": "6",
     "RESPOSTAS_POR_RODADA": "30", "RESPOSTAS_POR_DIA": "1000", "RESPOSTAS_POR_PESSOA": "10",
     # teto de respostas por post no dia (para um post viral nao comer o dia todo) e o piso de cada rodada
     "RESPOSTAS_POR_POST_DIA": "100", "RESPOSTAS_MIN_RODADA": "5",
@@ -147,6 +150,10 @@ def cfg(nome):
 
 MIN_POSTS = int(cfg("POSTS_MIN"))
 MAX_POSTS = int(cfg("POSTS_MAX"))
+_teto_teste = int(cfg("POSTS_TETO_TESTE"))
+if _teto_teste > 0:
+    MAX_POSTS = min(MAX_POSTS, _teto_teste)
+    MIN_POSTS = min(MIN_POSTS, MAX_POSTS)
 HORA_INI = int(cfg("HORA_INICIO"))
 HORA_FIM = int(cfg("HORA_FIM"))
 INTERVALO_MIN = int(cfg("INTERVALO_MINIMO_MIN"))
@@ -628,6 +635,11 @@ GANCHOS_VENDA = {
         "DÚVIDA SINCERA: a galera que guarda dinheiro todo mês investe em quê?",
         "DÚVIDA SINCERA: o que vocês cortariam primeiro se o mês apertar?",
         "DÚVIDA SINCERA: quanto vocês gastam com besteira sem perceber no mês?",
+        # Copiado em 13/12/2026 de @lucksamanda (154 seguidores, post de dinheiro
+        # com 518 curtidas e 273 comentarios): custo HOJE + pilha de numeros
+        # concretos + soma detalhada + indignacao que convida comentario.
+        "Morar sozinho HOJE: aluguel, condomínio, luz, internet e mercado somando tudo no papel. Quanto tá saindo o mês de vocês de verdade?",
+        "Ter carro HOJE: parcela, seguro, gasolina e manutenção somando tudo no papel. Quanto tá saindo o mês de vocês de verdade?",
     ],
     "casa": [
         "DÚVIDA SINCERA: o que na casa de vocês vive bagunçado e ninguém arruma?",
@@ -2205,33 +2217,37 @@ def _assunto_do_produto(prod):
     return None
 
 
-def _partes_por_formato(assunto, formato, continua_serie):
+def _partes_por_formato(assunto, formato, continua_serie, capitulo=1):
     """Monta as partes do fio no formato pedido, a partir dos beats do assunto.
     Rapido pega gancho, virada e produto como passo; medio soma espelho e erro;
     complexo usa todos os beats e fecha com loop (serie continua) ou pergunta.
-    Nenhuma parte tem link e nenhuma fala de link: o link vive na bio."""
+    Capitulo 2 em diante comeca na virada, sem repetir o gancho do capitulo 1
+    (em 12/12/2026 a serie de vedacao repetiu o mesmo texto as 10:37 e 14:37,
+    16 e 17 views). Nenhuma parte tem link e nenhuma fala de link."""
     beats = assunto["beats"]
-    if formato == "rapido":
+    if capitulo >= 2:
+        idxs = [4, 5, 6]
+    elif formato == "rapido":
         idxs = [0, 4, 6]
     elif formato == "medio":
         idxs = [0, 1, 2, 4, 6]
     else:
         idxs = [0, 1, 2, 3, 4, 5, 6]
     partes = [{"texto": beats[i], "midia": "produto" if i == 6 else "nenhuma", "link": False} for i in idxs]
-    if formato == "complexo":
+    if formato == "complexo" or capitulo >= 2:
         fecho = assunto["loop"] if continua_serie else assunto["pergunta"]
         partes.append({"texto": fecho, "midia": "nenhuma", "link": False})
     return partes
 
 
-def fio_afiliado_partes(prod, formato="medio", continua_serie=False):
+def fio_afiliado_partes(prod, formato="medio", continua_serie=False, capitulo=1):
     """Monta as partes do fio a partir do produto e do formato. Sem assunto
     claro para o produto, devolve None."""
     achado = _assunto_do_produto(prod)
     if not achado:
         return None
     _id, assunto = achado
-    return _partes_por_formato(assunto, formato, continua_serie)
+    return _partes_por_formato(assunto, formato, continua_serie, capitulo)
 
 
 def _serie_fio_ativa(s, agora):
@@ -2330,7 +2346,7 @@ def publicar_fio_afiliado(s, agora):
     s["fio_formato_idx"] = int(s.get("fio_formato_idx", 0)) + 1
     capitulo = (int(serie["capitulo"]) + 1) if continua else 1
     segue_serie = continua and capitulo < int(cfg("FIO_SERIE_MAX_CAP"))
-    partes = fio_afiliado_partes(prod, formato, segue_serie)
+    partes = fio_afiliado_partes(prod, formato, segue_serie, capitulo)
     if not partes:
         return None
     com_foto = random.random() < float(cfg("FIO_FOTO_CHANCE"))
