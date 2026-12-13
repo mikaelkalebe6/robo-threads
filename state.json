@@ -38,7 +38,7 @@
    "21:42"
   ],
   "produtos_feitos": 2,
-  "respostas": 26,
+  "respostas": 29,
   "por_post": {
    "17919022599663863": 7,
    "18021342380969024": 4,
@@ -51,7 +51,8 @@
    "18018923871003835": 1,
    "18665278126014395": 2,
    "18417874663093945": 1,
-   "17968328487251522": 1
+   "17968328487251522": 1,
+   "17969989917250682": 3
   }
  },
  "posts": [
@@ -1126,9 +1127,6 @@
   }
  ],
  "respondidos": [
-  "17929842597421465",
-  "18020975708730115",
-  "18126421621922955",
   "18111855224617939",
   "18082432103520815",
   "17905866696656885",
@@ -4125,7 +4123,10 @@
   "17912550345597906",
   "18141110419804877",
   "17994822333077830",
-  "17983716536914801"
+  "17983716536914801",
+  "18111871889523757",
+  "17879606781638281",
+  "17962663668018028"
  ],
  "hashes": [
   "167a7c46a33962f6f00bd0e4283eadb3",
@@ -4764,25 +4765,12 @@
   "ea6c78a723": 1,
   "001d783b7f": 1,
   "44f4860f07": 1,
-  "0af1701b18": 1
+  "0af1701b18": 2,
+  "69e076738e": 1,
+  "d8fe2d246f": 1
  },
  "reservas_checadas": "2026-12-12",
  "ultimas_respostas": [
-  {
-   "t": "torresmo vale cada tapinha nas costas do cardiologista kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "o motor foi de base junto com a carteira kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "com um bom limãozinho espremido fica perfeito",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "com um torresmo desse tamanho o limão é obrigatório kkkk",
    "p": "concorda",
@@ -4915,6 +4903,21 @@
   },
   {
    "t": "esse corte aí traz uma paz gigante pra rotina",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "já é um bom começo quando alguém topa dividir o peso",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "já traz o mapa então",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "duas pessoas desabafando ao mesmo tempo economiza tempo e terapia",
    "p": "concorda",
    "r": 0
   }
@@ -6539,10 +6542,6 @@
   }
  ],
  "aberturas_post": {
-  "17926844175452695": [
-   "moto assim tem",
-   "o carro virou"
-  ],
   "18133745983881410": [
    "entendi entao tem",
    "matematica exata pra",
@@ -6683,6 +6682,11 @@
   ],
   "17968328487251522": [
    "esse corte ai"
+  ],
+  "17969989917250682": [
+   "ja e um",
+   "ja traz o",
+   "duas pessoas desabafando"
   ]
  },
  "shopee_checada": "2026-12-12|1",
