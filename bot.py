@@ -677,6 +677,11 @@ GANCHOS_VENDA = {
         "Confesso: procurar alguém pra construir uma vida junto virou missão impossível. A gente diz que quer paz, mas na hora de escolher vai pelo que aparece primeiro. Sou só eu que penso assim?",
         "Confesso: cansei de ser julgada pela capa antes de alguém conhecer quem eu sou de verdade. Depois reclamam que não acham ninguém sério. Vocês também sentem isso?",
         "Confesso: tenho muito carinho pra oferecer e mesmo assim fico esquecida, enquanto quem não quer nada sério vive cercado de gente. Onde a gente está errando na escolha?",
+        # Copiado em 13/12/2026 de @luriantamara (569 seguidores, relato de date
+        # com 164 curtidas e 14 comentarios no feed do Threads): relato curto e
+        # confessional + sinal ignorado + reviravolta + pergunta de identificacao.
+        "Confesso: o sinal estava na cara e eu fingi que não vi. Ele só aparecia na hora que convinha e sumia no resto do dia. Qual sinal vocês ignoraram e depois se arrependeram?",
+        "Confesso: a gente percebe a mentira no detalhe, mas prefere acreditar na versão bonita. Depois a verdade aparece e dói o dobro. Vocês já passaram por isso?",
     ],
 }
 # relacionamento primeiro: com 5 temas, o rodizio por dia da semana cai nele ja no sabado 12/12,
