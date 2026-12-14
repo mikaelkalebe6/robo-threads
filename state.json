@@ -19,7 +19,8 @@
    "09:19",
    "12:34",
    "15:06",
-   "18:33"
+   "18:33",
+   "19:21"
   ],
   "produtos_feitos": 2,
   "respostas": 13,
@@ -33,29 +34,6 @@
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18116034338240305",
-   "insp": "e287619658",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: em que momento exato vocês perceberam que viraram os próprios pais?",
-   "quando": "2026-12-09T11:37:10.450554-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00",
-   "link_coment": "https://s.shopee.com.br/9AQpahH3Da",
-   "meme_comentado": true,
-   "meme_views": 151,
-   "formato_link": "coment",
-   "produto": "22494400811",
-   "metricas": {
-    "views": 161,
-    "likes": 3,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   }
-  },
   {
    "id": "17884507434553897",
    "insp": "feb6e197f0",
@@ -1145,7 +1123,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T19:07:09.379291-04:00"
+   "viral_chk": "2026-12-14T19:37:11.928582-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1154,7 +1132,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T19:07:09.379291-04:00"
+   "viral_chk": "2026-12-14T19:37:11.928582-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1190,7 +1168,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T19:07:09.379291-04:00"
+   "viral_chk": "2026-12-14T19:37:11.928582-04:00"
   },
   {
    "id": "18504270043110993",
@@ -1217,6 +1195,15 @@
     "campanha": "",
     "modo": "tema"
    }
+  },
+  {
+   "id": "18120576962600220",
+   "insp": "5d46bb3702",
+   "link": "",
+   "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
+   "quando": "2026-12-14T19:37:11.928582-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-14T19:37:11.928582-04:00"
   }
  ],
  "respondidos": [
@@ -4222,7 +4209,6 @@
   "18121845215082797"
  ],
  "hashes": [
-  "84bd0c3f39a47a1d3afd0ebb62024a62",
   "1fd82e733508212dbd7ab8348757b6ee",
   "705e2a46bc6da34e0bc619444ff8e2f9",
   "67b4d18488a6ecd09c5147350487bed3",
@@ -4421,7 +4407,8 @@
   "a6e39de047ce81acab85579749b9ac92",
   "4287bec85214d579e02bf26b6275bb39",
   "203b87707c9a7d1b156a286d519735ba",
-  "0febab464ef5a579c135c2d90da1fe52"
+  "0febab464ef5a579c135c2d90da1fe52",
+  "8369760be987b33d59bdb88ed3d2506a"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4436,7 +4423,6 @@
   "d26d8b821e": 1791032846.9219635,
   "9c1e78bb9a": 1791038248.3376563,
   "4e6f1fb18b": 1791122845.40371,
-  "5d46bb3702": 1791131871.1175742,
   "7e797582de": 1791216456.696685,
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
@@ -4832,7 +4818,8 @@
   "35da8217ed": 1797205067.9286845,
   "a5b40d343a": 1797212273.1303487,
   "6868d7247a": 1797255494.8948734,
-  "23a8ecfd7a": 1797275299.7197683
+  "23a8ecfd7a": 1797275299.7197683,
+  "5d46bb3702": 1797291450.4151537
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
