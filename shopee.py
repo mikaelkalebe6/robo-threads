@@ -244,13 +244,15 @@ def escolher_produtos(s, cfg, log, hoje):
     import datetime as dt
 
     ativas, marca = campanhas_arquivo()
-    if s.get("shopee_produtos_data") == hoje and s.get("shopee_campanhas_marca", "") == marca:
+    # Cache vazio NAO vale como busca do dia (14/12/2026: a busca da manha falhou, gravou
+    # lista vazia com a data de hoje e o robo ficou o dia inteiro sem produto). Vazio = refaz.
+    if s.get("shopee_produtos") and s.get("shopee_produtos_data") == hoje \
+            and s.get("shopee_campanhas_marca", "") == marca:
         return s.get("shopee_produtos") or []
     s["shopee_campanhas_marca"] = marca  # campanha nova do Claude no meio do dia: refaz a busca
 
     if not configurada():
-        s["shopee_produtos"] = []
-        return []
+        return s.get("shopee_produtos") or []
 
     try:
         palavras_raw = cfg("SHOPEE_PALAVRAS")
@@ -350,13 +352,21 @@ def escolher_produtos(s, cfg, log, hoje):
             x["nota_rank"] = round(x["preco"] * x["comissao"] * math.log10(x["vendas"] + 1)
                                    * x.get("peso_campanha", 1.0) * (1 + min(x.get("desconto", 0), 60) / 200), 3)
         lista.sort(key=lambda x: x["nota_rank"], reverse=True)
-        s["shopee_produtos"] = lista
-        s["shopee_produtos_data"] = hoje
+        if lista:
+            s["shopee_produtos"] = lista
+            s["shopee_produtos_data"] = hoje
+        else:
+            # Busca que volta vazia (Shopee fora, falha no meio) nao grava a data:
+            # a proxima rodada tenta de novo em vez de passar o dia sem produto.
+            log("Shopee: busca de produtos voltou vazia; nao gravo o cache, tento na proxima rodada.")
+            s["shopee_produtos"] = []
+            s["shopee_produtos_data"] = ""
         return lista
     except Exception as e:
         log("Shopee erro em escolher_produtos:", str(e)[:150])
         s["shopee_produtos"] = s.get("shopee_produtos") or []
-        s["shopee_produtos_data"] = hoje
+        if not s["shopee_produtos"]:
+            s["shopee_produtos_data"] = ""  # sem cache bom, a proxima rodada refaz a busca
         return s["shopee_produtos"]
 
 

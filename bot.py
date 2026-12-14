@@ -350,6 +350,37 @@ def ler_planilha():
     return itens
 
 
+def ler_videos_repo():
+    """Fila de videos do proprio repo: videos/fila/*.json com video|foto|link|descricao|ativo.
+    A rotina diaria sobe o video do dia aqui (mp4 e frame em link publico), sem depender da
+    planilha (o ID dela so existe na Variable do GitHub) e sem cartao de aprovacao.
+    Vem ANTES da aba da planilha: o video do dia tem prioridade no horario de produto."""
+    itens = []
+    pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos", "fila")
+    try:
+        nomes = sorted(os.listdir(pasta))
+    except Exception:
+        return itens
+    for nome in nomes:
+        if not nome.endswith(".json"):
+            continue
+        try:
+            with open(os.path.join(pasta, nome), encoding="utf-8") as f:
+                d = json.load(f)
+        except Exception:
+            continue
+        if str(d.get("ativo", "sim")).strip().lower() in ("nao", "n", "0", "off", "false", "falso", "no"):
+            continue
+        video = str(d.get("video") or "").strip()
+        link = str(d.get("link") or "").strip()
+        if not video or not eh_video(video):
+            continue
+        itens.append({"id": hashlib.md5((video + link).encode()).hexdigest()[:10], "video": video,
+                      "foto": str(d.get("foto") or "").strip(), "link": link,
+                      "descricao": str(d.get("descricao") or "")})
+    return itens
+
+
 def ler_videos():
     """Aba 'videos' da planilha dos ganchos: video | foto | link | descricao | ativo.
     ENTRADA DO VIDEO (formato que vende, 13/12/2026): a rotina diaria gera o video fora do robo
@@ -1560,7 +1591,7 @@ Vai sair um video no perfil. {'O frame do video vai junto. ' if img else ''}O qu
 1) Diga se o video e MEME/viral aleatorio (humor, situacao engracada) ou se mostra um PRODUTO em uso.
 2) Escreva o texto do post:
 - se for MEME: uma legenda curta reagindo ao video como gente comum compartilhando algo engracado, sem vender nada;
-- se for PRODUTO: formato achadinho: o perrengue que ele resolve com humor leve, "descobri esse..." contando como quem mostra para um amigo, e "olha como funciona 👀" ou uma pergunta curta.
+- se for PRODUTO: formato achadinho copiado de @andre_wester1 (43,4 mil seguidores; post de produto em video com 30 curtidas, 12 comentarios e 29 compartilhamentos, lido em 14/12/2026): primeira linha com CTA de palavra-chave ("comenta QUERO que eu te conto") e retencao ("o do final e o melhor" ou "espera o final"), depois o perrengue que ele resolve com humor leve, "descobri esse..." contando como quem mostra para um amigo. Sem link no texto: quem comentar QUERO recebe o link na resposta.
 Ate 3 linhas, no maximo 2 emojis, sem link, sem preco, sem hashtag, sem marca, sem travessao.
 3) Diga o termo de busca (2 a 4 palavras, sem marca) de um produto da Shopee que esse publico compraria e que combina de forma natural com o video (o proprio produto, se aparecer).
 Responda so em JSON: {{"meme": true ou false, "texto": "o post", "busca": "termo"}}"""
@@ -1710,7 +1741,7 @@ def postar_video_app(s, p, h, agora):
     O link (sempre do dono, gerado pela API) entra depois pela tarefa_link_achadinho. Meme sem produto sai como meme
     (a estrategia 1 pode por o link se viralizar). Cada video sai 1 vez. Devolve True se publicou."""
     usados = s.setdefault("videos_usados", {})
-    fila = [v for v in ler_videos() if _video_livre(usados.get(v["id"]))]
+    fila = [v for v in ler_videos_repo() + ler_videos() if _video_livre(usados.get(v["id"]))]
     if not fila:
         return False
     v = fila[0]
