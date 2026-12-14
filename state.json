@@ -15,33 +15,19 @@
    "18:33",
    "21:00"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:19"
+  ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 4,
   "por_post": {
    "18121793719811368": 1,
-   "17953182351365562": 1
-  }
+   "17953182351365562": 2,
+   "18118473989157880": 1
+  },
+  "escondidos": 1
  },
  "posts": [
-  {
-   "id": "17926844175452695",
-   "insp": "e849a7e6a9",
-   "link": "",
-   "texto": "Meu primeiro carro tinha mais fita isolante do que peça original, mas eu era a pessoa mais feliz da rua. Qual foi a maior gambiarra que você já teve que fazer no seu?",
-   "quando": "2026-12-08T21:37:09.170725-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 71,
-    "likes": 0,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   },
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00"
-  },
   {
    "id": "18144497344742096",
    "insp": "9baa29373a",
@@ -1212,12 +1198,17 @@
     "shares": 0,
     "em": "2026-12-14"
    }
+  },
+  {
+   "id": "18125871721987493",
+   "insp": "6868d7247a",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
+   "quando": "2026-12-14T09:37:10.215798-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18129805462818688",
-  "17915883402530319",
-  "18101235986626511",
   "18020141024728439",
   "18132285214750258",
   "18069698723783550",
@@ -4214,10 +4205,12 @@
   "18189270844421570",
   "18095929064519139",
   "18147295141620297",
-  "17920816605556067"
+  "17920816605556067",
+  "18031366907705718",
+  "18107899628673692",
+  "17902926123399104"
  ],
  "hashes": [
-  "00855c6e6e061267f3d06167b3e8eed6",
   "f289e6067bb964f00e56771c3903eb90",
   "84bd0c3f39a47a1d3afd0ebb62024a62",
   "1fd82e733508212dbd7ab8348757b6ee",
@@ -4416,7 +4409,8 @@
   "e5ba65b2cfaad66b878ac1be4c5857cd",
   "4594ae2ac4105c15dd42e395be286d85",
   "a6e39de047ce81acab85579749b9ac92",
-  "4287bec85214d579e02bf26b6275bb39"
+  "4287bec85214d579e02bf26b6275bb39",
+  "203b87707c9a7d1b156a286d519735ba"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4515,7 +4509,6 @@
   "a632d06d14": 1793921891.1655107,
   "7aa473ea47": 1793927284.681846,
   "1414707c5c": 1793970458.87282,
-  "6868d7247a": 1793972287.1141653,
   "2ff9f40b12": 1793983094.37553,
   "74e3ec90e5": 1793990289.2466378,
   "7245fe690e": 1793993847.487118,
@@ -4827,26 +4820,19 @@
   "828a5aba09": 1797187091.3735917,
   "0c1b7902c1": 1797201465.8340507,
   "35da8217ed": 1797205067.9286845,
-  "a5b40d343a": 1797212273.1303487
+  "a5b40d343a": 1797212273.1303487,
+  "6868d7247a": 1797255494.8948734
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-14",
   "a00472984c": 1,
-  "f494fc0398": 1
+  "f494fc0398": 1,
+  "f5b262368e": 1,
+  "cc5958b716": 1
  },
  "reservas_checadas": "2026-12-14",
  "ultimas_respostas": [
-  {
-   "t": "sorte que a tecnologia trabalha por você pq se dependesse de mim tava rodando com graxa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "com um limãozinho do lado fica difícil resistir",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "desse jeito o carro nem lembra mais o cheiro de óleo velho",
    "p": "concorda",
@@ -4986,6 +4972,16 @@
    "t": "as duas opções doem igualzinho kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "mudou de caixa e evitou foi uma dor de cabeça gratuita kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "pura loucura e um teste de sobrevivencia logo cedo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6766,7 +6762,8 @@
   "18118473989157880": [
    "justo ai nesse",
    "essa tatica e",
-   "olhar pro ceu"
+   "olhar pro ceu",
+   "mudou de caixa"
   ],
   "17935876530163214": [
    "investimento de longo"
@@ -6779,7 +6776,8 @@
    "justo o boleto"
   ],
   "17953182351365562": [
-   "as duas opcoes"
+   "as duas opcoes",
+   "pura loucura e"
   ]
  },
  "shopee_checada": "2026-12-14|1",
