@@ -17,36 +17,20 @@
   ],
   "feitos": [
    "09:19",
-   "12:34"
+   "12:34",
+   "15:06"
   ],
   "produtos_feitos": 1,
-  "respostas": 5,
+  "respostas": 8,
   "por_post": {
-   "18121793719811368": 2,
+   "18121793719811368": 4,
    "17953182351365562": 2,
-   "18118473989157880": 1
+   "18118473989157880": 1,
+   "18080769413760226": 1
   },
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18133745983881410",
-   "insp": "2832d4baf6",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês dormem quantas horas por noite de verdade?",
-   "quando": "2026-12-09T09:37:08.633670-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00",
-   "metricas": {
-    "views": 86,
-    "likes": 1,
-    "replies": 9,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   }
-  },
   {
    "id": "18082059539445400",
    "insp": "prod_23598083863",
@@ -1118,7 +1102,12 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T14:37:10.366464-04:00"
+   "viral_chk": "2026-12-14T15:07:12.470415-04:00",
+   "link_coment": "https://s.shopee.com.br/4LLi8pWZpl",
+   "meme_comentado": true,
+   "meme_views": 152,
+   "formato_link": "coment",
+   "produto": "58270300105"
   },
   {
    "id": "18294003649289900",
@@ -1136,7 +1125,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T14:37:10.366464-04:00"
+   "viral_chk": "2026-12-14T15:07:12.470415-04:00"
   },
   {
    "id": "18215106253365073",
@@ -1186,7 +1175,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T14:37:10.366464-04:00"
+   "viral_chk": "2026-12-14T15:07:12.470415-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1195,7 +1184,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T14:37:10.366464-04:00"
+   "viral_chk": "2026-12-14T15:07:12.470415-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1223,12 +1212,18 @@
     "modo": "mesmo"
    },
    "apagado": true
+  },
+  {
+   "id": "17982995019151771",
+   "insp": "23a8ecfd7a",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
+   "quando": "2026-12-14T15:07:12.470415-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-14T15:07:12.470415-04:00"
   }
  ],
  "respondidos": [
-  "18132285214750258",
-  "18069698723783550",
-  "18118748972284054",
   "18117361460087155",
   "17958111150250882",
   "18107012225253447",
@@ -4225,10 +4220,12 @@
   "18031366907705718",
   "18107899628673692",
   "17902926123399104",
-  "18116818802357922"
+  "18116818802357922",
+  "17947369164097853",
+  "17915192061307908",
+  "17938382394422916"
  ],
  "hashes": [
-  "f289e6067bb964f00e56771c3903eb90",
   "84bd0c3f39a47a1d3afd0ebb62024a62",
   "1fd82e733508212dbd7ab8348757b6ee",
   "705e2a46bc6da34e0bc619444ff8e2f9",
@@ -4427,7 +4424,8 @@
   "4594ae2ac4105c15dd42e395be286d85",
   "a6e39de047ce81acab85579749b9ac92",
   "4287bec85214d579e02bf26b6275bb39",
-  "203b87707c9a7d1b156a286d519735ba"
+  "203b87707c9a7d1b156a286d519735ba",
+  "0febab464ef5a579c135c2d90da1fe52"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4659,7 +4657,6 @@
   "7d0b87a61f": 1795642647.4314444,
   "58ac2ae535": 1795653446.1286354,
   "7e236666a4": 1795657100.1514072,
-  "23a8ecfd7a": 1795703858.524616,
   "fc172f6e0c": 1795711055.7449536,
   "5efa674a14": 1795718254.0002115,
   "dd26d54eba": 1795720056.2372952,
@@ -4838,7 +4835,8 @@
   "0c1b7902c1": 1797201465.8340507,
   "35da8217ed": 1797205067.9286845,
   "a5b40d343a": 1797212273.1303487,
-  "6868d7247a": 1797255494.8948734
+  "6868d7247a": 1797255494.8948734,
+  "23a8ecfd7a": 1797275299.7197683
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4847,25 +4845,13 @@
   "f494fc0398": 1,
   "f5b262368e": 1,
   "cc5958b716": 1,
-  "488199d0c0": 1
+  "488199d0c0": 1,
+  "82d60b25b2": 1,
+  "cc406a8e47": 1,
+  "73f585b224": 1
  },
  "reservas_checadas": "2026-12-14",
  "ultimas_respostas": [
-  {
-   "t": "excelente escolha, esse aí salva qualquer tarde de conversa",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa é para quem tem o estômago forte mesmo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa combinação aí não tem erro, vinagrete geladinho faz toda diferença",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "força, dias difíceis pesam demais",
    "p": "neutra",
@@ -5000,6 +4986,21 @@
    "t": "primeiro a gente aceita e depois pergunta o que é kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "kkk verdade, nada como uma coquinha gelada pra curar tudo 😅",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "então vc já tá lucrando, né kkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Segue o link da vaga, boa sorte 😊",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5887,6 +5888,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-13T22:37:12.771599-04:00"
+  },
+  "18051214331826588": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-14T15:07:12.470415-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6652,10 +6658,6 @@
   }
  ],
  "aberturas_post": {
-  "18117411923165452": [
-   "verdade a pessoa",
-   "dez minutos ainda"
-  ],
   "17916723105571468": [
    "correr no interior",
    "verdade montar um"
@@ -6792,11 +6794,16 @@
   "18121793719811368": [
    "pelo menos a",
    "justo o boleto",
-   "primeiro a gente"
+   "primeiro a gente",
+   "entao vc ja",
+   "segue o link"
   ],
   "17953182351365562": [
    "as duas opcoes",
    "pura loucura e"
+  ],
+  "18080769413760226": [
+   "verdade nada como"
   ]
  },
  "shopee_checada": "2026-12-14|1",
@@ -7319,7 +7326,8 @@
   "18997733881": "2026-12-12T10:37:08.419484-04:00",
   "19798129678": "2026-12-12T14:37:15.623990-04:00",
   "21397752178": "2026-12-13T07:07:11.584229-04:00",
-  "23998110265": "2026-12-13T16:37:08.421921-04:00"
+  "23998110265": "2026-12-13T16:37:08.421921-04:00",
+  "58270300105": "2026-12-14T15:07:12.470415-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7329,7 +7337,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-14",
-  "qtd": 0
+  "qtd": 1
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7505,6 +7513,7 @@
   ]
  },
  "shopee_familias_usadas": {
-  "revitalizador": "2026-12-13T22:37:12.771599-04:00"
+  "revitalizador": "2026-12-13T22:37:12.771599-04:00",
+  "fones": "2026-12-14T15:07:12.470415-04:00"
  }
 }
