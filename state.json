@@ -32,12 +32,13 @@
    "21:28"
   ],
   "produtos_feitos": 3,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "18124477363988086": 1,
    "18118473989157880": 3,
    "17935876530163214": 1,
-   "17957118084342609": 1
+   "17957118084342609": 1,
+   "18121793719811368": 1
   }
  },
  "posts": [
@@ -1142,7 +1143,6 @@
   }
  ],
  "respondidos": [
-  "18105475363986532",
   "18015007298971159",
   "18104597357210370",
   "18129805462818688",
@@ -4141,7 +4141,8 @@
   "17949060975380255",
   "18116551085232744",
   "18499281571116197",
-  "18189270844421570"
+  "18189270844421570",
+  "18095929064519139"
  ],
  "hashes": [
   "00855c6e6e061267f3d06167b3e8eed6",
@@ -4763,15 +4764,11 @@
   "a00e15f630": 1,
   "9587d4288b": 1,
   "5a4f6559c6": 2,
-  "c238d9a142": 1
+  "c238d9a142": 1,
+  "8c27adb412": 1
  },
  "reservas_checadas": "2026-12-13",
  "ultimas_respostas": [
-  {
-   "t": "carne de sol com mandioca frita já entrou na minha lista",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "verdade, o barato sai caro e o prejuízo assusta",
    "p": "concorda",
@@ -4916,6 +4913,11 @@
    "t": "essa tecnologia salva vidas nesses dias de forno",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "pelo menos a honestidade vem acompanhada de coragem kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6563,10 +6565,6 @@
   }
  ],
  "aberturas_post": {
-  "17914241634657464": [
-   "trilha sonora de",
-   "caramba com 8"
-  ],
   "17970028599238312": [
    "estrategia radical mas"
   ],
@@ -6705,6 +6703,9 @@
   ],
   "17957118084342609": [
    "essa tecnologia salva"
+  ],
+  "18121793719811368": [
+   "pelo menos a"
   ]
  },
  "shopee_checada": "2026-12-13|1",
