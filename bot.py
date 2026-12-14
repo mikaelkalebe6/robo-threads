@@ -94,12 +94,15 @@ PADRAO = {
     # busca por tema (video do app e post viral): se nada passar nos filtros normais, tenta estes (nota, vendas, preco)
     "SHOPEE_TEMA_RELAXADO": "4.5,30,150",
     "PRODUTO_POR_DIA": "3",
+    # 1 = horario de produto so sai com video viral pronto na fila; sem video, segura o horario
+    # (ordem do dono 14/12/2026: nada de foto de catalogo). 0 = sorteio antigo de estrategias.
+    "PRODUTO_SO_VIDEO": "1",
     # sorteio da estrategia em cada horario de produto (pesos iguais ate 23/10; nao ajustar sozinho)
     "PESOS_ESTRATEGIA": "anuncio_stitch:1,fio:1,produto_foto:1",
     # post de produto no formato achadinho (briefing 11/10, referencia @izarovaris): post de descoberta SEM link;
     # o link entra depois numa resposta propria (frase curta + link, com #publi na frente, sem foto) quando o post passar de
     # ACHADINHO_VIEWS_LINK views ou, se nao passar, depois de ACHADINHO_LINK_HORAS horas
-    "ACHADINHO_VIEWS_LINK": "150", "ACHADINHO_LINK_HORAS": "18",
+    "ACHADINHO_VIEWS_LINK": "150", "ACHADINHO_LINK_HORAS": "24",
     # aba da planilha dos ganchos com os videos que o Kalebe sobe pelo app (tem prioridade no horario de produto com foto)
     "VIDEOS_ABA": "videos",
     # post viral sem produto que combine: chance de ir mesmo assim com um produto bom do dia (Kalebe 11/10: 50/50)
@@ -125,7 +128,7 @@ PADRAO = {
     "MODO_AFILIADO": "1",
     # CTA do produto: no maximo quantas horas esperar para o link sair depois do post de produto.
     # O link sai antes se alguem pedir nos comentarios ou se o post passar de ACHADINHO_VIEWS_LINK views.
-    "CTA_LINK_HORAS": "2",
+    "CTA_LINK_HORAS": "24",
     # Hashtag no Threads: no maximo quantas por post, sempre no fim, nunca no gancho.
     # Pesquisa 2026: o Threads aceita 1 tag de topico por post e hashtag nao aumenta o alcance sozinha.
     "HASHTAG_MAX": "1",
@@ -2712,11 +2715,21 @@ def postar_produto(s, p, h, agora):
     # proprio video ao lado (carrossel), texto sem publi e sem link; o link entra ~2h depois como
     # resposta (tarefa_link_achadinho, CTA_LINK_HORAS). Havendo video na fila, ele tem prioridade
     # sobre anuncio_stitch/fio/produto_foto. Sem video na fila, segue o sorteio normal.
+    # Ordem do dono 14/12/2026: horario de produto e SEMPRE video viral (cacado no Threads/
+    # Instagram/Facebook ou gerado) + foto de frame ao lado; link so depois de viralizar
+    # (ACHADINHO_VIEWS_LINK views ou pedido nos comentarios; teto ACHADINHO_LINK_HORAS).
+    # Sem video pronto e conferido na fila, o horario e SEGURADO: nada de foto de catalogo,
+    # stitch ou fio de produto ocupando o horario.
     try:
         if postar_video_app(s, p, h, agora):
             return True
     except Exception as e:
-        log("Video do app falhou (segue para as outras estrategias):", str(e)[:150])
+        log("Video do app falhou:", str(e)[:150])
+    if cfg("PRODUTO_SO_VIDEO") == "1":
+        log(f"Horario de produto {h} segurado: sem video viral pronto na fila (nada de catalogo).")
+        p["feitos"].append(h)
+        salvar_estado(s)
+        return True
     sorteada = sortear_estrategia()
     ordem = [sorteada] + [e for e in ("anuncio_stitch", "fio", "produto_foto") if e != sorteada]
     log(f"Horario de produto {h}: estrategia sorteada {sorteada}")
