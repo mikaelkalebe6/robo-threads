@@ -28,7 +28,8 @@
    "16:14",
    "18:12",
    "19:25",
-   "20:31"
+   "20:31",
+   "21:28"
   ],
   "produtos_feitos": 3,
   "respostas": 6,
@@ -40,29 +41,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17923915272461881",
-   "insp": "603114869d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: Quanto custa um corte de cabelo na sua cidade? Aqui eu levei um susto.",
-   "quando": "2026-12-08T21:07:09.610016-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 244,
-    "likes": 5,
-    "replies": 24,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-13"
-   },
-   "viral_chk": "2026-12-09T07:07:10.087234-04:00",
-   "link_coment": "https://s.shopee.com.br/7KzBPMAR4k",
-   "meme_comentado": true,
-   "meme_views": 173,
-   "formato_link": "coment",
-   "produto": "42515045410"
-  },
   {
    "id": "17926844175452695",
    "insp": "e849a7e6a9",
@@ -1150,6 +1128,14 @@
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
     "campanha": ""
    }
+  },
+  {
+   "id": "18080769413760226",
+   "insp": "a5b40d343a",
+   "link": "",
+   "texto": "Quem mais tem mãe que jura que chá resolve absolutamente tudo, de cansaço do trabalho a coração partido? Qual é o remédio universal da sua?",
+   "quando": "2026-12-13T21:37:10.986582-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4155,7 +4141,6 @@
   "18189270844421570"
  ],
  "hashes": [
-  "9da7b0f4bb3af436edf1be7f1978901b",
   "00855c6e6e061267f3d06167b3e8eed6",
   "f289e6067bb964f00e56771c3903eb90",
   "84bd0c3f39a47a1d3afd0ebb62024a62",
@@ -4354,7 +4339,8 @@
   "dbb4033bb7d91ed40955c89cd479e8a1",
   "e5ba65b2cfaad66b878ac1be4c5857cd",
   "4594ae2ac4105c15dd42e395be286d85",
-  "a6e39de047ce81acab85579749b9ac92"
+  "a6e39de047ce81acab85579749b9ac92",
+  "4287bec85214d579e02bf26b6275bb39"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4381,7 +4367,6 @@
   "fbda80f1b4": 1791562061.4896867,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
-  "a5b40d343a": 1791673648.3117123,
   "ff36dce57b": 1791812301.1103742,
   "834ef38ad5": 1791839248.1884155,
   "c256239fef": 1791853676.4890728,
@@ -4765,7 +4750,8 @@
   "4fcfb095d4": 1797181697.8726513,
   "828a5aba09": 1797187091.3735917,
   "0c1b7902c1": 1797201465.8340507,
-  "35da8217ed": 1797205067.9286845
+  "35da8217ed": 1797205067.9286845,
+  "a5b40d343a": 1797212273.1303487
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
