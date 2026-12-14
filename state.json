@@ -19,9 +19,9 @@
    "09:19"
   ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
-   "18121793719811368": 1,
+   "18121793719811368": 2,
    "17953182351365562": 2,
    "18118473989157880": 1
   },
@@ -1209,7 +1209,6 @@
   }
  ],
  "respondidos": [
-  "18020141024728439",
   "18132285214750258",
   "18069698723783550",
   "18118748972284054",
@@ -4208,7 +4207,8 @@
   "17920816605556067",
   "18031366907705718",
   "18107899628673692",
-  "17902926123399104"
+  "17902926123399104",
+  "18116818802357922"
  ],
  "hashes": [
   "f289e6067bb964f00e56771c3903eb90",
@@ -4829,15 +4829,11 @@
   "a00472984c": 1,
   "f494fc0398": 1,
   "f5b262368e": 1,
-  "cc5958b716": 1
+  "cc5958b716": 1,
+  "488199d0c0": 1
  },
  "reservas_checadas": "2026-12-14",
  "ultimas_respostas": [
-  {
-   "t": "desse jeito o carro nem lembra mais o cheiro de óleo velho",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "excelente escolha, esse aí salva qualquer tarde de conversa",
    "p": "concorda",
@@ -4982,6 +4978,11 @@
    "t": "pura loucura e um teste de sobrevivencia logo cedo",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "primeiro a gente aceita e depois pergunta o que é kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6773,7 +6774,8 @@
   ],
   "18121793719811368": [
    "pelo menos a",
-   "justo o boleto"
+   "justo o boleto",
+   "primeiro a gente"
   ],
   "17953182351365562": [
    "as duas opcoes",
@@ -6806,7 +6808,7 @@
   }
  },
  "shopee_produtos": [],
- "shopee_produtos_data": "2026-12-14",
+ "shopee_produtos_data": "",
  "shopee_usados": {
   "29588922747": "2026-10-09T22:37:10.488190-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
