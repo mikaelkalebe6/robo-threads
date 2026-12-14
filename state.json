@@ -16,9 +16,10 @@
    "21:00"
   ],
   "feitos": [
-   "09:19"
+   "09:19",
+   "12:34"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 5,
   "por_post": {
    "18121793719811368": 2,
@@ -28,24 +29,6 @@
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18144497344742096",
-   "insp": "9baa29373a",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: carro automático deixou o motorista brasileiro mais preguiçoso ou é só evolução? #carro",
-   "quando": "2026-12-09T08:37:08.117171-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00",
-   "metricas": {
-    "views": 27,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   }
-  },
   {
    "id": "18133745983881410",
    "insp": "2832d4baf6",
@@ -1079,7 +1062,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
   },
   {
    "id": "17935876530163214",
@@ -1097,7 +1080,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
   },
   {
    "id": "17957118084342609",
@@ -1135,7 +1118,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
   },
   {
    "id": "18294003649289900",
@@ -1153,7 +1136,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
   },
   {
    "id": "18215106253365073",
@@ -1203,7 +1186,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1212,7 +1195,33 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
+   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
+  },
+  {
+   "id": "17915787222577375",
+   "insp": "video_d49236a8d5",
+   "link": "",
+   "texto": "Comenta QUERO que eu te conto. Espera o final. Cansada de comer em cima do teclado e deixar tudo cheio de migalha, descobri esse mini aspirador que resolve o meu problema em segundos 🧹✨",
+   "quando": "2026-12-14T12:37:09.758020-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "formato": "videofoto",
+   "estrategia": "produto_video",
+   "formato_link": "resp",
+   "produto": "23392997431",
+   "link_pendente": true,
+   "modo_produto": "mesmo",
+   "prod_dados": {
+    "itemId": "23392997431",
+    "nome": "Aspirador De Po Vertical Portatil Sem Fio Recarregavel Casa Carro 2 Em 1 Potente",
+    "preco": 79.89,
+    "nota": 4.5,
+    "vendas": 2172,
+    "comissao": 0.03,
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-mv9bo0ev277ode",
+    "offerLink": "https://s.shopee.com.br/2LadnCXMp2",
+    "campanha": "",
+    "modo": "mesmo"
+   }
   }
  ],
  "respondidos": [
@@ -7477,7 +7486,8 @@
   "6dee727fa0": "2026-10-26T16:37:08.702243-04:00",
   "ac9fb06008": "2026-10-26T19:37:08.492261-04:00",
   "1eed5ab929": "2026-10-27T11:07:19.363213-04:00",
-  "8224660ab3": "2026-10-27T15:07:11.717250-04:00"
+  "8224660ab3": "2026-10-27T15:07:11.717250-04:00",
+  "d49236a8d5": "2026-12-14T12:37:09.758020-04:00"
  },
  "tema_hoje": "relacionamento",
  "tendencia_data": "2026-12-13",
