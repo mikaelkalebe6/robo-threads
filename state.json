@@ -1060,7 +1060,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "18118473989157880",
@@ -1077,7 +1078,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "17935876530163214",
@@ -1094,7 +1096,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "17957118084342609",
@@ -1131,7 +1134,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "18294003649289900",
@@ -1148,7 +1152,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "18215106253365073",
@@ -1197,7 +1202,8 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-14"
-   }
+   },
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1205,7 +1211,8 @@
    "link": "",
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
-   "ia": "Gemini gemini-flash-lite-latest"
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-14T12:07:10.284609-04:00"
   }
  ],
  "respondidos": [
@@ -6807,8 +6814,354 @@
    "cancelados": 25
   }
  },
- "shopee_produtos": [],
- "shopee_produtos_data": "",
+ "shopee_produtos": [
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 78.0,
+   "data": "2026-12-14",
+   "itemId": "19899586753",
+   "nome": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+   "preco": 42.89,
+   "nota": 4.8,
+   "vendas": 7821,
+   "comissao": 0.14,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+   "offerLink": "https://s.shopee.com.br/4B2HwWXDAk",
+   "nota_rank": 30.391
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 50.0,
+   "data": "2026-12-14",
+   "itemId": "58267928915",
+   "nome": "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Android & iOS",
+   "preco": 36.98,
+   "nota": 4.7,
+   "vendas": 5507,
+   "comissao": 0.13,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mtg679xrc1z7f9",
+   "offerLink": "https://s.shopee.com.br/30qKYNbeXd",
+   "nota_rank": 22.481
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 21.0,
+   "data": "2026-12-14",
+   "itemId": "22199407844",
+   "nome": "Cheirinho para Carro Árabe  Aromatizante Automotivo 10mlIdeal para Uber | Escolha Aroma",
+   "preco": 19.8,
+   "nota": 4.8,
+   "vendas": 4131,
+   "comissao": 0.28,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mlin53jljy1166",
+   "offerLink": "https://s.shopee.com.br/2Vu3xRvyIy",
+   "nota_rank": 22.153
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 75.0,
+   "data": "2026-12-14",
+   "itemId": "22093823144",
+   "nome": "Fone de Ouvido Sem Fio Airpods PRO 3 Com Cancelamento De Ruído Bluetooth Pop-Up para iOS e Android",
+   "preco": 42.98,
+   "nota": 4.7,
+   "vendas": 3459,
+   "comissao": 0.08,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd3v-m70zchxbcirf93",
+   "offerLink": "https://s.shopee.com.br/2gDU9lcvDb",
+   "nota_rank": 15.819
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 26.0,
+   "data": "2026-12-14",
+   "itemId": "22599386895",
+   "nome": "Shampoo com Cera de carnaúba pH Neutro para Lavagem de Carro e Moto Xampu Automotivo",
+   "preco": 14.99,
+   "nota": 4.6,
+   "vendas": 3439,
+   "comissao": 0.14,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ouxstala8273",
+   "offerLink": "https://s.shopee.com.br/2Ladl8wbdx",
+   "nota_rank": 8.387
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 62.0,
+   "data": "2026-12-14",
+   "itemId": "22892686035",
+   "nome": "Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth",
+   "preco": 11.48,
+   "nota": 4.7,
+   "vendas": 5089,
+   "comissao": 0.11,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbkc-lpcgfnwj651k1e",
+   "offerLink": "https://s.shopee.com.br/4fyYXRVJ9n",
+   "nota_rank": 6.085
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 60.0,
+   "data": "2026-12-14",
+   "itemId": "54508095749",
+   "nome": "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop-Up para iOS E Android",
+   "preco": 39.98,
+   "nota": 4.8,
+   "vendas": 5865,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82608-mmfzk1001czo45",
+   "offerLink": "https://s.shopee.com.br/4qHyjkUfoo",
+   "nota_rank": 5.876
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 25.0,
+   "data": "2026-12-14",
+   "itemId": "22193197244",
+   "nome": "Suporte de Celular Para Carro Universal Multifuncional Resistênte",
+   "preco": 16.4,
+   "nota": 4.6,
+   "vendas": 3390,
+   "comissao": 0.09,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvu-lycbgd0fjbp7ca",
+   "offerLink": "https://s.shopee.com.br/2qWuM3uhd0",
+   "nota_rank": 5.862
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 52.0,
+   "data": "2026-12-14",
+   "itemId": "58270300105",
+   "nome": "X55 Fones De Ouvido Para Dormir Bluetooth 5.3 Sem Fio HiFi Estéreo Com Cancelamento De Ruído À Prova D'água Fone Es",
+   "preco": 23.98,
+   "nota": 4.7,
+   "vendas": 5585,
+   "comissao": 0.04,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825an-muke6ixe92ps5b",
+   "offerLink": "https://s.shopee.com.br/4LLi8pWZpl",
+   "nota_rank": 4.529
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 72.0,
+   "data": "2026-12-14",
+   "itemId": "23694958937",
+   "nome": "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio",
+   "preco": 27.5,
+   "nota": 4.9,
+   "vendas": 7118,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820nh-mnq01ce18zr689",
+   "offerLink": "https://s.shopee.com.br/3B9kkgb1Ce",
+   "nota_rank": 4.132
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 41.0,
+   "data": "2026-12-14",
+   "itemId": "29588922747",
+   "nome": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova ",
+   "preco": 18.92,
+   "nota": 4.8,
+   "vendas": 4434,
+   "comissao": 0.04,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp4layd5kxkw0c",
+   "offerLink": "https://s.shopee.com.br/3g61LbZ7Bh",
+   "nota_rank": 3.326
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 43.0,
+   "data": "2026-12-14",
+   "itemId": "58257588955",
+   "nome": "Fone De Ouvido X55 Sem Fio Bluetooth Com Display Led À Prova D'água",
+   "preco": 22.99,
+   "nota": 4.7,
+   "vendas": 7334,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mm8wwjx3umfb75",
+   "offerLink": "https://s.shopee.com.br/40irkDXqVj",
+   "nota_rank": 3.239
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 53.0,
+   "data": "2026-12-14",
+   "itemId": "20097737643",
+   "nome": "AD404 - Lâmpada LED de Toque Dedo Adesivo Velcro 5 V De Carro/ Doméstico Carregável por USB Unicolor e multicolor",
+   "preco": 13.99,
+   "nota": 4.9,
+   "vendas": 3471,
+   "comissao": 0.05,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-metlzm2fxyiq3e",
+   "offerLink": "https://s.shopee.com.br/20xnMWxsJv",
+   "nota_rank": 3.133
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 50.0,
+   "data": "2026-12-14",
+   "itemId": "23798855636",
+   "nome": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
+   "preco": 20.99,
+   "nota": 4.8,
+   "vendas": 6047,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
+   "offerLink": "https://s.shopee.com.br/5Aup8MTP8q",
+   "nota_rank": 2.977
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 78.0,
+   "data": "2026-12-14",
+   "itemId": "45604311031",
+   "nome": "Almofadas De Redução De Ruído Da Porta Do Carro Antivibração De Silicone , Ajuste Seguro Com Suporte Adesivo , Fácil Ins",
+   "preco": 9.09,
+   "nota": 4.6,
+   "vendas": 3694,
+   "comissao": 0.07,
+   "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwfktpjjv1g161",
+   "offerLink": "https://s.shopee.com.br/3Vmb9HsAH4",
+   "nota_rank": 2.951
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 64.0,
+   "data": "2026-12-14",
+   "itemId": "19397732017",
+   "nome": "Guarda Sol Para Brisa Carro Sombrinha Automotivo Protetor Solar Termico Dobravel Anti UV Refletivo Com Bolsa Preto",
+   "preco": 21.89,
+   "nota": 4.8,
+   "vendas": 2228,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257u-mwpvmrmh9wy7ed",
+   "offerLink": "https://s.shopee.com.br/3LTAwysnc3",
+   "nota_rank": 2.858
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 70.0,
+   "data": "2026-12-14",
+   "itemId": "58255641529",
+   "nome": "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bluetooth Universal",
+   "preco": 20.99,
+   "nota": 4.8,
+   "vendas": 2699,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261z-ml25b72c1ds21d",
+   "offerLink": "https://s.shopee.com.br/3Vmb9IZkWg",
+   "nota_rank": 2.809
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 63.0,
+   "data": "2026-12-14",
+   "itemId": "22793090494",
+   "nome": "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para Android / Ios iphone",
+   "preco": 21.99,
+   "nota": 4.7,
+   "vendas": 1773,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwghsqx5css501",
+   "offerLink": "https://s.shopee.com.br/50bOw3U2Tp",
+   "nota_rank": 2.786
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 71.0,
+   "data": "2026-12-14",
+   "itemId": "48717947960",
+   "nome": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
+   "preco": 19.98,
+   "nota": 4.7,
+   "vendas": 3258,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
+   "offerLink": "https://s.shopee.com.br/5VXfWyS8St",
+   "nota_rank": 2.737
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 67.0,
+   "data": "2026-12-14",
+   "itemId": "23799171599",
+   "nome": "Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth Sem Fio HiFi Stereo Com Carregamento De Visor Digital",
+   "preco": 19.99,
+   "nota": 4.6,
+   "vendas": 1299,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8224o-mhjfql4zsydg80",
+   "offerLink": "https://s.shopee.com.br/3LTAwzaNrf",
+   "nota_rank": 2.428
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 55.0,
+   "data": "2026-12-14",
+   "itemId": "58216433905",
+   "nome": "Fone De Ouvido Sem Fio Bluetooth 5.0 E6s e A6s Pronta Entrega no Brasil - CAROLSTORE",
+   "preco": 17.99,
+   "nota": 4.8,
+   "vendas": 2810,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257t-ms1imvza172869",
+   "offerLink": "https://s.shopee.com.br/3qPRXuYTqi",
+   "nota_rank": 2.373
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 49.0,
+   "data": "2026-12-14",
+   "itemId": "22298759200",
+   "nome": "Escova De Limpeza De Filme De Óleo Automotivo , Limpador De Vidro De Carro Pára-Brisa Evita Chuva E Nevoeiro , Capacidad",
+   "preco": 14.87,
+   "nota": 4.7,
+   "vendas": 6599,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-mcgup18fzck45f",
+   "offerLink": "https://s.shopee.com.br/3B9kkftQx2",
+   "nota_rank": 2.121
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 70.0,
+   "data": "2026-12-14",
+   "itemId": "8514428979",
+   "nome": "Fone De Ouvido Sem Fio E6s Bluetooth 5.0  Tws Preto",
+   "preco": 14.93,
+   "nota": 4.7,
+   "vendas": 2429,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yz-mi8voaunyole28",
+   "offerLink": "https://s.shopee.com.br/2qWuM4cHsc",
+   "nota_rank": 1.971
+  }
+ ],
+ "shopee_produtos_data": "2026-12-14",
  "shopee_usados": {
   "29588922747": "2026-10-09T22:37:10.488190-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
