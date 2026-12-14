@@ -1120,14 +1120,17 @@
    "formato": "postfoto",
    "formato_link": "resp",
    "produto": "22694227037",
-   "link_pendente": true,
+   "link_pendente": false,
    "prod_dados": {
     "itemId": "22694227037",
     "nome": "Revitalizador De Plástico Automotivo Matrix Cera Moto E Carro Para Choque Original",
     "offerLink": "https://s.shopee.com.br/8KrlmuzzJI",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-msgh50r25wxybf",
     "campanha": ""
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/8KrlmuzzJI",
+   "link_em": "2026-12-13T22:37:12.771599-04:00",
+   "link_views": 0
   },
   {
    "id": "18080769413760226",
@@ -5795,6 +5798,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-13T16:37:08.421921-04:00"
+  },
+  "18122787475810681": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-13T22:37:12.771599-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6833,7 +6841,7 @@
   "23198658411": "2026-11-01T13:07:08.715113-04:00",
   "14448900266": "2026-10-16T21:37:07.021297-04:00",
   "18599879164": "2026-11-01T10:07:09.481070-04:00",
-  "22694227037": "2026-12-13T20:37:08.138610-04:00",
+  "22694227037": "2026-12-13T22:37:12.771599-04:00",
   "14065340258": "2026-10-17T15:37:07.980428-04:00",
   "58255737985": "2026-11-04T12:37:08.343067-04:00",
   "58254074073": "2026-11-05T07:07:09.689824-04:00",
@@ -7132,5 +7140,8 @@
   "produtos": [
    "23193620740"
   ]
+ },
+ "shopee_familias_usadas": {
+  "revitalizador": "2026-12-13T22:37:12.771599-04:00"
  }
 }
