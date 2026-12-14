@@ -18,9 +18,10 @@
   "feitos": [
    "09:19",
    "12:34",
-   "15:06"
+   "15:06",
+   "18:33"
   ],
-  "produtos_feitos": 1,
+  "produtos_feitos": 2,
   "respostas": 13,
   "por_post": {
    "18121793719811368": 8,
@@ -32,38 +33,6 @@
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "18082059539445400",
-   "insp": "prod_23598083863",
-   "link": "",
-   "texto": "#publi\nFresta na porta e vento frio batendo dentro de casa é dose, né? Descobri essa fita de vedação de esponja que bloqueia tudo e deixa o ambiente muito mais silencioso. O link tá no primeiro comentário, dá uma olhada com calma.",
-   "quando": "2026-12-09T10:37:10.016460-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "23598083863",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "23598083863",
-    "nome": "5/10 Metros Fita de Vedação de Esponja à Prova de Choque Carro Anti-Ruído Reduzir o Som",
-    "offerLink": "https://s.shopee.com.br/8fUYzmIxET",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-moe79ldiw16r9c",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/8fUYzmIxET",
-   "link_em": "2026-12-09T17:07:10.298210-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 29,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   }
-  },
   {
    "id": "18116034338240305",
    "insp": "e287619658",
@@ -1126,7 +1095,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T18:07:11.623181-04:00"
+   "viral_chk": "2026-12-14T18:37:08.542694-04:00"
   },
   {
    "id": "18215106253365073",
@@ -1176,7 +1145,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T18:07:11.623181-04:00"
+   "viral_chk": "2026-12-14T18:37:08.542694-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1185,7 +1154,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T18:07:11.623181-04:00"
+   "viral_chk": "2026-12-14T18:37:08.542694-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1221,7 +1190,33 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T18:07:11.623181-04:00"
+   "viral_chk": "2026-12-14T18:37:08.542694-04:00"
+  },
+  {
+   "id": "18504270043110993",
+   "insp": "video_9e0b0176a9",
+   "link": "",
+   "texto": "SEM MENTIR: homem simplesmente não consegue passar pela mulher na cozinha sem dar um tapinha. O castigo veio rápido.",
+   "quando": "2026-12-14T18:37:08.542694-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "formato": "videofoto",
+   "estrategia": "produto_video",
+   "formato_link": "resp",
+   "produto": "23697353677",
+   "link_pendente": true,
+   "modo_produto": "tema",
+   "prod_dados": {
+    "itemId": "23697353677",
+    "nome": "Frigideira De Indução E Gás Revestimento Cerâmico Antiaderente 4 mm Reforçada Co",
+    "preco": 56.97,
+    "nota": 4.9,
+    "vendas": 1071,
+    "comissao": 0.03,
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mumkr2exiuiqfd",
+    "offerLink": "https://s.shopee.com.br/AAJVWMlhuX",
+    "campanha": "",
+    "modo": "tema"
+   }
   }
  ],
  "respondidos": [
@@ -7505,7 +7500,8 @@
   "ac9fb06008": "2026-10-26T19:37:08.492261-04:00",
   "1eed5ab929": "2026-10-27T11:07:19.363213-04:00",
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00",
-  "d49236a8d5": "2026-12-14T12:37:09.758020-04:00"
+  "d49236a8d5": "2026-12-14T12:37:09.758020-04:00",
+  "9e0b0176a9": "2026-12-14T18:37:08.542694-04:00"
  },
  "tema_hoje": "relacionamento",
  "tendencia_data": "2026-12-13",
