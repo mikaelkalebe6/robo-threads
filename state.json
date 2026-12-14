@@ -21,9 +21,9 @@
    "15:06"
   ],
   "produtos_feitos": 1,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
-   "18121793719811368": 5,
+   "18121793719811368": 6,
    "17953182351365562": 2,
    "18118473989157880": 1,
    "18080769413760226": 1,
@@ -1126,7 +1126,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T16:37:09.356870-04:00"
+   "viral_chk": "2026-12-14T17:07:09.203998-04:00"
   },
   {
    "id": "18215106253365073",
@@ -1176,7 +1176,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T16:37:09.356870-04:00"
+   "viral_chk": "2026-12-14T17:07:09.203998-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1185,7 +1185,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T16:37:09.356870-04:00"
+   "viral_chk": "2026-12-14T17:07:09.203998-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1221,11 +1221,10 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T16:37:09.356870-04:00"
+   "viral_chk": "2026-12-14T17:07:09.203998-04:00"
   }
  ],
  "respondidos": [
-  "18107012225253447",
   "17934398685404404",
   "18132559360738428",
   "18110322116210841",
@@ -4224,7 +4223,8 @@
   "17915192061307908",
   "17938382394422916",
   "18153579037588147",
-  "18173372629466932"
+  "18173372629466932",
+  "18197884282394965"
  ],
  "hashes": [
   "84bd0c3f39a47a1d3afd0ebb62024a62",
@@ -4851,15 +4851,11 @@
   "cc406a8e47": 1,
   "73f585b224": 1,
   "870e72b46d": 1,
-  "77048b3744": 1
+  "77048b3744": 1,
+  "b4188fb55e": 1
  },
  "reservas_checadas": "2026-12-14",
  "ultimas_respostas": [
-  {
-   "t": "essa lâmpada já acende implorando socorro kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "justo, churrasco ganha fácil quando a meta é paz e comida boa",
    "p": "concorda",
@@ -5004,6 +5000,11 @@
    "t": "justo, o limite da dignidade realmente muda conforme o tamanho do boleto kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "quando o boleto aperta a gente descobre que tem muita disposição guardada",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6796,7 +6797,8 @@
    "primeiro a gente",
    "entao vc ja",
    "segue o link",
-   "justo o limite"
+   "justo o limite",
+   "quando o boleto"
   ],
   "17953182351365562": [
    "as duas opcoes",
