@@ -81,8 +81,8 @@ PADRAO = {
     # Shopee Afiliados (shopee.py): 1 liga o teste diario de conexao (so leitura) quando os Secrets existem, 0 desliga
     "SHOPEE_LIGADO": "1",
     # Shopee Fase 1: cacador, estrategias de links, fila de fios e cota
-    "SHOPEE_PALAVRAS": "acessorio carro,kit ferramentas,fone bluetooth,smartwatch,suporte celular carro,churrasco,academia,carteira masculina,relogio masculino,barbeador,camping,pesca,organizador carro,suporte notebook,garrafa termica,mochila masculina,kit organizacao,lanterna,carregador carro,ferramenta multiuso,caixa organizadora",
-    "SHOPEE_NOTA_MIN": "4.7", "SHOPEE_PRECO_MAX": "80", "SHOPEE_VENDAS_MIN": "300", "SHOPEE_REPETIR_DIAS": "7",
+    "SHOPEE_PALAVRAS": "acessorio carro,kit ferramentas,fone bluetooth,smartwatch,suporte celular carro,churrasco,academia,carteira masculina,relogio masculino,barbeador,camping,pesca,organizador carro,suporte notebook,garrafa termica,mochila masculina,kit organizacao,lanterna,carregador carro,ferramenta multiuso,caixa organizadora,utensilios cozinha,organizador cozinha,luminaria led,umidificador ar,massageador eletrico,escova eletrica,aspirador portatil,caixa som bluetooth,mini projetor,air fryer acessorios,garrafa squeeze,tenis corrida,oculos sol,perfume masculino,skincare masculino,suporte tv,teclado mecanico,mouse gamer,cadeira escritorio,rede descanso,kit churrasco,furadeira,parafusadeira",
+    "SHOPEE_NOTA_MIN": "4.6", "SHOPEE_PRECO_MAX": "120", "SHOPEE_VENDAS_MIN": "100", "SHOPEE_REPETIR_DIAS": "30",
     "TESTE_COMENTARIO_PRODUTO": "1",
     "ESTRATEGIA_MEME": "1", "MEME_JANELA_HORAS": "24", "MEME_CHECAGENS_POR_RODADA": "15", "MEME_VIEWS_LINK": "150", "MEME_LINKS_POR_DIA": "5",
     "ESTRATEGIA_FIO": "1",
@@ -106,9 +106,13 @@ PADRAO = {
     "VIRAL_QUALQUER_CHANCE": "1",
     # palavras proibidas no nome do produto (saude/medicamento e itens fora do publico); vale na hora do uso
     "SHOPEE_PROIBIDOS": "seringa,agulha,insulina,remedio,medicamento,farmacia,legging,calcinha,sutia,lingerie,bijuteria,micanga,hama beads,unha,esmalte,cilios,maquiagem,absorvente",
+    # itemIds banidos da rotacao (13/12/2026: revitalizador Matrix repetiu em 05/12 e 13/12, fora)
+    "SHOPEE_BANIDOS": "22694227037",
+    # familia de produto divulgada nao volta por N dias (mesma dor repetida cansa o publico)
+    "FAMILIA_REPETIR_DIAS": "7",
     # fio sem foto na fila: chance de o robo colocar a foto do produto na parte do link (fio as vezes com foto)
     # produto sorteado entre os N melhores do dia; vendas da Shopee (conversionReport) dos ultimos N dias
-    "SHOPEE_TOP_SORTEIO": "5", "SHOPEE_VENDAS_DIAS": "7",
+    "SHOPEE_TOP_SORTEIO": "15", "SHOPEE_VENDAS_DIAS": "7",
     # campanhas da Shopee (10.10, 11.11...) escolhidas pelo Claude em campanhas/campanhas.json: 1 usa, 0 ignora
     "CAMPANHAS_LIGADO": "1",
     # Modo autonomo: 1 = o robo se vira sozinho (assuntos proprios, sem planilha obrigatoria). 0 = exige planilha.
@@ -121,7 +125,7 @@ PADRAO = {
     "MODO_AFILIADO": "1",
     # CTA do produto: no maximo quantas horas esperar para o link sair depois do post de produto.
     # O link sai antes se alguem pedir nos comentarios ou se o post passar de ACHADINHO_VIEWS_LINK views.
-    "CTA_LINK_HORAS": "6",
+    "CTA_LINK_HORAS": "2",
     # Hashtag no Threads: no maximo quantas por post, sempre no fim, nunca no gancho.
     # Pesquisa 2026: o Threads aceita 1 tag de topico por post e hashtag nao aumenta o alcance sozinha.
     "HASHTAG_MAX": "1",
@@ -347,7 +351,12 @@ def ler_planilha():
 
 
 def ler_videos():
-    """Aba 'videos' da planilha dos ganchos (o Kalebe sobe pelo app): video | foto | link | descricao | ativo.
+    """Aba 'videos' da planilha dos ganchos: video | foto | link | descricao | ativo.
+    ENTRADA DO VIDEO (formato que vende, 13/12/2026): a rotina diaria gera o video fora do robo
+    (Flow/Gemini: Lorena, mulher, usando o produto em situacao real, nunca talking head generico,
+    nunca homem) e sobe uma linha aqui: video = arquivo/link publico do mp4; foto = frame do
+    proprio video (sai ao lado no carrossel); link = link do produto na Shopee (de qualquer
+    pessoa, o robo troca pelo link do dono via API); descricao = o que acontece no video.
     Le pelo nome da aba (sem gid). Nunca levanta erro: sem aba ou sem rede, devolve lista vazia."""
     try:
         m = re.search(r"/spreadsheets/d/([a-zA-Z0-9-_]+)", PLANILHA or "")
@@ -1141,16 +1150,18 @@ def texto_link(frase, link):
     frase = (frase or "").strip().rstrip(" :👇👉⬇\ufe0f").strip()
     link = f"<{link}>"  # TESTE do dono (12/10/2026): link entre < > para ver se some a caixa de previa do Threads
     return f"{frase} {link} {random.choice(FECHOS_LINK)}" if frase else f"{link} {random.choice(FECHOS_LINK)}"
-# divulgacao de afiliado: so #publi, sozinho na primeira linha, sem frase explicando (decisao do dono, 03/12/2026)
+# divulgacao de afiliado: SEM #publi nem "publi" (decisao do dono, 09/12/2026, revoga a de 03/12:
+# indicacao de algo que funciona nao e publi; ele assume o risco). A funcao so limpa o rotulo se a IA por.
 _LINK_AFILIADO = re.compile(r"(shopee\.com|s\.shopee|shope\.ee|amzn\.to|amazon\.com\.br|mercadolivre\.com|meli\.la)", re.I)
 
 
 def por_publi_na_frente(texto):
-    """Poe so #publi na primeira linha do texto, sem frase explicando. Nunca no fim, nunca escondido."""
+    """Remove qualquer rotulo publi/#publi do texto (decisao do dono, 09/12/2026: sem publi nos fios)."""
     if not texto:
-        return "#publi"
-    limpo = re.sub(r"(?i)#publi\b", "", texto).strip()
-    return f"#publi\n{limpo}" if limpo else "#publi"
+        return texto or ""
+    limpo = re.sub(r"(?im)^\s*#?publi\b[^\n]*\n?", "", texto)
+    limpo = re.sub(r"(?i)#publi\b", "", limpo).strip()
+    return limpo
 
 
 def com_publi(texto):
@@ -1250,6 +1261,8 @@ def produtos_reservados(s):
 def produto_usado_recente(s, iid, agora=None):
     """True se o produto ja foi divulgado ha menos de SHOPEE_REPETIR_DIAS dias (shopee_usados no state)
     ou se esta reservado para um carrossel ou fio aprovado na fila (licao de 10/10)."""
+    if str(iid) in {x.strip() for x in cfg("SHOPEE_BANIDOS").split(",") if x.strip()}:
+        return True  # banido da rotacao (ex.: revitalizador Matrix, repetiu demais)
     if str(iid) in produtos_reservados(s):
         return True
     u = (s or {}).get("shopee_usados", {}).get(str(iid))
@@ -1298,6 +1311,14 @@ def _lista_para_ia(s, agora):
     hoje = (agora or dt.datetime.now(TZ)).strftime("%Y-%m-%d")
     usados_hoje = {str(i) for i, q in (s.get("shopee_usados", {}) or {}).items() if str(q).startswith(hoje)}
     vistos = {_familia_produto(p.get("nome", "")) for p in todos if str(p.get("itemId")) in usados_hoje}
+    # familia divulgada nos ultimos FAMILIA_REPETIR_DIAS dias tambem nao volta (13/12/2026)
+    limite_fam = (agora or dt.datetime.now(TZ)) - dt.timedelta(days=int(cfg("FAMILIA_REPETIR_DIAS")))
+    for fam, q in (s.get("shopee_familias_usadas", {}) or {}).items():
+        try:
+            if dt.datetime.fromisoformat(str(q)) > limite_fam:
+                vistos.add(fam)
+        except Exception:
+            vistos.add(fam)
     variados = []
     for p in prods:
         fam = _familia_produto(p.get("nome", ""))
@@ -1481,6 +1502,9 @@ def comentar_produto(s, pid, produto, estrategia, agora=None, formato="coment", 
         cid = publicar(texto, responder_a=pid)
         guardar_link_post(s, pid, link)
         s.setdefault("shopee_usados", {})[str(produto.get("itemId", ""))] = agora.isoformat()
+        fam = _familia_produto(produto.get("nome", ""))
+        if fam:
+            s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
         s.setdefault("minhas_respostas", {})[cid] = {"t": "(link produto)", "c": "", "q": agora.isoformat()}
         log(f"Comentario de produto publicado ({estrategia}): {cid}")
         return cid
@@ -1725,7 +1749,7 @@ def postar_video_app(s, p, h, agora):
                 return False
     if not txt:
         txt = "Olha isso 😂" if eh_meme or not prod else "Descobri isso aqui e não sei como vivi sem até hoje 😂 Olha como funciona 👀"
-    # video de produto e post de venda: abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+    # sem publi e sem link no post principal (decisoes do dono, 09/12 e 13/12/2026)
     if prod:
         txt = por_publi_na_frente(txt)
     midias = [v["video"]] + ([v["foto"]] if v.get("foto") else [])
@@ -1790,6 +1814,9 @@ def liberar_link_achadinho(s, post, agora, motivo="pedido"):
     post["link_em"] = agora.isoformat()
     post["link_motivo"] = motivo
     s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
+    fam = _familia_produto(prod.get("nome", ""))
+    if fam:
+        s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
     log(f"Achadinho: link do post {post['id']} liberado antes da hora ({motivo}).")
     return link
 
@@ -2051,6 +2078,9 @@ def publicar_fio(s, agora):
     s.setdefault("fios_usados", []).append(fid)
     if prod_fio.get("itemId"):
         s.setdefault("shopee_usados", {})[str(prod_fio.get("itemId"))] = agora.isoformat()
+        fam = _familia_produto(prod_fio.get("nome", ""))
+        if fam:
+            s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
 
     s.setdefault("posts", []).append({
         "id": primeiro_id,
@@ -2417,6 +2447,9 @@ def publicar_fio_afiliado(s, agora):
                       "produtos": ([str(x) for x in (serie.get("produtos") or [])] if continua and serie else []) + [str(prod.get("itemId"))]}
     s.setdefault("fios_usados", []).append(f"afiliado_{agora.strftime('%Y-%m-%d')}_{prod.get('itemId')}")
     s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
+    fam = _familia_produto(prod.get("nome", ""))
+    if fam:
+        s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
     s.setdefault("posts", []).append({
         "id": primeiro_id,
         "insp": f"fio_afiliado_{prod.get('itemId')}",
@@ -2623,6 +2656,9 @@ Responda em JSON puro: {{"imagem_prompt": "...", "texto": "..."}}"""
         return None
 
     s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
+    fam = _familia_produto(prod.get("nome", ""))
+    if fam:
+        s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
     log(f"POSTADO (anuncio_stitch, produto {prod.get('itemId')}):", pid)
     s.setdefault("posts", []).append({
         "id": pid, "insp": f"stitch_{prod.get('itemId')}", "link": "", "texto": texto_post[:300],
@@ -2641,6 +2677,15 @@ Responda em JSON puro: {{"imagem_prompt": "...", "texto": "..."}}"""
 def postar_produto(s, p, h, agora):
     """Horario de produto: sorteia a estrategia; se a sorteada nao der (fio sem fila, sem produto), tenta a outra.
     Devolve True se publicou algo (o horario conta como feito). Falha da Shopee nunca derruba a rodada."""
+    # Formato que vende (ordem do Mikael, 13/12/2026): video viral/de produto + foto de frames do
+    # proprio video ao lado (carrossel), texto sem publi e sem link; o link entra ~2h depois como
+    # resposta (tarefa_link_achadinho, CTA_LINK_HORAS). Havendo video na fila, ele tem prioridade
+    # sobre anuncio_stitch/fio/produto_foto. Sem video na fila, segue o sorteio normal.
+    try:
+        if postar_video_app(s, p, h, agora):
+            return True
+    except Exception as e:
+        log("Video do app falhou (segue para as outras estrategias):", str(e)[:150])
     sorteada = sortear_estrategia()
     ordem = [sorteada] + [e for e in ("anuncio_stitch", "fio", "produto_foto") if e != sorteada]
     log(f"Horario de produto {h}: estrategia sorteada {sorteada}")
@@ -2683,7 +2728,7 @@ def postar_produto(s, p, h, agora):
             continue
         nome_p = prod.get("nome", "produto")
         txt_prod = txt_prod or "DÚVIDA SINCERA: quem mais aí sofre com isso no dia a dia?"
-        # post de venda abre com so #publi na primeira linha (decisao do dono, 03/12/2026)
+        # sem publi no texto (decisao do dono, 09/12/2026)
         txt_prod = por_publi_na_frente(txt_prod)
         time.sleep(random.randint(0, ATRASO_POST_MAX))
         try:
@@ -2696,6 +2741,9 @@ def postar_produto(s, p, h, agora):
         p["produtos_feitos"] = p.get("produtos_feitos", 0) + 1
         # produto reservado ja na postagem (nao entra no viral nem em outro post enquanto espera o link)
         s.setdefault("shopee_usados", {})[str(prod.get("itemId", ""))] = agora.isoformat()
+        fam = _familia_produto(prod.get("nome", ""))
+        if fam:
+            s.setdefault("shopee_familias_usadas", {})[fam] = agora.isoformat()
         s.setdefault("posts", []).append({
             "id": pid_prod, "insp": f"prod_{prod.get('itemId')}", "link": "", "texto": txt_prod[:300],
             "quando": agora.isoformat(), "ia": _QUEM[0], "estrategia": "produto_foto", "formato": "postfoto",

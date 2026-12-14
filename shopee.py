@@ -261,6 +261,7 @@ def escolher_produtos(s, cfg, log, hoje):
         repetir_dias = int(cfg("SHOPEE_REPETIR_DIAS"))
 
         proibidos = [p.strip() for p in str(cfg("SHOPEE_PROIBIDOS") or "").split(",") if p.strip()]
+        banidos = {x.strip() for x in str(cfg("SHOPEE_BANIDOS") or "").split(",") if x.strip()}
         usados = s.get("shopee_usados", {})
         dt_hoje = dt.datetime.strptime(hoje, "%Y-%m-%d")
 
@@ -294,7 +295,7 @@ def escolher_produtos(s, cfg, log, hoje):
         encontrados, falhas = {}, 0
         for kw in palavras + [p for p in palavra_campanha if p not in palavras]:
             try:
-                nos = buscar_produtos(kw, limite=10, ordem=2)
+                nos = buscar_produtos(kw, limite=20, ordem=2)
                 falhas = 0
             except Exception as e:
                 log(f"Shopee erro ao buscar '{kw}':", str(e)[:150])
@@ -306,7 +307,7 @@ def escolher_produtos(s, cfg, log, hoje):
 
             for node in nos:
                 iid = str(node.get("itemId") or "")
-                if not iid or iid in encontrados or usado_recente(iid):
+                if not iid or iid in encontrados or iid in banidos or usado_recente(iid):
                     continue
 
                 try:
