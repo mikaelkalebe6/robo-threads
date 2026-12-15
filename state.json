@@ -1101,7 +1101,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T07:07:09.338552-04:00",
+   "viral_chk": "2026-12-15T07:37:08.714258-04:00",
    "metricas": {
     "views": 149,
     "likes": 9,
@@ -1110,7 +1110,12 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-15"
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/3g61LbZ7Bh",
+   "meme_comentado": true,
+   "meme_views": 151,
+   "formato_link": "coment",
+   "produto": "29588922747"
   },
   {
    "id": "17915787222577375",
@@ -1146,7 +1151,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T07:07:09.338552-04:00",
+   "viral_chk": "2026-12-15T07:37:08.714258-04:00",
    "metricas": {
     "views": 83,
     "likes": 1,
@@ -1199,7 +1204,7 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T07:07:09.338552-04:00",
+   "viral_chk": "2026-12-15T07:37:08.714258-04:00",
    "metricas": {
     "views": 111,
     "likes": 1,
@@ -5900,6 +5905,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-14T15:07:12.470415-04:00"
+  },
+  "18134044189847265": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-15T07:37:08.714258-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -7391,7 +7401,7 @@
  ],
  "shopee_produtos_data": "2026-12-15",
  "shopee_usados": {
-  "29588922747": "2026-10-09T22:37:10.488190-04:00",
+  "29588922747": "2026-12-15T07:37:08.714258-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
   "19999249755": "2026-10-10T21:07:08.531577-04:00",
   "45754796089": "2026-11-09T07:07:09.846710-04:00",
@@ -7548,7 +7558,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-15",
-  "qtd": 0
+  "qtd": 1
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7727,6 +7737,7 @@
  },
  "shopee_familias_usadas": {
   "revitalizador": "2026-12-13T22:37:12.771599-04:00",
-  "fones": "2026-12-14T15:07:12.470415-04:00"
+  "fones": "2026-12-14T15:07:12.470415-04:00",
+  "senbenbao": "2026-12-15T07:37:08.714258-04:00"
  }
 }
