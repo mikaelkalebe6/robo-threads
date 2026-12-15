@@ -1242,7 +1242,7 @@
    "estrategia": "produto_video",
    "formato_link": "resp",
    "produto": "58270026141",
-   "link_pendente": true,
+   "link_pendente": false,
    "modo_produto": "tema",
    "prod_dados": {
     "itemId": "58270026141",
@@ -1255,7 +1255,8 @@
     "offerLink": "https://s.shopee.com.br/6fjeyrNR8v",
     "campanha": "",
     "modo": "tema"
-   }
+   },
+   "apagado": true
   }
  ],
  "respondidos": [
