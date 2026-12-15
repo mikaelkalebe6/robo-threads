@@ -19,10 +19,10 @@
    "10:40"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "18120576962600220": 1,
-   "17982995019151771": 1,
+   "17982995019151771": 2,
    "18226492999349558": 3
   }
  },
@@ -1139,7 +1139,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:37:14.724594-04:00",
+   "viral_chk": "2026-12-15T12:07:10.924595-04:00",
    "metricas": {
     "views": 83,
     "likes": 1,
@@ -1192,7 +1192,7 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:37:14.724594-04:00",
+   "viral_chk": "2026-12-15T12:07:10.924595-04:00",
    "metricas": {
     "views": 111,
     "likes": 1,
@@ -1237,11 +1237,15 @@
    "texto": "DÚVIDA SINCERA: pra quem trabalha em casa, como vocês separam trabalho e vida pessoal sem enlouquecer?",
    "quando": "2026-12-15T11:07:08.837982-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:37:14.724594-04:00"
+   "viral_chk": "2026-12-15T12:07:10.924595-04:00",
+   "link_coment": "https://s.shopee.com.br/2BHEp9tXs7",
+   "meme_comentado": true,
+   "meme_views": 368,
+   "formato_link": "coment",
+   "produto": "21098294107"
   }
  ],
  "respondidos": [
-  "18444765478135280",
   "18199365886390240",
   "17947826217345642",
   "18119399581932453",
@@ -4240,7 +4244,8 @@
   "18133639693845462",
   "17922201936520805",
   "18126174955963354",
-  "18486946927114275"
+  "18486946927114275",
+  "18355249327253548"
  ],
  "hashes": [
   "705e2a46bc6da34e0bc619444ff8e2f9",
@@ -4862,15 +4867,11 @@
   "4f3bce0e9d": 1,
   "94eda93588": 1,
   "397fbb0e35": 1,
-  "cd0df52a45": 1
+  "cd0df52a45": 1,
+  "4c7a7edb31": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "esse corte aí traz uma paz gigante pra rotina",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "já é um bom começo quando alguém topa dividir o peso",
    "p": "concorda",
@@ -5015,6 +5016,11 @@
    "t": "Verdade, agenda salva de misturar tudo 😅",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Verdade, dar um pouquinho de sal e atenção faz milagre kkk 🙏🏼",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -5912,6 +5918,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-15T07:37:08.714258-04:00"
+  },
+  "18150151510505961": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-15T12:07:10.924595-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6811,7 +6822,8 @@
   ],
   "17982995019151771": [
    "conselho de mae",
-   "entendo as vezes"
+   "entendo as vezes",
+   "verdade dar um"
   ],
   "18120576962600220": [
    "livre de misterio"
@@ -7538,7 +7550,8 @@
   "19798129678": "2026-12-12T14:37:15.623990-04:00",
   "21397752178": "2026-12-13T07:07:11.584229-04:00",
   "23998110265": "2026-12-13T16:37:08.421921-04:00",
-  "58270300105": "2026-12-14T15:07:12.470415-04:00"
+  "58270300105": "2026-12-14T15:07:12.470415-04:00",
+  "21098294107": "2026-12-15T12:07:10.924595-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7548,7 +7561,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-15",
-  "qtd": 1
+  "qtd": 2
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7728,6 +7741,7 @@
  "shopee_familias_usadas": {
   "revitalizador": "2026-12-13T22:37:12.771599-04:00",
   "fones": "2026-12-14T15:07:12.470415-04:00",
-  "senbenbao": "2026-12-15T07:37:08.714258-04:00"
+  "senbenbao": "2026-12-15T07:37:08.714258-04:00",
+  "smart": "2026-12-15T12:07:10.924595-04:00"
  }
 }
