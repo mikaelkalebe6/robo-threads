@@ -21,12 +21,12 @@
    "16:54"
   ],
   "produtos_feitos": 1,
-  "respostas": 12,
+  "respostas": 17,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 6
+   "18119009828126704": 11
   }
  },
  "posts": [
@@ -1126,7 +1126,7 @@
    "estrategia": "produto_video",
    "formato_link": "resp",
    "produto": "23697353677",
-   "link_pendente": true,
+   "link_pendente": false,
    "modo_produto": "tema",
    "prod_dados": {
     "itemId": "23697353677",
@@ -1148,7 +1148,10 @@
     "quotes": 0,
     "shares": 0,
     "em": "2026-12-15"
-   }
+   },
+   "link_coment": "https://s.shopee.com.br/AAJVWMlhuX",
+   "link_em": "2026-12-15T18:37:09.744574-04:00",
+   "link_views": 0
   },
   {
    "id": "18120576962600220",
@@ -1246,11 +1249,6 @@
   }
  ],
  "respondidos": [
-  "18173109736455516",
-  "18144862408550079",
-  "18114268922024720",
-  "18130513150700000",
-  "18140292850610286",
   "18038315000650670",
   "18221999557340246",
   "18128144947847502",
@@ -4245,7 +4243,12 @@
   "18125699410949721",
   "18655343431048111",
   "18140821831779513",
-  "17996934447079236"
+  "17996934447079236",
+  "18358040746252958",
+  "18667586698042822",
+  "18083045531415567",
+  "18080744414771894",
+  "18124624271015557"
  ],
  "hashes": [
   "67b4d18488a6ecd09c5147350487bed3",
@@ -4874,35 +4877,15 @@
   "0c84702863": 1,
   "8088d61e11": 1,
   "48eab85c69": 1,
-  "676c8c74bb": 1
+  "676c8c74bb": 1,
+  "03b51ddaad": 1,
+  "b73ce2de37": 1,
+  "236fdfd91d": 1,
+  "0db0f97467": 1,
+  "af2752b4c6": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "essa tática é ótima pra evitar passar vergonha com quem a gente não lembra de onde conhece",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "olhar pro céu fingindo que avião e prioridade nacional e clássica kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "essa tecnologia salva vidas nesses dias de forno",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "pelo menos a honestidade vem acompanhada de coragem kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "justo, o boleto alto faz a gente recalcular os limites da dignidade kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "as duas opções doem igualzinho kkkk",
    "p": "concorda",
@@ -5025,6 +5008,31 @@
   },
   {
    "t": "com esse nível de luxo a roda de chimarrão vira garantia de investimento kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "justo, cada um tem seus limites com germes",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk entendo, dividir cuia nem sempre rola, melhor curtir no conforto da família 😅",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Verdade, já está tudo de novo, né",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "aí já entra no sangue e não dá mais pra ter vergonha kkk",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk respeitada a regra de segurança, aqui é só com gente de confiança mesmo",
    "p": "concorda",
    "r": 1
   }
@@ -5929,6 +5937,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-15T12:07:10.924595-04:00"
+  },
+  "18113827877576582": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-15T18:37:09.744574-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6841,7 +6854,12 @@
    "costume antigo que",
    "teoria cientifica que",
    "rito secreto que",
-   "com esse nivel"
+   "com esse nivel",
+   "justo cada um",
+   "entendo dividir cuia",
+   "verdade ja esta",
+   "ai ja entra",
+   "respeitada a regra"
   ]
  },
  "shopee_checada": "2026-12-15|1",
@@ -7561,7 +7579,8 @@
   "21397752178": "2026-12-13T07:07:11.584229-04:00",
   "23998110265": "2026-12-13T16:37:08.421921-04:00",
   "58270300105": "2026-12-14T15:07:12.470415-04:00",
-  "21098294107": "2026-12-15T12:07:10.924595-04:00"
+  "21098294107": "2026-12-15T12:07:10.924595-04:00",
+  "23697353677": "2026-12-15T18:37:09.744574-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7753,6 +7772,7 @@
   "revitalizador": "2026-12-13T22:37:12.771599-04:00",
   "fones": "2026-12-14T15:07:12.470415-04:00",
   "senbenbao": "2026-12-15T07:37:08.714258-04:00",
-  "smart": "2026-12-15T12:07:10.924595-04:00"
+  "smart": "2026-12-15T12:07:10.924595-04:00",
+  "frigideira": "2026-12-15T18:37:09.744574-04:00"
  }
 }
