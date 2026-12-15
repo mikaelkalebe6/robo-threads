@@ -725,12 +725,6 @@ GANCHOS_VENDA = {
         # confessional + sinal ignorado + reviravolta + pergunta de identificacao.
         "Confesso: o sinal estava na cara e eu fingi que não vi. Ele só aparecia na hora que convinha e sumia no resto do dia. Qual sinal vocês ignoraram e depois se arrependeram?",
         "Confesso: a gente percebe a mentira no detalhe, mas prefere acreditar na versão bonita. Depois a verdade aparece e dói o dobro. Vocês já passaram por isso?",
-        # Copiado em 15/12/2026 de @lulumtaw (1.028 seguidores, post de 15/12 com
-        # 228 curtidas e 108 respostas): confissao curta e provocativa de dinheiro
-        # x amor, sem prefixo de pergunta e sem pergunta binaria. Medir em 2 dias.
-        "As que escolhem pelo bolso parecem sempre se dar melhor. E eu aqui tentando gostar de alguém pelo que ele é, não pelo que ele tem.",
-        "Confesso: já vi gente trocando amor por conforto e chamando isso de maturidade. Ainda não sei se é inteligência ou desistência.",
-        "Dizem que dinheiro não compra amor, mas compra a paz que faz o amor durar. Isso é verdade ou desculpa de quem já desistiu?",
     ],
 }
 # relacionamento primeiro: com 5 temas, o rodizio por dia da semana cai nele ja no sabado 12/12,
@@ -2014,15 +2008,16 @@ def tarefa_estrategia_meme(s, agora):
                 prod = sortear_produto(prods, s, agora)
                 frase_viral = random.choice(FRASES_LINK_TEMA) if prod else None
             elif not prod:
-                # Correcao 15/12/2026: post de conversa viral nao recebe link de
-                # produto sem relacao com o assunto. Em 15/12 o post de home office
-                # (368 views na checagem) recebeu link de smartwatch e as vendas
-                # com marca do robo seguem 0: link sorteado so parece spam.
-                # Sem produto que combine, sem link.
-                p["viral_sem_produto"] = True
-                log(f"Estrategia 1: post {pid} viralizou ({views} views), mas nenhum produto combina. Sem link.")
-                salvar_estado(s)
-                continue
+                if random.random() < float(cfg("VIRAL_QUALQUER_CHANCE") or 0):
+                    prod = sortear_produto(_lista_para_ia(s, agora), s, agora)
+                    frase_viral = random.choice(FRASES_LINK_TEMA) if prod else None
+                    if prod:
+                        log(f"Estrategia 1: nada combina com o post {pid}; sorteio 50/50 escolheu um produto bom do dia.")
+                if not prod:
+                    p["viral_sem_produto"] = True
+                    log(f"Estrategia 1: post {pid} viralizou ({views} views), mas nenhum produto combina. Sem link.")
+                    salvar_estado(s)
+                    continue
             if not prod:
                 log("Estrategia Meme: nenhum produto novo (todos ja divulgados).")
                 break
