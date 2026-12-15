@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "10:40",
-   "12:21"
+   "12:21",
+   "16:54"
   ],
   "produtos_feitos": 1,
   "respostas": 6,
@@ -28,23 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17898355311528296",
-   "insp": "6e719f8d0f",
-   "link": "",
-   "texto": "VAMOS SER HONESTOS: o primeiro encontro já começa no jeito que a pessoa responde mensagem, ou a ilusão começa ali?",
-   "quando": "2026-12-09T15:37:09.652374-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 760,
-    "likes": 2,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-15"
-   }
-  },
   {
    "id": "17914241634657464",
    "insp": "07943be66b",
@@ -1250,6 +1234,14 @@
     "modo": "parecido"
    },
    "apagado": true
+  },
+  {
+   "id": "18119009828126704",
+   "insp": "2b3a6a81d7",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: como que no Sul o pessoal consegue passar o mesmo chimarrão de mão em mão até pra quem acabou de conhecer sem nenhum pingo de frescura?",
+   "quando": "2026-12-15T17:07:09.362838-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4255,7 +4247,6 @@
   "18355249327253548"
  ],
  "hashes": [
-  "705e2a46bc6da34e0bc619444ff8e2f9",
   "67b4d18488a6ecd09c5147350487bed3",
   "8cf5b481971616a9761788ac94088d57",
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4454,7 +4445,8 @@
   "203b87707c9a7d1b156a286d519735ba",
   "0febab464ef5a579c135c2d90da1fe52",
   "8369760be987b33d59bdb88ed3d2506a",
-  "a8fb8859d3bbc0d174591d6921beb066"
+  "a8fb8859d3bbc0d174591d6921beb066",
+  "5411153cc0ba274277daf29e3f73fe1d"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4502,7 +4494,6 @@
   "304d0a9ace": 1792631296.153229,
   "55ef5ab4ee": 1792683447.603377,
   "bcd56c55f6": 1792688850.6268787,
-  "2b3a6a81d7": 1792701496.5239007,
   "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
   "876494bf5b": 1792789682.5346763,
@@ -4865,7 +4856,8 @@
   "6868d7247a": 1797255494.8948734,
   "23a8ecfd7a": 1797275299.7197683,
   "5d46bb3702": 1797291450.4151537,
-  "36df8573cc": 1797347251.8473892
+  "36df8573cc": 1797347251.8473892,
+  "2b3a6a81d7": 1797368854.0465977
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7733,7 +7725,7 @@
   "b0f7742167": "2026-12-15T12:37:09.732673-04:00"
  },
  "tema_hoje": "carro",
- "tendencia_data": "2026-12-13",
+ "tendencia_data": "2026-12-15",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
