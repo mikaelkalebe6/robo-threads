@@ -15,30 +15,17 @@
    "18:50",
    "21:34"
   ],
-  "feitos": [],
+  "feitos": [
+   "10:40"
+  ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 2,
+  "por_post": {
+   "18120576962600220": 1,
+   "17982995019151771": 1
+  }
  },
  "posts": [
-  {
-   "id": "17970028599238312",
-   "insp": "d256f4ea39",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: pessoas que acordam às cinco da manhã com disposição, qual o segredo de vocês? Eu acordo parecendo que fui atropelada por um caminhão.",
-   "quando": "2026-12-09T13:37:09.165528-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:37:09.165528-04:00",
-   "metricas": {
-    "views": 68,
-    "likes": 1,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-15"
-   }
-  },
   {
    "id": "18034987787687165",
    "insp": "fio_afiliado_40331456554",
@@ -1151,7 +1138,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T10:37:08.677147-04:00",
+   "viral_chk": "2026-12-15T11:07:08.837982-04:00",
    "metricas": {
     "views": 83,
     "likes": 1,
@@ -1204,7 +1191,7 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T10:37:08.677147-04:00",
+   "viral_chk": "2026-12-15T11:07:08.837982-04:00",
    "metricas": {
     "views": 111,
     "likes": 1,
@@ -1241,11 +1228,18 @@
     "modo": "tema"
    },
    "apagado": true
+  },
+  {
+   "id": "18226492999349558",
+   "insp": "36df8573cc",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: pra quem trabalha em casa, como vocês separam trabalho e vida pessoal sem enlouquecer?",
+   "quando": "2026-12-15T11:07:08.837982-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-15T11:07:08.837982-04:00"
   }
  ],
  "respondidos": [
-  "18116714339079061",
-  "17906550612586096",
   "17967096948197506",
   "17876792691573895",
   "17920044933244591",
@@ -4243,10 +4237,11 @@
   "18197884282394965",
   "18151823725601151",
   "18121845215082797",
-  "18225430720347070"
+  "18225430720347070",
+  "18119749889165554",
+  "18133639693845462"
  ],
  "hashes": [
-  "1fd82e733508212dbd7ab8348757b6ee",
   "705e2a46bc6da34e0bc619444ff8e2f9",
   "67b4d18488a6ecd09c5147350487bed3",
   "8cf5b481971616a9761788ac94088d57",
@@ -4445,7 +4440,8 @@
   "4287bec85214d579e02bf26b6275bb39",
   "203b87707c9a7d1b156a286d519735ba",
   "0febab464ef5a579c135c2d90da1fe52",
-  "8369760be987b33d59bdb88ed3d2506a"
+  "8369760be987b33d59bdb88ed3d2506a",
+  "a8fb8859d3bbc0d174591d6921beb066"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4576,7 +4572,6 @@
   "25cf5fb448": 1794416856.0402312,
   "c05528a8e3": 1794420450.6618483,
   "d6497bdd55": 1794424060.460397,
-  "36df8573cc": 1794488895.8000133,
   "f505b6ba89": 1794494262.6792433,
   "5dc520f8de": 1794499654.676071,
   "9c5110941a": 1794503271.9047754,
@@ -4856,24 +4851,17 @@
   "a5b40d343a": 1797212273.1303487,
   "6868d7247a": 1797255494.8948734,
   "23a8ecfd7a": 1797275299.7197683,
-  "5d46bb3702": 1797291450.4151537
+  "5d46bb3702": 1797291450.4151537,
+  "36df8573cc": 1797347251.8473892
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-15"
+  "_data": "2026-12-15",
+  "e8986d3c2a": 1,
+  "4f3bce0e9d": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "ditadura boa essa, zero estresse com trilha sonora",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "verdade, sem ela parece que falta a metade da graça do prato",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "pesado, mas entra fácil na categoria de prejuízo imprevisto kkkkk",
    "p": "ressalva",
@@ -5011,6 +4999,16 @@
   },
   {
    "t": "o valor da vergonha sempre acompanha o tamanho do pix kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Livre de mistério, né kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "Entendo, às vezes um simples bom dia já dá trabalho kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6680,14 +6678,6 @@
   }
  ],
  "aberturas_post": {
-  "17917655175667223": [
-   "quase aposentando antes",
-   "faz todo sentido",
-   "economia boa quando",
-   "tambem faco assim",
-   "acima de quinhentos",
-   "no debito a"
-  ],
   "18124049719955758": [
    "entao ainda esperanca",
    "ja e meio",
@@ -6829,7 +6819,11 @@
    "verdade nada como"
   ],
   "17982995019151771": [
-   "conselho de mae"
+   "conselho de mae",
+   "entendo as vezes"
+  ],
+  "18120576962600220": [
+   "livre de misterio"
   ]
  },
  "shopee_checada": "2026-12-15|1",
