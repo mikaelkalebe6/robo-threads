@@ -18,35 +18,19 @@
   "feitos": [
    "10:40",
    "12:21",
-   "16:54"
+   "16:54",
+   "18:50"
   ],
-  "produtos_feitos": 1,
-  "respostas": 17,
+  "produtos_feitos": 2,
+  "respostas": 21,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 11
+   "18119009828126704": 15
   }
  },
  "posts": [
-  {
-   "id": "17914241634657464",
-   "insp": "07943be66b",
-   "link": "",
-   "texto": "OPINIÃO IMPOPULAR: a gente só envelhece de verdade no dia em que começa a reparar no consumo do carro antes de olhar para a cor. Qual foi o momento exato em que você percebeu que virou adulto?",
-   "quando": "2026-12-09T16:07:09.380747-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 42,
-    "likes": 1,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-15"
-   }
-  },
   {
    "id": "18122169221588208",
    "insp": "c0031ddd0f",
@@ -1246,13 +1230,35 @@
    "texto": "DÚVIDA SINCERA: como que no Sul o pessoal consegue passar o mesmo chimarrão de mão em mão até pra quem acabou de conhecer sem nenhum pingo de frescura?",
    "quando": "2026-12-15T17:07:09.362838-04:00",
    "ia": "Gemini gemini-flash-lite-latest"
+  },
+  {
+   "id": "18591022699075629",
+   "insp": "video_a52a50e54c",
+   "link": "",
+   "texto": "comenta QUERO que eu te conto e espera o final. lavar louça de família grande cansa demais. descobri esse aparelho e salvou meu dia a dia 🍽️✨",
+   "quando": "2026-12-15T19:07:10.289163-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "formato": "videofoto",
+   "estrategia": "produto_video",
+   "formato_link": "resp",
+   "produto": "58270026141",
+   "link_pendente": true,
+   "modo_produto": "tema",
+   "prod_dados": {
+    "itemId": "58270026141",
+    "nome": "Mini Máquina de Lavar Roupas Panos Toalhas no Balde Portátil Ultrassônica Lavand",
+    "preco": 23.95,
+    "nota": 4.6,
+    "vendas": 264,
+    "comissao": 0.03,
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mu22rboqm9kw07",
+    "offerLink": "https://s.shopee.com.br/6fjeyrNR8v",
+    "campanha": "",
+    "modo": "tema"
+   }
   }
  ],
  "respondidos": [
-  "18038315000650670",
-  "18221999557340246",
-  "18128144947847502",
-  "18105223694001149",
   "18340462345256639",
   "18219883771337956",
   "18090311954219202",
@@ -4248,7 +4254,11 @@
   "18667586698042822",
   "18083045531415567",
   "18080744414771894",
-  "18124624271015557"
+  "18124624271015557",
+  "18101197043134486",
+  "17907032340372542",
+  "18011997111007669",
+  "18129492211928943"
  ],
  "hashes": [
   "67b4d18488a6ecd09c5147350487bed3",
@@ -4882,30 +4892,14 @@
   "b73ce2de37": 1,
   "236fdfd91d": 1,
   "0db0f97467": 1,
-  "af2752b4c6": 1
+  "af2752b4c6": 1,
+  "84a5adf580": 1,
+  "04f7af9aa1": 1,
+  "fbaa81391b": 1,
+  "36314d78ee": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "as duas opções doem igualzinho kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "mudou de caixa e evitou foi uma dor de cabeça gratuita kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "pura loucura e um teste de sobrevivencia logo cedo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "primeiro a gente aceita e depois pergunta o que é kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "kkk verdade, nada como uma coquinha gelada pra curar tudo 😅",
    "p": "concorda",
@@ -5033,6 +5027,26 @@
   },
   {
    "t": "kkk respeitada a regra de segurança, aqui é só com gente de confiança mesmo",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "pensando por esse lado a ciência explica tudo kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "os três beijinhos exigem um nível de intimidade que eu simplesmente não tenho com quase ninguém",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "agregar é a melhor parte, quebra qualquer gelo logo de cara",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "fé ciega e muita coragem pra manter a tradição viva kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6859,7 +6873,11 @@
    "entendo dividir cuia",
    "verdade ja esta",
    "ai ja entra",
-   "respeitada a regra"
+   "respeitada a regra",
+   "pensando por esse",
+   "os tres beijinhos",
+   "agregar e a",
+   "fe ciega e"
   ]
  },
  "shopee_checada": "2026-12-15|1",
@@ -7752,7 +7770,8 @@
   "d49236a8d5": "2026-12-14T12:37:09.758020-04:00",
   "9e0b0176a9": "2026-12-14T18:37:08.542694-04:00",
   "6987110af8": "2026-12-14T21:07:10.311636-04:00",
-  "b0f7742167": "2026-12-15T12:37:09.732673-04:00"
+  "b0f7742167": "2026-12-15T12:37:09.732673-04:00",
+  "a52a50e54c": "2026-12-15T19:07:10.289163-04:00"
  },
  "tema_hoje": "carro",
  "tendencia_data": "2026-12-15",
