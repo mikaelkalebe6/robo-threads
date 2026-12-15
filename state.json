@@ -20,9 +20,10 @@
    "12:34",
    "15:06",
    "18:33",
-   "19:21"
+   "19:21",
+   "21:00"
   ],
-  "produtos_feitos": 2,
+  "produtos_feitos": 3,
   "respostas": 13,
   "por_post": {
    "18121793719811368": 8,
@@ -34,24 +35,6 @@
   "escondidos": 1
  },
  "posts": [
-  {
-   "id": "17884507434553897",
-   "insp": "feb6e197f0",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual a fantasia mais improvisada que vocês já usaram numa festa de última hora?",
-   "quando": "2026-12-09T13:07:18.817763-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-09T13:07:18.817763-04:00",
-   "metricas": {
-    "views": 274,
-    "likes": 4,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-14"
-   }
-  },
   {
    "id": "17970028599238312",
    "insp": "d256f4ea39",
@@ -1123,7 +1106,7 @@
     "shares": 0,
     "em": "2026-12-14"
    },
-   "viral_chk": "2026-12-14T20:37:15.347183-04:00"
+   "viral_chk": "2026-12-14T21:07:10.311636-04:00"
   },
   {
    "id": "18125871721987493",
@@ -1132,7 +1115,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T20:37:15.347183-04:00"
+   "viral_chk": "2026-12-14T21:07:10.311636-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1168,7 +1151,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T20:37:15.347183-04:00"
+   "viral_chk": "2026-12-14T21:07:10.311636-04:00"
   },
   {
    "id": "18504270043110993",
@@ -1203,7 +1186,33 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T20:37:15.347183-04:00"
+   "viral_chk": "2026-12-14T21:07:10.311636-04:00"
+  },
+  {
+   "id": "17943764475409841",
+   "insp": "video_6987110af8",
+   "link": "",
+   "texto": "Comenta QUERO que eu te conto, mas espera o final pra ver o resultado 😂\nMinha bancada parecia um campo de guerra antes disso.\nDescobri esse organizador giratório que resolveu toda a bagunça.",
+   "quando": "2026-12-14T21:07:10.311636-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "formato": "video",
+   "estrategia": "produto_video",
+   "formato_link": "resp",
+   "produto": "23494928069",
+   "link_pendente": true,
+   "modo_produto": "tema",
+   "prod_dados": {
+    "itemId": "23494928069",
+    "nome": "Organizador de Colares em Acrílico 18 Ganchos Giratório 360° para Penteadeira",
+    "preco": 28.99,
+    "nota": 4.8,
+    "vendas": 270,
+    "comissao": 0.09,
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mmu7smfrjqiq9e",
+    "offerLink": "https://s.shopee.com.br/4LLijvj2NX",
+    "campanha": "",
+    "modo": "tema"
+   }
   }
  ],
  "respondidos": [
@@ -7488,7 +7497,8 @@
   "1eed5ab929": "2026-10-27T11:07:19.363213-04:00",
   "8224660ab3": "2026-10-27T15:07:11.717250-04:00",
   "d49236a8d5": "2026-12-14T12:37:09.758020-04:00",
-  "9e0b0176a9": "2026-12-14T18:37:08.542694-04:00"
+  "9e0b0176a9": "2026-12-14T18:37:08.542694-04:00",
+  "6987110af8": "2026-12-14T21:07:10.311636-04:00"
  },
  "tema_hoje": "relacionamento",
  "tendencia_data": "2026-12-13",
