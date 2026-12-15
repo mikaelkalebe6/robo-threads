@@ -19,10 +19,11 @@
    "10:40"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 5,
   "por_post": {
    "18120576962600220": 1,
-   "17982995019151771": 1
+   "17982995019151771": 1,
+   "18226492999349558": 3
   }
  },
  "posts": [
@@ -1138,7 +1139,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:07:08.837982-04:00",
+   "viral_chk": "2026-12-15T11:37:14.724594-04:00",
    "metricas": {
     "views": 83,
     "likes": 1,
@@ -1191,7 +1192,7 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:07:08.837982-04:00",
+   "viral_chk": "2026-12-15T11:37:14.724594-04:00",
    "metricas": {
     "views": 111,
     "likes": 1,
@@ -1236,13 +1237,10 @@
    "texto": "DÚVIDA SINCERA: pra quem trabalha em casa, como vocês separam trabalho e vida pessoal sem enlouquecer?",
    "quando": "2026-12-15T11:07:08.837982-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T11:07:08.837982-04:00"
+   "viral_chk": "2026-12-15T11:37:14.724594-04:00"
   }
  ],
  "respondidos": [
-  "17967096948197506",
-  "17876792691573895",
-  "17920044933244591",
   "18444765478135280",
   "18199365886390240",
   "17947826217345642",
@@ -4239,7 +4237,10 @@
   "18121845215082797",
   "18225430720347070",
   "18119749889165554",
-  "18133639693845462"
+  "18133639693845462",
+  "17922201936520805",
+  "18126174955963354",
+  "18486946927114275"
  ],
  "hashes": [
   "705e2a46bc6da34e0bc619444ff8e2f9",
@@ -4858,25 +4859,13 @@
  "por_pessoa": {
   "_data": "2026-12-15",
   "e8986d3c2a": 1,
-  "4f3bce0e9d": 1
+  "4f3bce0e9d": 1,
+  "94eda93588": 1,
+  "397fbb0e35": 1,
+  "cd0df52a45": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "pesado, mas entra fácil na categoria de prejuízo imprevisto kkkkk",
-   "p": "ressalva",
-   "r": 2
-  },
-  {
-   "t": "o susto vem com juros e correção kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "flexao as duas da manha e ótimo pra garantir o cancaco do dia seguinte kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "esse corte aí traz uma paz gigante pra rotina",
    "p": "concorda",
@@ -5011,6 +5000,21 @@
    "t": "Entendo, às vezes um simples bom dia já dá trabalho kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "único jeito possível de tankar a rotina",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk, parece que o home office virou sessão de terapia 😅",
+   "p": "neutra",
+   "r": 1
+  },
+  {
+   "t": "Verdade, agenda salva de misturar tudo 😅",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6678,19 +6682,6 @@
   }
  ],
  "aberturas_post": {
-  "18124049719955758": [
-   "entao ainda esperanca",
-   "ja e meio",
-   "pelo menos alguem",
-   "acumular carga pesada",
-   "parece que a",
-   "logica faz sentido",
-   "morador de verdade",
-   "essa musica ja",
-   "precisa de curriculo",
-   "boa achei que",
-   "ainda tem quem"
-  ],
   "18142982758637655": [
    "astra robalo e",
    "ney ja vem"
@@ -6824,6 +6815,11 @@
   ],
   "18120576962600220": [
    "livre de misterio"
+  ],
+  "18226492999349558": [
+   "unico jeito possivel",
+   "parece que o",
+   "verdade agenda salva"
   ]
  },
  "shopee_checada": "2026-12-15|1",
