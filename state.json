@@ -21,12 +21,12 @@
    "16:54"
   ],
   "produtos_feitos": 1,
-  "respostas": 10,
+  "respostas": 12,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 4
+   "18119009828126704": 6
   }
  },
  "posts": [
@@ -1246,8 +1246,6 @@
   }
  ],
  "respondidos": [
-  "18202878139334702",
-  "18422147758152728",
   "18173109736455516",
   "18144862408550079",
   "18114268922024720",
@@ -4245,7 +4243,9 @@
   "18105478265383855",
   "18160320091516473",
   "18125699410949721",
-  "18655343431048111"
+  "18655343431048111",
+  "18140821831779513",
+  "17996934447079236"
  ],
  "hashes": [
   "67b4d18488a6ecd09c5147350487bed3",
@@ -4872,20 +4872,12 @@
   "ca77ffb752": 1,
   "abd25c8ef9": 1,
   "0c84702863": 1,
-  "8088d61e11": 1
+  "8088d61e11": 1,
+  "48eab85c69": 1,
+  "676c8c74bb": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "justo, aí nesse caso a desculpa é perfeita e imbatível kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "investimento de longo prazo que traz paz depois, escolha certeira",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa tática é ótima pra evitar passar vergonha com quem a gente não lembra de onde conhece",
    "p": "concorda",
@@ -5023,6 +5015,16 @@
   },
   {
    "t": "teoria científica que resolve qualquer preocupação kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "rito secreto que exige compromisso e zero frescura kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "com esse nível de luxo a roda de chimarrão vira garantia de investimento kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6837,7 +6839,9 @@
    "base de tudo",
    "economia de tempo",
    "costume antigo que",
-   "teoria cientifica que"
+   "teoria cientifica que",
+   "rito secreto que",
+   "com esse nivel"
   ]
  },
  "shopee_checada": "2026-12-15|1",
