@@ -21,11 +21,12 @@
    "16:54"
   ],
   "produtos_feitos": 1,
-  "respostas": 6,
+  "respostas": 10,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
-   "18226492999349558": 3
+   "18226492999349558": 3,
+   "18119009828126704": 4
   }
  },
  "posts": [
@@ -1245,10 +1246,6 @@
   }
  ],
  "respondidos": [
-  "18199365886390240",
-  "17947826217345642",
-  "18119399581932453",
-  "18186045220414340",
   "18202878139334702",
   "18422147758152728",
   "18173109736455516",
@@ -4244,7 +4241,11 @@
   "17922201936520805",
   "18126174955963354",
   "18486946927114275",
-  "18355249327253548"
+  "18355249327253548",
+  "18105478265383855",
+  "18160320091516473",
+  "18125699410949721",
+  "18655343431048111"
  ],
  "hashes": [
   "67b4d18488a6ecd09c5147350487bed3",
@@ -4867,30 +4868,14 @@
   "94eda93588": 1,
   "397fbb0e35": 1,
   "cd0df52a45": 1,
-  "4c7a7edb31": 1
+  "4c7a7edb31": 1,
+  "ca77ffb752": 1,
+  "abd25c8ef9": 1,
+  "0c84702863": 1,
+  "8088d61e11": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "já é um bom começo quando alguém topa dividir o peso",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "já traz o mapa então",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "duas pessoas desabafando ao mesmo tempo economiza tempo e terapia",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "regra de três ainda me salva nas contas do mercado kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "justo, aí nesse caso a desculpa é perfeita e imbatível kkkkkk",
    "p": "concorda",
@@ -5018,6 +5003,26 @@
   },
   {
    "t": "Verdade, dar um pouquinho de sal e atenção faz milagre kkk 🙏🏼",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "base de tudo é a confiança mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "economia de tempo e zero frescura definem",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "costume antigo que vira rotina e ninguém mais questiona",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "teoria científica que resolve qualquer preocupação kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6692,10 +6697,6 @@
   }
  ],
  "aberturas_post": {
-  "18142982758637655": [
-   "astra robalo e",
-   "ney ja vem"
-  ],
   "18118144355146237": [
    "justo quem tem",
    "e quem nunca"
@@ -6831,6 +6832,12 @@
    "unico jeito possivel",
    "parece que o",
    "verdade agenda salva"
+  ],
+  "18119009828126704": [
+   "base de tudo",
+   "economia de tempo",
+   "costume antigo que",
+   "teoria cientifica que"
   ]
  },
  "shopee_checada": "2026-12-15|1",
