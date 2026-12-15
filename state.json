@@ -1235,7 +1235,7 @@
    "estrategia": "produto_video",
    "formato_link": "resp",
    "produto": "20727559849",
-   "link_pendente": true,
+   "link_pendente": false,
    "modo_produto": "parecido",
    "prod_dados": {
     "itemId": "20727559849",
@@ -1248,7 +1248,8 @@
     "offerLink": "https://s.shopee.com.br/9pggJt9FZJ",
     "campanha": "",
     "modo": "parecido"
-   }
+   },
+   "apagado": true
   }
  ],
  "respondidos": [
