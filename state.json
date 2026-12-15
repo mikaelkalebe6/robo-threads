@@ -24,9 +24,9 @@
    "21:00"
   ],
   "produtos_feitos": 3,
-  "respostas": 13,
+  "respostas": 14,
   "por_post": {
-   "18121793719811368": 8,
+   "18121793719811368": 9,
    "17953182351365562": 2,
    "18118473989157880": 1,
    "18080769413760226": 1,
@@ -1115,7 +1115,7 @@
    "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
    "quando": "2026-12-14T09:37:10.215798-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T23:07:15.013678-04:00"
+   "viral_chk": "2026-12-14T23:37:08.182419-04:00"
   },
   {
    "id": "17915787222577375",
@@ -1151,7 +1151,7 @@
    "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
    "quando": "2026-12-14T15:07:12.470415-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T23:07:15.013678-04:00"
+   "viral_chk": "2026-12-14T23:37:08.182419-04:00"
   },
   {
    "id": "18504270043110993",
@@ -1186,7 +1186,7 @@
    "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? #relacionamento",
    "quando": "2026-12-14T19:37:11.928582-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-14T23:07:15.013678-04:00"
+   "viral_chk": "2026-12-14T23:37:08.182419-04:00"
   },
   {
    "id": "17943764475409841",
@@ -1216,7 +1216,6 @@
   }
  ],
  "respondidos": [
-  "18110322116210841",
   "18116714339079061",
   "17906550612586096",
   "17967096948197506",
@@ -4215,7 +4214,8 @@
   "18173372629466932",
   "18197884282394965",
   "18151823725601151",
-  "18121845215082797"
+  "18121845215082797",
+  "18225430720347070"
  ],
  "hashes": [
   "1fd82e733508212dbd7ab8348757b6ee",
@@ -4845,15 +4845,11 @@
   "77048b3744": 1,
   "b4188fb55e": 1,
   "af3908f206": 1,
-  "fca5693b1b": 1
+  "fca5693b1b": 1,
+  "59ac60735f": 1
  },
  "reservas_checadas": "2026-12-14",
  "ultimas_respostas": [
-  {
-   "t": "esse é o clássico de toda padaria, né",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "ditadura boa essa, zero estresse com trilha sonora",
    "p": "concorda",
@@ -4998,6 +4994,11 @@
    "t": "exato, quem nunca viu não tem como julgar depois kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "o valor da vergonha sempre acompanha o tamanho do pix kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6793,7 +6794,8 @@
    "justo o limite",
    "quando o boleto",
    "vergonha sem cobrar",
-   "exato quem nunca"
+   "exato quem nunca",
+   "o valor da"
   ],
   "17953182351365562": [
    "as duas opcoes",
