@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "09:08",
-   "11:47"
+   "11:47",
+   "16:16"
   ],
   "produtos_feitos": 0,
   "respostas": 33,
@@ -26,23 +27,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18117411923165452",
-   "insp": "24564d0f1b",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: por que tem gente que acha bonito fazer os outros esperar meia hora na rua como se o tempo dos outros não valesse nada?",
-   "quando": "2026-12-09T20:07:10.246538-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 27,
-    "likes": 2,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-16"
-   }
-  },
   {
    "id": "17916723105571468",
    "insp": "6d05f48de0",
@@ -1255,7 +1239,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T16:07:10.856972-04:00"
+   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1264,7 +1248,16 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T16:07:10.856972-04:00"
+   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
+  },
+  {
+   "id": "17894494431620942",
+   "insp": "a31c102c39",
+   "link": "",
+   "texto": "OPINIÃO IMPOPULAR: professor de educação física marcou mais a infância de todo mundo do que qualquer outro. Qual era o apelido do seu?",
+   "quando": "2026-12-16T16:37:08.182395-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
   }
  ],
  "respondidos": [
@@ -4270,7 +4263,6 @@
   "18181423849458355"
  ],
  "hashes": [
-  "b4c146521db4c41815e30daa768fdc7d",
   "1af3b350d8141358510b887596173975",
   "556686e0fd9984e329292d5408ef81e0",
   "b6717636a2af170634c456ca0624216b",
@@ -4469,7 +4461,8 @@
   "a8fb8859d3bbc0d174591d6921beb066",
   "5411153cc0ba274277daf29e3f73fe1d",
   "9a0ede9bed7dbf9ae0cdc3b0968b3813",
-  "ede0a677c57add61c153dde02dd51546"
+  "ede0a677c57add61c153dde02dd51546",
+  "3477acc134ff24a16fd2314433ad9c6a"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4557,7 +4550,6 @@
   "db1e9eddc7": 1793803052.0079184,
   "35da4326cb": 1793812060.853649,
   "db72a20743": 1793830093.6415808,
-  "a31c102c39": 1793835454.8069456,
   "69ff1de9c3": 1793896661.0702653,
   "79dfd69787": 1793902044.3623226,
   "4a3ce15183": 1793912894.1850026,
@@ -4880,7 +4872,8 @@
   "36df8573cc": 1797347251.8473892,
   "2b3a6a81d7": 1797368854.0465977,
   "68a7ca2ea2": 1797379645.79439,
-  "c8a0ab9dff": 1797428242.9067307
+  "c8a0ab9dff": 1797428242.9067307,
+  "a31c102c39": 1797453446.46092
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
