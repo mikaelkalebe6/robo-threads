@@ -20,15 +20,16 @@
    "12:21",
    "16:54",
    "18:50",
-   "19:39"
+   "19:39",
+   "21:34"
   ],
   "produtos_feitos": 2,
-  "respostas": 31,
+  "respostas": 35,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 24,
+   "18119009828126704": 28,
    "18020068532756283": 1
   }
  },
@@ -1253,10 +1254,6 @@
   }
  ],
  "respondidos": [
-  "17915016144469197",
-  "18133056379776158",
-  "17910599151474624",
-  "18096864422221765",
   "17910726528560587",
   "18340503013285505",
   "17973346200179089",
@@ -4252,7 +4249,11 @@
   "18164884285504611",
   "18154462411520491",
   "18025122887992422",
-  "18056091275604725"
+  "18056091275604725",
+  "17918159400490132",
+  "18057927986816572",
+  "18003969843046212",
+  "18114463070278328"
  ],
  "hashes": [
   "8cf5b481971616a9761788ac94088d57",
@@ -4900,30 +4901,14 @@
   "d9f0c49fbc": 1,
   "45ee5cd260": 1,
   "ed01d46f04": 1,
-  "7cd1910435": 1
+  "7cd1910435": 1,
+  "e1f6266aac": 1,
+  "a20d70c291": 1,
+  "43d535604c": 1,
+  "1189128900": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "Entendo, às vezes um simples bom dia já dá trabalho kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "único jeito possível de tankar a rotina",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "kkk, parece que o home office virou sessão de terapia 😅",
-   "p": "neutra",
-   "r": 1
-  },
-  {
-   "t": "Verdade, agenda salva de misturar tudo 😅",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Verdade, dar um pouquinho de sal e atenção faz milagre kkk 🙏🏼",
    "p": "concorda",
@@ -5052,6 +5037,26 @@
   {
    "t": "para quem é de fora parece mesmo de outro planeta",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "costume forte que atravessa gerações sem nenhuma cerimônia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "química e tradição trabalhando juntas para salvar a rodada",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "até quem é de casa as vezes prefere garantir a propria xicara pra evitar",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "pesquisa de campo radical que testa a fé de todo mundo na roda",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6886,7 +6891,11 @@
    "verdade la o",
    "com o tempo",
    "imaginar o resto",
-   "para quem e"
+   "para quem e",
+   "costume forte que",
+   "quimica e tradicao",
+   "ate quem e",
+   "pesquisa de campo"
   ],
   "18020068532756283": [
    "essa doeu na"
