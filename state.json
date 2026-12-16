@@ -21,9 +21,11 @@
    "16:16"
   ],
   "produtos_feitos": 0,
-  "respostas": 33,
+  "respostas": 37,
   "por_post": {
-   "18119009828126704": 33
+   "18119009828126704": 34,
+   "17894494431620942": 2,
+   "18020068532756283": 1
   }
  },
  "posts": [
@@ -1239,7 +1241,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
+   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1248,7 +1250,7 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
+   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
   },
   {
    "id": "17894494431620942",
@@ -1257,14 +1259,10 @@
    "texto": "OPINIÃO IMPOPULAR: professor de educação física marcou mais a infância de todo mundo do que qualquer outro. Qual era o apelido do seu?",
    "quando": "2026-12-16T16:37:08.182395-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T16:37:08.182395-04:00"
+   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
   }
  ],
  "respondidos": [
-  "18126919846756190",
-  "18077615498560258",
-  "17967436929192553",
-  "18079795967394227",
   "18218530699361632",
   "18338708836273392",
   "18104978492326193",
@@ -4260,7 +4258,11 @@
   "18110716097635216",
   "17980005084159277",
   "18096101912220145",
-  "18181423849458355"
+  "18181423849458355",
+  "18141238570633833",
+  "18475345426186105",
+  "17917639482584187",
+  "17982064715932573"
  ],
  "hashes": [
   "1af3b350d8141358510b887596173975",
@@ -4909,30 +4911,14 @@
   "b5a5555b9f": 1,
   "5a093e1a35": 1,
   "1fc0844753": 1,
-  "a8030f9fb1": 1
+  "a8030f9fb1": 1,
+  "b72f137e23": 1,
+  "619e92057b": 1,
+  "cec29ce14b": 1,
+  "f862139fc5": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "É, a gente curte assim, sem frescura",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "kkkkk essa comparação do beijo foi cruel",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "Sim, mas chimarrão tem a magia de quem passa a cuia sem pedir permissão kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "entendi, cada um tem seu ritmo, se quiser um dia, a cuia tá aberta",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "saúde em primeiro lugar, respeito totalmente essa escolha",
    "p": "concorda",
@@ -5061,6 +5047,26 @@
   {
    "t": "tradição forte é assim mesmo, passa de mão em mão e o tempo para",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "que absurdo, nossa o seu pai fez mais que certo",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "precisa de uma tabela excel para classificar tanta dor kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "passou ilesa pelas memórias de infância",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "filtro seletivo ativado para manter a paz de espírito",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6749,10 +6755,6 @@
   }
  ],
  "aberturas_post": {
-  "18121266593025869": [
-   "entendo ainda tem",
-   "sim o tema"
-  ],
   "18005592546029943": [
    "que coincidencia ne"
   ],
@@ -6949,10 +6951,16 @@
    "filtro de exclusividade",
    "comparando por esse",
    "bomba de ouro",
-   "tradicao forte e"
+   "tradicao forte e",
+   "filtro seletivo ativado"
   ],
   "18020068532756283": [
-   "essa doeu na"
+   "essa doeu na",
+   "precisa de uma"
+  ],
+  "17894494431620942": [
+   "que absurdo nossa",
+   "passou ilesa pelas"
   ]
  },
  "shopee_checada": "2026-12-16|1",
