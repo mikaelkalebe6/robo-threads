@@ -19,34 +19,18 @@
    "09:08",
    "11:47",
    "16:16",
-   "17:38"
+   "17:38",
+   "19:04"
   ],
   "produtos_feitos": 0,
-  "respostas": 41,
+  "respostas": 42,
   "por_post": {
    "18119009828126704": 34,
    "17894494431620942": 4,
-   "18020068532756283": 3
+   "18020068532756283": 4
   }
  },
  "posts": [
-  {
-   "id": "17916723105571468",
-   "insp": "6d05f48de0",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: o que virou luxo na rotina de vocês que antigamente era super normal?",
-   "quando": "2026-12-09T21:07:10.178513-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 105,
-    "likes": 1,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-16"
-   }
-  },
   {
    "id": "17917655175667223",
    "insp": "d5e042b763",
@@ -1266,10 +1250,17 @@
    "meme_views": 299,
    "formato_link": "coment",
    "produto": "18799900509"
+  },
+  {
+   "id": "18062070155805528",
+   "insp": "7245fe690e",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual música toca no rádio do carro e te teletransporta na hora pra 2010?",
+   "quando": "2026-12-16T19:07:10.171598-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
-  "17991130704105162",
   "18098237405440519",
   "18119371765988430",
   "18009719552779091",
@@ -4268,10 +4259,10 @@
   "18096001832240583",
   "18094411787262037",
   "18347986864272389",
-  "18096600227247104"
+  "18096600227247104",
+  "18122959993801802"
  ],
  "hashes": [
-  "1af3b350d8141358510b887596173975",
   "556686e0fd9984e329292d5408ef81e0",
   "b6717636a2af170634c456ca0624216b",
   "57ed9073e5f0968e5d3368874a84bc31",
@@ -4470,7 +4461,8 @@
   "5411153cc0ba274277daf29e3f73fe1d",
   "9a0ede9bed7dbf9ae0cdc3b0968b3813",
   "ede0a677c57add61c153dde02dd51546",
-  "3477acc134ff24a16fd2314433ad9c6a"
+  "3477acc134ff24a16fd2314433ad9c6a",
+  "af5288304ed4d2305a0623b28e9fe40c"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4567,7 +4559,6 @@
   "1414707c5c": 1793970458.87282,
   "2ff9f40b12": 1793983094.37553,
   "74e3ec90e5": 1793990289.2466378,
-  "7245fe690e": 1793993847.487118,
   "6fb64f3b74": 1794010070.2160158,
   "fc00b47dce": 1794011894.5493534,
   "e6849630fe": 1794056839.9159582,
@@ -4881,7 +4872,8 @@
   "2b3a6a81d7": 1797368854.0465977,
   "68a7ca2ea2": 1797379645.79439,
   "c8a0ab9dff": 1797428242.9067307,
-  "a31c102c39": 1797453446.46092
+  "a31c102c39": 1797453446.46092,
+  "7245fe690e": 1797462459.5588293
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4925,15 +4917,11 @@
   "5440596c46": 1,
   "1ff7538140": 1,
   "1ec9d03a82": 1,
-  "a03f6ea5a4": 1
+  "a03f6ea5a4": 1,
+  "0baab22116": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "kkk, aqui a gente só compartilha mate, nada de nomes nem de…",
-   "p": "neutra",
-   "r": 2
-  },
   {
    "t": "kkkkk a estrela da roda é inegociável, né",
    "p": "concorda",
@@ -5076,6 +5064,11 @@
   },
   {
    "t": "prof assim deixa saudade boa na certa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa cicatriz aí realmente não fecha nunca",
    "p": "concorda",
    "r": 0
   }
@@ -6973,7 +6966,8 @@
    "essa doeu na",
    "precisa de uma",
    "essa cicatriz demora",
-   "esse dia foi"
+   "esse dia foi",
+   "essa cicatriz ai"
   ],
   "17894494431620942": [
    "que absurdo nossa",
