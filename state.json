@@ -21,11 +21,11 @@
    "16:16"
   ],
   "produtos_feitos": 0,
-  "respostas": 37,
+  "respostas": 40,
   "por_post": {
    "18119009828126704": 34,
-   "17894494431620942": 2,
-   "18020068532756283": 1
+   "17894494431620942": 3,
+   "18020068532756283": 3
   }
  },
  "posts": [
@@ -1241,7 +1241,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
+   "viral_chk": "2026-12-16T17:37:22.547519-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1250,7 +1250,7 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
+   "viral_chk": "2026-12-16T17:37:22.547519-04:00"
   },
   {
    "id": "17894494431620942",
@@ -1259,13 +1259,15 @@
    "texto": "OPINIÃO IMPOPULAR: professor de educação física marcou mais a infância de todo mundo do que qualquer outro. Qual era o apelido do seu?",
    "quando": "2026-12-16T16:37:08.182395-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T17:07:09.633205-04:00"
+   "viral_chk": "2026-12-16T17:37:22.547519-04:00",
+   "link_coment": "https://s.shopee.com.br/1qeOQXuoXx",
+   "meme_comentado": true,
+   "meme_views": 299,
+   "formato_link": "coment",
+   "produto": "18799900509"
   }
  ],
  "respondidos": [
-  "18218530699361632",
-  "18338708836273392",
-  "18104978492326193",
   "17924896572439347",
   "17991130704105162",
   "18098237405440519",
@@ -4262,7 +4264,10 @@
   "18141238570633833",
   "18475345426186105",
   "17917639482584187",
-  "17982064715932573"
+  "17982064715932573",
+  "18096001832240583",
+  "18094411787262037",
+  "18347986864272389"
  ],
  "hashes": [
   "1af3b350d8141358510b887596173975",
@@ -4915,25 +4920,13 @@
   "b72f137e23": 1,
   "619e92057b": 1,
   "cec29ce14b": 1,
-  "f862139fc5": 1
+  "f862139fc5": 1,
+  "5440596c46": 1,
+  "1ff7538140": 1,
+  "1ec9d03a82": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "saúde em primeiro lugar, respeito totalmente essa escolha",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "jeito raiz de garantir que os fracos não sobrevivem kkkkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "justo demais, respeito total a esse limite",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "privacidade e limite são super válidos tbm, melhor tomar tranquila",
    "p": "concorda",
@@ -5067,6 +5060,21 @@
   {
    "t": "filtro seletivo ativado para manter a paz de espírito",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "essa cicatriz demora anos pra fechar",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse clássico nunca faltava em nenhuma escola",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "esse dia foi uma mancha na história de muita gente",
+   "p": "neutra",
    "r": 0
   }
  ],
@@ -5980,6 +5988,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-16T07:07:16.916230-04:00"
+  },
+  "18096309311221512": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-16T17:37:22.547519-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6956,11 +6969,14 @@
   ],
   "18020068532756283": [
    "essa doeu na",
-   "precisa de uma"
+   "precisa de uma",
+   "essa cicatriz demora",
+   "esse dia foi"
   ],
   "17894494431620942": [
    "que absurdo nossa",
-   "passou ilesa pelas"
+   "passou ilesa pelas",
+   "esse classico nunca"
   ]
  },
  "shopee_checada": "2026-12-16|1",
@@ -8057,7 +8073,8 @@
   "58270300105": "2026-12-14T15:07:12.470415-04:00",
   "21098294107": "2026-12-15T12:07:10.924595-04:00",
   "23697353677": "2026-12-15T18:37:09.744574-04:00",
-  "58065887174": "2026-12-16T07:07:16.916230-04:00"
+  "58065887174": "2026-12-16T07:07:16.916230-04:00",
+  "18799900509": "2026-12-16T17:37:22.547519-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -8067,7 +8084,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-16",
-  "qtd": 1
+  "qtd": 2
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -8252,6 +8269,7 @@
   "senbenbao": "2026-12-15T07:37:08.714258-04:00",
   "smart": "2026-12-15T12:07:10.924595-04:00",
   "frigideira": "2026-12-15T18:37:09.744574-04:00",
-  "unidades": "2026-12-16T07:07:16.916230-04:00"
+  "unidades": "2026-12-16T07:07:16.916230-04:00",
+  "ultra": "2026-12-16T17:37:22.547519-04:00"
  }
 }
