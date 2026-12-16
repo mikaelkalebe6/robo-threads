@@ -23,12 +23,12 @@
    "19:39"
   ],
   "produtos_feitos": 2,
-  "respostas": 29,
+  "respostas": 31,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 22,
+   "18119009828126704": 24,
    "18020068532756283": 1
   }
  },
@@ -1253,8 +1253,6 @@
   }
  ],
  "respondidos": [
-  "18339826942260291",
-  "18409076875091309",
   "17915016144469197",
   "18133056379776158",
   "17910599151474624",
@@ -4252,7 +4250,9 @@
   "18115282133245907",
   "18101485799682237",
   "18164884285504611",
-  "18154462411520491"
+  "18154462411520491",
+  "18025122887992422",
+  "18056091275604725"
  ],
  "hashes": [
   "8cf5b481971616a9761788ac94088d57",
@@ -4898,20 +4898,12 @@
   "b0770eede3": 1,
   "20fa971f4d": 1,
   "d9f0c49fbc": 1,
-  "45ee5cd260": 1
+  "45ee5cd260": 1,
+  "ed01d46f04": 1,
+  "7cd1910435": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "o valor da vergonha sempre acompanha o tamanho do pix kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Livre de mistério, né kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Entendo, às vezes um simples bom dia já dá trabalho kkk",
    "p": "concorda",
@@ -5049,6 +5041,16 @@
   },
   {
    "t": "com o tempo a gente vai mudando os limites mesmo, faz todo sentido",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "imaginar o resto da conversa é a melhor parte de toda essa história",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "para quem é de fora parece mesmo de outro planeta",
    "p": "concorda",
    "r": 0
   }
@@ -6882,7 +6884,9 @@
    "agua pelando e",
    "imunidade alta ou",
    "verdade la o",
-   "com o tempo"
+   "com o tempo",
+   "imaginar o resto",
+   "para quem e"
   ],
   "18020068532756283": [
    "essa doeu na"
