@@ -17,7 +17,10 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 0
+  "respostas": 7,
+  "por_post": {
+   "18119009828126704": 7
+  }
  },
  "posts": [
   {
@@ -1270,17 +1273,10 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T07:07:16.916230-04:00"
+   "viral_chk": "2026-12-16T07:37:09.259901-04:00"
   }
  ],
  "respondidos": [
-  "17954612124266185",
-  "18130222516693559",
-  "17911253934500280",
-  "18047783873813486",
-  "18073941173583650",
-  "17918307759459378",
-  "17979559884140010",
   "18126758074859317",
   "18027847826884160",
   "18125814149487061",
@@ -4273,7 +4269,14 @@
   "18138448417779108",
   "18041770028909765",
   "17965430241266746",
-  "18364720267219909"
+  "18364720267219909",
+  "18120826475040859",
+  "18019500110969653",
+  "18122198489092946",
+  "18138073102780789",
+  "18153756169486170",
+  "18116870696235522",
+  "17919726717513985"
  ],
  "hashes": [
   "8cf5b481971616a9761788ac94088d57",
@@ -4890,87 +4893,17 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-15",
-  "e8986d3c2a": 1,
-  "4f3bce0e9d": 1,
-  "94eda93588": 1,
-  "397fbb0e35": 1,
-  "cd0df52a45": 1,
-  "4c7a7edb31": 1,
-  "ca77ffb752": 1,
-  "abd25c8ef9": 1,
-  "0c84702863": 1,
-  "8088d61e11": 1,
-  "48eab85c69": 1,
-  "676c8c74bb": 1,
-  "03b51ddaad": 1,
-  "b73ce2de37": 1,
-  "236fdfd91d": 1,
-  "0db0f97467": 1,
-  "af2752b4c6": 1,
-  "84a5adf580": 1,
-  "04f7af9aa1": 1,
-  "fbaa81391b": 1,
-  "36314d78ee": 1,
-  "16c6cbdc41": 1,
-  "428a7a71bf": 1,
-  "4b9c422445": 1,
-  "b73e8dcd47": 1,
-  "b0770eede3": 1,
-  "20fa971f4d": 1,
-  "d9f0c49fbc": 1,
-  "45ee5cd260": 1,
-  "ed01d46f04": 1,
-  "7cd1910435": 1,
-  "e1f6266aac": 1,
-  "a20d70c291": 1,
-  "43d535604c": 1,
-  "1189128900": 1,
-  "b429eff875": 1,
-  "f516c7e4aa": 1,
-  "ae936494f9": 1,
-  "61eb5ac8af": 1,
-  "046ccc5265": 1,
-  "8f5280f361": 1,
-  "787c7f5845": 1
+  "_data": "2026-12-16",
+  "a36027c7e6": 1,
+  "1ffc8b5758": 1,
+  "3500915547": 1,
+  "1f3f1007b2": 1,
+  "1766d6d753": 1,
+  "198fc4fa6c": 1,
+  "a5c3c9ebc8": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "justo, cada um tem seus limites com germes",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "kkk entendo, dividir cuia nem sempre rola, melhor curtir no conforto da família 😅",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "Verdade, já está tudo de novo, né",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "aí já entra no sangue e não dá mais pra ter vergonha kkk",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "kkk respeitada a regra de segurança, aqui é só com gente de confiança mesmo",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "pensando por esse lado a ciência explica tudo kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "os três beijinhos exigem um nível de intimidade que eu simplesmente não tenho com quase ninguém",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "agregar é a melhor parte, quebra qualquer gelo logo de cara",
    "p": "concorda",
@@ -5083,6 +5016,41 @@
   },
   {
    "t": "filtro seguro que garante a paz dentro de casa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "em festa o pessoal esquece de tudo e compartilha até o ar",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "esse convite pra fazer parte é o que dá o verdadeiro sabor da cuia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Entendo, também fico receosa com bactérias, mas na boa companhia tudo fica mais leve",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "É, a gente curte assim, sem frescura",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkkkk essa comparação do beijo foi cruel",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Sim, mas chimarrão tem a magia de quem passa a cuia sem pedir permissão kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "entendi, cada um tem seu ritmo, se quiser um dia, a cuia tá aberta",
    "p": "concorda",
    "r": 0
   }
@@ -6939,7 +6907,14 @@
    "imunidade testada ao",
    "perigo real e",
    "cada um tem",
-   "filtro seguro que"
+   "filtro seguro que",
+   "em festa o",
+   "esse convite pra",
+   "entendo tambem fico",
+   "e a gente",
+   "essa comparacao do",
+   "sim mas chimarrao",
+   "entendi cada um"
   ],
   "18020068532756283": [
    "essa doeu na"
