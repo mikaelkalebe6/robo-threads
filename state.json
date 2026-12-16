@@ -20,9 +20,9 @@
    "11:47"
   ],
   "produtos_feitos": 0,
-  "respostas": 32,
+  "respostas": 33,
   "por_post": {
-   "18119009828126704": 32
+   "18119009828126704": 33
   }
  },
  "posts": [
@@ -1255,7 +1255,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T15:37:09.685238-04:00"
+   "viral_chk": "2026-12-16T16:07:10.856972-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1264,11 +1264,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T15:37:09.685238-04:00"
+   "viral_chk": "2026-12-16T16:07:10.856972-04:00"
   }
  ],
  "respondidos": [
-  "18270766831305965",
   "18126919846756190",
   "18077615498560258",
   "17967436929192553",
@@ -4267,7 +4266,8 @@
   "17873755635658064",
   "18110716097635216",
   "17980005084159277",
-  "18096101912220145"
+  "18096101912220145",
+  "18181423849458355"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4915,15 +4915,11 @@
   "7025d2cba4": 1,
   "b5a5555b9f": 1,
   "5a093e1a35": 1,
-  "1fc0844753": 1
+  "1fc0844753": 1,
+  "a8030f9fb1": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "Entendo, também fico receosa com bactérias, mas na boa companhia tudo fica mais leve",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "É, a gente curte assim, sem frescura",
    "p": "concorda",
@@ -5068,6 +5064,11 @@
    "t": "Bomba de ouro, então? kkkk, cada um com seu estilo 😅",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "tradição forte é assim mesmo, passa de mão em mão e o tempo para",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6954,7 +6955,8 @@
    "concordo agua quente",
    "filtro de exclusividade",
    "comparando por esse",
-   "bomba de ouro"
+   "bomba de ouro",
+   "tradicao forte e"
   ],
   "18020068532756283": [
    "essa doeu na"
