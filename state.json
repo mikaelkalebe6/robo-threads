@@ -16,12 +16,13 @@
    "21:07"
   ],
   "feitos": [
-   "09:08"
+   "09:08",
+   "11:47"
   ],
   "produtos_feitos": 0,
-  "respostas": 22,
+  "respostas": 23,
   "por_post": {
-   "18119009828126704": 22
+   "18119009828126704": 23
   }
  },
  "posts": [
@@ -1254,7 +1255,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T11:37:09.076748-04:00"
+   "viral_chk": "2026-12-16T12:07:18.434643-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1263,11 +1264,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T11:37:09.076748-04:00"
+   "viral_chk": "2026-12-16T12:07:18.434643-04:00"
   }
  ],
  "respondidos": [
-  "18633357241051561",
   "18076150001735637",
   "18116040446014205",
   "18166842220466340",
@@ -4266,7 +4266,8 @@
   "18460918312193083",
   "17936176662165565",
   "18117470189169665",
-  "18657822712044896"
+  "18657822712044896",
+  "18119339858172547"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4904,15 +4905,11 @@
   "24253d4397": 1,
   "4462f69e42": 1,
   "cc7a0114ba": 1,
-  "8f9fadbdc1": 1
+  "8f9fadbdc1": 1,
+  "389a824475": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "pesquisa de campo radical que testa a fé de todo mundo na roda",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "tradição que não tem hora nem lugar pra acontecer kkkk",
    "p": "concorda",
@@ -5057,6 +5054,11 @@
    "t": "Verdade, tradição que une a roda kkk 😅",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "É isso, a roda vira abraço coletivo, sem frescura",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6933,7 +6935,8 @@
    "caipirinha rodando em",
    "verdade o mate",
    "ah essa comparacao",
-   "verdade tradicao que"
+   "verdade tradicao que",
+   "e isso a"
   ],
   "18020068532756283": [
    "essa doeu na"
