@@ -15,35 +15,16 @@
    "17:38",
    "21:07"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:08"
+  ],
   "produtos_feitos": 0,
-  "respostas": 7,
+  "respostas": 13,
   "por_post": {
-   "18119009828126704": 7
+   "18119009828126704": 13
   }
  },
  "posts": [
-  {
-   "id": "18033877697875044",
-   "insp": "fio_afiliado_23399193375",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: o que vocês compraram barato para casa e valeu muito a pena?",
-   "quando": "2026-12-09T18:37:10.692971-04:00",
-   "ia": "fio_afiliado",
-   "estrategia": "fio",
-   "formato": "fio",
-   "produto": "23399193375",
-   "link_coment": "https://s.shopee.com.br/1gKn41Vxqh",
-   "metricas": {
-    "views": 52,
-    "likes": 1,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-16"
-   }
-  },
   {
    "id": "18117411923165452",
    "insp": "24564d0f1b",
@@ -1273,16 +1254,19 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T09:07:13.501800-04:00"
+   "viral_chk": "2026-12-16T09:37:08.277256-04:00"
+  },
+  {
+   "id": "18085739942450150",
+   "insp": "c8a0ab9dff",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
+   "quando": "2026-12-16T09:37:08.277256-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-16T09:37:08.277256-04:00"
   }
  ],
  "respondidos": [
-  "18126758074859317",
-  "18027847826884160",
-  "18125814149487061",
-  "17998967430042290",
-  "17903571213376791",
-  "18103478645572867",
   "18104276639015172",
   "18124243156876250",
   "18071471300765835",
@@ -4276,10 +4260,15 @@
   "18138073102780789",
   "18153756169486170",
   "18116870696235522",
-  "17919726717513985"
+  "17919726717513985",
+  "18122756828326549",
+  "18110742746361658",
+  "18050189702835701",
+  "18114201872191825",
+  "17931465666443922",
+  "17987021555907911"
  ],
  "hashes": [
-  "8cf5b481971616a9761788ac94088d57",
   "b4c146521db4c41815e30daa768fdc7d",
   "1af3b350d8141358510b887596173975",
   "556686e0fd9984e329292d5408ef81e0",
@@ -4478,7 +4467,8 @@
   "8369760be987b33d59bdb88ed3d2506a",
   "a8fb8859d3bbc0d174591d6921beb066",
   "5411153cc0ba274277daf29e3f73fe1d",
-  "9a0ede9bed7dbf9ae0cdc3b0968b3813"
+  "9a0ede9bed7dbf9ae0cdc3b0968b3813",
+  "ede0a677c57add61c153dde02dd51546"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4499,7 +4489,6 @@
   "59c16f2082": 1791403651.236615,
   "ab0f309ba0": 1791423493.1508825,
   "29649aab34": 1791497253.2238147,
-  "c8a0ab9dff": 1791549494.5057452,
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
   "f8cf963815": 1791644893.9161525,
@@ -4889,7 +4878,8 @@
   "5d46bb3702": 1797291450.4151537,
   "36df8573cc": 1797347251.8473892,
   "2b3a6a81d7": 1797368854.0465977,
-  "68a7ca2ea2": 1797379645.79439
+  "68a7ca2ea2": 1797379645.79439,
+  "c8a0ab9dff": 1797428242.9067307
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4900,40 +4890,16 @@
   "1f3f1007b2": 1,
   "1766d6d753": 1,
   "198fc4fa6c": 1,
-  "a5c3c9ebc8": 1
+  "a5c3c9ebc8": 1,
+  "07506d0f62": 1,
+  "6317727633": 1,
+  "ff71844d99": 1,
+  "dc341a11e2": 1,
+  "9a52d2eab5": 1,
+  "c89d1eeeef": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "agregar é a melhor parte, quebra qualquer gelo logo de cara",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "fé ciega e muita coragem pra manter a tradição viva kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "filtro de amizade ativado com sucesso para evitar surpresas",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa rodinha aí é bem diferente mas garante a diversão kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "questão de respeito e de manter a tradição viva sem frescura",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "água pelando é o filtro natural pra afastar os fracos kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "essa doeu na alma dos torcedores kkkkk",
    "p": "concorda",
@@ -5053,6 +5019,36 @@
    "t": "entendi, cada um tem seu ritmo, se quiser um dia, a cuia tá aberta",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "saúde em primeiro lugar, respeito totalmente essa escolha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "jeito raiz de garantir que os fracos não sobrevivem kkkkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "justo demais, respeito total a esse limite",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "privacidade e limite são super válidos tbm, melhor tomar tranquila",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk, aqui a gente só compartilha mate, nada de nomes nem de…",
+   "p": "neutra",
+   "r": 2
+  },
+  {
+   "t": "kkkkk a estrela da roda é inegociável, né",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6914,7 +6910,13 @@
    "e a gente",
    "essa comparacao do",
    "sim mas chimarrao",
-   "entendi cada um"
+   "entendi cada um",
+   "saude em primeiro",
+   "jeito raiz de",
+   "justo demais respeito",
+   "privacidade e limite",
+   "aqui a gente",
+   "a estrela da"
   ],
   "18020068532756283": [
    "essa doeu na"
