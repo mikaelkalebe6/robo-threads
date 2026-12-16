@@ -20,9 +20,9 @@
    "11:47"
   ],
   "produtos_feitos": 0,
-  "respostas": 26,
+  "respostas": 28,
   "por_post": {
-   "18119009828126704": 26
+   "18119009828126704": 28
   }
  },
  "posts": [
@@ -1255,7 +1255,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T13:07:09.849029-04:00"
+   "viral_chk": "2026-12-16T13:37:10.882194-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1264,12 +1264,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T13:07:09.849029-04:00"
+   "viral_chk": "2026-12-16T13:37:10.882194-04:00"
   }
  ],
  "respondidos": [
-  "18108850364224921",
-  "17961699213252140",
   "17919015966454016",
   "18148585006520916",
   "18035125832890994",
@@ -4267,7 +4265,9 @@
   "18119339858172547",
   "18035899496687104",
   "17908862868655994",
-  "18353570776280025"
+  "18353570776280025",
+  "18004410156060800",
+  "17922738306490723"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4909,20 +4909,12 @@
   "389a824475": 1,
   "a01084fdf8": 1,
   "be3a0deda3": 1,
-  "d235f1c465": 1
+  "d235f1c465": 1,
+  "97639b378c": 1,
+  "757c8b4754": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "imunidade testada ao extremo em cada rodada kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "perigo real e oficial que muda totalmente o rumo da rodada kkkkkkk",
-   "p": "concorda",
-   "r": 4
-  },
   {
    "t": "cada um tem seu critério e tá tudo certo",
    "p": "concorda",
@@ -5062,6 +5054,16 @@
    "t": "cada um com sua cuia também tem seu valor",
    "p": "ressalva",
    "r": 0
+  },
+  {
+   "t": "kkk então já tá pronto pro superpoder de imunidade, né? 😄",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Só quem tem coragem de beijar o chimarrão? kkk 😄",
+   "p": "neutra",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6942,7 +6944,9 @@
    "e isso a",
    "pelo menos a",
    "aqui o mate",
-   "cada um com"
+   "cada um com",
+   "entao ja ta",
+   "so quem tem"
   ],
   "18020068532756283": [
    "essa doeu na"
