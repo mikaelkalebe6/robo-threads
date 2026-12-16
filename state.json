@@ -19,9 +19,9 @@
    "09:08"
   ],
   "produtos_feitos": 0,
-  "respostas": 20,
+  "respostas": 22,
   "por_post": {
-   "18119009828126704": 20
+   "18119009828126704": 22
   }
  },
  "posts": [
@@ -1254,7 +1254,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T11:07:13.212843-04:00"
+   "viral_chk": "2026-12-16T11:37:09.076748-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1263,12 +1263,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T11:07:13.212843-04:00"
+   "viral_chk": "2026-12-16T11:37:09.076748-04:00"
   }
  ],
  "respondidos": [
-  "17915236017522187",
-  "18148243546483364",
   "18633357241051561",
   "18076150001735637",
   "18116040446014205",
@@ -4266,7 +4264,9 @@
   "17996562042073668",
   "17958793536322351",
   "18460918312193083",
-  "17936176662165565"
+  "17936176662165565",
+  "18117470189169665",
+  "18657822712044896"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4902,20 +4902,12 @@
   "5deba68ef1": 1,
   "ff2e16321d": 1,
   "24253d4397": 1,
-  "4462f69e42": 1
+  "4462f69e42": 1,
+  "cc7a0114ba": 1,
+  "8f9fadbdc1": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "química e tradição trabalhando juntas para salvar a rodada",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "até quem é de casa as vezes prefere garantir a propria xicara pra evitar",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "pesquisa de campo radical que testa a fé de todo mundo na roda",
    "p": "ressalva",
@@ -5053,6 +5045,16 @@
   },
   {
    "t": "Verdade, o mate vira abraço coletivo, sem frescura kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "ah, essa comparação é pesada kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "Verdade, tradição que une a roda kkk 😅",
    "p": "concorda",
    "r": 1
   }
@@ -6929,7 +6931,9 @@
    "essa estrategia de",
    "exclusividade total a",
    "caipirinha rodando em",
-   "verdade o mate"
+   "verdade o mate",
+   "ah essa comparacao",
+   "verdade tradicao que"
   ],
   "18020068532756283": [
    "essa doeu na"
