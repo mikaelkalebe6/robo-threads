@@ -19,9 +19,9 @@
    "09:08"
   ],
   "produtos_feitos": 0,
-  "respostas": 19,
+  "respostas": 20,
   "por_post": {
-   "18119009828126704": 19
+   "18119009828126704": 20
   }
  },
  "posts": [
@@ -1254,7 +1254,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T10:37:09.263244-04:00"
+   "viral_chk": "2026-12-16T11:07:13.212843-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1263,11 +1263,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T10:37:09.263244-04:00"
+   "viral_chk": "2026-12-16T11:07:13.212843-04:00"
   }
  ],
  "respondidos": [
-  "18133131265664908",
   "17915236017522187",
   "18148243546483364",
   "18633357241051561",
@@ -4266,7 +4265,8 @@
   "18430708399158752",
   "17996562042073668",
   "17958793536322351",
-  "18460918312193083"
+  "18460918312193083",
+  "17936176662165565"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4901,15 +4901,11 @@
   "c107e3f761": 1,
   "5deba68ef1": 1,
   "ff2e16321d": 1,
-  "24253d4397": 1
+  "24253d4397": 1,
+  "4462f69e42": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "costume forte que atravessa gerações sem nenhuma cerimônia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "química e tradição trabalhando juntas para salvar a rodada",
    "p": "concorda",
@@ -5054,6 +5050,11 @@
    "t": "caipirinha rodando em churrasco é outro clássico que testa a imunidade de todo mundo",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Verdade, o mate vira abraço coletivo, sem frescura kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6927,7 +6928,8 @@
    "e sul mesmo",
    "essa estrategia de",
    "exclusividade total a",
-   "caipirinha rodando em"
+   "caipirinha rodando em",
+   "verdade o mate"
   ],
   "18020068532756283": [
    "essa doeu na"
