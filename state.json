@@ -19,9 +19,9 @@
    "09:08"
   ],
   "produtos_feitos": 0,
-  "respostas": 18,
+  "respostas": 19,
   "por_post": {
-   "18119009828126704": 18
+   "18119009828126704": 19
   }
  },
  "posts": [
@@ -1254,7 +1254,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T10:07:09.327041-04:00"
+   "viral_chk": "2026-12-16T10:37:09.263244-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1263,11 +1263,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T10:07:09.327041-04:00"
+   "viral_chk": "2026-12-16T10:37:09.263244-04:00"
   }
  ],
  "respondidos": [
-  "18126356719921232",
   "18133131265664908",
   "17915236017522187",
   "18148243546483364",
@@ -4266,7 +4265,8 @@
   "18031679804922333",
   "18430708399158752",
   "17996562042073668",
-  "17958793536322351"
+  "17958793536322351",
+  "18460918312193083"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4900,15 +4900,11 @@
   "167bd7843c": 1,
   "c107e3f761": 1,
   "5deba68ef1": 1,
-  "ff2e16321d": 1
+  "ff2e16321d": 1,
+  "24253d4397": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "para quem é de fora parece mesmo de outro planeta",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "costume forte que atravessa gerações sem nenhuma cerimônia",
    "p": "concorda",
@@ -5053,6 +5049,11 @@
    "t": "exclusividade total, a cuia vira item de luxo kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "caipirinha rodando em churrasco é outro clássico que testa a imunidade de todo mundo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6925,7 +6926,8 @@
    "respeito tem gente",
    "e sul mesmo",
    "essa estrategia de",
-   "exclusividade total a"
+   "exclusividade total a",
+   "caipirinha rodando em"
   ],
   "18020068532756283": [
    "essa doeu na"
