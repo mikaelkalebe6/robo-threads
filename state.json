@@ -22,10 +22,10 @@
    "17:38"
   ],
   "produtos_feitos": 0,
-  "respostas": 40,
+  "respostas": 41,
   "por_post": {
    "18119009828126704": 34,
-   "17894494431620942": 3,
+   "17894494431620942": 4,
    "18020068532756283": 3
   }
  },
@@ -1269,7 +1269,6 @@
   }
  ],
  "respondidos": [
-  "17924896572439347",
   "17991130704105162",
   "18098237405440519",
   "18119371765988430",
@@ -4268,7 +4267,8 @@
   "17982064715932573",
   "18096001832240583",
   "18094411787262037",
-  "18347986864272389"
+  "18347986864272389",
+  "18096600227247104"
  ],
  "hashes": [
   "1af3b350d8141358510b887596173975",
@@ -4924,15 +4924,11 @@
   "f862139fc5": 1,
   "5440596c46": 1,
   "1ff7538140": 1,
-  "1ec9d03a82": 1
+  "1ec9d03a82": 1,
+  "a03f6ea5a4": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "privacidade e limite são super válidos tbm, melhor tomar tranquila",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "kkk, aqui a gente só compartilha mate, nada de nomes nem de…",
    "p": "neutra",
@@ -5076,6 +5072,11 @@
   {
    "t": "esse dia foi uma mancha na história de muita gente",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "prof assim deixa saudade boa na certa",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6977,7 +6978,8 @@
   "17894494431620942": [
    "que absurdo nossa",
    "passou ilesa pelas",
-   "esse classico nunca"
+   "esse classico nunca",
+   "prof assim deixa"
   ]
  },
  "shopee_checada": "2026-12-16|1",
