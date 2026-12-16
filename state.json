@@ -19,35 +19,19 @@
    "10:40",
    "12:21",
    "16:54",
-   "18:50"
+   "18:50",
+   "19:39"
   ],
   "produtos_feitos": 2,
-  "respostas": 21,
+  "respostas": 25,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 15
+   "18119009828126704": 19
   }
  },
  "posts": [
-  {
-   "id": "18122169221588208",
-   "insp": "c0031ddd0f",
-   "link": "",
-   "texto": "Quem mais já chorou com comercial de margarina e depois ficou bravo consigo mesmo?",
-   "quando": "2026-12-09T17:07:10.298210-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 18,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-15"
-   }
-  },
   {
    "id": "18033877697875044",
    "insp": "fio_afiliado_23399193375",
@@ -1257,13 +1241,17 @@
     "modo": "tema"
    },
    "apagado": true
+  },
+  {
+   "id": "18020068532756283",
+   "insp": "68a7ca2ea2",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a maior decepção que o seu time já te deu?",
+   "quando": "2026-12-15T20:07:09.966410-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
-  "18340462345256639",
-  "18219883771337956",
-  "18090311954219202",
-  "17949477597313521",
   "18568259356075529",
   "18133938979708010",
   "18128031562866759",
@@ -4259,10 +4247,13 @@
   "18101197043134486",
   "17907032340372542",
   "18011997111007669",
-  "18129492211928943"
+  "18129492211928943",
+  "18632708908070936",
+  "18234125911327685",
+  "18200493757392421",
+  "17922256215549828"
  ],
  "hashes": [
-  "67b4d18488a6ecd09c5147350487bed3",
   "8cf5b481971616a9761788ac94088d57",
   "b4c146521db4c41815e30daa768fdc7d",
   "1af3b350d8141358510b887596173975",
@@ -4461,7 +4452,8 @@
   "0febab464ef5a579c135c2d90da1fe52",
   "8369760be987b33d59bdb88ed3d2506a",
   "a8fb8859d3bbc0d174591d6921beb066",
-  "5411153cc0ba274277daf29e3f73fe1d"
+  "5411153cc0ba274277daf29e3f73fe1d",
+  "9a0ede9bed7dbf9ae0cdc3b0968b3813"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4577,7 +4569,6 @@
   "dbd1bc17b7": 1794226091.117151,
   "e381eb3fd0": 1794231448.471229,
   "e146c536ac": 1794235044.7499843,
-  "68a7ca2ea2": 1794238696.69657,
   "e0f1744b77": 1794242288.0050478,
   "e4924359a7": 1794245887.4715204,
   "538e4aa327": 1794247683.613261,
@@ -4872,7 +4863,8 @@
   "23a8ecfd7a": 1797275299.7197683,
   "5d46bb3702": 1797291450.4151537,
   "36df8573cc": 1797347251.8473892,
-  "2b3a6a81d7": 1797368854.0465977
+  "2b3a6a81d7": 1797368854.0465977,
+  "68a7ca2ea2": 1797379645.79439
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4897,30 +4889,14 @@
   "84a5adf580": 1,
   "04f7af9aa1": 1,
   "fbaa81391b": 1,
-  "36314d78ee": 1
+  "36314d78ee": 1,
+  "16c6cbdc41": 1,
+  "428a7a71bf": 1,
+  "4b9c422445": 1,
+  "b73e8dcd47": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "kkk verdade, nada como uma coquinha gelada pra curar tudo 😅",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "então vc já tá lucrando, né kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "Segue o link da vaga, boa sorte 😊",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "conselho de mãe que poupa horas preciosas do nosso dia",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "justo, o limite da dignidade realmente muda conforme o tamanho do boleto kkk",
    "p": "concorda",
@@ -5048,6 +5024,26 @@
   },
   {
    "t": "fé ciega e muita coragem pra manter a tradição viva kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "filtro de amizade ativado com sucesso para evitar surpresas",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa rodinha aí é bem diferente mas garante a diversão kkkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "questão de respeito e de manter a tradição viva sem frescura",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "água pelando é o filtro natural pra afastar os fracos kkkk",
    "p": "concorda",
    "r": 1
   }
@@ -6878,7 +6874,11 @@
    "pensando por esse",
    "os tres beijinhos",
    "agregar e a",
-   "fe ciega e"
+   "fe ciega e",
+   "filtro de amizade",
+   "essa rodinha ai",
+   "questao de respeito",
+   "agua pelando e"
   ]
  },
  "shopee_checada": "2026-12-15|1",
