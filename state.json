@@ -23,12 +23,13 @@
    "19:39"
   ],
   "produtos_feitos": 2,
-  "respostas": 25,
+  "respostas": 29,
   "por_post": {
    "18120576962600220": 1,
    "17982995019151771": 2,
    "18226492999349558": 3,
-   "18119009828126704": 19
+   "18119009828126704": 22,
+   "18020068532756283": 1
   }
  },
  "posts": [
@@ -1252,10 +1253,6 @@
   }
  ],
  "respondidos": [
-  "18568259356075529",
-  "18133938979708010",
-  "18128031562866759",
-  "17912087319557744",
   "18339826942260291",
   "18409076875091309",
   "17915016144469197",
@@ -4251,7 +4248,11 @@
   "18632708908070936",
   "18234125911327685",
   "18200493757392421",
-  "17922256215549828"
+  "17922256215549828",
+  "18115282133245907",
+  "18101485799682237",
+  "18164884285504611",
+  "18154462411520491"
  ],
  "hashes": [
   "8cf5b481971616a9761788ac94088d57",
@@ -4893,30 +4894,14 @@
   "16c6cbdc41": 1,
   "428a7a71bf": 1,
   "4b9c422445": 1,
-  "b73e8dcd47": 1
+  "b73e8dcd47": 1,
+  "b0770eede3": 1,
+  "20fa971f4d": 1,
+  "d9f0c49fbc": 1,
+  "45ee5cd260": 1
  },
  "reservas_checadas": "2026-12-15",
  "ultimas_respostas": [
-  {
-   "t": "justo, o limite da dignidade realmente muda conforme o tamanho do boleto kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "quando o boleto aperta a gente descobre que tem muita disposição guardada",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "vergonha sem cobrar nada é o nosso hobby oficial kkkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "exato, quem nunca viu não tem como julgar depois kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "o valor da vergonha sempre acompanha o tamanho do pix kkkk",
    "p": "concorda",
@@ -5046,6 +5031,26 @@
    "t": "água pelando é o filtro natural pra afastar os fracos kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "essa doeu na alma dos torcedores kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "imunidade alta ou caos garantido logo na primeira rodada kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "verdade, lá o costume é forte mesmo kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "com o tempo a gente vai mudando os limites mesmo, faz todo sentido",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6723,10 +6728,6 @@
   }
  ],
  "aberturas_post": {
-  "18118144355146237": [
-   "justo quem tem",
-   "e quem nunca"
-  ],
   "18121266593025869": [
    "entendo ainda tem",
    "sim o tema"
@@ -6878,7 +6879,13 @@
    "filtro de amizade",
    "essa rodinha ai",
    "questao de respeito",
-   "agua pelando e"
+   "agua pelando e",
+   "imunidade alta ou",
+   "verdade la o",
+   "com o tempo"
+  ],
+  "18020068532756283": [
+   "essa doeu na"
   ]
  },
  "shopee_checada": "2026-12-15|1",
