@@ -20,9 +20,9 @@
    "11:47"
   ],
   "produtos_feitos": 0,
-  "respostas": 29,
+  "respostas": 30,
   "por_post": {
-   "18119009828126704": 29
+   "18119009828126704": 30
   }
  },
  "posts": [
@@ -1255,7 +1255,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T14:07:09.020489-04:00"
+   "viral_chk": "2026-12-16T14:37:27.535385-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1264,11 +1264,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T14:07:09.020489-04:00"
+   "viral_chk": "2026-12-16T14:37:27.535385-04:00"
   }
  ],
  "respondidos": [
-  "18148585006520916",
   "18035125832890994",
   "18107923859209839",
   "18270766831305965",
@@ -4267,7 +4266,8 @@
   "18353570776280025",
   "18004410156060800",
   "17922738306490723",
-  "17873755635658064"
+  "17873755635658064",
+  "18110716097635216"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4912,15 +4912,11 @@
   "d235f1c465": 1,
   "97639b378c": 1,
   "757c8b4754": 1,
-  "7025d2cba4": 1
+  "7025d2cba4": 1,
+  "b5a5555b9f": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "filtro seguro que garante a paz dentro de casa",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "em festa o pessoal esquece de tudo e compartilha até o ar",
    "p": "concorda",
@@ -5065,6 +5061,11 @@
    "t": "Concordo, água quente dá aquele boost de segurança kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "filtro de exclusividade ativado para proteger a propria paz",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6948,7 +6949,8 @@
    "cada um com",
    "entao ja ta",
    "so quem tem",
-   "concordo agua quente"
+   "concordo agua quente",
+   "filtro de exclusividade"
   ],
   "18020068532756283": [
    "essa doeu na"
