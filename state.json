@@ -19,9 +19,9 @@
    "09:08"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 18,
   "por_post": {
-   "18119009828126704": 13
+   "18119009828126704": 18
   }
  },
  "posts": [
@@ -1254,7 +1254,7 @@
     "shares": 0,
     "em": "2026-12-16"
    },
-   "viral_chk": "2026-12-16T09:37:08.277256-04:00"
+   "viral_chk": "2026-12-16T10:07:09.327041-04:00"
   },
   {
    "id": "18085739942450150",
@@ -1263,15 +1263,10 @@
    "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
    "quando": "2026-12-16T09:37:08.277256-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-16T09:37:08.277256-04:00"
+   "viral_chk": "2026-12-16T10:07:09.327041-04:00"
   }
  ],
  "respondidos": [
-  "18104276639015172",
-  "18124243156876250",
-  "18071471300765835",
-  "18115723582818733",
-  "17995008593841386",
   "18126356719921232",
   "18133131265664908",
   "17915236017522187",
@@ -4266,7 +4261,12 @@
   "18050189702835701",
   "18114201872191825",
   "17931465666443922",
-  "17987021555907911"
+  "17987021555907911",
+  "18196267957407956",
+  "18031679804922333",
+  "18430708399158752",
+  "17996562042073668",
+  "17958793536322351"
  ],
  "hashes": [
   "b4c146521db4c41815e30daa768fdc7d",
@@ -4896,35 +4896,14 @@
   "ff71844d99": 1,
   "dc341a11e2": 1,
   "9a52d2eab5": 1,
-  "c89d1eeeef": 1
+  "c89d1eeeef": 2,
+  "167bd7843c": 1,
+  "c107e3f761": 1,
+  "5deba68ef1": 1,
+  "ff2e16321d": 1
  },
  "reservas_checadas": "2026-12-16",
  "ultimas_respostas": [
-  {
-   "t": "essa doeu na alma dos torcedores kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "imunidade alta ou caos garantido logo na primeira rodada kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "verdade, lá o costume é forte mesmo kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "com o tempo a gente vai mudando os limites mesmo, faz todo sentido",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "imaginar o resto da conversa é a melhor parte de toda essa história",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "para quem é de fora parece mesmo de outro planeta",
    "p": "concorda",
@@ -5049,6 +5028,31 @@
    "t": "kkkkk a estrela da roda é inegociável, né",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "Entendo a preocupação, a água quente costuma ser nosso filtro natural 😅",
+   "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "respeito, tem gente que curte de outro jeito",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "É sul mesmo, principalmente RS, PR e SC, cada canto tem seu ritual kkk 😊",
+   "p": "neutra",
+   "r": 1
+  },
+  {
+   "t": "KKKKKKKKKKKK essa estratégia de controle de qualidade é um clássico",
+   "p": "concorda",
+   "r": 3
+  },
+  {
+   "t": "exclusividade total, a cuia vira item de luxo kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6916,7 +6920,12 @@
    "justo demais respeito",
    "privacidade e limite",
    "aqui a gente",
-   "a estrela da"
+   "a estrela da",
+   "entendo a preocupacao",
+   "respeito tem gente",
+   "e sul mesmo",
+   "essa estrategia de",
+   "exclusividade total a"
   ],
   "18020068532756283": [
    "essa doeu na"
