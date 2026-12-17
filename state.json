@@ -19,9 +19,9 @@
    "09:15"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
-   "18149193493513596": 3
+   "18149193493513596": 4
   }
  },
  "posts": [
@@ -1238,7 +1238,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T10:07:22.413118-04:00"
+   "viral_chk": "2026-12-17T10:37:09.258041-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1274,11 +1274,15 @@
    "texto": "DÚVIDA SINCERA: quem comprou carro automático tem coragem de voltar para o manual ou é caminho sem volta?",
    "quando": "2026-12-17T09:37:15.749952-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-17T10:07:22.413118-04:00"
+   "viral_chk": "2026-12-17T10:37:09.258041-04:00",
+   "link_coment": "https://s.shopee.com.br/7pvelLuRA7",
+   "meme_comentado": true,
+   "meme_views": 168,
+   "formato_link": "coment",
+   "produto": "22298759200"
   }
  ],
  "respondidos": [
-  "18348061960250135",
   "18112496261594667",
   "18010661282996021",
   "17984706573109032",
@@ -4277,7 +4281,8 @@
   "18344308246279389",
   "18144052735752235",
   "18102120374656180",
-  "18101283992654825"
+  "18101283992654825",
+  "18138155200811103"
  ],
  "hashes": [
   "b6717636a2af170634c456ca0624216b",
@@ -4897,15 +4902,11 @@
   "_data": "2026-12-17",
   "406cf73996": 1,
   "475e74b0a6": 1,
-  "c238d9a142": 1
+  "c238d9a142": 1,
+  "d34e262d86": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "KKKKKKKKKKKK essa estratégia de controle de qualidade é um clássico",
-   "p": "concorda",
-   "r": 3
-  },
   {
    "t": "exclusividade total, a cuia vira item de luxo kkk",
    "p": "concorda",
@@ -5050,6 +5051,11 @@
    "t": "verdade, depois que acostuma não da mais vontade de mexer em marcha",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Cada um tem seu tempo, mas já sentiu a adrenalina de mudar a marcha kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -5967,6 +5973,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-16T17:37:22.547519-04:00"
+  },
+  "18166530262495630": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-17T10:37:09.258041-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6960,7 +6971,8 @@
   "18149193493513596": [
    "chique demais vc",
    "quase uma viagem",
-   "verdade depois que"
+   "verdade depois que",
+   "cada um tem"
   ]
  },
  "shopee_checada": "2026-12-17|1",
@@ -7248,7 +7260,8 @@
   "21098294107": "2026-12-15T12:07:10.924595-04:00",
   "23697353677": "2026-12-15T18:37:09.744574-04:00",
   "58065887174": "2026-12-16T07:07:16.916230-04:00",
-  "18799900509": "2026-12-16T17:37:22.547519-04:00"
+  "18799900509": "2026-12-16T17:37:22.547519-04:00",
+  "22298759200": "2026-12-17T10:37:09.258041-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7258,7 +7271,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-17",
-  "qtd": 0
+  "qtd": 1
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7445,6 +7458,7 @@
   "smart": "2026-12-15T12:07:10.924595-04:00",
   "frigideira": "2026-12-15T18:37:09.744574-04:00",
   "unidades": "2026-12-16T07:07:16.916230-04:00",
-  "ultra": "2026-12-16T17:37:22.547519-04:00"
+  "ultra": "2026-12-16T17:37:22.547519-04:00",
+  "escova": "2026-12-17T10:37:09.258041-04:00"
  }
 }
