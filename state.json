@@ -20,9 +20,10 @@
    "11:47",
    "16:16",
    "17:38",
-   "19:04"
+   "19:04",
+   "21:07"
   ],
-  "produtos_feitos": 0,
+  "produtos_feitos": 1,
   "respostas": 42,
   "por_post": {
    "18119009828126704": 34,
@@ -31,29 +32,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17917655175667223",
-   "insp": "d5e042b763",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês ainda pagam à vista ou parcelam tudo em 10x sem juros?",
-   "quando": "2026-12-10T10:07:09.593009-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 188,
-    "likes": 2,
-    "replies": 15,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-16"
-   },
-   "viral_chk": "2026-12-11T07:07:15.262925-04:00",
-   "link_coment": "https://s.shopee.com.br/5VXaPioEa4",
-   "meme_comentado": true,
-   "meme_views": 181,
-   "formato_link": "coment",
-   "produto": "58200448338"
-  },
   {
    "id": "18003633617826032",
    "insp": "e55cc2488b",
@@ -1258,6 +1236,32 @@
    "texto": "DÚVIDA SINCERA: qual música toca no rádio do carro e te teletransporta na hora pra 2010?",
    "quando": "2026-12-16T19:07:10.171598-04:00",
    "ia": "Gemini gemini-flash-latest"
+  },
+  {
+   "id": "18134739769831695",
+   "insp": "video_44aaab40de",
+   "link": "",
+   "texto": "Comenta QUERO que eu te conto, espera o final!\nPra quem vive no estresse e precisa salvar a noite com um doce surreal, descobri esse cone que resolve na hora.",
+   "quando": "2026-12-16T21:07:09.324458-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "formato": "videofoto",
+   "estrategia": "produto_video",
+   "formato_link": "resp",
+   "produto": "22494406007",
+   "link_pendente": true,
+   "modo_produto": "tema",
+   "prod_dados": {
+    "itemId": "22494406007",
+    "nome": "Forma Suporte para Cone Chocolate   BWB 3683 | Acetato Semiprofissional | 20 Cav",
+    "preco": 15.85,
+    "nota": 4.8,
+    "vendas": 369,
+    "comissao": 0.03,
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mo6tlgbx5khte0",
+    "offerLink": "https://s.shopee.com.br/8VBKtMHCKr",
+    "campanha": "",
+    "modo": "tema"
+   }
   }
  ],
  "respondidos": [
@@ -8244,7 +8248,8 @@
   "9e0b0176a9": "2026-12-14T18:37:08.542694-04:00",
   "6987110af8": "2026-12-14T21:07:10.311636-04:00",
   "b0f7742167": "2026-12-15T12:37:09.732673-04:00",
-  "a52a50e54c": "2026-12-15T19:07:10.289163-04:00"
+  "a52a50e54c": "2026-12-15T19:07:10.289163-04:00",
+  "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "dinheiro",
  "tendencia_data": "2026-12-15",
