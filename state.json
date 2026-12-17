@@ -19,7 +19,8 @@
    "09:15",
    "13:03",
    "14:00",
-   "14:59"
+   "14:59",
+   "18:35"
   ],
   "produtos_feitos": 0,
   "respostas": 12,
@@ -29,24 +30,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17893145931479257",
-   "insp": "87c4f84770",
-   "link": "",
-   "texto": "DUVIDA SINCERA: por que a carne do churrasco sempre acaba mas o pão de alho nunca é suficiente?",
-   "quando": "2026-12-10T14:07:11.437196-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 67,
-    "likes": 2,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   },
-   "viral_chk": "2026-12-11T07:07:15.262925-04:00"
-  },
   {
    "id": "18124049719955758",
    "insp": "0b861e4943",
@@ -1280,6 +1263,14 @@
    "meme_views": 166,
    "formato_link": "coment",
    "produto": "22199407844"
+  },
+  {
+   "id": "18025938134953617",
+   "insp": "29649aab34",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: se aquele amigo que nunca te pagou o que devia vem pedir socorro de novo, você empresta ou fecha a mão?",
+   "quando": "2026-12-17T18:37:12.497061-04:00",
+   "ia": "Gemini gemini-flash-latest"
   }
  ],
  "respondidos": [
@@ -4285,7 +4276,6 @@
   "18125619121998639"
  ],
  "hashes": [
-  "57ed9073e5f0968e5d3368874a84bc31",
   "65a176690d10ed9c9656d65c087c17f3",
   "6adc410072addac2e8803bb8ffe9ebdd",
   "593b1d8b774c25d5bdde462037ad77cd",
@@ -4484,7 +4474,8 @@
   "3477acc134ff24a16fd2314433ad9c6a",
   "af5288304ed4d2305a0623b28e9fe40c",
   "4ac7455038441b7631ebd3adbe0a5f3e",
-  "866e44ab1e6c9fae96629797d841283b"
+  "866e44ab1e6c9fae96629797d841283b",
+  "865eeaa17a2d63f24392645d59393b28"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4504,7 +4495,6 @@
   "3effd5124d": 1791310042.3382156,
   "59c16f2082": 1791403651.236615,
   "ab0f309ba0": 1791423493.1508825,
-  "29649aab34": 1791497253.2238147,
   "3f6e169db2": 1791556688.1126475,
   "fbda80f1b4": 1791562061.4896867,
   "f8cf963815": 1791644893.9161525,
@@ -4895,7 +4885,8 @@
   "a31c102c39": 1797453446.46092,
   "7245fe690e": 1797462459.5588293,
   "654bef73ca": 1797514658.8487856,
-  "36f567653d": 1797530897.6056828
+  "36f567653d": 1797530897.6056828,
+  "29649aab34": 1797547072.5806897
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
