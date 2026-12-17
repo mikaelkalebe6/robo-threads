@@ -23,10 +23,11 @@
    "18:35"
   ],
   "produtos_feitos": 0,
-  "respostas": 12,
+  "respostas": 15,
   "por_post": {
-   "18149193493513596": 11,
-   "18140455954639587": 1
+   "18149193493513596": 12,
+   "18140455954639587": 1,
+   "18025938134953617": 2
   }
  },
  "posts": [
@@ -1274,9 +1275,6 @@
   }
  ],
  "respondidos": [
-  "18012985262764519",
-  "18475725697113380",
-  "18119654197996338",
   "18381699661237443",
   "18338244019261336",
   "18002153238008426",
@@ -4273,7 +4271,10 @@
   "18106680497398328",
   "18195347995405778",
   "18146409091615803",
-  "18125619121998639"
+  "18125619121998639",
+  "18133211558304533",
+  "18130062832909224",
+  "17922935475549957"
  ],
  "hashes": [
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4901,25 +4902,13 @@
   "af2752b4c6": 1,
   "322201136b": 1,
   "910f7d26f0": 1,
-  "5a4f6559c6": 2
+  "5a4f6559c6": 2,
+  "f9c8ed16fa": 1,
+  "1d06969815": 1,
+  "3ca1a9f70d": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "cada um com sua cuia também tem seu valor",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "kkk então já tá pronto pro superpoder de imunidade, né? 😄",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "Só quem tem coragem de beijar o chimarrão? kkk 😄",
-   "p": "neutra",
-   "r": 2
-  },
   {
    "t": "Concordo, água quente dá aquele boost de segurança kkk",
    "p": "concorda",
@@ -5054,6 +5043,21 @@
    "t": "daqui a pouco o carro vai sozinho buscar a gente no trabalho kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "vontade de mandar direto pra lá e bloquear em seguida",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "exato, amigo que é amigo não aperta a gente assim kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "muito obrigada pelas palavras carinhosas",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6761,9 +6765,6 @@
   }
  ],
  "aberturas_post": {
-  "18121987322116808": [
-   "exato deixa a"
-  ],
   "18120224672010932": [
    "parece roteiro de"
   ],
@@ -6979,10 +6980,15 @@
    "verdade automatico deixa",
    "no transito pesado",
    "morri depois que",
-   "daqui a pouco"
+   "daqui a pouco",
+   "muito obrigada pelas"
   ],
   "18140455954639587": [
    "com 22 anos"
+  ],
+  "18025938134953617": [
+   "vontade de mandar",
+   "exato amigo que"
   ]
  },
  "shopee_checada": "2026-12-17|1",
