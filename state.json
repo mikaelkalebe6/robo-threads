@@ -19,8 +19,10 @@
    "09:15"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 3,
+  "por_post": {
+   "18149193493513596": 3
+  }
  },
  "posts": [
   {
@@ -1236,7 +1238,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T09:37:15.749952-04:00"
+   "viral_chk": "2026-12-17T10:07:22.413118-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1272,13 +1274,10 @@
    "texto": "DÚVIDA SINCERA: quem comprou carro automático tem coragem de voltar para o manual ou é caminho sem volta?",
    "quando": "2026-12-17T09:37:15.749952-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-17T09:37:15.749952-04:00"
+   "viral_chk": "2026-12-17T10:07:22.413118-04:00"
   }
  ],
  "respondidos": [
-  "18119371765988430",
-  "18009719552779091",
-  "18117618319797622",
   "18348061960250135",
   "18112496261594667",
   "18010661282996021",
@@ -4275,7 +4274,10 @@
   "18347986864272389",
   "18096600227247104",
   "18122959993801802",
-  "18344308246279389"
+  "18344308246279389",
+  "18144052735752235",
+  "18102120374656180",
+  "18101283992654825"
  ],
  "hashes": [
   "b6717636a2af170634c456ca0624216b",
@@ -4892,25 +4894,13 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-17"
+  "_data": "2026-12-17",
+  "406cf73996": 1,
+  "475e74b0a6": 1,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "Entendo a preocupação, a água quente costuma ser nosso filtro natural 😅",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "respeito, tem gente que curte de outro jeito",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "É sul mesmo, principalmente RS, PR e SC, cada canto tem seu ritual kkk 😊",
-   "p": "neutra",
-   "r": 1
-  },
   {
    "t": "KKKKKKKKKKKK essa estratégia de controle de qualidade é um clássico",
    "p": "concorda",
@@ -5044,6 +5034,21 @@
   {
    "t": "medo justo, a pandemia mudou nossa visão com varias coisas mesmo",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "chique demais, vc transita pelos dois mundos sem crise kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "quase uma viagem sem volta mesmo, socorro",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "verdade, depois que acostuma não da mais vontade de mexer em marcha",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -6742,9 +6747,6 @@
   }
  ],
  "aberturas_post": {
-  "18005592546029943": [
-   "que coincidencia ne"
-  ],
   "18003633617826032": [
    "essa distancia e"
   ],
@@ -6954,6 +6956,11 @@
    "passou ilesa pelas",
    "esse classico nunca",
    "prof assim deixa"
+  ],
+  "18149193493513596": [
+   "chique demais vc",
+   "quase uma viagem",
+   "verdade depois que"
   ]
  },
  "shopee_checada": "2026-12-17|1",
