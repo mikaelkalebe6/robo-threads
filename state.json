@@ -18,12 +18,13 @@
   "feitos": [
    "09:15",
    "13:03",
-   "14:00"
+   "14:00",
+   "14:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 8,
+  "respostas": 9,
   "por_post": {
-   "18149193493513596": 8
+   "18149193493513596": 9
   }
  },
  "posts": [
@@ -1222,7 +1223,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T14:37:08.796354-04:00"
+   "viral_chk": "2026-12-17T15:07:09.893550-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1272,11 +1273,15 @@
    "texto": "DÚVIDA SINCERA: Qual música, quando toca no carro a caminho do trabalho, te devolve direto à adolescência? #adolescência",
    "quando": "2026-12-17T14:07:10.383901-04:00",
    "ia": "Groq openai/gpt-oss-120b",
-   "viral_chk": "2026-12-17T14:37:08.796354-04:00"
+   "viral_chk": "2026-12-17T15:07:09.893550-04:00",
+   "link_coment": "https://s.shopee.com.br/8VBLYZrtoJ",
+   "meme_comentado": true,
+   "meme_views": 166,
+   "formato_link": "coment",
+   "produto": "22199407844"
   }
  ],
  "respondidos": [
-  "17975901213155397",
   "18138063232631755",
   "17913303456494725",
   "17935960074383871",
@@ -4275,7 +4280,8 @@
   "18613728451064384",
   "17936981136424237",
   "18112054472634342",
-  "18135203443954321"
+  "18135203443954321",
+  "18106680497398328"
  ],
  "hashes": [
   "57ed9073e5f0968e5d3368874a84bc31",
@@ -4900,15 +4906,11 @@
   "d6ec1ad595": 1,
   "478f09e2a2": 1,
   "c8f65725cc": 1,
-  "af2752b4c6": 1
+  "af2752b4c6": 1,
+  "322201136b": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "Verdade, tradição que une a roda kkk 😅",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "É isso, a roda vira abraço coletivo, sem frescura",
    "p": "concorda",
@@ -5053,6 +5055,11 @@
    "t": "kkk verdade, automático deixa a viagem bem mais leve 😅",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "no trânsito pesado o automático vira um abraço na alma da gente",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5975,6 +5982,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-17T10:37:09.258041-04:00"
+  },
+  "18227118541343777": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-17T15:07:09.893550-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6973,7 +6985,8 @@
    "legal ja ta",
    "ter os dois",
    "concordo automatico facilita",
-   "verdade automatico deixa"
+   "verdade automatico deixa",
+   "no transito pesado"
   ]
  },
  "shopee_checada": "2026-12-17|1",
@@ -7262,7 +7275,8 @@
   "23697353677": "2026-12-15T18:37:09.744574-04:00",
   "58065887174": "2026-12-16T07:07:16.916230-04:00",
   "18799900509": "2026-12-16T17:37:22.547519-04:00",
-  "22298759200": "2026-12-17T10:37:09.258041-04:00"
+  "22298759200": "2026-12-17T10:37:09.258041-04:00",
+  "22199407844": "2026-12-17T15:07:09.893550-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7272,7 +7286,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-17",
-  "qtd": 1
+  "qtd": 2
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7460,6 +7474,7 @@
   "frigideira": "2026-12-15T18:37:09.744574-04:00",
   "unidades": "2026-12-16T07:07:16.916230-04:00",
   "ultra": "2026-12-16T17:37:22.547519-04:00",
-  "escova": "2026-12-17T10:37:09.258041-04:00"
+  "escova": "2026-12-17T10:37:09.258041-04:00",
+  "cheirinho": "2026-12-17T15:07:09.893550-04:00"
  }
 }
