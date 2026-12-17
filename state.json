@@ -19,9 +19,9 @@
    "09:15"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
-   "18149193493513596": 5
+   "18149193493513596": 6
   }
  },
  "posts": [
@@ -1238,7 +1238,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T11:07:10.121507-04:00"
+   "viral_chk": "2026-12-17T11:37:08.760182-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1283,7 +1283,6 @@
   }
  ],
  "respondidos": [
-  "18010661282996021",
   "17984706573109032",
   "18117128404792590",
   "17975901213155397",
@@ -4282,7 +4281,8 @@
   "18102120374656180",
   "18101283992654825",
   "18138155200811103",
-  "18613728451064384"
+  "18613728451064384",
+  "17936981136424237"
  ],
  "hashes": [
   "b6717636a2af170634c456ca0624216b",
@@ -4904,15 +4904,11 @@
   "475e74b0a6": 1,
   "c238d9a142": 1,
   "d34e262d86": 1,
-  "d6ec1ad595": 1
+  "d6ec1ad595": 1,
+  "478f09e2a2": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "caipirinha rodando em churrasco é outro clássico que testa a imunidade de todo mundo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Verdade, o mate vira abraço coletivo, sem frescura kkk",
    "p": "concorda",
@@ -5055,6 +5051,11 @@
   },
   {
    "t": "Legal, já tá na vibe automática kkkkk, quem sabe um dia sente a marcha?",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "ter os dois é o melhor dos mundos, assim não enjoa de nenhum",
    "p": "concorda",
    "r": 0
   }
@@ -6974,7 +6975,8 @@
    "quase uma viagem",
    "verdade depois que",
    "cada um tem",
-   "legal ja ta"
+   "legal ja ta",
+   "ter os dois"
   ]
  },
  "shopee_checada": "2026-12-17|1",
