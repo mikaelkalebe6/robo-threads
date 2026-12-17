@@ -20,14 +20,15 @@
    "13:03",
    "14:00",
    "14:59",
-   "18:35"
+   "18:35",
+   "19:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 15,
+  "respostas": 16,
   "por_post": {
    "18149193493513596": 12,
    "18140455954639587": 1,
-   "18025938134953617": 2
+   "18025938134953617": 3
   }
  },
  "posts": [
@@ -1275,7 +1276,6 @@
   }
  ],
  "respondidos": [
-  "18381699661237443",
   "18338244019261336",
   "18002153238008426",
   "18185458351425676",
@@ -4274,7 +4274,8 @@
   "18125619121998639",
   "18133211558304533",
   "18130062832909224",
-  "17922935475549957"
+  "17922935475549957",
+  "17963194857275088"
  ],
  "hashes": [
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4905,15 +4906,11 @@
   "5a4f6559c6": 2,
   "f9c8ed16fa": 1,
   "1d06969815": 1,
-  "3ca1a9f70d": 1
+  "3ca1a9f70d": 1,
+  "2d6a32e716": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "Concordo, água quente dá aquele boost de segurança kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "filtro de exclusividade ativado para proteger a propria paz",
    "p": "concorda",
@@ -5058,6 +5055,11 @@
    "t": "muito obrigada pelas palavras carinhosas",
    "p": "neutra",
    "r": 0
+  },
+  {
+   "t": "certíssima, nessa hora a porta fecha e a chave some kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6988,7 +6990,8 @@
   ],
   "18025938134953617": [
    "vontade de mandar",
-   "exato amigo que"
+   "exato amigo que",
+   "certissima nessa hora"
   ]
  },
  "shopee_checada": "2026-12-17|1",
