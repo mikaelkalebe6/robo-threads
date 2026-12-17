@@ -22,9 +22,10 @@
    "14:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 10,
+  "respostas": 12,
   "por_post": {
-   "18149193493513596": 10
+   "18149193493513596": 11,
+   "18140455954639587": 1
   }
  },
  "posts": [
@@ -1282,8 +1283,6 @@
   }
  ],
  "respondidos": [
-  "17913303456494725",
-  "17935960074383871",
   "18012985262764519",
   "18475725697113380",
   "18119654197996338",
@@ -4281,7 +4280,9 @@
   "18112054472634342",
   "18135203443954321",
   "18106680497398328",
-  "18195347995405778"
+  "18195347995405778",
+  "18146409091615803",
+  "18125619121998639"
  ],
  "hashes": [
   "57ed9073e5f0968e5d3368874a84bc31",
@@ -4908,20 +4909,11 @@
   "c8f65725cc": 1,
   "af2752b4c6": 1,
   "322201136b": 1,
-  "910f7d26f0": 1
+  "910f7d26f0": 1,
+  "5a4f6559c6": 2
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "pelo menos a ciência garante que a temperatura resolve metade do problema kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "kkk, aqui o mate é pra compartilhar, não pra competição de...",
-   "p": "neutra",
-   "r": 2
-  },
   {
    "t": "cada um com sua cuia também tem seu valor",
    "p": "ressalva",
@@ -5061,6 +5053,16 @@
    "t": "KKKKKKKKKKKK morri, depois que experimenta viciado mesmo",
    "p": "concorda",
    "r": 3
+  },
+  {
+   "t": "com 22 anos ainda é quase adolescência kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "daqui a pouco o carro vai sozinho buscar a gente no trabalho kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6768,9 +6770,6 @@
   }
  ],
  "aberturas_post": {
-  "18003633617826032": [
-   "essa distancia e"
-  ],
   "18121987322116808": [
    "exato deixa a"
   ],
@@ -6988,7 +6987,11 @@
    "concordo automatico facilita",
    "verdade automatico deixa",
    "no transito pesado",
-   "morri depois que"
+   "morri depois que",
+   "daqui a pouco"
+  ],
+  "18140455954639587": [
+   "com 22 anos"
   ]
  },
  "shopee_checada": "2026-12-17|1",
