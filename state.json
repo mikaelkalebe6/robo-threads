@@ -17,33 +17,16 @@
   ],
   "feitos": [
    "09:15",
-   "13:03"
+   "13:03",
+   "14:00"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 8,
   "por_post": {
-   "18149193493513596": 6
+   "18149193493513596": 8
   }
  },
  "posts": [
-  {
-   "id": "18123915577990629",
-   "insp": "d0c13e0048",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: Dia do Saci ou Halloween, qual festa vocês preferem no fim do mês?",
-   "quando": "2026-12-10T13:07:09.773482-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 33,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   },
-   "viral_chk": "2026-12-11T07:07:15.262925-04:00"
-  },
   {
    "id": "17893145931479257",
    "insp": "87c4f84770",
@@ -1239,7 +1222,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T13:37:09.945860-04:00"
+   "viral_chk": "2026-12-17T14:07:10.383901-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1281,11 +1264,18 @@
    "meme_views": 168,
    "formato_link": "coment",
    "produto": "22298759200"
+  },
+  {
+   "id": "18140455954639587",
+   "insp": "36f567653d",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Qual música, quando toca no carro a caminho do trabalho, te devolve direto à adolescência? #adolescência",
+   "quando": "2026-12-17T14:07:10.383901-04:00",
+   "ia": "Groq openai/gpt-oss-120b",
+   "viral_chk": "2026-12-17T14:07:10.383901-04:00"
   }
  ],
  "respondidos": [
-  "17984706573109032",
-  "18117128404792590",
   "17975901213155397",
   "18138063232631755",
   "17913303456494725",
@@ -4283,10 +4273,11 @@
   "18101283992654825",
   "18138155200811103",
   "18613728451064384",
-  "17936981136424237"
+  "17936981136424237",
+  "18112054472634342",
+  "18135203443954321"
  ],
  "hashes": [
-  "b6717636a2af170634c456ca0624216b",
   "57ed9073e5f0968e5d3368874a84bc31",
   "65a176690d10ed9c9656d65c087c17f3",
   "6adc410072addac2e8803bb8ffe9ebdd",
@@ -4485,7 +4476,8 @@
   "ede0a677c57add61c153dde02dd51546",
   "3477acc134ff24a16fd2314433ad9c6a",
   "af5288304ed4d2305a0623b28e9fe40c",
-  "4ac7455038441b7631ebd3adbe0a5f3e"
+  "4ac7455038441b7631ebd3adbe0a5f3e",
+  "866e44ab1e6c9fae96629797d841283b"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4548,7 +4540,6 @@
   "3125348bad": 1793153250.330989,
   "a46755f7b9": 1793207258.8348277,
   "1625f98254": 1793209089.0608096,
-  "36f567653d": 1793236086.8599896,
   "1fd8d1a0a2": 1793284700.7855046,
   "6fc3351715": 1793365691.5429385,
   "ff37b68cb2": 1793376490.7384787,
@@ -4896,7 +4887,8 @@
   "c8a0ab9dff": 1797428242.9067307,
   "a31c102c39": 1797453446.46092,
   "7245fe690e": 1797462459.5588293,
-  "654bef73ca": 1797514658.8487856
+  "654bef73ca": 1797514658.8487856,
+  "36f567653d": 1797530897.6056828
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4906,20 +4898,12 @@
   "c238d9a142": 1,
   "d34e262d86": 1,
   "d6ec1ad595": 1,
-  "478f09e2a2": 1
+  "478f09e2a2": 1,
+  "c8f65725cc": 1,
+  "af2752b4c6": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "Verdade, o mate vira abraço coletivo, sem frescura kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "ah, essa comparação é pesada kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Verdade, tradição que une a roda kkk 😅",
    "p": "concorda",
@@ -5059,6 +5043,16 @@
    "t": "ter os dois é o melhor dos mundos, assim não enjoa de nenhum",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Concordo, automático facilita, mas o manual tem aquele feeling especial 😊",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "kkk verdade, automático deixa a viagem bem mais leve 😅",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6977,7 +6971,9 @@
    "verdade depois que",
    "cada um tem",
    "legal ja ta",
-   "ter os dois"
+   "ter os dois",
+   "concordo automatico facilita",
+   "verdade automatico deixa"
   ]
  },
  "shopee_checada": "2026-12-17|1",
