@@ -15,30 +15,14 @@
    "14:59",
    "19:28"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:15"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18003633617826032",
-   "insp": "e55cc2488b",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: Qual era a sua aposta favorita antes de toda essa febre de casas de apostas?",
-   "quando": "2026-12-10T12:07:09.728579-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 36,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   },
-   "viral_chk": "2026-12-11T07:07:15.262925-04:00"
-  },
   {
    "id": "18123915577990629",
    "insp": "d0c13e0048",
@@ -1252,7 +1236,7 @@
     "shares": 0,
     "em": "2026-12-17"
    },
-   "viral_chk": "2026-12-17T09:07:09.713988-04:00"
+   "viral_chk": "2026-12-17T09:37:15.749952-04:00"
   },
   {
    "id": "18134739769831695",
@@ -1280,6 +1264,15 @@
     "modo": "tema"
    },
    "apagado": true
+  },
+  {
+   "id": "18149193493513596",
+   "insp": "654bef73ca",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem comprou carro automático tem coragem de voltar para o manual ou é caminho sem volta?",
+   "quando": "2026-12-17T09:37:15.749952-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-17T09:37:15.749952-04:00"
   }
  ],
  "respondidos": [
@@ -4285,7 +4278,6 @@
   "18344308246279389"
  ],
  "hashes": [
-  "556686e0fd9984e329292d5408ef81e0",
   "b6717636a2af170634c456ca0624216b",
   "57ed9073e5f0968e5d3368874a84bc31",
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4484,7 +4476,8 @@
   "9a0ede9bed7dbf9ae0cdc3b0968b3813",
   "ede0a677c57add61c153dde02dd51546",
   "3477acc134ff24a16fd2314433ad9c6a",
-  "af5288304ed4d2305a0623b28e9fe40c"
+  "af5288304ed4d2305a0623b28e9fe40c",
+  "4ac7455038441b7631ebd3adbe0a5f3e"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4733,7 +4726,6 @@
   "f16c6c27c0": 1795880295.2420819,
   "2cd94859c5": 1795883849.6721392,
   "076d4def4f": 1795891086.1844144,
-  "654bef73ca": 1795894693.514106,
   "fb886a59a7": 1795905491.657833,
   "bc90ccda37": 1795907291.3106537,
   "bfb39abc85": 1795910885.8941896,
@@ -4895,7 +4887,8 @@
   "68a7ca2ea2": 1797379645.79439,
   "c8a0ab9dff": 1797428242.9067307,
   "a31c102c39": 1797453446.46092,
-  "7245fe690e": 1797462459.5588293
+  "7245fe690e": 1797462459.5588293,
+  "654bef73ca": 1797514658.8487856
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
