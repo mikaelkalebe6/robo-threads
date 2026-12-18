@@ -17,9 +17,9 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18149193493513596": 1
+   "18149193493513596": 2
   }
  },
  "posts": [
@@ -1291,11 +1291,10 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T08:37:11.554943-04:00"
+   "viral_chk": "2026-12-18T09:07:12.959149-04:00"
   }
  ],
  "respondidos": [
-  "17907092454579303",
   "18475182532114830",
   "17938891926390004",
   "18116697883999884",
@@ -4294,7 +4293,8 @@
   "18126161989988952",
   "18146167678620026",
   "18105778631421954",
-  "18103341605670775"
+  "18103341605670775",
+  "18138158746704816"
  ],
  "hashes": [
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4912,15 +4912,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-18",
-  "d9db0f1cb2": 1
+  "d9db0f1cb2": 1,
+  "44f4860f07": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "que absurdo, nossa o seu pai fez mais que certo",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "precisa de uma tabela excel para classificar tanta dor kkk",
    "p": "concorda",
@@ -5065,6 +5061,11 @@
    "t": "com certeza, voltar atrás é difícil demais",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "verdade, o manual tem seu valor sentimental mas a preguiça vence no dia a dia kkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6996,7 +6997,8 @@
    "daqui a pouco",
    "muito obrigada pelas",
    "cada um escolhe",
-   "com certeza voltar"
+   "com certeza voltar",
+   "verdade o manual"
   ],
   "18140455954639587": [
    "com 22 anos"
