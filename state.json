@@ -21,10 +21,11 @@
    "11:37"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 8,
   "por_post": {
    "18149193493513596": 2,
-   "18373560847247078": 1
+   "18373560847247078": 1,
+   "17986810422067732": 5
   }
  },
  "posts": [
@@ -1256,7 +1257,7 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T11:37:15.008674-04:00"
+   "viral_chk": "2026-12-18T12:07:14.001476-04:00"
   },
   {
    "id": "18373560847247078",
@@ -1265,7 +1266,7 @@
    "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
    "quando": "2026-12-18T09:37:14.209933-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-18T11:37:15.008674-04:00"
+   "viral_chk": "2026-12-18T12:07:14.001476-04:00"
   },
   {
    "id": "17986810422067732",
@@ -1274,15 +1275,15 @@
    "texto": "DÚVIDA SINCERA: PESSOAS QUE TRABALHAM COM ATENDIMENTO: qual a pergunta mais absurda que um cliente já fez?",
    "quando": "2026-12-18T11:37:15.008674-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-18T11:37:15.008674-04:00"
+   "viral_chk": "2026-12-18T12:07:14.001476-04:00",
+   "link_coment": "https://s.shopee.com.br/3LTGzy3cZB",
+   "meme_comentado": true,
+   "meme_views": 153,
+   "formato_link": "coment",
+   "produto": "58267928915"
   }
  ],
  "respondidos": [
-  "17938891926390004",
-  "18116697883999884",
-  "18124838801514576",
-  "18099107486413432",
-  "18638974999028333",
   "18063607304536854",
   "18127946854851092",
   "18369382834246749",
@@ -4277,7 +4278,12 @@
   "18105778631421954",
   "18103341605670775",
   "18138158746704816",
-  "18658834864019442"
+  "18658834864019442",
+  "18095182895312511",
+  "18006044607033621",
+  "17996230769859368",
+  "18120981536040449",
+  "18124685506981746"
  ],
  "hashes": [
   "593b1d8b774c25d5bdde462037ad77cd",
@@ -4897,35 +4903,15 @@
   "_data": "2026-12-18",
   "d9db0f1cb2": 1,
   "44f4860f07": 1,
-  "73826f5cc4": 1
+  "73826f5cc4": 1,
+  "af2752b4c6": 1,
+  "a3b21b2a46": 1,
+  "28fed2c073": 1,
+  "2604bf91e5": 1,
+  "95b811ff5f": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "passou ilesa pelas memórias de infância",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "filtro seletivo ativado para manter a paz de espírito",
-   "p": "ressalva",
-   "r": 0
-  },
-  {
-   "t": "essa cicatriz demora anos pra fechar",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "esse clássico nunca faltava em nenhuma escola",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "esse dia foi uma mancha na história de muita gente",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "prof assim deixa saudade boa na certa",
    "p": "concorda",
@@ -5050,6 +5036,31 @@
    "t": "boa estratégia, vou ter que começar a fazer isso pra resolver logo kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "total razão, o pessoal acha que o carro cabe no bolso",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "Kkkkk, imagina a cara deles perguntando no Natal, já tô rindo 😂",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "pergunta difícil hein kkkkk, o pior é quando a pessoa tá olhando pra prateleira cheia",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "solidão pura abrir a exceção e ainda ouvir gracinha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "trabalhar de graça e ainda financiar o anúncio é de cair o queixo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -5977,6 +5988,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-17T15:07:09.893550-04:00"
+  },
+  "18082236719762420": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-18T12:07:14.001476-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6762,10 +6778,6 @@
   }
  ],
  "aberturas_post": {
-  "18367952398301954": [
-   "trabalho diario com",
-   "forca dias dificeis"
-  ],
   "18133224982860999": [
    "pelo menos alguem",
    "o motor foi",
@@ -6992,6 +7004,13 @@
   ],
   "18373560847247078": [
    "boa estrategia vou"
+  ],
+  "17986810422067732": [
+   "total razao o",
+   "imagina a cara",
+   "pergunta dificil hein",
+   "solidao pura abrir",
+   "trabalhar de graca"
   ]
  },
  "shopee_checada": "2026-12-18|1",
@@ -7551,7 +7570,8 @@
   "58065887174": "2026-12-16T07:07:16.916230-04:00",
   "18799900509": "2026-12-16T17:37:22.547519-04:00",
   "22298759200": "2026-12-17T10:37:09.258041-04:00",
-  "22199407844": "2026-12-17T15:07:09.893550-04:00"
+  "22199407844": "2026-12-17T15:07:09.893550-04:00",
+  "58267928915": "2026-12-18T12:07:14.001476-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7561,7 +7581,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-18",
-  "qtd": 0
+  "qtd": 1
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7750,6 +7770,7 @@
   "unidades": "2026-12-16T07:07:16.916230-04:00",
   "ultra": "2026-12-16T17:37:22.547519-04:00",
   "escova": "2026-12-17T10:37:09.258041-04:00",
-  "cheirinho": "2026-12-17T15:07:09.893550-04:00"
+  "cheirinho": "2026-12-17T15:07:09.893550-04:00",
+  "tws": "2026-12-18T12:07:14.001476-04:00"
  }
 }
