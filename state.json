@@ -24,11 +24,11 @@
    "19:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 16,
+  "respostas": 17,
   "por_post": {
    "18149193493513596": 12,
    "18140455954639587": 1,
-   "18025938134953617": 3
+   "18025938134953617": 4
   }
  },
  "posts": [
@@ -1276,7 +1276,6 @@
   }
  ],
  "respondidos": [
-  "18338244019261336",
   "18002153238008426",
   "18185458351425676",
   "18197506642390283",
@@ -4275,7 +4274,8 @@
   "18133211558304533",
   "18130062832909224",
   "17922935475549957",
-  "17963194857275088"
+  "17963194857275088",
+  "18126161989988952"
  ],
  "hashes": [
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4903,7 +4903,7 @@
   "af2752b4c6": 1,
   "322201136b": 1,
   "910f7d26f0": 1,
-  "5a4f6559c6": 2,
+  "5a4f6559c6": 3,
   "f9c8ed16fa": 1,
   "1d06969815": 1,
   "3ca1a9f70d": 1,
@@ -4911,11 +4911,6 @@
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "filtro de exclusividade ativado para proteger a propria paz",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "comparando por esse lado o chimarrão sai ganhando no risco kkk",
    "p": "concorda",
@@ -5060,6 +5055,11 @@
    "t": "certíssima, nessa hora a porta fecha e a chave some kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "pagar direto é um jeito de ajudar sem passar pelo estresse de cobrar depois",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6991,7 +6991,8 @@
   "18025938134953617": [
    "vontade de mandar",
    "exato amigo que",
-   "certissima nessa hora"
+   "certissima nessa hora",
+   "pagar direto e"
   ]
  },
  "shopee_checada": "2026-12-17|1",
