@@ -15,7 +15,9 @@
    "14:18",
    "18:14"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:14"
+  ],
   "produtos_feitos": 0,
   "respostas": 2,
   "por_post": {
@@ -23,29 +25,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18124049719955758",
-   "insp": "0b861e4943",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: ainda existe homem querendo construir um relacionamento sério e planejar a vida junto, ou virou padrão ficar no \"vamos deixar acontecer\" até 2035?",
-   "quando": "2026-12-10T15:07:09.967145-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 1594,
-    "likes": 11,
-    "replies": 28,
-    "reposts": 1,
-    "quotes": 1,
-    "shares": 0,
-    "em": "2026-12-17"
-   },
-   "viral_chk": "2026-12-11T07:07:15.262925-04:00",
-   "link_coment": "https://s.shopee.com.br/9V3jB6uCHH",
-   "meme_comentado": true,
-   "meme_views": 819,
-   "formato_link": "coment",
-   "produto": "17380238967"
-  },
   {
    "id": "17915835282604476",
    "insp": "ba30bb89b0",
@@ -1291,7 +1270,16 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T09:07:12.959149-04:00"
+   "viral_chk": "2026-12-18T09:37:14.209933-04:00"
+  },
+  {
+   "id": "18373560847247078",
+   "insp": "fbda80f1b4",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
+   "quando": "2026-12-18T09:37:14.209933-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "viral_chk": "2026-12-18T09:37:14.209933-04:00"
   }
  ],
  "respondidos": [
@@ -4297,7 +4285,6 @@
   "18138158746704816"
  ],
  "hashes": [
-  "65a176690d10ed9c9656d65c087c17f3",
   "6adc410072addac2e8803bb8ffe9ebdd",
   "593b1d8b774c25d5bdde462037ad77cd",
   "40b9bec85e7205b4070e0c54b95fbc4f",
@@ -4496,7 +4483,8 @@
   "af5288304ed4d2305a0623b28e9fe40c",
   "4ac7455038441b7631ebd3adbe0a5f3e",
   "866e44ab1e6c9fae96629797d841283b",
-  "865eeaa17a2d63f24392645d59393b28"
+  "865eeaa17a2d63f24392645d59393b28",
+  "edfd81a7b02fcb5066b10b70712eb236"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4517,7 +4505,6 @@
   "59c16f2082": 1791403651.236615,
   "ab0f309ba0": 1791423493.1508825,
   "3f6e169db2": 1791556688.1126475,
-  "fbda80f1b4": 1791562061.4896867,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "ff36dce57b": 1791812301.1103742,
@@ -4907,7 +4894,8 @@
   "7245fe690e": 1797462459.5588293,
   "654bef73ca": 1797514658.8487856,
   "36f567653d": 1797530897.6056828,
-  "29649aab34": 1797547072.5806897
+  "29649aab34": 1797547072.5806897,
+  "fbda80f1b4": 1797601058.176274
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
