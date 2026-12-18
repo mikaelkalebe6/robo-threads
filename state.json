@@ -19,35 +19,19 @@
    "09:14",
    "10:47",
    "11:37",
-   "14:18"
+   "14:18",
+   "15:40"
   ],
   "produtos_feitos": 0,
-  "respostas": 12,
+  "respostas": 13,
   "por_post": {
-   "18149193493513596": 2,
+   "18149193493513596": 3,
    "18373560847247078": 1,
    "17986810422067732": 8,
    "18140455954639587": 1
   }
  },
  "posts": [
-  {
-   "id": "18142982758637655",
-   "insp": "9c493df816",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quem coloca nome no carro realmente conversa com ele sozinho no trânsito ou é só zoeira? Qual é o nome do de vocês?",
-   "quando": "2026-12-10T19:07:10.522078-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 94,
-    "likes": 1,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   }
-  },
   {
    "id": "18118144355146237",
    "insp": "607a9f8d64",
@@ -1259,7 +1243,7 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T15:37:13.662445-04:00"
+   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
   },
   {
    "id": "18373560847247078",
@@ -1268,7 +1252,7 @@
    "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
    "quando": "2026-12-18T09:37:14.209933-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-18T15:37:13.662445-04:00"
+   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
   },
   {
    "id": "17986810422067732",
@@ -1283,10 +1267,18 @@
    "meme_views": 153,
    "formato_link": "coment",
    "produto": "58267928915"
+  },
+  {
+   "id": "17930274552448736",
+   "insp": "0445902113",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Paulistano fala rolê pra tudo, até pra ir no mercado. Qual gíria da sua cidade você usa sem perceber?",
+   "quando": "2026-12-18T16:07:30.943460-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
   }
  ],
  "respondidos": [
-  "18065107253789637",
   "17911316904508651",
   "17958861390014352",
   "18116114483103094",
@@ -4285,10 +4277,10 @@
   "18116878814523881",
   "18082217192746068",
   "17964079290266178",
-  "18355158727249899"
+  "18355158727249899",
+  "17919708732490204"
  ],
  "hashes": [
-  "593b1d8b774c25d5bdde462037ad77cd",
   "40b9bec85e7205b4070e0c54b95fbc4f",
   "7b43e152bc5279829bb15d52e451defe",
   "c3313395ca14f0244607cdaf55efa706",
@@ -4487,7 +4479,8 @@
   "866e44ab1e6c9fae96629797d841283b",
   "865eeaa17a2d63f24392645d59393b28",
   "edfd81a7b02fcb5066b10b70712eb236",
-  "3899e44187dcf320ba54778bbffb0168"
+  "3899e44187dcf320ba54778bbffb0168",
+  "ce2776283ec455db0027845c1773f0b2"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4621,7 +4614,6 @@
   "46db302f47": 1794535652.454802,
   "0fc3b77eb4": 1794537445.5427508,
   "8b6d90e25d": 1794573479.2543428,
-  "0445902113": 1794580658.2638593,
   "6c95b06784": 1794584240.7096345,
   "a537fed31d": 1794591449.181507,
   "6e7858b93b": 1794595091.1607795,
@@ -4898,7 +4890,8 @@
   "36f567653d": 1797530897.6056828,
   "29649aab34": 1797547072.5806897,
   "fbda80f1b4": 1797601058.176274,
-  "79dfd69787": 1797608296.5955284
+  "79dfd69787": 1797608296.5955284,
+  "0445902113": 1797624466.5668633
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4913,15 +4906,11 @@
   "95b811ff5f": 1,
   "a4da8e4328": 1,
   "1a4d0df9ed": 1,
-  "4ed0c74334": 2
+  "4ed0c74334": 2,
+  "9192901b38": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "quase uma viagem sem volta mesmo, socorro",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "verdade, depois que acostuma não da mais vontade de mexer em marcha",
    "p": "concorda",
@@ -5066,6 +5055,11 @@
    "t": "Olha, já tem café na máquina, então a resposta é óbvia kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "normal, depois que acostuma com a comodidade parece que a gente desaprende mesmo",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6996,7 +6990,8 @@
    "muito obrigada pelas",
    "cada um escolhe",
    "com certeza voltar",
-   "verdade o manual"
+   "verdade o manual",
+   "normal depois que"
   ],
   "18140455954639587": [
    "com 22 anos",
