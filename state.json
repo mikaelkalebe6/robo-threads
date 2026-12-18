@@ -24,9 +24,9 @@
    "19:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 18,
+  "respostas": 19,
   "por_post": {
-   "18149193493513596": 12,
+   "18149193493513596": 13,
    "18140455954639587": 1,
    "18025938134953617": 4,
    "18119009828126704": 1
@@ -1277,7 +1277,6 @@
   }
  ],
  "respondidos": [
-  "18185458351425676",
   "18197506642390283",
   "17907092454579303",
   "18475182532114830",
@@ -4276,7 +4275,8 @@
   "17922935475549957",
   "17963194857275088",
   "18126161989988952",
-  "18146167678620026"
+  "18146167678620026",
+  "18105778631421954"
  ],
  "hashes": [
   "65a176690d10ed9c9656d65c087c17f3",
@@ -4909,15 +4909,11 @@
   "1d06969815": 1,
   "3ca1a9f70d": 1,
   "2d6a32e716": 1,
-  "433e06e445": 1
+  "433e06e445": 1,
+  "7b001ae05f": 1
  },
  "reservas_checadas": "2026-12-17",
  "ultimas_respostas": [
-  {
-   "t": "Bomba de ouro, então? kkkk, cada um com seu estilo 😅",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "tradição forte é assim mesmo, passa de mão em mão e o tempo para",
    "p": "concorda",
@@ -5062,6 +5058,11 @@
    "t": "bactérias com afeto têm outro peso kkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "cada um escolhe o que acha mais prático para o dia a dia",
+   "p": "ressalva",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6986,7 +6987,8 @@
    "no transito pesado",
    "morri depois que",
    "daqui a pouco",
-   "muito obrigada pelas"
+   "muito obrigada pelas",
+   "cada um escolhe"
   ],
   "18140455954639587": [
    "com 22 anos"
