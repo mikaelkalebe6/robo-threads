@@ -23,12 +23,13 @@
    "15:40"
   ],
   "produtos_feitos": 0,
-  "respostas": 13,
+  "respostas": 14,
   "por_post": {
    "18149193493513596": 3,
    "18373560847247078": 1,
    "17986810422067732": 8,
-   "18140455954639587": 1
+   "18140455954639587": 1,
+   "17930274552448736": 1
   }
  },
  "posts": [
@@ -1243,7 +1244,7 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
+   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
   },
   {
    "id": "18373560847247078",
@@ -1252,7 +1253,7 @@
    "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
    "quando": "2026-12-18T09:37:14.209933-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
+   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
   },
   {
    "id": "17986810422067732",
@@ -1275,11 +1276,10 @@
    "texto": "DÚVIDA SINCERA: Paulistano fala rolê pra tudo, até pra ir no mercado. Qual gíria da sua cidade você usa sem perceber?",
    "quando": "2026-12-18T16:07:30.943460-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-18T16:07:30.943460-04:00"
+   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
   }
  ],
  "respondidos": [
-  "17911316904508651",
   "17958861390014352",
   "18116114483103094",
   "18650391502021005",
@@ -4278,7 +4278,8 @@
   "18082217192746068",
   "17964079290266178",
   "18355158727249899",
-  "17919708732490204"
+  "17919708732490204",
+  "18364221139169988"
  ],
  "hashes": [
   "40b9bec85e7205b4070e0c54b95fbc4f",
@@ -4907,15 +4908,11 @@
   "a4da8e4328": 1,
   "1a4d0df9ed": 1,
   "4ed0c74334": 2,
-  "9192901b38": 1
+  "9192901b38": 1,
+  "b223835e1e": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "verdade, depois que acostuma não da mais vontade de mexer em marcha",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Cada um tem seu tempo, mas já sentiu a adrenalina de mudar a marcha kkk",
    "p": "concorda",
@@ -5058,6 +5055,11 @@
   },
   {
    "t": "normal, depois que acostuma com a comodidade parece que a gente desaprende mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa é clássica, todo mundo usa sem perceber",
    "p": "concorda",
    "r": 0
   }
@@ -6777,15 +6779,6 @@
   }
  ],
  "aberturas_post": {
-  "18133224982860999": [
-   "pelo menos alguem",
-   "o motor foi",
-   "concordo quem faz",
-   "verdade o barato",
-   "sorte que a",
-   "desse jeito o",
-   "essa lampada ja"
-  ],
   "17919022599663863": [
    "provolone a milanesa",
    "essa mistura de",
@@ -7015,6 +7008,9 @@
    "essa logistica ai",
    "essa do garcom",
    "olha ja tem"
+  ],
+  "17930274552448736": [
+   "essa e classica"
   ]
  },
  "shopee_checada": "2026-12-18|1",
