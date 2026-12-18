@@ -23,13 +23,13 @@
    "15:40"
   ],
   "produtos_feitos": 0,
-  "respostas": 14,
+  "respostas": 15,
   "por_post": {
    "18149193493513596": 3,
    "18373560847247078": 1,
    "17986810422067732": 8,
    "18140455954639587": 1,
-   "17930274552448736": 1
+   "17930274552448736": 2
   }
  },
  "posts": [
@@ -1244,7 +1244,7 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
+   "viral_chk": "2026-12-18T17:07:14.423902-04:00"
   },
   {
    "id": "18373560847247078",
@@ -1253,7 +1253,7 @@
    "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
    "quando": "2026-12-18T09:37:14.209933-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
+   "viral_chk": "2026-12-18T17:07:14.423902-04:00"
   },
   {
    "id": "17986810422067732",
@@ -1276,11 +1276,15 @@
    "texto": "DÚVIDA SINCERA: Paulistano fala rolê pra tudo, até pra ir no mercado. Qual gíria da sua cidade você usa sem perceber?",
    "quando": "2026-12-18T16:07:30.943460-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-18T16:37:15.387833-04:00"
+   "viral_chk": "2026-12-18T17:07:14.423902-04:00",
+   "link_coment": "https://s.shopee.com.br/A00BbPBh9B",
+   "meme_comentado": true,
+   "meme_views": 205,
+   "formato_link": "coment",
+   "produto": "23397760153"
   }
  ],
  "respondidos": [
-  "17958861390014352",
   "18116114483103094",
   "18650391502021005",
   "18114077504131120",
@@ -4279,7 +4283,8 @@
   "17964079290266178",
   "18355158727249899",
   "17919708732490204",
-  "18364221139169988"
+  "18364221139169988",
+  "18058146767819964"
  ],
  "hashes": [
   "40b9bec85e7205b4070e0c54b95fbc4f",
@@ -4909,15 +4914,11 @@
   "1a4d0df9ed": 1,
   "4ed0c74334": 2,
   "9192901b38": 1,
-  "b223835e1e": 1
+  "b223835e1e": 1,
+  "990bce9eb1": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "Cada um tem seu tempo, mas já sentiu a adrenalina de mudar a marcha kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "Legal, já tá na vibe automática kkkkk, quem sabe um dia sente a marcha?",
    "p": "concorda",
@@ -5062,6 +5063,11 @@
    "t": "essa é clássica, todo mundo usa sem perceber",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "esse programa aí gerou vocabulário pro Brasil inteiro kkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -5994,6 +6000,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-18T12:07:14.001476-04:00"
+  },
+  "18113556176284848": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-18T17:07:14.423902-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -7010,7 +7021,8 @@
    "olha ja tem"
   ],
   "17930274552448736": [
-   "essa e classica"
+   "essa e classica",
+   "esse programa ai"
   ]
  },
  "shopee_checada": "2026-12-18|1",
@@ -7571,7 +7583,8 @@
   "18799900509": "2026-12-16T17:37:22.547519-04:00",
   "22298759200": "2026-12-17T10:37:09.258041-04:00",
   "22199407844": "2026-12-17T15:07:09.893550-04:00",
-  "58267928915": "2026-12-18T12:07:14.001476-04:00"
+  "58267928915": "2026-12-18T12:07:14.001476-04:00",
+  "23397760153": "2026-12-18T17:07:14.423902-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -7581,7 +7594,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-18",
-  "qtd": 1
+  "qtd": 2
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -7771,6 +7784,7 @@
   "ultra": "2026-12-16T17:37:22.547519-04:00",
   "escova": "2026-12-17T10:37:09.258041-04:00",
   "cheirinho": "2026-12-17T15:07:09.893550-04:00",
-  "tws": "2026-12-18T12:07:14.001476-04:00"
+  "tws": "2026-12-18T12:07:14.001476-04:00",
+  "cesta": "2026-12-18T17:07:14.423902-04:00"
  }
 }
