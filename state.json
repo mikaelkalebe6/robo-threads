@@ -21,11 +21,11 @@
    "11:37"
   ],
   "produtos_feitos": 0,
-  "respostas": 9,
+  "respostas": 10,
   "por_post": {
    "18149193493513596": 2,
    "18373560847247078": 1,
-   "17986810422067732": 5,
+   "17986810422067732": 6,
    "18140455954639587": 1
   }
  },
@@ -1258,7 +1258,7 @@
     "shares": 0,
     "em": "2026-12-18"
    },
-   "viral_chk": "2026-12-18T12:37:39.929022-04:00"
+   "viral_chk": "2026-12-18T13:07:15.072624-04:00"
   },
   {
    "id": "18373560847247078",
@@ -1267,7 +1267,7 @@
    "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
    "quando": "2026-12-18T09:37:14.209933-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-18T12:37:39.929022-04:00"
+   "viral_chk": "2026-12-18T13:07:15.072624-04:00"
   },
   {
    "id": "17986810422067732",
@@ -1285,7 +1285,6 @@
   }
  ],
  "respondidos": [
-  "18127946854851092",
   "18369382834246749",
   "18105225149347249",
   "18065107253789637",
@@ -4284,7 +4283,8 @@
   "17996230769859368",
   "18120981536040449",
   "18124685506981746",
-  "18116878814523881"
+  "18116878814523881",
+  "18082217192746068"
  ],
  "hashes": [
   "593b1d8b774c25d5bdde462037ad77cd",
@@ -4910,15 +4910,11 @@
   "28fed2c073": 1,
   "2604bf91e5": 1,
   "95b811ff5f": 1,
-  "a4da8e4328": 1
+  "a4da8e4328": 1,
+  "1a4d0df9ed": 1
  },
  "reservas_checadas": "2026-12-18",
  "ultimas_respostas": [
-  {
-   "t": "essa cicatriz aí realmente não fecha nunca",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "medo justo, a pandemia mudou nossa visão com varias coisas mesmo",
    "p": "neutra",
@@ -5063,6 +5059,11 @@
    "t": "essa aí toca e a gente já quer voltar pro banco da escola",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "essa logística aí é avançada demais pra mim kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -7013,7 +7014,8 @@
    "imagina a cara",
    "pergunta dificil hein",
    "solidao pura abrir",
-   "trabalhar de graca"
+   "trabalhar de graca",
+   "essa logistica ai"
   ]
  },
  "shopee_checada": "2026-12-18|1",
