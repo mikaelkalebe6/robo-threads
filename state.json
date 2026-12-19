@@ -21,10 +21,11 @@
    "12:00"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 9,
   "por_post": {
    "17986810422067732": 4,
-   "17942691618128615": 1
+   "17942691618128615": 1,
+   "18661181761022882": 4
   }
  },
  "posts": [
@@ -1292,14 +1293,10 @@
    "texto": "DÚVIDA SINCERA: alguém aí já usou inteligência artificial pra responder mensagem no WhatsApp só pela preguiça de ter que pensar numa resposta simpática?",
    "quando": "2026-12-19T12:07:13.781363-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-19T12:07:13.781363-04:00"
+   "viral_chk": "2026-12-19T12:37:24.124237-04:00"
   }
  ],
  "respondidos": [
-  "18134127790662135",
-  "18385762924231492",
-  "17903585694670007",
-  "18475277401142626",
   "18132991684742980",
   "17899887804607730",
   "18084777767686837",
@@ -4295,7 +4292,11 @@
   "18012794048785702",
   "17974337345965598",
   "18027899603940986",
-  "17878998768637578"
+  "17878998768637578",
+  "18120844088195750",
+  "17961909921313578",
+  "18123390299007073",
+  "18113082968619276"
  ],
  "hashes": [
   "c3313395ca14f0244607cdaf55efa706",
@@ -4917,30 +4918,14 @@
   "6c80f3ed84": 1,
   "4addc09747": 1,
   "c71201b8a9": 1,
-  "55c0b03230": 1
+  "55c0b03230": 1,
+  "3ca1a9f70d": 1,
+  "55c98d406a": 1,
+  "97d5f0f006": 1,
+  "69e076738e": 1
  },
  "reservas_checadas": "2026-12-19",
  "ultimas_respostas": [
-  {
-   "t": "KKKKKKKKKKKK morri, depois que experimenta viciado mesmo",
-   "p": "concorda",
-   "r": 3
-  },
-  {
-   "t": "com 22 anos ainda é quase adolescência kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "daqui a pouco o carro vai sozinho buscar a gente no trabalho kkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "vontade de mandar direto pra lá e bloquear em seguida",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "exato, amigo que é amigo não aperta a gente assim kkk",
    "p": "concorda",
@@ -5069,6 +5054,26 @@
   {
    "t": "perderam a oportunidade de pelo menos ajudar a pagar os boletos",
    "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "perigoso a IA começar a ter mais carisma que a gente kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "terceirizou a simpatia com sucesso kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "estratégia ótima para manter a paz mental",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo, tem dia que a sinceridade sem filtro fala mais alto mesmo",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6802,12 +6807,6 @@
   }
  ],
  "aberturas_post": {
-  "18021342380969024": [
-   "nossa coragem para",
-   "caramba vc e",
-   "pelo menos com",
-   "caramba ler tudo"
-  ],
   "18119107151269653": [
    "deixa eles se"
   ],
@@ -7022,6 +7021,12 @@
   ],
   "17942691618128615": [
    "perderam a oportunidade"
+  ],
+  "18661181761022882": [
+   "perigoso a ia",
+   "terceirizou a simpatia",
+   "estrategia otima para",
+   "justo tem dia"
   ]
  },
  "shopee_checada": "2026-12-19|1",
