@@ -97,6 +97,9 @@ PADRAO = {
     # 1 = horario de produto so sai com video viral pronto na fila; sem video, segura o horario
     # (ordem do dono 14/12/2026: nada de foto de catalogo). 0 = sorteio antigo de estrategias.
     "PRODUTO_SO_VIDEO": "1",
+    # PARADA DE VIDEO (ordem do dono 15/12/2026): 0 = nenhum video sai, nem da fila do repo
+    # nem da aba videos da planilha; horario de produto fica segurado. So voltar a 1 com ordem dele.
+    "VIDEO_LIGADO": "0",
     # sorteio da estrategia em cada horario de produto (pesos iguais ate 23/10; nao ajustar sozinho)
     "PESOS_ESTRATEGIA": "anuncio_stitch:1,fio:1,produto_foto:1",
     # post de produto no formato achadinho (briefing 11/10, referencia @izarovaris): post de descoberta SEM link;
@@ -105,8 +108,10 @@ PADRAO = {
     "ACHADINHO_VIEWS_LINK": "150", "ACHADINHO_LINK_HORAS": "24",
     # aba da planilha dos ganchos com os videos que o Kalebe sobe pelo app (tem prioridade no horario de produto com foto)
     "VIDEOS_ABA": "videos",
-    # post viral sem produto que combine: chance de ir mesmo assim com um produto bom do dia (Kalebe 11/10: 50/50)
-    "VIRAL_QUALQUER_CHANCE": "1",
+    # post viral sem produto que combine: 0 = fica SEM link (decisao 15/12/2026, fim do
+    # link sorteado). Com 1, post do saci/curupira (19/12, 381 views) ganhou link de bota
+    # masculina sem relacao nenhuma: link assim nao vende e parece spam.
+    "VIRAL_QUALQUER_CHANCE": "0",
     # palavras proibidas no nome do produto (saude/medicamento e itens fora do publico); vale na hora do uso
     "SHOPEE_PROIBIDOS": "seringa,agulha,insulina,remedio,medicamento,farmacia,legging,calcinha,sutia,lingerie,bijuteria,micanga,hama beads,unha,esmalte,cilios,maquiagem,absorvente",
     # itemIds banidos da rotacao (13/12/2026: revitalizador Matrix repetiu em 05/12 e 13/12, fora)
@@ -699,6 +704,29 @@ GANCHOS_VENDA = {
         "DÚVIDA SINCERA: qual perrengue do serviço vocês já passaram e nunca esqueceram?",
         "DÚVIDA SINCERA: o que vocês fazem para o dia no trabalho render mais?",
         "DÚVIDA SINCERA: home office ou presencial, o que vocês preferem e por quê?",
+        # Copiado em 19/12/2026 de @adenia_chloe (121.018 seguidores; post de
+        # 01/12/2026 sobre atendimento ao publico com 3.150 curtidas, 81 respostas
+        # e 81 republicacoes) e validado na propria Lorena: post de atendimento de
+        # 18/12/2026 fez 2.222 views e 29 respostas (top-posts 19/12 18h46), o
+        # melhor da janela. Estrutura: dor compartilhada de quem trabalha com
+        # publico + situacao que todo mundo reconhece + pergunta direta.
+        "O terror de quem trabalha com atendimento: o cliente que chega gritando e depois age como se nada tivesse acontecido. Vocês aguentam calados ou respondem?",
+        "Quem trabalha com atendimento sabe: a pergunta mais absurda do dia sempre aparece 5 minutos antes de fechar. Qual foi a de vocês?",
+        "DÚVIDA SINCERA: quem trabalha com público, qual frase de cliente vocês ouvem todo dia e já não aguentam mais?",
+        "O terror de quem trabalha com atendimento: explicar a mesma coisa 10 vezes e a pessoa jurar que ninguém avisou. Acontece aí também?",
+    ],
+    # Copiado em 17/12/2026 de @cantinhomanuela (2.143 seguidores; post de costume
+    # de casa, sapato na porta, com 22 curtidas e 11 respostas) e validado na propria
+    # Lorena: chimarrao de mao em mao (15/12) fez 15.560 views, 142 curtidas e 194
+    # respostas, recorde do perfil. Estrutura: costume regional/de casa que todo mundo
+    # reconhece + estranhamento leve de quem e de fora + pergunta direta.
+    "costumes": [
+        "DÚVIDA SINCERA: vocês também têm o costume de deixar o sapato na porta antes de entrar em casa, ou isso é só na minha família?",
+        "DÚVIDA SINCERA: como que na roda de tereré o mesmo copo passa por todo mundo e ninguém acha estranho?",
+        "DÚVIDA SINCERA: visita chegou sem avisar na casa de vocês, o café sai na hora ou a pessoa que lute?",
+        "DÚVIDA SINCERA: quem mais tem uma rede em casa que vira o melhor lugar do mundo depois do almoço?",
+        "DÚVIDA SINCERA: churrasco na casa de vocês, cada um leva uma coisa ou o dono da casa banca tudo?",
+        "DÚVIDA SINCERA: na casa de vocês também tem aquela panela velha que ninguém joga fora porque é a que faz a comida boa?",
     ],
     # Teste 11/12/2026: em 10/12 o post de relacionamento serio fez 819 views e 25 respostas,
     # contra 25-59 views dos posts de carro do mesmo dia (mediana da janela: 51,5).
@@ -729,7 +757,7 @@ GANCHOS_VENDA = {
 }
 # relacionamento primeiro: com 5 temas, o rodizio por dia da semana cai nele ja no sabado 12/12,
 # dentro da janela de medicao de 2 dias.
-TEMAS_ORDEM = ["relacionamento", "carro", "dinheiro", "casa", "trabalho"]
+TEMAS_ORDEM = ["relacionamento", "carro", "dinheiro", "casa", "costumes", "trabalho"]
 
 # Modelos de CTA do post de produto: o link fica no primeiro comentario, nao no post
 # (post com link rende menos no Threads). Frase clara, sem clickbait e sem urgencia falsa.
@@ -1743,6 +1771,9 @@ def postar_video_app(s, p, h, agora):
     """Video do app (aba videos): video (+ frame ao lado, se tiver) com texto da IA, sem link no post.
     O link (sempre do dono, gerado pela API) entra depois pela tarefa_link_achadinho. Meme sem produto sai como meme
     (a estrategia 1 pode por o link se viralizar). Cada video sai 1 vez. Devolve True se publicou."""
+    if cfg("VIDEO_LIGADO") != "1":
+        log("Video desligado (parada de 15/12/2026): fila de video nao posta.")
+        return False
     usados = s.setdefault("videos_usados", {})
     fila = [v for v in ler_videos_repo() + ler_videos() if _video_livre(usados.get(v["id"]))]
     if not fila:
