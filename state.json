@@ -24,11 +24,12 @@
    "17:13"
   ],
   "produtos_feitos": 0,
-  "respostas": 10,
+  "respostas": 11,
   "por_post": {
    "17986810422067732": 4,
    "17942691618128615": 1,
-   "18661181761022882": 5
+   "18661181761022882": 5,
+   "18134277052957072": 1
   }
  },
  "posts": [
@@ -1296,7 +1297,6 @@
   }
  ],
  "respondidos": [
-  "17899887804607730",
   "18084777767686837",
   "17928874197181182",
   "17935056318143262",
@@ -4295,7 +4295,8 @@
   "17961909921313578",
   "18123390299007073",
   "18113082968619276",
-  "18087182390584507"
+  "18087182390584507",
+  "18120273472834205"
  ],
  "hashes": [
   "416fd5ecdf42df323cbce28c05aabc9f",
@@ -4922,15 +4923,11 @@
   "55c98d406a": 1,
   "97d5f0f006": 1,
   "69e076738e": 1,
-  "077bcbff4a": 1
+  "077bcbff4a": 1,
+  "bb75748b7f": 1
  },
  "reservas_checadas": "2026-12-19",
  "ultimas_respostas": [
-  {
-   "t": "muito obrigada pelas palavras carinhosas",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "certíssima, nessa hora a porta fecha e a chave some kkk",
    "p": "concorda",
@@ -5073,6 +5070,11 @@
   },
   {
    "t": "quem sabe um dia quando a bateria social zerar de vez",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "estou tentando completar a dos times tradicionais, mas o ritmo está devagar",
    "p": "neutra",
    "r": 0
   }
@@ -6812,9 +6814,6 @@
   }
  ],
  "aberturas_post": {
-  "18119107151269653": [
-   "deixa eles se"
-  ],
   "17918025927490621": [
    "justo churrasco ganha"
   ],
@@ -7033,6 +7032,9 @@
    "estrategia otima para",
    "justo tem dia",
    "quem sabe um"
+  ],
+  "18134277052957072": [
+   "estou tentando completar"
   ]
  },
  "shopee_checada": "2026-12-19|1",
