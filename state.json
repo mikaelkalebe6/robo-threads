@@ -19,9 +19,10 @@
    "10:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
-   "17986810422067732": 4
+   "17986810422067732": 4,
+   "17942691618128615": 1
   }
  },
  "posts": [
@@ -1292,11 +1293,15 @@
    "texto": "DÚVIDA SINCERA: por que a gente cresce ouvindo história de saci e curupira mas ninguém nunca esbarra com um desses voltando tarde do trabalho?",
    "quando": "2026-12-19T10:07:11.293049-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-19T10:37:14.228445-04:00"
+   "viral_chk": "2026-12-19T11:07:17.784613-04:00",
+   "link_coment": "https://s.shopee.com.br/Lph1Mx0Nt",
+   "meme_comentado": true,
+   "meme_views": 265,
+   "formato_link": "coment",
+   "produto": "15388555390"
   }
  ],
  "respondidos": [
-  "18186140137418671",
   "18134127790662135",
   "18385762924231492",
   "17903585694670007",
@@ -4295,7 +4300,8 @@
   "17960117361320458",
   "18012794048785702",
   "17974337345965598",
-  "18027899603940986"
+  "18027899603940986",
+  "17878998768637578"
  ],
  "hashes": [
   "7b43e152bc5279829bb15d52e451defe",
@@ -4916,15 +4922,11 @@
   "1c745763ff": 1,
   "6c80f3ed84": 1,
   "4addc09747": 1,
-  "c71201b8a9": 1
+  "c71201b8a9": 1,
+  "55c0b03230": 1
  },
  "reservas_checadas": "2026-12-19",
  "ultimas_respostas": [
-  {
-   "t": "no trânsito pesado o automático vira um abraço na alma da gente",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "KKKKKKKKKKKK morri, depois que experimenta viciado mesmo",
    "p": "concorda",
@@ -5069,6 +5071,11 @@
    "t": "ótimo jeito de descobrir que o serviço inclui terapia de graça kkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "perderam a oportunidade de pelo menos ajudar a pagar os boletos",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6006,6 +6013,11 @@
    "t": "(link produto)",
    "c": "",
    "q": "2026-12-18T17:07:14.423902-04:00"
+  },
+  "17936402097167912": {
+   "t": "(link produto)",
+   "c": "",
+   "q": "2026-12-19T11:07:17.784613-04:00"
   }
  },
  "exemplos_desde": "2026-09-30T07:07:10.746271-04:00",
@@ -6796,26 +6808,6 @@
   }
  ],
  "aberturas_post": {
-  "17919022599663863": [
-   "provolone a milanesa",
-   "essa mistura de",
-   "com limao espremido",
-   "bolinho de carne",
-   "batata frita bem",
-   "essa escolha ai",
-   "essa opcao ai",
-   "essa classica nunca",
-   "torresmo vale cada",
-   "com um bom",
-   "com um torresmo",
-   "duas inegociaveis voce",
-   "torresmo de barriga",
-   "carne de sol",
-   "com um limaozinho",
-   "excelente escolha esse",
-   "essa e para",
-   "essa combinacao ai"
-  ],
   "18021342380969024": [
    "nossa coragem para",
    "caramba vc e",
@@ -7033,6 +7025,9 @@
   "17930274552448736": [
    "essa e classica",
    "esse programa ai"
+  ],
+  "17942691618128615": [
+   "perderam a oportunidade"
   ]
  },
  "shopee_checada": "2026-12-19|1",
@@ -8329,7 +8324,8 @@
   "22298759200": "2026-12-17T10:37:09.258041-04:00",
   "22199407844": "2026-12-17T15:07:09.893550-04:00",
   "58267928915": "2026-12-18T12:07:14.001476-04:00",
-  "23397760153": "2026-12-18T17:07:14.423902-04:00"
+  "23397760153": "2026-12-18T17:07:14.423902-04:00",
+  "15388555390": "2026-12-19T11:07:17.784613-04:00"
  },
  "teste_comentario_produto": {
   "data": "2026-10-09T22:37:10.488190-04:00",
@@ -8339,7 +8335,7 @@
  },
  "meme_links_dia": {
   "data": "2026-12-19",
-  "qtd": 0
+  "qtd": 1
  },
  "carrosseis_usados": [
   "car-20261010-1",
@@ -8530,6 +8526,7 @@
   "escova": "2026-12-17T10:37:09.258041-04:00",
   "cheirinho": "2026-12-17T15:07:09.893550-04:00",
   "tws": "2026-12-18T12:07:14.001476-04:00",
-  "cesta": "2026-12-18T17:07:14.423902-04:00"
+  "cesta": "2026-12-18T17:07:14.423902-04:00",
+  "bota": "2026-12-19T11:07:17.784613-04:00"
  }
 }
