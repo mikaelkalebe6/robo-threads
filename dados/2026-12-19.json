@@ -1,0 +1,783 @@
+{
+ "data": "2026-12-19",
+ "gerado_em": "2026-12-19T07:07-04:00",
+ "perfil": {
+  "1_dia": {
+   "views": 4872,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "7_dias": {
+   "views": 53773,
+   "likes": 347,
+   "replies": 394,
+   "reposts": 1,
+   "quotes": 0
+  },
+  "followers": 273
+ },
+ "publico": {
+  "age": {
+   "18-24": 23,
+   "25-34": 89,
+   "35-44": 90,
+   "45-54": 35,
+   "55-64": 31,
+   "65+": 11
+  },
+  "gender": {
+   "F": 43,
+   "M": 196,
+   "U": 40
+  },
+  "country": {
+   "EG": 1,
+   "TW": 1,
+   "PT": 10,
+   "UZ": 1,
+   "HN": 1,
+   "JP": 6,
+   "MT": 1,
+   "IT": 1,
+   "FR": 1,
+   "BR": 239,
+   "TH": 2,
+   "VN": 1,
+   "NG": 1,
+   "GA": 1,
+   "GB": 1,
+   "US": 11
+  },
+  "city": {
+   "São Caetano do Sul, São Paulo (state)": 2,
+   "São Paulo, São Paulo (state)": 26,
+   "Figueira da Foz, Coimbra District": 2,
+   "Sapucaia do Sul, Rio Grande do Sul": 1,
+   "Rio de Janeiro, Rio de Janeiro (state)": 11,
+   "São José dos Campos, São Paulo (state)": 3,
+   "Passa Tempo, Minas Gerais": 1,
+   "Osasco, São Paulo (state)": 2,
+   "Núcleo Bandeirante, Federal District": 3,
+   "Maceió, Alagoas": 2,
+   "Porto Alegre, Rio Grande do Sul": 5,
+   "Duque de Caxias, Rio de Janeiro (state)": 4,
+   "João Pessoa, Paraíba": 1,
+   "Londrina, Paraná": 3,
+   "Porto, Porto District": 1,
+   "Wake Village, Texas": 1,
+   "Jaraguá do Sul, Santa Catarina": 2,
+   "Caràzinho, Rio Grande do Sul": 1,
+   "Itaquaquecetuba, São Paulo (state)": 2,
+   "Palmas, Tocantins": 2,
+   "Niterói, Rio de Janeiro (state)": 2,
+   "São Bernardo do Campo, São Paulo (state)": 3,
+   "Salvador, Bahia": 2,
+   "São José, Santa Catarina": 2,
+   "Bauru, São Paulo (state)": 2,
+   "Fortaleza, Ceará": 2,
+   "Goiânia, Goiás": 3,
+   "Mongaguá, São Paulo (state)": 1,
+   "Manaus, Amazonas": 2,
+   "Tegucigalpa, Francisco Morazán Department": 1,
+   "Ubatuba, São Paulo (state)": 1,
+   "Campina Grande, Paraíba": 2,
+   "Embu das Artes, São Paulo (state)": 2,
+   "Curvelo, Minas Gerais": 1,
+   "Joinville, Santa Catarina": 2,
+   "Canoas, Rio Grande do Sul": 2,
+   "Vilhena, Rondônia": 1,
+   "Juiz de Fora, Minas Gerais": 2,
+   "Belo Horizonte, Minas Gerais": 5,
+   "Vitória, Espírito Santo": 2,
+   "Santo André, São Paulo (state)": 5,
+   "Curitiba, Paraná": 8,
+   "Campinas, São Paulo (state)": 2,
+   "Sumaré, São Paulo (state)": 1,
+   "Dourados, Mato Grosso do Sul": 1
+  }
+ },
+ "posts": [
+  {
+   "id": "18087012458344987",
+   "quando": "2026-12-18T22:51:53+0000",
+   "texto": "É eu sei que vc faria tudo diferente se pudesse voltar atrás, já entendi isso... Mas não tem como fazer tudo diferente agora e sentir orgulho de si mesmo no futuro?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhG3lmnmHQi",
+   "robo": false,
+   "metricas": {
+    "views": 63,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17930274552448736",
+   "quando": "2026-12-18T20:07:43+0000",
+   "texto": "DÚVIDA SINCERA: Paulistano fala rolê pra tudo, até pra ir no mercado. Qual gíria da sua cidade você usa sem perceber?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhGkyoiAZul",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 258,
+    "likes": 0,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17986810422067732",
+   "quando": "2026-12-18T15:38:14+0000",
+   "texto": "DÚVIDA SINCERA: PESSOAS QUE TRABALHAM COM ATENDIMENTO: qual a pergunta mais absurda que um cliente já fez?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhGF83KFLL_",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 1900,
+    "likes": 1,
+    "replies": 23,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18373560847247078",
+   "quando": "2026-12-18T13:37:34+0000",
+   "texto": "DÚVIDA SINCERA: aqui no Rio o \"vamos marcar\" é a certeza de que ninguém vai marcar nada. Na sua cidade as pessoas realmente marcam ou também é só um jeito simpático de se despedir?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhF4JCmEeIa",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 148,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18025938134953617",
+   "quando": "2026-12-17T22:37:50+0000",
+   "texto": "DÚVIDA SINCERA: se aquele amigo que nunca te pagou o que devia vem pedir socorro de novo, você empresta ou fecha a mão?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhERLLyG32W",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 70,
+    "likes": 0,
+    "replies": 9,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18140455954639587",
+   "quando": "2026-12-17T18:08:14+0000",
+   "texto": "DÚVIDA SINCERA: Qual música, quando toca no carro a caminho do trabalho, te devolve direto à adolescência? adolescência",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhDyUdMFisN",
+   "robo": true,
+   "ia": "Groq openai/gpt-oss-120b",
+   "metricas": {
+    "views": 268,
+    "likes": 0,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18149193493513596",
+   "quando": "2026-12-17T13:37:35+0000",
+   "texto": "DÚVIDA SINCERA: quem comprou carro automático tem coragem de voltar para o manual ou é caminho sem volta?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhDTWQjG1pC",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 424,
+    "likes": 1,
+    "replies": 38,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18062070155805528",
+   "quando": "2026-12-16T23:07:36+0000",
+   "texto": "DÚVIDA SINCERA: qual música toca no rádio do carro e te teletransporta na hora pra 2010?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhBvyU1FWXJ",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 52,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17894494431620942",
+   "quando": "2026-12-16T20:37:22+0000",
+   "texto": "OPINIÃO IMPOPULAR: professor de educação física marcou mais a infância de todo mundo do que qualquer outro. Qual era o apelido do seu?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhBel83ie5Z",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 522,
+    "likes": 0,
+    "replies": 10,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18085739942450150",
+   "quando": "2026-12-16T13:37:19+0000",
+   "texto": "DÚVIDA SINCERA: vcs tbm já chegaram naquela fase da vida q tu faz uma coisinha e precisa descansar, faz outra coisinha e precisa descansar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/DhAuhgkFpgw",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 89,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18020068532756283",
+   "quando": "2026-12-16T00:07:22+0000",
+   "texto": "DÚVIDA SINCERA: qual foi a maior decepção que o seu time já te deu?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg_R1LCFoaU",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 136,
+    "likes": 0,
+    "replies": 11,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18119009828126704",
+   "quando": "2026-12-15T21:07:30+0000",
+   "texto": "DÚVIDA SINCERA: como que no Sul o pessoal consegue passar o mesmo chimarrão de mão em mão até pra quem acabou de conhecer sem nenhum pingo de frescura?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg-9PzMjxSy",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 15586,
+    "likes": 18,
+    "replies": 196,
+    "reposts": 1,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18226492999349558",
+   "quando": "2026-12-15T15:07:29+0000",
+   "texto": "DÚVIDA SINCERA: pra quem trabalha em casa, como vocês separam trabalho e vida pessoal sem enlouquecer?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg-UC63oDiv",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 554,
+    "likes": 2,
+    "replies": 7,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18120576962600220",
+   "quando": "2026-12-14T23:37:24+0000",
+   "texto": "Quem mais acha que senha do celular de casal é um território perigoso onde ninguém deveria piscar? relacionamento",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg8pmw-jjjO",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 157,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18504270043110993",
+   "quando": "2026-12-14T22:38:36+0000",
+   "texto": "SEM MENTIR: homem simplesmente não consegue passar pela mulher na cozinha sem dar um tapinha. O castigo veio rápido.",
+   "midia": "CAROUSEL_ALBUM",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg8i4RTDaAE",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 62,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17982995019151771",
+   "quando": "2026-12-14T19:08:15+0000",
+   "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg8KzcxGZMG",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 115,
+    "likes": 2,
+    "replies": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18125871721987493",
+   "quando": "2026-12-14T13:38:12+0000",
+   "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg7lCJNFbLS",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 164,
+    "likes": 10,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18080769413760226",
+   "quando": "2026-12-14T01:37:49+0000",
+   "texto": "Quem mais tem mãe que jura que chá resolve absolutamente tudo, de cansaço do trabalho a coração partido? Qual é o remédio universal da sua?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg6Sl7LEVcA",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 114,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18215106253365073",
+   "quando": "2026-12-14T00:37:49+0000",
+   "texto": "publi\nDÚVIDA SINCERA: o que vocês passam nos plásticos pretos do carro quando começam a ficar esbranquiçados de sol? Nada do que eu passo dura mais de duas lavagens.",
+   "midia": "IMAGE",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg6Ltj5I3Xa",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 48,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18294003649289900",
+   "quando": "2026-12-13T23:37:44+0000",
+   "texto": "DÚVIDA SINCERA: qual é a primeira coisa que você procura quando vai stalkear o perfil de alguém antes do primeiro encontro?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg6E2RMFaT1",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 76,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18121793719811368",
+   "quando": "2026-12-13T22:37:42+0000",
+   "texto": "DÚVIDA SINCERA: vocês topariam passar uma vergonha absurda na rua se soubessem que o dinheiro da renda extra vai cair certinho na conta?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg59-pInwgI",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 429,
+    "likes": 11,
+    "replies": 25,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17957118084342609",
+   "quando": "2026-12-13T20:37:14+0000",
+   "texto": "Eu abri a porta do carro depois de horas no sol e o bafo quente me acertou na cara, e o volante tava tao quente que eu nao consegui segurar.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5wMaBCd_T",
+   "robo": true,
+   "ia": "fio_afiliado",
+   "metricas": {
+    "views": 22,
+    "likes": 0,
+    "replies": 9,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17935876530163214",
+   "quando": "2026-12-13T18:38:08+0000",
+   "texto": "SEJAM SINCEROS: qual foi a melhor decisão que vocês tomaram nos últimos 5 anos?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5ikI5lv7l",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 29,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18118473989157880",
+   "quando": "2026-12-13T17:08:14+0000",
+   "texto": "DÚVIDA SINCERA: vocês já fingiram que não viram um conhecido na rua pra não ter que conversar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5YRnjIPiu",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 138,
+    "likes": 5,
+    "replies": 10,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17953182351365562",
+   "quando": "2026-12-13T16:08:09+0000",
+   "texto": "Ir para a academia às 6 da manhã é o auge da disciplina ou só um jeito caro de sofrer mais cedo?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5RZjrGnnv",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 53,
+    "likes": 1,
+    "replies": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18001678395056641",
+   "quando": "2026-12-13T14:38:06+0000",
+   "texto": "publi\nDÚVIDA SINCERA: quem aí também quase tem um mini infarto quando vai mudar de faixa e brota uma moto do nada no ponto cego?",
+   "midia": "IMAGE",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5HFJ4IHVF",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 46,
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18124477363988086",
+   "quando": "2026-12-13T13:37:54+0000",
+   "texto": "DÚVIDA SINCERA: passei em matemática por pura caridade do professor e hoje só uso número pra calcular juros de cartão. O que da escola você realmente usa no dia a dia?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg5ANI1FcdN",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 99,
+    "likes": 2,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17969989917250682",
+   "quando": "2026-12-13T02:08:03+0000",
+   "texto": "DÚVIDA SINCERA: se alguém te chamasse agora pra tomar um café e desabafar sobre trabalho, boletos e a vida, você aceitaria ou tá na fase de só querer se isolar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3xQbFHPfY",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 129,
+    "likes": 2,
+    "replies": 9,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17914626600656342",
+   "quando": "2026-12-13T01:08:03+0000",
+   "texto": "DÚVIDA SINCERA: Pais e mães, em que momento exato vocês perceberam que viraram os próprios pais?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3qZCKlEZR",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18657919186036663",
+   "quando": "2026-12-12T23:37:36+0000",
+   "texto": "DÚVIDA SINCERA: qual comida você odiava com todas as forças quando era criança e hoje paga caro no mercado só pra ter em casa?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3gCmBoFRt",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18417874663093945",
+   "quando": "2026-12-12T22:37:50+0000",
+   "texto": "Às 9 da manhã meu cérebro opera em modo economia de energia, mas meia-noite eu quero resolver toda a minha vida e trabalhar. Você rende mais de dia ou de madrugada?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3ZMt4oNMO",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 18,
+    "likes": 0,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17968328487251522",
+   "quando": "2026-12-12T21:37:26+0000",
+   "texto": "DÚVIDA SINCERA: qual hábito vocês largaram e a vida melhorou na hora?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3SSgjFnnn",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 37,
+    "likes": 2,
+    "replies": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18665278126014395",
+   "quando": "2026-12-12T20:07:26+0000",
+   "texto": "DÚVIDA SINCERA: para quem casou ou foi morar junto, qual foi o maior gasto inesperado da vida a dois que ninguém tinha avisado?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg3H_PHGrSU",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 612,
+    "likes": 1,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18025972904948331",
+   "quando": "2026-12-12T18:37:22+0000",
+   "texto": "De noite eu senti um vento frio entrando pela janela do quarto, levantei pra procurar de onde vinha, e nao achei nada, so o vento.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg29rgkGHEQ",
+   "robo": true,
+   "ia": "fio_afiliado",
+   "metricas": {
+    "views": 20,
+    "likes": 0,
+    "replies": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18177758320457157",
+   "quando": "2026-12-12T17:37:39+0000",
+   "texto": "DÚVIDA SINCERA: quem tá dirigindo tem direito absoluto sobre a playlist da viagem ou o carona tem passe livre pra ser o DJ?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg222MOmnUR",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 31,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18018923871003835",
+   "quando": "2026-12-12T16:07:28+0000",
+   "texto": "DÚVIDA SINCERA: churrasco sem farofa é só carne grelhada ou perdeu a graça antes de começar?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg2sho_kcbM",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 37,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18377754700210981",
+   "quando": "2026-12-12T15:38:06+0000",
+   "texto": "DÚVIDA SINCERA: como vocês chamam aquele pão de padaria, é francês, cacetinho, carioquinha ou pão de sal? Comenta aí de onde você é.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg2pKiYIBTn",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 30,
+    "likes": 1,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17882303727565680",
+   "quando": "2026-12-12T14:37:14+0000",
+   "texto": "De noite eu senti um vento frio entrando pela janela do quarto, levantei pra procurar de onde vinha, e nao achei nada, so o vento.",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg2iM0OFImm",
+   "robo": true,
+   "ia": "fio_afiliado",
+   "metricas": {
+    "views": 17,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "17918025927490621",
+   "quando": "2026-12-12T13:07:58+0000",
+   "texto": "Acordei querendo fazer render o único dia de folga da semana, mas meu grupo rachou entre duas programações. Se você só pudesse escolher um, iria pro futebol com os amigos ou pro churrasco em casa?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg2X_BlkaEN",
+   "robo": true,
+   "ia": "Gemini gemini-flash-latest",
+   "metricas": {
+    "views": 26,
+    "likes": 2,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18040105370906568",
+   "quando": "2026-12-12T12:37:31+0000",
+   "texto": "VAMOS SER HONESTOS: quem foi que inventou que coxinha de festa tem limite de idade?",
+   "midia": "TEXT_POST",
+   "link": "https://www.threads.com/@lorenafleck_/post/Dg2Uf-ikUF5",
+   "robo": true,
+   "ia": "Gemini gemini-flash-lite-latest",
+   "metricas": {
+    "views": 238,
+    "likes": 3,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  }
+ ],
+ "falhas": []
+}
