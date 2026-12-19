@@ -19,9 +19,9 @@
    "10:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
-   "17986810422067732": 3
+   "17986810422067732": 4
   }
  },
  "posts": [
@@ -1292,11 +1292,10 @@
    "texto": "DÚVIDA SINCERA: por que a gente cresce ouvindo história de saci e curupira mas ninguém nunca esbarra com um desses voltando tarde do trabalho?",
    "quando": "2026-12-19T10:07:11.293049-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-19T10:07:11.293049-04:00"
+   "viral_chk": "2026-12-19T10:37:14.228445-04:00"
   }
  ],
  "respondidos": [
-  "18077877428431519",
   "18186140137418671",
   "18134127790662135",
   "18385762924231492",
@@ -4295,7 +4294,8 @@
   "18058146767819964",
   "17960117361320458",
   "18012794048785702",
-  "17974337345965598"
+  "17974337345965598",
+  "18027899603940986"
  ],
  "hashes": [
   "7b43e152bc5279829bb15d52e451defe",
@@ -4915,15 +4915,11 @@
   "_data": "2026-12-19",
   "1c745763ff": 1,
   "6c80f3ed84": 1,
-  "4addc09747": 1
+  "4addc09747": 1,
+  "c71201b8a9": 1
  },
  "reservas_checadas": "2026-12-19",
  "ultimas_respostas": [
-  {
-   "t": "kkk verdade, automático deixa a viagem bem mais leve 😅",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "no trânsito pesado o automático vira um abraço na alma da gente",
    "p": "concorda",
@@ -5068,6 +5064,11 @@
    "t": "segunda-feira cedo e o pessoal já vem sem o filtro de fábrica",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "ótimo jeito de descobrir que o serviço inclui terapia de graça kkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -7026,7 +7027,8 @@
    "olha ja tem",
    "o otimismo do",
    "meu deus do",
-   "segunda feira cedo"
+   "segunda feira cedo",
+   "otimo jeito de"
   ],
   "17930274552448736": [
    "essa e classica",
