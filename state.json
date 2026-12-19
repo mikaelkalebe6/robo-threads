@@ -19,7 +19,8 @@
    "10:01",
    "11:11",
    "12:00",
-   "13:32"
+   "13:32",
+   "16:18"
   ],
   "produtos_feitos": 0,
   "respostas": 9,
@@ -30,23 +31,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18121266593025869",
-   "insp": "da0bcb8dad",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: tatuagem aparente ainda queima o filme em entrevista de emprego ou o mercado corporativo finalmente superou isso?",
-   "quando": "2026-12-10T21:37:09.364870-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 46,
-    "likes": 1,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   }
-  },
   {
    "id": "17984021712138060",
    "insp": "de9bf80054",
@@ -1300,6 +1284,14 @@
    "meme_views": 197,
    "formato_link": "coment",
    "produto": "22792809253"
+  },
+  {
+   "id": "18134277052957072",
+   "insp": "ba00af7a13",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: em que momento da vida adulta a pessoa troca a preocupação com boleto por colecionar figurinha de futebol com essa intensidade toda?",
+   "quando": "2026-12-19T16:37:13.058645-04:00",
+   "ia": "Gemini gemini-flash-lite-latest"
   }
  ],
  "respondidos": [
@@ -4305,7 +4297,6 @@
   "18113082968619276"
  ],
  "hashes": [
-  "c3313395ca14f0244607cdaf55efa706",
   "416fd5ecdf42df323cbce28c05aabc9f",
   "a02389cf1f6fea1e08319eef95518970",
   "bbcd4f5a461675ddc24452b658ef63ae",
@@ -4504,7 +4495,8 @@
   "3899e44187dcf320ba54778bbffb0168",
   "ce2776283ec455db0027845c1773f0b2",
   "8d1fe4ac2b7018dc17cbc3bf3cd6a157",
-  "17e083953270e8a4b6fa8f6c36a58c98"
+  "17e083953270e8a4b6fa8f6c36a58c98",
+  "bddbea6ee599dd2831ec6c926fbcb393"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4606,7 +4598,6 @@
   "03269f6c0e": 1794157663.8763182,
   "c4388fbfd7": 1794161293.453224,
   "0dc0e78f0f": 1794170281.688949,
-  "ba00af7a13": 1794182886.1541488,
   "bffa429f4f": 1794188249.790483,
   "975bd546f5": 1794190090.9738219,
   "dbd1bc17b7": 1794226091.117151,
@@ -4915,7 +4906,8 @@
   "79dfd69787": 1797608296.5955284,
   "0445902113": 1797624466.5668633,
   "a78254bf8a": 1797689297.4210782,
-  "ae0c3922a8": 1797696481.1698012
+  "ae0c3922a8": 1797696481.1698012,
+  "ba00af7a13": 1797712701.427047
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
