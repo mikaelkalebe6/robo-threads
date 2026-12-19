@@ -15,7 +15,9 @@
    "13:32",
    "17:13"
   ],
-  "feitos": [],
+  "feitos": [
+   "10:01"
+  ],
   "produtos_feitos": 0,
   "respostas": 3,
   "por_post": {
@@ -23,23 +25,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18118144355146237",
-   "insp": "607a9f8d64",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: alguém aqui já leu os termos de uso de algum aplicativo até o fim, ou todo mundo só clica em aceitar e torce pelo melhor?",
-   "quando": "2026-12-10T20:07:08.829309-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 48,
-    "likes": 2,
-    "replies": 5,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-17"
-   }
-  },
   {
    "id": "18005592546029943",
    "insp": "41c97f7daf",
@@ -1299,6 +1284,15 @@
     "shares": 0,
     "em": "2026-12-19"
    }
+  },
+  {
+   "id": "17942691618128615",
+   "insp": "a78254bf8a",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: por que a gente cresce ouvindo história de saci e curupira mas ninguém nunca esbarra com um desses voltando tarde do trabalho?",
+   "quando": "2026-12-19T10:07:11.293049-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-19T10:07:11.293049-04:00"
   }
  ],
  "respondidos": [
@@ -4304,7 +4298,6 @@
   "17974337345965598"
  ],
  "hashes": [
-  "40b9bec85e7205b4070e0c54b95fbc4f",
   "7b43e152bc5279829bb15d52e451defe",
   "c3313395ca14f0244607cdaf55efa706",
   "416fd5ecdf42df323cbce28c05aabc9f",
@@ -4503,7 +4496,8 @@
   "865eeaa17a2d63f24392645d59393b28",
   "edfd81a7b02fcb5066b10b70712eb236",
   "3899e44187dcf320ba54778bbffb0168",
-  "ce2776283ec455db0027845c1773f0b2"
+  "ce2776283ec455db0027845c1773f0b2",
+  "8d1fe4ac2b7018dc17cbc3bf3cd6a157"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4536,7 +4530,6 @@
   "993899e22c": 1792264088.3358436,
   "b8060c0c5a": 1792285646.3168828,
   "92d6999031": 1792330647.7168002,
-  "a78254bf8a": 1792336043.8635733,
   "0e810ea820": 1792339650.9835525,
   "63b327e43d": 1792363057.593114,
   "1918758b46": 1792420653.077342,
@@ -4914,7 +4907,8 @@
   "29649aab34": 1797547072.5806897,
   "fbda80f1b4": 1797601058.176274,
   "79dfd69787": 1797608296.5955284,
-  "0445902113": 1797624466.5668633
+  "0445902113": 1797624466.5668633,
+  "a78254bf8a": 1797689297.4210782
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
