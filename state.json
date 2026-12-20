@@ -15,7 +15,9 @@
    "16:40",
    "21:03"
   ],
-  "feitos": [],
+  "feitos": [
+   "11:51"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -23,24 +25,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17984021712138060",
-   "insp": "de9bf80054",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: entre um elogio do chefe e um dia de folga surpresa na segunda-feira, o que faz mais diferença na sanidade mental?",
-   "quando": "2026-12-11T08:37:15.451010-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 37,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "18119107151269653",
    "insp": "a998017f2f",
@@ -1317,6 +1301,15 @@
    "meme_views": 508,
    "formato_link": "coment",
    "produto": "22095095065"
+  },
+  {
+   "id": "17971131639229072",
+   "insp": "ff37b68cb2",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
+   "quando": "2026-12-20T12:07:27.546974-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-20T12:07:27.546974-04:00"
   }
  ],
  "respondidos": [
@@ -4322,7 +4315,6 @@
   "18042967067907690"
  ],
  "hashes": [
-  "416fd5ecdf42df323cbce28c05aabc9f",
   "a02389cf1f6fea1e08319eef95518970",
   "bbcd4f5a461675ddc24452b658ef63ae",
   "9554acf8229b4a4852ca52a8824ba151",
@@ -4521,7 +4513,8 @@
   "ce2776283ec455db0027845c1773f0b2",
   "8d1fe4ac2b7018dc17cbc3bf3cd6a157",
   "17e083953270e8a4b6fa8f6c36a58c98",
-  "bddbea6ee599dd2831ec6c926fbcb393"
+  "bddbea6ee599dd2831ec6c926fbcb393",
+  "ec50539ce7fe6c783d5bc698cf6e21a1"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4583,7 +4576,6 @@
   "1625f98254": 1793209089.0608096,
   "1fd8d1a0a2": 1793284700.7855046,
   "6fc3351715": 1793365691.5429385,
-  "ff37b68cb2": 1793376490.7384787,
   "7ef1d6fca0": 1793394450.0635054,
   "a323f41843": 1793398044.5965128,
   "35fc27c176": 1793399891.0611634,
@@ -4932,7 +4924,8 @@
   "0445902113": 1797624466.5668633,
   "a78254bf8a": 1797689297.4210782,
   "ae0c3922a8": 1797696481.1698012,
-  "ba00af7a13": 1797712701.427047
+  "ba00af7a13": 1797712701.427047,
+  "ff37b68cb2": 1797782960.8582175
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
