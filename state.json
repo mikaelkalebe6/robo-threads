@@ -19,7 +19,8 @@
    "11:51",
    "13:02",
    "15:06",
-   "16:40"
+   "16:40",
+   "17:52"
   ],
   "produtos_feitos": 0,
   "respostas": 1,
@@ -28,38 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17916777822596079",
-   "insp": "prod_23993565028",
-   "link": "",
-   "texto": "#publi\nDÚVIDA SINCERA: vocês também passam raiva com o celular voando longe toda vez que passam num buraco ou só eu?",
-   "quando": "2026-12-11T11:07:10.432767-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "23993565028",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "23993565028",
-    "nome": "Suporte Celular Carro Veicular Trava Automática anti queda",
-    "offerLink": "https://s.shopee.com.br/AKcqAc5AYn",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3m7hftjtxp779",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/AKcqAc5AYn",
-   "link_em": "2026-12-11T17:37:09.411587-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 36,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   }
-  },
   {
    "id": "18121987322116808",
    "insp": "95a127f43f",
@@ -1294,7 +1263,7 @@
    "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
    "quando": "2026-12-20T12:07:27.546974-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-20T17:37:23.001159-04:00"
+   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
   },
   {
    "id": "18078439184596915",
@@ -1303,7 +1272,16 @@
    "texto": "DÚVIDA SINCERA: vocês ainda conseguem maratonar série inteira num fim de semana ou a rotina de trabalho tá acabando com o nosso foco?",
    "quando": "2026-12-20T15:07:12.296109-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-20T17:37:23.001159-04:00"
+   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
+  },
+  {
+   "id": "18134240710855171",
+   "insp": "3473fe5200",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
+   "quando": "2026-12-20T18:07:11.516281-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
   }
  ],
  "respondidos": [
@@ -4309,7 +4287,6 @@
   "18042967067907690"
  ],
  "hashes": [
-  "bbcd4f5a461675ddc24452b658ef63ae",
   "9554acf8229b4a4852ca52a8824ba151",
   "615a2cf32fdfb43bca9299063a88caf9",
   "7c1160c9fed1bd4697dd0d2654a58273",
@@ -4508,7 +4485,8 @@
   "17e083953270e8a4b6fa8f6c36a58c98",
   "bddbea6ee599dd2831ec6c926fbcb393",
   "ec50539ce7fe6c783d5bc698cf6e21a1",
-  "655b30093c3faea98f04f784cec637e1"
+  "655b30093c3faea98f04f784cec637e1",
+  "58de8a833a24d4ff9c8fc9a3f2e55a7e"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4560,7 +4538,6 @@
   "9cb883fe04": 1792980455.4338508,
   "fc5634c543": 1793020059.729484,
   "6a712ecbe9": 1793034538.0364904,
-  "3473fe5200": 1793043451.7551863,
   "2605ac3685": 1793106470.5231354,
   "1c1d414be8": 1793119065.6566234,
   "5760d94547": 1793144294.4001164,
@@ -4919,7 +4896,8 @@
   "ae0c3922a8": 1797696481.1698012,
   "ba00af7a13": 1797712701.427047,
   "ff37b68cb2": 1797782960.8582175,
-  "cfb5d252d5": 1797793697.2974474
+  "cfb5d252d5": 1797793697.2974474,
+  "3473fe5200": 1797804459.8448112
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
