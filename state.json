@@ -23,9 +23,10 @@
    "17:52"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 3,
   "por_post": {
-   "18134277052957072": 1
+   "18134277052957072": 1,
+   "18134240710855171": 2
   }
  },
  "posts": [
@@ -1263,7 +1264,7 @@
    "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
    "quando": "2026-12-20T12:07:27.546974-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
+   "viral_chk": "2026-12-20T18:37:13.030267-04:00"
   },
   {
    "id": "18078439184596915",
@@ -1272,7 +1273,7 @@
    "texto": "DÚVIDA SINCERA: vocês ainda conseguem maratonar série inteira num fim de semana ou a rotina de trabalho tá acabando com o nosso foco?",
    "quando": "2026-12-20T15:07:12.296109-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
+   "viral_chk": "2026-12-20T18:37:13.030267-04:00"
   },
   {
    "id": "18134240710855171",
@@ -1281,12 +1282,10 @@
    "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
    "quando": "2026-12-20T18:07:11.516281-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-20T18:07:11.516281-04:00"
+   "viral_chk": "2026-12-20T18:37:13.030267-04:00"
   }
  ],
  "respondidos": [
-  "17928874197181182",
-  "17935056318143262",
   "18058398059801358",
   "18106916945201098",
   "18451955815121582",
@@ -4284,7 +4283,9 @@
   "18113082968619276",
   "18087182390584507",
   "18120273472834205",
-  "18042967067907690"
+  "18042967067907690",
+  "17885664684547641",
+  "18093464339281894"
  ],
  "hashes": [
   "9554acf8229b4a4852ca52a8824ba151",
@@ -4902,20 +4903,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-20",
-  "129d8b5e2c": 1
+  "129d8b5e2c": 1,
+  "da07551974": 2
  },
  "reservas_checadas": "2026-12-20",
  "ultimas_respostas": [
-  {
-   "t": "pagar direto é um jeito de ajudar sem passar pelo estresse de cobrar depois",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "bactérias com afeto têm outro peso kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "cada um escolhe o que acha mais prático para o dia a dia",
    "p": "ressalva",
@@ -5055,6 +5047,16 @@
    "t": "dividir a culpa com a figurinha é uma ótima saída financeira kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "boa noite",
+   "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "passou a bola adiante com sucesso",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6802,9 +6804,6 @@
   }
  ],
  "aberturas_post": {
-  "17918025927490621": [
-   "justo churrasco ganha"
-  ],
   "18377754700210981": [
    "esse e o"
   ],
@@ -7024,6 +7023,10 @@
   "18134277052957072": [
    "estou tentando completar",
    "dividir a culpa"
+  ],
+  "18134240710855171": [
+   "boa noite",
+   "passou a bola"
   ]
  },
  "shopee_checada": "2026-12-20|1",
