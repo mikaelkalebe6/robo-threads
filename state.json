@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "11:51",
-   "13:02"
+   "13:02",
+   "15:06"
   ],
   "produtos_feitos": 0,
   "respostas": 1,
@@ -26,24 +27,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18119107151269653",
-   "insp": "a998017f2f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: reunião de duas horas que podia ser um e-mail de três linhas não deveria ser crime inafiançável?",
-   "quando": "2026-12-11T10:37:09.077520-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 48,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "17916777822596079",
    "insp": "prod_23993565028",
@@ -1310,7 +1293,16 @@
    "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
    "quando": "2026-12-20T12:07:27.546974-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-20T14:37:22.767079-04:00"
+   "viral_chk": "2026-12-20T15:07:12.296109-04:00"
+  },
+  {
+   "id": "18078439184596915",
+   "insp": "cfb5d252d5",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês ainda conseguem maratonar série inteira num fim de semana ou a rotina de trabalho tá acabando com o nosso foco?",
+   "quando": "2026-12-20T15:07:12.296109-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-20T15:07:12.296109-04:00"
   }
  ],
  "respondidos": [
@@ -4316,7 +4308,6 @@
   "18042967067907690"
  ],
  "hashes": [
-  "a02389cf1f6fea1e08319eef95518970",
   "bbcd4f5a461675ddc24452b658ef63ae",
   "9554acf8229b4a4852ca52a8824ba151",
   "615a2cf32fdfb43bca9299063a88caf9",
@@ -4515,7 +4506,8 @@
   "8d1fe4ac2b7018dc17cbc3bf3cd6a157",
   "17e083953270e8a4b6fa8f6c36a58c98",
   "bddbea6ee599dd2831ec6c926fbcb393",
-  "ec50539ce7fe6c783d5bc698cf6e21a1"
+  "ec50539ce7fe6c783d5bc698cf6e21a1",
+  "655b30093c3faea98f04f784cec637e1"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4524,7 +4516,6 @@
   "018fcf3621": 1790782693.9690814,
   "559f0792a7": 1790820449.309396,
   "52a7f9104a": 1790863692.6714327,
-  "cfb5d252d5": 1790885244.5991204,
   "170d280425": 1790977043.7117248,
   "20526bb3a2": 1790993249.785394,
   "d26d8b821e": 1791032846.9219635,
@@ -4926,7 +4917,8 @@
   "a78254bf8a": 1797689297.4210782,
   "ae0c3922a8": 1797696481.1698012,
   "ba00af7a13": 1797712701.427047,
-  "ff37b68cb2": 1797782960.8582175
+  "ff37b68cb2": 1797782960.8582175,
+  "cfb5d252d5": 1797793697.2974474
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -8199,7 +8191,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "relacionamento",
- "tendencia_data": "2026-12-15",
+ "tendencia_data": "2026-12-20",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
