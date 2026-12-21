@@ -21,10 +21,11 @@
    "14:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 4,
+  "respostas": 5,
   "por_post": {
    "18134240710855171": 1,
-   "17963621877275054": 3
+   "17963621877275054": 3,
+   "18150702550578083": 1
   }
  },
  "posts": [
@@ -1262,7 +1263,7 @@
    "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
    "quando": "2026-12-20T18:07:11.516281-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-21T16:37:31.311978-04:00",
+   "viral_chk": "2026-12-21T17:07:15.402996-04:00",
    "metricas": {
     "views": 46,
     "likes": 0,
@@ -1280,7 +1281,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T16:37:31.311978-04:00"
+   "viral_chk": "2026-12-21T17:07:15.402996-04:00"
   },
   {
    "id": "18150702550578083",
@@ -1289,11 +1290,10 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T16:37:31.311978-04:00"
+   "viral_chk": "2026-12-21T17:07:15.402996-04:00"
   }
  ],
  "respondidos": [
-  "18147555997493102",
   "18097182917666177",
   "17911643694471748",
   "18120174635000635",
@@ -4292,7 +4292,8 @@
   "18353514280265907",
   "18142445731725370",
   "18134227813920482",
-  "18108935561639865"
+  "18108935561639865",
+  "18129672239595486"
  ],
  "hashes": [
   "7c1160c9fed1bd4697dd0d2654a58273",
@@ -4912,15 +4913,11 @@
   "_data": "2026-12-21",
   "030c87dfcf": 2,
   "192ab5e2d9": 1,
-  "aa8470fbda": 1
+  "aa8470fbda": 1,
+  "fe4631322b": 1
  },
  "reservas_checadas": "2026-12-21",
  "ultimas_respostas": [
-  {
-   "t": "total razão, o pessoal acha que o carro cabe no bolso",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "Kkkkk, imagina a cara deles perguntando no Natal, já tô rindo 😂",
    "p": "concorda",
@@ -5065,6 +5062,11 @@
    "t": "4h na estrada? quase um filme, mas a paisagem vale kkk",
    "p": "neutra",
    "r": 2
+  },
+  {
+   "t": "filtro de som passou longe por lá kkkk",
+   "p": "concorda",
+   "r": 1
   }
  ],
  "minhas_respostas": {
@@ -6817,9 +6819,6 @@
   }
  ],
  "aberturas_post": {
-  "18177758320457157": [
-   "ditadura boa essa"
-  ],
   "18018923871003835": [
    "verdade sem ela"
   ],
@@ -7043,6 +7042,9 @@
    "quatro horas passa",
    "essa viagem para",
    "4h na estrada"
+  ],
+  "18150702550578083": [
+   "filtro de som"
   ]
  },
  "shopee_checada": "2026-12-21|1",
