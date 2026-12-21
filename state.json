@@ -19,35 +19,18 @@
    "09:05",
    "14:04",
    "14:59",
-   "17:54"
+   "17:54",
+   "18:47"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "18134240710855171": 1,
    "17963621877275054": 4,
-   "18150702550578083": 1
+   "18150702550578083": 2
   }
  },
  "posts": [
-  {
-   "id": "18103941044400734",
-   "insp": "f784c8426a",
-   "link": "",
-   "texto": "Quem mais já mandou mensagem pro crush e ficou olhando o celular a cada dois minutos como se fosse mudar sozinho?",
-   "quando": "2026-12-11T14:37:09.215783-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 23,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "17998165365078813",
    "insp": "prod_22993693932",
@@ -1282,7 +1265,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T18:37:12.956335-04:00"
+   "viral_chk": "2026-12-21T19:07:13.537677-04:00"
   },
   {
    "id": "18150702550578083",
@@ -1291,11 +1274,19 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T18:37:12.956335-04:00"
+   "viral_chk": "2026-12-21T19:07:13.537677-04:00"
+  },
+  {
+   "id": "18151678942596391",
+   "insp": "ab0f309ba0",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: criança hoje ganha presente demais ou era a gente que só ganhava alguma coisa no aniversário e olhe lá?",
+   "quando": "2026-12-21T19:07:13.537677-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "viral_chk": "2026-12-21T19:07:13.537677-04:00"
   }
  ],
  "respondidos": [
-  "17911643694471748",
   "18120174635000635",
   "18081047906416685",
   "18096777638407071",
@@ -4294,10 +4285,10 @@
   "18134227813920482",
   "18108935561639865",
   "18129672239595486",
-  "18134689969882417"
+  "18134689969882417",
+  "18220336345363718"
  ],
  "hashes": [
-  "7c1160c9fed1bd4697dd0d2654a58273",
   "c9ae17fc65742f0c849f07bc73872dbb",
   "425bed4cff0dd95ca356d4a9dd2cae15",
   "c52786b497521814e2bcbfa5576e9289",
@@ -4496,7 +4487,8 @@
   "655b30093c3faea98f04f784cec637e1",
   "58de8a833a24d4ff9c8fc9a3f2e55a7e",
   "9c72c7e0d4427c66bd245bf650a5cdcc",
-  "64ea4ff3b3201c2f9523ede78e1df4a8"
+  "64ea4ff3b3201c2f9523ede78e1df4a8",
+  "32298340ac8c70f7266a3a830ca6a00d"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4514,7 +4506,6 @@
   "338b545216": 1791299241.9964204,
   "3effd5124d": 1791310042.3382156,
   "59c16f2082": 1791403651.236615,
-  "ab0f309ba0": 1791423493.1508825,
   "3f6e169db2": 1791556688.1126475,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
@@ -4907,7 +4898,8 @@
   "cfb5d252d5": 1797793697.2974474,
   "3473fe5200": 1797804459.8448112,
   "92d6999031": 1797858479.170768,
-  "7ba592d22e": 1797880116.8141525
+  "7ba592d22e": 1797880116.8141525,
+  "ab0f309ba0": 1797894457.2841434
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -4916,15 +4908,10 @@
   "192ab5e2d9": 1,
   "aa8470fbda": 1,
   "fe4631322b": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 2
  },
  "reservas_checadas": "2026-12-21",
  "ultimas_respostas": [
-  {
-   "t": "pergunta difícil hein kkkkk, o pior é quando a pessoa tá olhando pra prateleira cheia",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "solidão pura abrir a exceção e ainda ouvir gracinha",
    "p": "concorda",
@@ -5068,6 +5055,11 @@
   {
    "t": "Poxa, que pena não ter curtido Balneário! De ônibus costuma ser mais em conta, mas às vezes o avião sai barato se reservar antes 😅",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "estratégia de marketing bem duvidosa por sinal",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -7047,7 +7039,8 @@
    "poxa que pena"
   ],
   "18150702550578083": [
-   "filtro de som"
+   "filtro de som",
+   "estrategia de marketing"
   ]
  },
  "shopee_checada": "2026-12-21|1",
