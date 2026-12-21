@@ -15,7 +15,9 @@
    "17:54",
    "21:29"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:05"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -23,24 +25,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18121987322116808",
-   "insp": "95a127f43f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: primeiro encontro e não vale responder que depende. A conta chegou na mesa: divide no meio a meio, paga quem convidou ou o homem sempre assume?",
-   "quando": "2026-12-11T12:37:08.827083-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 46,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "18120224672010932",
    "insp": "ae61b38dfd",
@@ -1257,7 +1241,7 @@
    "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
    "quando": "2026-12-20T12:07:27.546974-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T08:37:26.052352-04:00",
+   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
    "metricas": {
     "views": 56,
     "likes": 0,
@@ -1275,7 +1259,7 @@
    "texto": "DÚVIDA SINCERA: vocês ainda conseguem maratonar série inteira num fim de semana ou a rotina de trabalho tá acabando com o nosso foco?",
    "quando": "2026-12-20T15:07:12.296109-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T08:37:26.052352-04:00",
+   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
    "metricas": {
     "views": 116,
     "likes": 0,
@@ -1293,7 +1277,7 @@
    "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
    "quando": "2026-12-20T18:07:11.516281-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-21T08:37:26.052352-04:00",
+   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
    "metricas": {
     "views": 46,
     "likes": 0,
@@ -1303,6 +1287,15 @@
     "shares": 0,
     "em": "2026-12-21"
    }
+  },
+  {
+   "id": "17963621877275054",
+   "insp": "92d6999031",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
+   "quando": "2026-12-21T09:07:14.375619-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-21T09:07:14.375619-04:00"
   }
  ],
  "respondidos": [
@@ -4308,7 +4301,6 @@
   "18353514280265907"
  ],
  "hashes": [
-  "9554acf8229b4a4852ca52a8824ba151",
   "615a2cf32fdfb43bca9299063a88caf9",
   "7c1160c9fed1bd4697dd0d2654a58273",
   "c9ae17fc65742f0c849f07bc73872dbb",
@@ -4507,7 +4499,8 @@
   "bddbea6ee599dd2831ec6c926fbcb393",
   "ec50539ce7fe6c783d5bc698cf6e21a1",
   "655b30093c3faea98f04f784cec637e1",
-  "58de8a833a24d4ff9c8fc9a3f2e55a7e"
+  "58de8a833a24d4ff9c8fc9a3f2e55a7e",
+  "9c72c7e0d4427c66bd245bf650a5cdcc"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4538,7 +4531,6 @@
   "ee7378f2f0": 1792165044.1035805,
   "993899e22c": 1792264088.3358436,
   "b8060c0c5a": 1792285646.3168828,
-  "92d6999031": 1792330647.7168002,
   "0e810ea820": 1792339650.9835525,
   "63b327e43d": 1792363057.593114,
   "1918758b46": 1792420653.077342,
@@ -4918,7 +4910,8 @@
   "ba00af7a13": 1797712701.427047,
   "ff37b68cb2": 1797782960.8582175,
   "cfb5d252d5": 1797793697.2974474,
-  "3473fe5200": 1797804459.8448112
+  "3473fe5200": 1797804459.8448112,
+  "92d6999031": 1797858479.170768
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -9713,7 +9706,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "relacionamento",
- "tendencia_data": "2026-12-20",
+ "tendencia_data": "2026-12-21",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
