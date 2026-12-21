@@ -19,9 +19,10 @@
    "09:05"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18134240710855171": 1
+   "18134240710855171": 1,
+   "17963621877275054": 1
   }
  },
  "posts": [
@@ -1241,7 +1242,7 @@
    "texto": "DÚVIDA SINCERA: Quem mais aqui só vai no barzinho se tiver porção de batata com cheddar?",
    "quando": "2026-12-20T12:07:27.546974-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
+   "viral_chk": "2026-12-21T09:37:13.953729-04:00",
    "metricas": {
     "views": 56,
     "likes": 0,
@@ -1259,7 +1260,7 @@
    "texto": "DÚVIDA SINCERA: vocês ainda conseguem maratonar série inteira num fim de semana ou a rotina de trabalho tá acabando com o nosso foco?",
    "quando": "2026-12-20T15:07:12.296109-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
+   "viral_chk": "2026-12-21T09:37:13.953729-04:00",
    "metricas": {
     "views": 116,
     "likes": 0,
@@ -1277,7 +1278,7 @@
    "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
    "quando": "2026-12-20T18:07:11.516281-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-21T09:07:14.375619-04:00",
+   "viral_chk": "2026-12-21T09:37:13.953729-04:00",
    "metricas": {
     "views": 46,
     "likes": 0,
@@ -1295,11 +1296,10 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T09:07:14.375619-04:00"
+   "viral_chk": "2026-12-21T09:37:13.953729-04:00"
   }
  ],
  "respondidos": [
-  "18106916945201098",
   "18451955815121582",
   "18091884290200422",
   "18147555997493102",
@@ -4298,7 +4298,8 @@
   "18042967067907690",
   "17885664684547641",
   "18093464339281894",
-  "18353514280265907"
+  "18353514280265907",
+  "18142445731725370"
  ],
  "hashes": [
   "615a2cf32fdfb43bca9299063a88caf9",
@@ -4916,15 +4917,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-21",
-  "030c87dfcf": 1
+  "030c87dfcf": 1,
+  "192ab5e2d9": 1
  },
  "reservas_checadas": "2026-12-21",
  "ultimas_respostas": [
-  {
-   "t": "com certeza, voltar atrás é difícil demais",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "verdade, o manual tem seu valor sentimental mas a preguiça vence no dia a dia kkk",
    "p": "concorda",
@@ -5069,6 +5066,11 @@
    "t": "exigência de namorada é contrato irrevogável kkkk",
    "p": "neutra",
    "r": 1
+  },
+  {
+   "t": "quatro horas passa rápido quando a companhia é boa",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6821,9 +6823,6 @@
   }
  ],
  "aberturas_post": {
-  "18377754700210981": [
-   "esse e o"
-  ],
   "18177758320457157": [
    "ditadura boa essa"
   ],
@@ -7045,6 +7044,9 @@
    "boa noite",
    "passou a bola",
    "exigencia de namorada"
+  ],
+  "17963621877275054": [
+   "quatro horas passa"
   ]
  },
  "shopee_checada": "2026-12-21|1",
