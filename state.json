@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "09:05",
-   "14:04"
+   "14:04",
+   "14:59"
   ],
   "produtos_feitos": 0,
   "respostas": 4,
@@ -27,24 +28,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18120224672010932",
-   "insp": "ae61b38dfd",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês têm coragem de deixar o date escolher o lugar do encontro ou preferem garantir que o lugar é bom?",
-   "quando": "2026-12-11T14:07:11.512234-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 25,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "18103941044400734",
    "insp": "f784c8426a",
@@ -1279,7 +1262,7 @@
    "texto": "DÚVIDA SINCERA: homem que se depila todinho ou homem com pelo normal no peito e na perna, o que atrai mais vocês?",
    "quando": "2026-12-20T18:07:11.516281-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-21T14:37:13.530262-04:00",
+   "viral_chk": "2026-12-21T15:07:31.876926-04:00",
    "metricas": {
     "views": 46,
     "likes": 0,
@@ -1297,7 +1280,16 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T14:37:13.530262-04:00"
+   "viral_chk": "2026-12-21T15:07:31.876926-04:00"
+  },
+  {
+   "id": "18150702550578083",
+   "insp": "7ba592d22e",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
+   "quando": "2026-12-21T15:07:31.876926-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-21T15:07:31.876926-04:00"
   }
  ],
  "respondidos": [
@@ -4303,7 +4295,6 @@
   "18108935561639865"
  ],
  "hashes": [
-  "615a2cf32fdfb43bca9299063a88caf9",
   "7c1160c9fed1bd4697dd0d2654a58273",
   "c9ae17fc65742f0c849f07bc73872dbb",
   "425bed4cff0dd95ca356d4a9dd2cae15",
@@ -4502,7 +4493,8 @@
   "ec50539ce7fe6c783d5bc698cf6e21a1",
   "655b30093c3faea98f04f784cec637e1",
   "58de8a833a24d4ff9c8fc9a3f2e55a7e",
-  "9c72c7e0d4427c66bd245bf650a5cdcc"
+  "9c72c7e0d4427c66bd245bf650a5cdcc",
+  "64ea4ff3b3201c2f9523ede78e1df4a8"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4564,7 +4556,6 @@
   "7ef1d6fca0": 1793394450.0635054,
   "a323f41843": 1793398044.5965128,
   "35fc27c176": 1793399891.0611634,
-  "7ba592d22e": 1793403484.6466517,
   "da475bd113": 1793408851.1002078,
   "2096a4fb50": 1793471856.3255594,
   "1e650f09c7": 1793482688.9461372,
@@ -4913,7 +4904,8 @@
   "ff37b68cb2": 1797782960.8582175,
   "cfb5d252d5": 1797793697.2974474,
   "3473fe5200": 1797804459.8448112,
-  "92d6999031": 1797858479.170768
+  "92d6999031": 1797858479.170768,
+  "7ba592d22e": 1797880116.8141525
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
