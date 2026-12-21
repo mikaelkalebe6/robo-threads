@@ -22,10 +22,10 @@
    "17:54"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "18134240710855171": 1,
-   "17963621877275054": 3,
+   "17963621877275054": 4,
    "18150702550578083": 1
   }
  },
@@ -1282,7 +1282,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T18:07:12.354210-04:00"
+   "viral_chk": "2026-12-21T18:37:12.956335-04:00"
   },
   {
    "id": "18150702550578083",
@@ -1291,11 +1291,10 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T18:07:12.354210-04:00"
+   "viral_chk": "2026-12-21T18:37:12.956335-04:00"
   }
  ],
  "respondidos": [
-  "18097182917666177",
   "17911643694471748",
   "18120174635000635",
   "18081047906416685",
@@ -4294,7 +4293,8 @@
   "18142445731725370",
   "18134227813920482",
   "18108935561639865",
-  "18129672239595486"
+  "18129672239595486",
+  "18134689969882417"
  ],
  "hashes": [
   "7c1160c9fed1bd4697dd0d2654a58273",
@@ -4915,15 +4915,11 @@
   "030c87dfcf": 2,
   "192ab5e2d9": 1,
   "aa8470fbda": 1,
-  "fe4631322b": 1
+  "fe4631322b": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-21",
  "ultimas_respostas": [
-  {
-   "t": "Kkkkk, imagina a cara deles perguntando no Natal, já tô rindo 😂",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "pergunta difícil hein kkkkk, o pior é quando a pessoa tá olhando pra prateleira cheia",
    "p": "concorda",
@@ -5068,6 +5064,11 @@
    "t": "filtro de som passou longe por lá kkkk",
    "p": "concorda",
    "r": 1
+  },
+  {
+   "t": "Poxa, que pena não ter curtido Balneário! De ônibus costuma ser mais em conta, mas às vezes o avião sai barato se reservar antes 😅",
+   "p": "neutra",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -7042,7 +7043,8 @@
   "17963621877275054": [
    "quatro horas passa",
    "essa viagem para",
-   "4h na estrada"
+   "4h na estrada",
+   "poxa que pena"
   ],
   "18150702550578083": [
    "filtro de som"
