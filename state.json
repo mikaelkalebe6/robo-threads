@@ -15,44 +15,14 @@
    "16:11",
    "21:00"
   ],
-  "feitos": [],
+  "feitos": [
+   "10:59"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "17998165365078813",
-   "insp": "prod_22993693932",
-   "link": "",
-   "texto": "#publi\nDÚVIDA SINCERA: como vocês fazem para olhar o GPS no celular sem o aparelho ficar balançando ou caindo do painel toda vez que passa em uma lombada 🚗",
-   "quando": "2026-12-11T15:37:09.492291-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "22993693932",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "22993693932",
-    "nome": "H'Maston CJ-02 Suporte Celular GPS Veicular Carro Universal 360° Trava Automática Ajustável",
-    "offerLink": "https://s.shopee.com.br/9KkIym8yaZ",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblf-m5z7dbop1eji56",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/9KkIym8yaZ",
-   "link_em": "2026-12-11T22:07:09.222124-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 57,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   }
-  },
   {
    "id": "18021342380969024",
    "insp": "cc277cae04",
@@ -1273,7 +1243,7 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-22T10:37:11.354213-04:00",
+   "viral_chk": "2026-12-22T11:07:31.226819-04:00",
    "metricas": {
     "views": 34,
     "likes": 0,
@@ -1291,7 +1261,7 @@
    "texto": "DÚVIDA SINCERA: criança hoje ganha presente demais ou era a gente que só ganhava alguma coisa no aniversário e olhe lá?",
    "quando": "2026-12-21T19:07:13.537677-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-22T10:37:11.354213-04:00",
+   "viral_chk": "2026-12-22T11:07:31.226819-04:00",
    "metricas": {
     "views": 17,
     "likes": 0,
@@ -1301,6 +1271,15 @@
     "shares": 0,
     "em": "2026-12-22"
    }
+  },
+  {
+   "id": "18162660403514965",
+   "insp": "c5cc27e19f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a compra que você mais se arrepende de NÃO ter feito?",
+   "quando": "2026-12-22T11:07:31.226819-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-22T11:07:31.226819-04:00"
   }
  ],
  "respondidos": [
@@ -4306,7 +4285,6 @@
   "18117968525619317"
  ],
  "hashes": [
-  "c9ae17fc65742f0c849f07bc73872dbb",
   "425bed4cff0dd95ca356d4a9dd2cae15",
   "c52786b497521814e2bcbfa5576e9289",
   "f273cfc7d043b575b0a3ada1d84a8d89",
@@ -4505,7 +4483,8 @@
   "58de8a833a24d4ff9c8fc9a3f2e55a7e",
   "9c72c7e0d4427c66bd245bf650a5cdcc",
   "64ea4ff3b3201c2f9523ede78e1df4a8",
-  "32298340ac8c70f7266a3a830ca6a00d"
+  "32298340ac8c70f7266a3a830ca6a00d",
+  "0a53c2803c62ae70b77777087acc934c"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4804,7 +4783,6 @@
   "da2a07512c": 1796409457.2877905,
   "3394e0a232": 1796414892.0849087,
   "9a79b11d92": 1796420291.075985,
-  "c5cc27e19f": 1796425685.8981693,
   "383fb2ad25": 1796429290.8887506,
   "c77e24d709": 1796432873.0397522,
   "2c97391d6e": 1796436489.9008243,
@@ -4916,7 +4894,8 @@
   "3473fe5200": 1797804459.8448112,
   "92d6999031": 1797858479.170768,
   "7ba592d22e": 1797880116.8141525,
-  "ab0f309ba0": 1797894457.2841434
+  "ab0f309ba0": 1797894457.2841434,
+  "c5cc27e19f": 1797952064.7007813
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
