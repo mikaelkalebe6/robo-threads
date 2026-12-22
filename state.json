@@ -17,31 +17,14 @@
   ],
   "feitos": [
    "10:59",
-   "13:57"
+   "13:57",
+   "15:06"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18021342380969024",
-   "insp": "cc277cae04",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: alguém aqui realmente já leu o manual do carro inteiro ou todo mundo só abre quando acende aquela luz misteriosa no painel?",
-   "quando": "2026-12-11T16:07:09.135185-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 168,
-    "likes": 6,
-    "replies": 11,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "18133224982860999",
    "insp": "f4861a96cb",
@@ -1244,7 +1227,7 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-22T14:37:15.194609-04:00",
+   "viral_chk": "2026-12-22T15:07:11.543636-04:00",
    "metricas": {
     "views": 34,
     "likes": 0,
@@ -1262,7 +1245,7 @@
    "texto": "DÚVIDA SINCERA: criança hoje ganha presente demais ou era a gente que só ganhava alguma coisa no aniversário e olhe lá?",
    "quando": "2026-12-21T19:07:13.537677-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-22T14:37:15.194609-04:00",
+   "viral_chk": "2026-12-22T15:07:11.543636-04:00",
    "metricas": {
     "views": 17,
     "likes": 0,
@@ -1280,7 +1263,16 @@
    "texto": "DÚVIDA SINCERA: qual foi a compra que você mais se arrepende de NÃO ter feito?",
    "quando": "2026-12-22T11:07:31.226819-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-22T14:37:15.194609-04:00"
+   "viral_chk": "2026-12-22T15:07:11.543636-04:00"
+  },
+  {
+   "id": "18401973115160600",
+   "insp": "ef980ef49f",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Encontro bom é aquele que você esquece de olhar a hora ou vocês olham o relógio e percebem que o papo rendeu a noite toda?",
+   "quando": "2026-12-22T15:07:11.543636-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-22T15:07:11.543636-04:00"
   }
  ],
  "respondidos": [
@@ -4286,7 +4278,6 @@
   "18117968525619317"
  ],
  "hashes": [
-  "425bed4cff0dd95ca356d4a9dd2cae15",
   "c52786b497521814e2bcbfa5576e9289",
   "f273cfc7d043b575b0a3ada1d84a8d89",
   "e5d19345eb050d699c2d4af2e03af75b",
@@ -4485,7 +4476,8 @@
   "9c72c7e0d4427c66bd245bf650a5cdcc",
   "64ea4ff3b3201c2f9523ede78e1df4a8",
   "32298340ac8c70f7266a3a830ca6a00d",
-  "0a53c2803c62ae70b77777087acc934c"
+  "0a53c2803c62ae70b77777087acc934c",
+  "9abfe35f571161396c599361aec34946"
  ],
  "uso": {
   "7d71edeab3": 1790620679.9542685,
@@ -4710,7 +4702,6 @@
   "8afd53c3f1": 1795795694.5685878,
   "911dee6995": 1795802845.1869116,
   "573ba90908": 1795808290.4604218,
-  "ef980ef49f": 1795810044.601295,
   "0046da4da8": 1795819088.1197355,
   "aa28edd6a1": 1795820886.6931822,
   "4af53e8178": 1795828042.2119846,
@@ -4896,7 +4887,8 @@
   "92d6999031": 1797858479.170768,
   "7ba592d22e": 1797880116.8141525,
   "ab0f309ba0": 1797894457.2841434,
-  "c5cc27e19f": 1797952064.7007813
+  "c5cc27e19f": 1797952064.7007813,
+  "ef980ef49f": 1797966494.911079
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
