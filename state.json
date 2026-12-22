@@ -1255,7 +1255,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a viagem mais longa que vocês já fizeram de carro?",
    "quando": "2026-12-21T09:07:14.375619-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T23:37:14.343585-04:00",
+   "viral_chk": "2026-12-22T09:07:11.035729-04:00",
    "metricas": {
     "views": 84,
     "likes": 0,
@@ -1273,7 +1273,7 @@
    "texto": "DÚVIDA SINCERA: carro rebaixado com som alto na rua de casa é estilo ou falta de noção com o vizinho?",
    "quando": "2026-12-21T15:07:31.876926-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-21T23:37:14.343585-04:00",
+   "viral_chk": "2026-12-22T09:07:11.035729-04:00",
    "metricas": {
     "views": 34,
     "likes": 0,
@@ -1291,7 +1291,7 @@
    "texto": "DÚVIDA SINCERA: criança hoje ganha presente demais ou era a gente que só ganhava alguma coisa no aniversário e olhe lá?",
    "quando": "2026-12-21T19:07:13.537677-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-21T23:37:14.343585-04:00",
+   "viral_chk": "2026-12-22T09:07:11.035729-04:00",
    "metricas": {
     "views": 17,
     "likes": 0,
@@ -7086,8 +7086,84 @@
    "cancelados": 23
   }
  },
- "shopee_produtos": [],
- "shopee_produtos_data": "",
+ "shopee_produtos": [
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 26.0,
+   "data": "2026-12-22",
+   "itemId": "22599386895",
+   "nome": "Shampoo com Cera de carnaúba pH Neutro para Lavagem de Carro e Moto Xampu Automotivo",
+   "preco": 14.99,
+   "nota": 4.6,
+   "vendas": 3669,
+   "comissao": 0.14,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ouxstala8273",
+   "offerLink": "https://s.shopee.com.br/60U6zZroT1",
+   "nota_rank": 8.453
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 64.0,
+   "data": "2026-12-22",
+   "itemId": "19297786862",
+   "nome": "Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C/ 2 Cabos",
+   "preco": 51.99,
+   "nota": 4.8,
+   "vendas": 2112,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwl-lyzjs4fp7lza08",
+   "offerLink": "https://s.shopee.com.br/gScKqTQt0",
+   "nota_rank": 6.742
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 48.0,
+   "data": "2026-12-22",
+   "itemId": "20097737643",
+   "nome": "AD404 - Lâmpada LED de Toque Dedo Adesivo Velcro 5 V De Carro/ Doméstico Carregável por USB Unicolor e multicolor",
+   "preco": 15.99,
+   "nota": 4.9,
+   "vendas": 3584,
+   "comissao": 0.05,
+   "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-metlzm2fxyiq3e",
+   "offerLink": "https://s.shopee.com.br/70MeBPo0RF",
+   "nota_rank": 3.524
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 78.0,
+   "data": "2026-12-22",
+   "itemId": "45604311031",
+   "nome": "Almofadas De Redução De Ruído Da Porta Do Carro Antivibração De Silicone , Ajuste Seguro Com Suporte Adesivo , Fácil Ins",
+   "preco": 9.09,
+   "nota": 4.6,
+   "vendas": 3717,
+   "comissao": 0.07,
+   "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwfktpjjv1g161",
+   "offerLink": "https://s.shopee.com.br/5qAgnGsRns",
+   "nota_rank": 2.953
+  },
+  {
+   "campanha": "",
+   "peso_campanha": 1.0,
+   "desconto": 62.0,
+   "data": "2026-12-22",
+   "itemId": "19397732017",
+   "nome": "Guarda Sol Para Brisa Carro Sombrinha Automotivo Protetor Solar Termico Dobravel Anti UV Refletivo Com Bolsa Preto",
+   "preco": 22.89,
+   "nota": 4.8,
+   "vendas": 1980,
+   "comissao": 0.03,
+   "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257u-mwpvmrmh9wy7ed",
+   "offerLink": "https://s.shopee.com.br/5frGaxt58r",
+   "nota_rank": 2.943
+  }
+ ],
+ "shopee_produtos_data": "2026-12-22",
  "shopee_usados": {
   "29588922747": "2026-12-15T07:37:08.714258-04:00",
   "58261620022": "2026-12-01T09:07:10.948565-04:00",
