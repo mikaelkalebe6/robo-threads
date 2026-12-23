@@ -19,36 +19,17 @@
    "10:59",
    "13:57",
    "15:06",
-   "16:11"
+   "16:11",
+   "20:03"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 2,
+  "por_post": {
+   "18401973115160600": 1,
+   "18162660403514965": 1
+  }
  },
  "posts": [
-  {
-   "id": "18133224982860999",
-   "insp": "f4861a96cb",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: quantos mil km vocês já passaram do prazo antes de finalmente tomar vergonha e trocar o óleo do carro?",
-   "quando": "2026-12-11T17:07:08.758834-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 283,
-    "likes": 3,
-    "replies": 19,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00",
-   "link_coment": "https://s.shopee.com.br/30qH21SzN0",
-   "meme_comentado": true,
-   "meme_views": 194,
-   "formato_link": "coment",
-   "produto": "23798382448"
-  },
   {
    "id": "18367952398301954",
    "insp": "c2d56efe9f",
@@ -1264,7 +1245,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a compra que você mais se arrepende de NÃO ter feito?",
    "quando": "2026-12-22T11:07:31.226819-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-22T19:37:12.000823-04:00"
+   "viral_chk": "2026-12-22T20:07:15.044265-04:00"
   },
   {
    "id": "18401973115160600",
@@ -1273,12 +1254,19 @@
    "texto": "DÚVIDA SINCERA: Encontro bom é aquele que você esquece de olhar a hora ou vocês olham o relógio e percebem que o papo rendeu a noite toda?",
    "quando": "2026-12-22T15:07:11.543636-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-22T19:37:12.000823-04:00"
+   "viral_chk": "2026-12-22T20:07:15.044265-04:00"
+  },
+  {
+   "id": "18139816154491232",
+   "insp": "7d71edeab3",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual é aquele filme super famoso que todo mundo ama mas você achou insuportável de chato?",
+   "quando": "2026-12-22T20:07:15.044265-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-22T20:07:15.044265-04:00"
   }
  ],
  "respondidos": [
-  "18081047906416685",
-  "18096777638407071",
   "18130205197814048",
   "18106798598250050",
   "17893917960435029",
@@ -4276,10 +4264,11 @@
   "18129672239595486",
   "18134689969882417",
   "18220336345363718",
-  "18117968525619317"
+  "18117968525619317",
+  "18130182124936271",
+  "18139457882495766"
  ],
  "hashes": [
-  "c52786b497521814e2bcbfa5576e9289",
   "f273cfc7d043b575b0a3ada1d84a8d89",
   "e5d19345eb050d699c2d4af2e03af75b",
   "50077c50b1d9c64a4e4b474536ebd89a",
@@ -4478,10 +4467,10 @@
   "64ea4ff3b3201c2f9523ede78e1df4a8",
   "32298340ac8c70f7266a3a830ca6a00d",
   "0a53c2803c62ae70b77777087acc934c",
-  "9abfe35f571161396c599361aec34946"
+  "9abfe35f571161396c599361aec34946",
+  "aec4c65ae30e9903d46a38c463793863"
  ],
  "uso": {
-  "7d71edeab3": 1790620679.9542685,
   "d12059d204": 1790636883.6793935,
   "4c34f415ce": 1790690916.9672582,
   "018fcf3621": 1790782693.9690814,
@@ -4889,24 +4878,16 @@
   "7ba592d22e": 1797880116.8141525,
   "ab0f309ba0": 1797894457.2841434,
   "c5cc27e19f": 1797952064.7007813,
-  "ef980ef49f": 1797966494.911079
+  "ef980ef49f": 1797966494.911079,
+  "7d71edeab3": 1797984498.5471344
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-22"
+  "_data": "2026-12-22",
+  "5a4f6559c6": 2
  },
  "reservas_checadas": "2026-12-22",
  "ultimas_respostas": [
-  {
-   "t": "trabalhar de graça e ainda financiar o anúncio é de cair o queixo",
-   "p": "concorda",
-   "r": 0
-  },
-  {
-   "t": "essa aí toca e a gente já quer voltar pro banco da escola",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa logística aí é avançada demais pra mim kkkkk",
    "p": "concorda",
@@ -5044,6 +5025,16 @@
   },
   {
    "t": "3 dias? já sinto o cansaço só de imaginar kkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "esse é o verdadeiro sinal de que deu bom",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quem arrisca assim ganha na loteria da vida kkk",
    "p": "concorda",
    "r": 1
   }
@@ -6803,13 +6794,6 @@
   }
  ],
  "aberturas_post": {
-  "18018923871003835": [
-   "verdade sem ela"
-  ],
-  "18665278126014395": [
-   "pesado mas entra",
-   "o susto vem"
-  ],
   "18417874663093945": [
    "flexao as duas"
   ],
@@ -7032,6 +7016,12 @@
   "18150702550578083": [
    "filtro de som",
    "estrategia de marketing"
+  ],
+  "18401973115160600": [
+   "esse e o"
+  ],
+  "18162660403514965": [
+   "quem arrisca assim"
   ]
  },
  "shopee_checada": "2026-12-22|1",
@@ -7473,7 +7463,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "carro",
- "tendencia_data": "2026-12-21",
+ "tendencia_data": "2026-12-22",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
