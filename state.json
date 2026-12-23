@@ -17,45 +17,14 @@
   ],
   "feitos": [
    "09:39",
-   "10:47"
+   "10:47",
+   "13:12"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18025854284955252",
-   "insp": "prod_19098752815",
-   "link": "",
-   "texto": "#publi\nDÚVIDA SINCERA: como vocês fazem para o celular não voar do painel toda vez que pega uma rua esburacada 🚗",
-   "quando": "2026-12-11T19:37:09.297163-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "19098752815",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "19098752815",
-    "nome": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal Multifuncional Ventilacao Ar",
-    "offerLink": "https://s.shopee.com.br/AUwGMv4XDo",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljg30etzu9ibac",
-    "campanha": ""
-   },
-   "metricas": {
-    "views": 47,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "link_coment": "https://s.shopee.com.br/AUwGMv4XDo",
-   "link_em": "2026-12-12T07:07:09.094566-04:00",
-   "link_views": 0
-  },
   {
    "id": "18104983037427171",
    "insp": "9c1aee7436",
@@ -1239,7 +1208,7 @@
    "texto": "DÚVIDA SINCERA: Encontro bom é aquele que você esquece de olhar a hora ou vocês olham o relógio e percebem que o papo rendeu a noite toda?",
    "quando": "2026-12-22T15:07:11.543636-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T13:07:14.528279-04:00",
+   "viral_chk": "2026-12-23T13:37:14.190803-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1257,7 +1226,7 @@
    "texto": "DÚVIDA SINCERA: qual é aquele filme super famoso que todo mundo ama mas você achou insuportável de chato?",
    "quando": "2026-12-22T20:07:15.044265-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T13:07:14.528279-04:00",
+   "viral_chk": "2026-12-23T13:37:14.190803-04:00",
    "metricas": {
     "views": 9,
     "likes": 0,
@@ -1275,7 +1244,16 @@
    "texto": "DÚVIDA SINCERA: quem mais vai no banheiro da festa só pra ficar dez minutos mexendo no celular em silêncio?",
    "quando": "2026-12-23T10:07:19.397780-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T13:07:14.528279-04:00"
+   "viral_chk": "2026-12-23T13:37:14.190803-04:00"
+  },
+  {
+   "id": "17967060338996233",
+   "insp": "834ef38ad5",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
+   "quando": "2026-12-23T13:37:14.190803-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-23T13:37:14.190803-04:00"
   }
  ],
  "respondidos": [
@@ -4281,7 +4259,6 @@
   "18139457882495766"
  ],
  "hashes": [
-  "e5d19345eb050d699c2d4af2e03af75b",
   "50077c50b1d9c64a4e4b474536ebd89a",
   "c524359d792ee1d79edbe9090f661fb9",
   "0473a4cefc157b8cb9cb57cc5f9964f5",
@@ -4480,7 +4457,8 @@
   "0a53c2803c62ae70b77777087acc934c",
   "9abfe35f571161396c599361aec34946",
   "aec4c65ae30e9903d46a38c463793863",
-  "68e29df614d83fe3c4463a61232b858b"
+  "68e29df614d83fe3c4463a61232b858b",
+  "d6613e22449f73a1550d4eb7481d8f7a"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4501,7 +4479,6 @@
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
   "ff36dce57b": 1791812301.1103742,
-  "834ef38ad5": 1791839248.1884155,
   "c256239fef": 1791853676.4890728,
   "1ad1290613": 1791914896.075832,
   "c192019942": 1791943733.6456878,
@@ -4891,7 +4868,8 @@
   "c5cc27e19f": 1797952064.7007813,
   "ef980ef49f": 1797966494.911079,
   "7d71edeab3": 1797984498.5471344,
-  "4564f47ffe": 1798034859.5137084
+  "4564f47ffe": 1798034859.5137084,
+  "834ef38ad5": 1798047502.1388602
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
