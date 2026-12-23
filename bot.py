@@ -759,6 +759,31 @@ GANCHOS_VENDA = {
 # dentro da janela de medicao de 2 dias.
 TEMAS_ORDEM = ["relacionamento", "carro", "dinheiro", "casa", "costumes", "trabalho"]
 
+# Copiado em 21/12/2026 de @louisetaila (25.533 seguidores; post de 21/12/2026
+# pedindo frases para o caso de nao gostar do presente do amigo secreto, com a
+# ressalva de nao poder mentir: 31 curtidas e 38 respostas no mesmo dia).
+# Estrutura: pedido urgente de ajuda + situacao de fim de ano que todo mundo
+# reconhece + ressalva engracada que convida resposta.
+# Copiado em 23/12/2026 de @brunaborgatto (467 seguidores; post de 23/12/2026
+# as 17h08 com recado direto para quem nao trabalha no comercio, lembrando o
+# cansaco de quem atende no fim de ano: 72 curtidas e 15 respostas em ~1h40).
+# Estrutura: recado para um grupo nomeado + cansaco real da semana + pedido
+# simples. Combina com o melhor post recente da Lorena (atendimento,
+# 18/12/2026, 2.248 views e 29 respostas no state de 23/12/2026).
+# Sazonal: entra na frente dos ganchos do tema so ate 26/12/2026; depois sai
+# sozinho. Mediana de texto caiu de 444 views em 19/12 para 19 em 22/12
+# (state de 23/12/2026), com pergunta generica repetida; o teste e trocar a
+# pergunta generica por situacao de fim de ano com grupo nomeado.
+GANCHOS_SAZONAIS = [
+    "Preciso urgente de frases pra dizer se eu não gostar do presente do amigo secreto. Obs: não posso mentir. O que vocês falam nessa hora?",
+    "DÚVIDA SINCERA: qual foi o presente de amigo secreto mais sem noção que vocês já ganharam?",
+    "DÚVIDA SINCERA: amigo secreto da firma, vocês gastam o valor combinado ou tentam economizar sem ninguém perceber?",
+    "DÚVIDA SINCERA: ceia de Natal na casa de vocês, quem cozinha, quem só aparece pra comer e quem some na hora da louça?",
+    "Pessoal que não trabalha no comércio, um recado: quem tá atendendo vocês nessa semana tá cansado, sem folga e dormindo mal. Sejam educados, não custa nada. Quem aí tá nessa escala?",
+    "DÚVIDA SINCERA: quem trabalha com atendimento nessa semana do Natal, qual foi o cliente mais sem noção até agora?",
+    "Quem vai trabalhar dia 24 e dia 31, vocês ganham folga depois ou só um obrigado e tchau?",
+]
+
 # Modelos de CTA do post de produto: o link fica no primeiro comentario, nao no post
 # (post com link rende menos no Threads). Frase clara, sem clickbait e sem urgencia falsa.
 CTA_MODELOS = [
@@ -829,6 +854,13 @@ def assuntos_autonomos(s):
     # 1 tema por dia: primeiro os ganchos de venda do tema do dia (a pergunta da manha
     # e a historia de produto da tarde falam do mesmo assunto).
     tema = tema_do_dia(s)
+    # Ganchos sazonais de fim de ano na frente, so enquanto a data fizer sentido.
+    if dt.datetime.now(TZ).strftime("%Y-%m-%d") <= "2026-12-26":
+        for gancho in GANCHOS_SAZONAIS:
+            iid = hashlib.md5(gancho.encode()).hexdigest()[:10]
+            if iid in recentes:
+                continue
+            itens.append({"id": iid, "ideia": gancho, "produto": "", "link": "", "foto": "", "obs": ""})
     for gancho in GANCHOS_VENDA.get(tema, []):
         iid = hashlib.md5(gancho.encode()).hexdigest()[:10]
         if iid in recentes:
