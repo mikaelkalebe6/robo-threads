@@ -22,9 +22,10 @@
    "14:35"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18162660403514965": 1
+   "18162660403514965": 1,
+   "17967060338996233": 1
   }
  },
  "posts": [
@@ -1229,7 +1230,7 @@
    "texto": "DÚVIDA SINCERA: qual é aquele filme super famoso que todo mundo ama mas você achou insuportável de chato?",
    "quando": "2026-12-22T20:07:15.044265-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T18:07:14.404563-04:00",
+   "viral_chk": "2026-12-23T18:37:23.523526-04:00",
    "metricas": {
     "views": 9,
     "likes": 0,
@@ -1247,7 +1248,7 @@
    "texto": "DÚVIDA SINCERA: quem mais vai no banheiro da festa só pra ficar dez minutos mexendo no celular em silêncio?",
    "quando": "2026-12-23T10:07:19.397780-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T18:07:14.404563-04:00"
+   "viral_chk": "2026-12-23T18:37:23.523526-04:00"
   },
   {
    "id": "17967060338996233",
@@ -1256,11 +1257,10 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T18:07:14.404563-04:00"
+   "viral_chk": "2026-12-23T18:37:23.523526-04:00"
   }
  ],
  "respondidos": [
-  "18106798598250050",
   "17893917960435029",
   "18154226125523675",
   "18346670455248476",
@@ -4259,7 +4259,8 @@
   "18117968525619317",
   "18130182124936271",
   "18139457882495766",
-  "18141796333807793"
+  "18141796333807793",
+  "17962330500269863"
  ],
  "hashes": [
   "50077c50b1d9c64a4e4b474536ebd89a",
@@ -4877,15 +4878,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-23",
-  "9587d4288b": 1
+  "9587d4288b": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-23",
  "ultimas_respostas": [
-  {
-   "t": "essa do garçom foi boa demais kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "Olha, já tem café na máquina, então a resposta é óbvia kkkkk",
    "p": "concorda",
@@ -5028,6 +5025,11 @@
   },
   {
    "t": "esse investimento se paga sozinho no primeiro dia de calor forte",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quando o carro é bom a gente nunca devia soltar a chave",
    "p": "concorda",
    "r": 0
   }
@@ -6792,9 +6794,6 @@
   }
  ],
  "aberturas_post": {
-  "18417874663093945": [
-   "flexao as duas"
-  ],
   "17968328487251522": [
    "esse corte ai"
   ],
@@ -7021,6 +7020,9 @@
   "18162660403514965": [
    "quem arrisca assim",
    "esse investimento se"
+  ],
+  "17967060338996233": [
+   "quando o carro"
   ]
  },
  "shopee_checada": "2026-12-23|1",
