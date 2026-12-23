@@ -15,30 +15,14 @@
    "14:35",
    "19:46"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:39"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18367952398301954",
-   "insp": "c2d56efe9f",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: o que você jurava que ia ser quando crescesse e com o que você realmente trabalha hoje pra pagar as contas?",
-   "quando": "2026-12-11T18:37:12.043908-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 124,
-    "likes": 3,
-    "replies": 4,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00"
-  },
   {
    "id": "18025854284955252",
    "insp": "prod_19098752815",
@@ -1236,7 +1220,7 @@
    "texto": "DÚVIDA SINCERA: qual foi a compra que você mais se arrepende de NÃO ter feito?",
    "quando": "2026-12-22T11:07:31.226819-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T09:37:12.643955-04:00",
+   "viral_chk": "2026-12-23T10:07:19.397780-04:00",
    "metricas": {
     "views": 20,
     "likes": 0,
@@ -1254,7 +1238,7 @@
    "texto": "DÚVIDA SINCERA: Encontro bom é aquele que você esquece de olhar a hora ou vocês olham o relógio e percebem que o papo rendeu a noite toda?",
    "quando": "2026-12-22T15:07:11.543636-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T09:37:12.643955-04:00",
+   "viral_chk": "2026-12-23T10:07:19.397780-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1272,7 +1256,7 @@
    "texto": "DÚVIDA SINCERA: qual é aquele filme super famoso que todo mundo ama mas você achou insuportável de chato?",
    "quando": "2026-12-22T20:07:15.044265-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T09:37:12.643955-04:00",
+   "viral_chk": "2026-12-23T10:07:19.397780-04:00",
    "metricas": {
     "views": 9,
     "likes": 0,
@@ -1282,6 +1266,15 @@
     "shares": 0,
     "em": "2026-12-23"
    }
+  },
+  {
+   "id": "17928023658224925",
+   "insp": "4564f47ffe",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem mais vai no banheiro da festa só pra ficar dez minutos mexendo no celular em silêncio?",
+   "quando": "2026-12-23T10:07:19.397780-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-23T10:07:19.397780-04:00"
   }
  ],
  "respondidos": [
@@ -4287,7 +4280,6 @@
   "18139457882495766"
  ],
  "hashes": [
-  "f273cfc7d043b575b0a3ada1d84a8d89",
   "e5d19345eb050d699c2d4af2e03af75b",
   "50077c50b1d9c64a4e4b474536ebd89a",
   "c524359d792ee1d79edbe9090f661fb9",
@@ -4486,7 +4478,8 @@
   "32298340ac8c70f7266a3a830ca6a00d",
   "0a53c2803c62ae70b77777087acc934c",
   "9abfe35f571161396c599361aec34946",
-  "aec4c65ae30e9903d46a38c463793863"
+  "aec4c65ae30e9903d46a38c463793863",
+  "68e29df614d83fe3c4463a61232b858b"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4526,7 +4519,6 @@
   "304d0a9ace": 1792631296.153229,
   "55ef5ab4ee": 1792683447.603377,
   "bcd56c55f6": 1792688850.6268787,
-  "4564f47ffe": 1792762703.9526036,
   "e7eeb217a4": 1792773493.8628683,
   "876494bf5b": 1792789682.5346763,
   "31631bee08": 1792861687.3606534,
@@ -4897,7 +4889,8 @@
   "ab0f309ba0": 1797894457.2841434,
   "c5cc27e19f": 1797952064.7007813,
   "ef980ef49f": 1797966494.911079,
-  "7d71edeab3": 1797984498.5471344
+  "7d71edeab3": 1797984498.5471344,
+  "4564f47ffe": 1798034859.5137084
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
