@@ -19,9 +19,9 @@
    "09:42"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
-   "17923827795497964": 3
+   "17923827795497964": 4
   }
  },
  "posts": [
@@ -1221,7 +1221,7 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:37:13.177205-04:00",
+   "viral_chk": "2026-12-24T12:07:31.161308-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1239,7 +1239,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:37:13.177205-04:00",
+   "viral_chk": "2026-12-24T12:07:31.161308-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1257,11 +1257,10 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:37:13.177205-04:00"
+   "viral_chk": "2026-12-24T12:07:31.161308-04:00"
   }
  ],
  "respondidos": [
-  "17995199490106776",
   "18194326570398178",
   "18116600555030678",
   "18108883721239641",
@@ -4260,7 +4259,8 @@
   "18348854125259609",
   "18161956960524729",
   "17930319339448676",
-  "17955615048057529"
+  "17955615048057529",
+  "17971647480228975"
  ],
  "hashes": [
   "0473a4cefc157b8cb9cb57cc5f9964f5",
@@ -4879,15 +4879,11 @@
  "por_pessoa": {
   "_data": "2026-12-24",
   "1d06969815": 1,
-  "030c87dfcf": 2
+  "030c87dfcf": 2,
+  "9587d4288b": 1
  },
  "reservas_checadas": "2026-12-24",
  "ultimas_respostas": [
-  {
-   "t": "meu deus do céu o desespero alheio não tem limite kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "segunda-feira cedo e o pessoal já vem sem o filtro de fábrica",
    "p": "concorda",
@@ -5030,6 +5026,11 @@
   },
   {
    "t": "justo, a vida sem açúcar perde a graça muito rápido",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa escolha aí exige uma força de vontade que eu com certeza não tenho",
    "p": "concorda",
    "r": 0
   }
@@ -7028,7 +7029,8 @@
   "17923827795497964": [
    "para quem tem",
    "zerou o desafio",
-   "justo a vida"
+   "justo a vida",
+   "essa escolha ai"
   ]
  },
  "shopee_checada": "2026-12-24|1",
