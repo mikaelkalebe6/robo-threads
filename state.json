@@ -24,10 +24,10 @@
    "19:46"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "18162660403514965": 1,
-   "17967060338996233": 1,
+   "17967060338996233": 2,
    "18370496902247292": 1
   }
  },
@@ -1233,7 +1233,7 @@
    "texto": "DÚVIDA SINCERA: quem mais vai no banheiro da festa só pra ficar dez minutos mexendo no celular em silêncio?",
    "quando": "2026-12-23T10:07:19.397780-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T21:37:12.334863-04:00"
+   "viral_chk": "2026-12-23T22:07:13.925219-04:00"
   },
   {
    "id": "17967060338996233",
@@ -1242,7 +1242,7 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T21:37:12.334863-04:00"
+   "viral_chk": "2026-12-23T22:07:13.925219-04:00"
   },
   {
    "id": "18370496902247292",
@@ -1251,11 +1251,10 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-23T21:37:12.334863-04:00"
+   "viral_chk": "2026-12-23T22:07:13.925219-04:00"
   }
  ],
  "respondidos": [
-  "18154226125523675",
   "18346670455248476",
   "18155054368519996",
   "17918862600456395",
@@ -4254,7 +4253,8 @@
   "18139457882495766",
   "18141796333807793",
   "17962330500269863",
-  "18085131608397333"
+  "18085131608397333",
+  "18348854125259609"
  ],
  "hashes": [
   "c524359d792ee1d79edbe9090f661fb9",
@@ -4874,15 +4874,11 @@
   "_data": "2026-12-23",
   "9587d4288b": 1,
   "5a4f6559c6": 1,
-  "2d6a32e716": 1
+  "2d6a32e716": 1,
+  "030c87dfcf": 1
  },
  "reservas_checadas": "2026-12-23",
  "ultimas_respostas": [
-  {
-   "t": "normal, depois que acostuma com a comodidade parece que a gente desaprende mesmo",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa é clássica, todo mundo usa sem perceber",
    "p": "concorda",
@@ -5025,6 +5021,11 @@
   },
   {
    "t": "quatro e meia da manhã nem o sol acordou ainda",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa máquina aí deixou saudade em muita gente",
    "p": "concorda",
    "r": 0
   }
@@ -7014,7 +7015,8 @@
    "esse investimento se"
   ],
   "17967060338996233": [
-   "quando o carro"
+   "quando o carro",
+   "essa maquina ai"
   ],
   "18370496902247292": [
    "quatro e meia"
