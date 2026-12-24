@@ -19,8 +19,10 @@
    "09:42"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "17923827795497964": 1
+  }
  },
  "posts": [
   {
@@ -1219,7 +1221,7 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T10:07:15.208642-04:00",
+   "viral_chk": "2026-12-24T10:37:15.665075-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1237,7 +1239,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T10:07:15.208642-04:00",
+   "viral_chk": "2026-12-24T10:37:15.665075-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1255,11 +1257,10 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T10:07:15.208642-04:00"
+   "viral_chk": "2026-12-24T10:37:15.665075-04:00"
   }
  ],
  "respondidos": [
-  "18346670455248476",
   "18155054368519996",
   "17918862600456395",
   "17995199490106776",
@@ -4258,7 +4259,8 @@
   "18141796333807793",
   "17962330500269863",
   "18085131608397333",
-  "18348854125259609"
+  "18348854125259609",
+  "18161956960524729"
  ],
  "hashes": [
   "0473a4cefc157b8cb9cb57cc5f9964f5",
@@ -4875,15 +4877,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-24"
+  "_data": "2026-12-24",
+  "1d06969815": 1
  },
  "reservas_checadas": "2026-12-24",
  "ultimas_respostas": [
-  {
-   "t": "essa é clássica, todo mundo usa sem perceber",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "esse programa aí gerou vocabulário pro Brasil inteiro kkkk",
    "p": "concorda",
@@ -5026,6 +5024,11 @@
   },
   {
    "t": "essa máquina aí deixou saudade em muita gente",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "para quem tem esse superpoder o desafio do post perde o sentido",
    "p": "concorda",
    "r": 0
   }
@@ -6795,11 +6798,6 @@
   }
  ],
  "aberturas_post": {
-  "17969989917250682": [
-   "ja e um",
-   "ja traz o",
-   "duas pessoas desabafando"
-  ],
   "18124477363988086": [
    "regra de tres"
   ],
@@ -7025,6 +7023,9 @@
   ],
   "18370496902247292": [
    "quatro e meia"
+  ],
+  "17923827795497964": [
+   "para quem tem"
   ]
  },
  "shopee_checada": "2026-12-24|1",
