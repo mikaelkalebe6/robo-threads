@@ -22,10 +22,11 @@
    "15:12"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 6,
   "por_post": {
    "17923827795497964": 4,
-   "18175639531467087": 1
+   "18175639531467087": 1,
+   "17967060338996233": 1
   }
  },
  "posts": [
@@ -1220,7 +1221,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T15:37:11.275618-04:00",
+   "viral_chk": "2026-12-24T16:07:24.217260-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1238,7 +1239,7 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T15:37:11.275618-04:00"
+   "viral_chk": "2026-12-24T16:07:24.217260-04:00"
   },
   {
    "id": "18175639531467087",
@@ -1247,11 +1248,10 @@
    "texto": "DÚVIDA SINCERA: eu não lembro o que comi ontem no almoço, mas sei código do GTA de cor até hoje. Qual senha ou manha de jogo antigo ainda tá presa na sua cabeça?",
    "quando": "2026-12-24T13:37:31.995277-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-24T15:37:11.275618-04:00"
+   "viral_chk": "2026-12-24T16:07:24.217260-04:00"
   }
  ],
  "respondidos": [
-  "18116600555030678",
   "18108883721239641",
   "18123283148477195",
   "18131922376772330",
@@ -4250,7 +4250,8 @@
   "17930319339448676",
   "17955615048057529",
   "17971647480228975",
-  "18139667150506694"
+  "18139667150506694",
+  "17978537541196151"
  ],
  "hashes": [
   "e70ccfcc442829e5e77214c121d11983",
@@ -4871,15 +4872,11 @@
   "1d06969815": 1,
   "030c87dfcf": 2,
   "9587d4288b": 1,
-  "69e076738e": 1
+  "69e076738e": 1,
+  "53150e4d62": 1
  },
  "reservas_checadas": "2026-12-24",
  "ultimas_respostas": [
-  {
-   "t": "ótimo jeito de descobrir que o serviço inclui terapia de graça kkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "perderam a oportunidade de pelo menos ajudar a pagar os boletos",
    "p": "concorda",
@@ -5024,6 +5021,11 @@
    "t": "essas esquisitas eram sempre as mais marcantes",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "Nossa, Gol Gts vermelho cereja? Saudade eterna! E a BMW, puro luxo kkk 😭",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -7009,7 +7011,8 @@
   ],
   "17967060338996233": [
    "quando o carro",
-   "essa maquina ai"
+   "essa maquina ai",
+   "nossa gol gts"
   ],
   "18370496902247292": [
    "quatro e meia"
