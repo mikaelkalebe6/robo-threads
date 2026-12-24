@@ -19,9 +19,9 @@
    "09:42"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 3,
   "por_post": {
-   "17923827795497964": 1
+   "17923827795497964": 3
   }
  },
  "posts": [
@@ -1221,7 +1221,7 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:07:12.741488-04:00",
+   "viral_chk": "2026-12-24T11:37:13.177205-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1239,7 +1239,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:07:12.741488-04:00",
+   "viral_chk": "2026-12-24T11:37:13.177205-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1257,12 +1257,10 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T11:07:12.741488-04:00"
+   "viral_chk": "2026-12-24T11:37:13.177205-04:00"
   }
  ],
  "respondidos": [
-  "18155054368519996",
-  "17918862600456395",
   "17995199490106776",
   "18194326570398178",
   "18116600555030678",
@@ -4260,7 +4258,9 @@
   "17962330500269863",
   "18085131608397333",
   "18348854125259609",
-  "18161956960524729"
+  "18161956960524729",
+  "17930319339448676",
+  "17955615048057529"
  ],
  "hashes": [
   "0473a4cefc157b8cb9cb57cc5f9964f5",
@@ -4878,20 +4878,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-24",
-  "1d06969815": 1
+  "1d06969815": 1,
+  "030c87dfcf": 2
  },
  "reservas_checadas": "2026-12-24",
  "ultimas_respostas": [
-  {
-   "t": "esse programa aí gerou vocabulário pro Brasil inteiro kkkk",
-   "p": "concorda",
-   "r": 2
-  },
-  {
-   "t": "o otimismo do brasileiro às vezes assusta kkkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "meu deus do céu o desespero alheio não tem limite kkkk",
    "p": "concorda",
@@ -5029,6 +5020,16 @@
   },
   {
    "t": "para quem tem esse superpoder o desafio do post perde o sentido",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "zerou o desafio antes mesmo de começar kkkk",
+   "p": "concorda",
+   "r": 1
+  },
+  {
+   "t": "justo, a vida sem açúcar perde a graça muito rápido",
    "p": "concorda",
    "r": 0
   }
@@ -7025,7 +7026,9 @@
    "quatro e meia"
   ],
   "17923827795497964": [
-   "para quem tem"
+   "para quem tem",
+   "zerou o desafio",
+   "justo a vida"
   ]
  },
  "shopee_checada": "2026-12-24|1",
