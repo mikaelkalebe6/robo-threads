@@ -23,11 +23,12 @@
    "17:27"
   ],
   "produtos_feitos": 0,
-  "respostas": 6,
+  "respostas": 7,
   "por_post": {
    "17923827795497964": 4,
    "18175639531467087": 1,
-   "17967060338996233": 1
+   "17967060338996233": 1,
+   "17920752357512589": 1
   }
  },
  "posts": [
@@ -1204,7 +1205,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T17:37:18.065822-04:00",
+   "viral_chk": "2026-12-24T18:07:13.743521-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1222,7 +1223,7 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
+   "viral_chk": "2026-12-24T18:07:13.743521-04:00"
   },
   {
    "id": "18175639531467087",
@@ -1231,7 +1232,7 @@
    "texto": "DÚVIDA SINCERA: eu não lembro o que comi ontem no almoço, mas sei código do GTA de cor até hoje. Qual senha ou manha de jogo antigo ainda tá presa na sua cabeça?",
    "quando": "2026-12-24T13:37:31.995277-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
+   "viral_chk": "2026-12-24T18:07:13.743521-04:00"
   },
   {
    "id": "17920752357512589",
@@ -1240,11 +1241,10 @@
    "texto": "DÚVIDA SINCERA: homem que sabe dançar ganha quantos pontos de 0 a 10?",
    "quando": "2026-12-24T17:37:18.065822-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
+   "viral_chk": "2026-12-24T18:07:13.743521-04:00"
   }
  ],
  "respondidos": [
-  "18108883721239641",
   "18123283148477195",
   "18131922376772330",
   "18428419240196125",
@@ -4243,7 +4243,8 @@
   "17955615048057529",
   "17971647480228975",
   "18139667150506694",
-  "17978537541196151"
+  "17978537541196151",
+  "18169430692499535"
  ],
  "hashes": [
   "13d242167499d268c0f3a8d6869db5f6",
@@ -4864,16 +4865,11 @@
   "1d06969815": 1,
   "030c87dfcf": 2,
   "9587d4288b": 1,
-  "69e076738e": 1,
+  "69e076738e": 2,
   "53150e4d62": 1
  },
  "reservas_checadas": "2026-12-24",
  "ultimas_respostas": [
-  {
-   "t": "perderam a oportunidade de pelo menos ajudar a pagar os boletos",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "perigoso a IA começar a ter mais carisma que a gente kkk",
    "p": "concorda",
@@ -5016,6 +5012,11 @@
   },
   {
    "t": "Nossa, Gol Gts vermelho cereja? Saudade eterna! E a BMW, puro luxo kkk 😭",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "6 ou 7 já é quase pista de dança, kkkk",
    "p": "concorda",
    "r": 2
   }
@@ -6785,12 +6786,6 @@
   }
  ],
  "aberturas_post": {
-  "18118473989157880": [
-   "justo ai nesse",
-   "essa tatica e",
-   "olhar pro ceu",
-   "mudou de caixa"
-  ],
   "17935876530163214": [
    "investimento de longo"
   ],
@@ -7017,6 +7012,9 @@
   ],
   "18175639531467087": [
    "essas esquisitas eram"
+  ],
+  "17920752357512589": [
+   "6 ou 7"
   ]
  },
  "shopee_checada": "2026-12-24|1",
