@@ -19,7 +19,8 @@
    "09:42",
    "12:47",
    "13:27",
-   "15:12"
+   "15:12",
+   "17:27"
   ],
   "produtos_feitos": 0,
   "respostas": 6,
@@ -30,24 +31,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17918025927490621",
-   "insp": "0de75da121",
-   "link": "",
-   "texto": "Acordei querendo fazer render o único dia de folga da semana, mas meu grupo rachou entre duas programações. Se você só pudesse escolher um, iria pro futebol com os amigos ou pro churrasco em casa?",
-   "quando": "2026-12-12T09:07:09.434041-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 26,
-    "likes": 2,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   },
-   "viral_chk": "2026-12-13T07:07:11.584229-04:00"
-  },
   {
    "id": "17882303727565680",
    "insp": "fio_afiliado_18997733881",
@@ -1221,7 +1204,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T17:07:13.876451-04:00",
+   "viral_chk": "2026-12-24T17:37:18.065822-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1239,7 +1222,7 @@
    "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
    "quando": "2026-12-24T10:07:15.208642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T17:07:13.876451-04:00"
+   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
   },
   {
    "id": "18175639531467087",
@@ -1248,7 +1231,16 @@
    "texto": "DÚVIDA SINCERA: eu não lembro o que comi ontem no almoço, mas sei código do GTA de cor até hoje. Qual senha ou manha de jogo antigo ainda tá presa na sua cabeça?",
    "quando": "2026-12-24T13:37:31.995277-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-24T17:07:13.876451-04:00"
+   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
+  },
+  {
+   "id": "17920752357512589",
+   "insp": "017f3ae860",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: homem que sabe dançar ganha quantos pontos de 0 a 10?",
+   "quando": "2026-12-24T17:37:18.065822-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-24T17:37:18.065822-04:00"
   }
  ],
  "respondidos": [
@@ -4254,7 +4246,6 @@
   "17978537541196151"
  ],
  "hashes": [
-  "e70ccfcc442829e5e77214c121d11983",
   "13d242167499d268c0f3a8d6869db5f6",
   "83eda32cbc6b0afc51b3739019f8c985",
   "5670738954a3e6f256146cee13086af5",
@@ -4453,7 +4444,8 @@
   "d6613e22449f73a1550d4eb7481d8f7a",
   "a03b56ab58cecb9faf4b8f1e12e8c13c",
   "7d9acd881cad812548d4539f1d189add",
-  "d9cd5b3743c188a489413a25bc413311"
+  "d9cd5b3743c188a489413a25bc413311",
+  "dda65f389c95ec7ec1bc244a9f7f93ae"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4579,7 +4571,6 @@
   "6e7858b93b": 1794595091.1607795,
   "c7f8b70e05": 1794602287.64719,
   "ff5db927b2": 1794611290.087744,
-  "017f3ae860": 1794613040.9707444,
   "852685f1e2": 1794620260.9634366,
   "d6e52dbbe4": 1794622087.3386233,
   "e50a061e21": 1794665248.5132728,
@@ -4864,7 +4855,8 @@
   "834ef38ad5": 1798047502.1388602,
   "6fc3351715": 1798067254.2508392,
   "c638d9ff81": 1798121290.8709686,
-  "6c95b06784": 1798133895.1244202
+  "6c95b06784": 1798133895.1244202,
+  "017f3ae860": 1798148256.2846937
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7796,7 +7788,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "casa",
- "tendencia_data": "2026-12-22",
+ "tendencia_data": "2026-12-24",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
