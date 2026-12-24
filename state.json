@@ -15,35 +15,14 @@
    "15:12",
    "18:43"
   ],
-  "feitos": [],
+  "feitos": [
+   "09:42"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "17919022599663863",
-   "insp": "dded827567",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: se vocês só pudessem pedir uma comida de boteco até o fim da vida, qual seria a escolha inegociável de vocês?",
-   "quando": "2026-12-11T22:07:09.222124-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 1013,
-    "likes": 4,
-    "replies": 42,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-18"
-   },
-   "viral_chk": "2026-12-12T07:07:09.094566-04:00",
-   "link_coment": "https://s.shopee.com.br/4Vf4oniWqK",
-   "meme_comentado": true,
-   "meme_views": 910,
-   "formato_link": "coment",
-   "produto": "58204640867"
-  },
   {
    "id": "18040105370906568",
    "insp": "fb3aa2715c",
@@ -1222,7 +1201,7 @@
    "texto": "DÚVIDA SINCERA: quem mais vai no banheiro da festa só pra ficar dez minutos mexendo no celular em silêncio?",
    "quando": "2026-12-23T10:07:19.397780-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T09:37:11.969977-04:00",
+   "viral_chk": "2026-12-24T10:07:15.208642-04:00",
    "metricas": {
     "views": 15,
     "likes": 0,
@@ -1240,7 +1219,7 @@
    "texto": "DÚVIDA SINCERA: Qual carro você já teve e até hoje se arrepende de ter vendido? #carros",
    "quando": "2026-12-23T13:37:14.190803-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T09:37:11.969977-04:00",
+   "viral_chk": "2026-12-24T10:07:15.208642-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1258,7 +1237,7 @@
    "texto": "DÚVIDA SINCERA: academia às 5 da manhã é disciplina ou falta de amor próprio?",
    "quando": "2026-12-23T19:07:14.531503-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-24T09:37:11.969977-04:00",
+   "viral_chk": "2026-12-24T10:07:15.208642-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1268,6 +1247,15 @@
     "shares": 0,
     "em": "2026-12-24"
    }
+  },
+  {
+   "id": "17923827795497964",
+   "insp": "c638d9ff81",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês preferem ficar uma semana inteira sem internet ou um mês sem comer nenhum doce?",
+   "quando": "2026-12-24T10:07:15.208642-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-24T10:07:15.208642-04:00"
   }
  ],
  "respondidos": [
@@ -4273,7 +4261,6 @@
   "18348854125259609"
  ],
  "hashes": [
-  "c524359d792ee1d79edbe9090f661fb9",
   "0473a4cefc157b8cb9cb57cc5f9964f5",
   "e70ccfcc442829e5e77214c121d11983",
   "13d242167499d268c0f3a8d6869db5f6",
@@ -4472,7 +4459,8 @@
   "aec4c65ae30e9903d46a38c463793863",
   "68e29df614d83fe3c4463a61232b858b",
   "d6613e22449f73a1550d4eb7481d8f7a",
-  "a03b56ab58cecb9faf4b8f1e12e8c13c"
+  "a03b56ab58cecb9faf4b8f1e12e8c13c",
+  "7d9acd881cad812548d4539f1d189add"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4648,7 +4636,6 @@
   "e1ce0fd268": 1795203488.3438969,
   "8b38fc3868": 1795205278.885947,
   "962dfe5354": 1795219701.7446613,
-  "c638d9ff81": 1795228697.980564,
   "31ea134865": 1795271891.685933,
   "8126542588": 1795277294.7807105,
   "d9cd77c4a6": 1795302449.4058213,
@@ -4883,7 +4870,8 @@
   "7d71edeab3": 1797984498.5471344,
   "4564f47ffe": 1798034859.5137084,
   "834ef38ad5": 1798047502.1388602,
-  "6fc3351715": 1798067254.2508392
+  "6fc3351715": 1798067254.2508392,
+  "c638d9ff81": 1798121290.8709686
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
