@@ -19,10 +19,11 @@
    "08:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
    "18175639531467087": 1,
-   "18436113100153938": 1
+   "18436113100153938": 1,
+   "17967060338996233": 1
   }
  },
  "posts": [
@@ -1215,7 +1216,7 @@
    "texto": "DÚVIDA SINCERA: eu não lembro o que comi ontem no almoço, mas sei código do GTA de cor até hoje. Qual senha ou manha de jogo antigo ainda tá presa na sua cabeça?",
    "quando": "2026-12-24T13:37:31.995277-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-25T11:07:14.039643-04:00",
+   "viral_chk": "2026-12-25T11:37:13.440307-04:00",
    "metricas": {
     "views": 34,
     "likes": 0,
@@ -1233,7 +1234,7 @@
    "texto": "DÚVIDA SINCERA: homem que sabe dançar ganha quantos pontos de 0 a 10?",
    "quando": "2026-12-24T17:37:18.065822-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T11:07:14.039643-04:00",
+   "viral_chk": "2026-12-25T11:37:13.440307-04:00",
    "metricas": {
     "views": 44,
     "likes": 0,
@@ -1251,11 +1252,10 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T11:07:14.039643-04:00"
+   "viral_chk": "2026-12-25T11:37:13.440307-04:00"
   }
  ],
  "respondidos": [
-  "18134740834710755",
   "18117254843013836",
   "18070757651735198",
   "18110820377247306",
@@ -4254,7 +4254,8 @@
   "17948051148397084",
   "17981439024168561",
   "17970538242219113",
-  "18064024028598194"
+  "18064024028598194",
+  "18122618921003085"
  ],
  "hashes": [
   "83eda32cbc6b0afc51b3739019f8c985",
@@ -4873,15 +4874,11 @@
  "por_pessoa": {
   "_data": "2026-12-25",
   "cc5b5e5263": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "690ecd1e47": 1
  },
  "reservas_checadas": "2026-12-25",
  "ultimas_respostas": [
-  {
-   "t": "quem sabe um dia quando a bateria social zerar de vez",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "estou tentando completar a dos times tradicionais, mas o ritmo está devagar",
    "p": "neutra",
@@ -5025,6 +5022,11 @@
   {
    "t": "reciprocidade é tudo mesmo, o segredo é o papo fluir bem",
    "p": "ressalva",
+   "r": 0
+  },
+  {
+   "t": "dupla respeito hein, são dois pesos pesados da nostalgia",
+   "p": "concorda",
    "r": 0
   }
  ],
@@ -7008,7 +7010,8 @@
   "17967060338996233": [
    "quando o carro",
    "essa maquina ai",
-   "nossa gol gts"
+   "nossa gol gts",
+   "dupla respeito hein"
   ],
   "18370496902247292": [
    "quatro e meia"
