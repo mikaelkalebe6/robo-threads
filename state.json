@@ -21,11 +21,12 @@
    "18:33"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 5,
   "por_post": {
    "18175639531467087": 1,
    "18436113100153938": 1,
-   "17967060338996233": 1
+   "17967060338996233": 1,
+   "18085904708741490": 2
   }
  },
  "posts": [
@@ -1236,7 +1237,7 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T18:37:14.804499-04:00"
+   "viral_chk": "2026-12-25T19:07:13.009275-04:00"
   },
   {
    "id": "18085904708741490",
@@ -1245,12 +1246,10 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-25T18:37:14.804499-04:00"
+   "viral_chk": "2026-12-25T19:07:13.009275-04:00"
   }
  ],
  "respondidos": [
-  "18117254843013836",
-  "18070757651735198",
   "18110820377247306",
   "18136688125641807",
   "18346913584266566",
@@ -4248,7 +4247,9 @@
   "17981439024168561",
   "17970538242219113",
   "18064024028598194",
-  "18122618921003085"
+  "18122618921003085",
+  "18131929372671743",
+  "18103144181659699"
  ],
  "hashes": [
   "5670738954a3e6f256146cee13086af5",
@@ -4868,20 +4869,12 @@
   "_data": "2026-12-25",
   "cc5b5e5263": 1,
   "5a4f6559c6": 1,
-  "690ecd1e47": 1
+  "690ecd1e47": 1,
+  "1f63c24baf": 1,
+  "69e076738e": 1
  },
  "reservas_checadas": "2026-12-25",
  "ultimas_respostas": [
-  {
-   "t": "estou tentando completar a dos times tradicionais, mas o ritmo está devagar",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "dividir a culpa com a figurinha é uma ótima saída financeira kkkkk",
-   "p": "concorda",
-   "r": 2
-  },
   {
    "t": "boa noite",
    "p": "neutra",
@@ -5019,6 +5012,16 @@
   },
   {
    "t": "dupla respeito hein, são dois pesos pesados da nostalgia",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "fazer o que gosta é sempre o que importa no fim das contas",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "quem escolhe os dois nunca erra a festa",
    "p": "concorda",
    "r": 0
   }
@@ -6793,9 +6796,6 @@
   }
  ],
  "aberturas_post": {
-  "17957118084342609": [
-   "essa tecnologia salva"
-  ],
   "18121793719811368": [
    "pelo menos a",
    "justo o boleto",
@@ -7026,6 +7026,10 @@
   ],
   "18436113100153938": [
    "reciprocidade e tudo"
+  ],
+  "18085904708741490": [
+   "fazer o que",
+   "quem escolhe os"
   ]
  },
  "shopee_checada": "2026-12-25|1",
