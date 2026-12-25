@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "08:28",
-   "15:02"
+   "15:02",
+   "18:33"
   ],
   "produtos_feitos": 0,
   "respostas": 3,
@@ -28,24 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18377754700210981",
-   "insp": "e66fb581d1",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: como vocês chamam aquele pão de padaria, é francês, cacetinho, carioquinha ou pão de sal? Comenta aí de onde você é.",
-   "quando": "2026-12-12T11:37:08.733367-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 30,
-    "likes": 1,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   },
-   "viral_chk": "2026-12-13T07:07:11.584229-04:00"
-  },
   {
    "id": "18018923871003835",
    "insp": "362b6ca4e3",
@@ -1253,7 +1236,16 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T18:07:12.309027-04:00"
+   "viral_chk": "2026-12-25T18:37:14.804499-04:00"
+  },
+  {
+   "id": "18085904708741490",
+   "insp": "aa28edd6a1",
+   "link": "",
+   "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
+   "quando": "2026-12-25T18:37:14.804499-04:00",
+   "ia": "Gemini gemini-flash-latest",
+   "viral_chk": "2026-12-25T18:37:14.804499-04:00"
   }
  ],
  "respondidos": [
@@ -4259,7 +4251,6 @@
   "18122618921003085"
  ],
  "hashes": [
-  "83eda32cbc6b0afc51b3739019f8c985",
   "5670738954a3e6f256146cee13086af5",
   "0f7145ea89e10349c31acd8dbc2286b3",
   "86ed6b7ea933c73f7a5d6fb16abde6b6",
@@ -4458,7 +4449,8 @@
   "7d9acd881cad812548d4539f1d189add",
   "d9cd5b3743c188a489413a25bc413311",
   "dda65f389c95ec7ec1bc244a9f7f93ae",
-  "506a1cd85ae8abbf46e21aa733134703"
+  "506a1cd85ae8abbf46e21aa733134703",
+  "d15f26d106783bb9f5afd13b130bcdfe"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4676,7 +4668,6 @@
   "911dee6995": 1795802845.1869116,
   "573ba90908": 1795808290.4604218,
   "0046da4da8": 1795819088.1197355,
-  "aa28edd6a1": 1795820886.6931822,
   "4af53e8178": 1795828042.2119846,
   "5d187cad11": 1795831696.6370752,
   "c5b66c6c5b": 1795833486.4361985,
@@ -4869,7 +4860,8 @@
   "c638d9ff81": 1798121290.8709686,
   "6c95b06784": 1798133895.1244202,
   "017f3ae860": 1798148256.2846937,
-  "1025b0cd16": 1798202287.8223126
+  "1025b0cd16": 1798202287.8223126,
+  "aa28edd6a1": 1798238286.6017733
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7625,7 +7617,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "costumes",
- "tendencia_data": "2026-12-24",
+ "tendencia_data": "2026-12-25",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
