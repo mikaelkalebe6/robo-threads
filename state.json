@@ -19,9 +19,10 @@
    "08:28"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18175639531467087": 1
+   "18175639531467087": 1,
+   "18436113100153938": 1
   }
  },
  "posts": [
@@ -1214,7 +1215,7 @@
    "texto": "DÚVIDA SINCERA: eu não lembro o que comi ontem no almoço, mas sei código do GTA de cor até hoje. Qual senha ou manha de jogo antigo ainda tá presa na sua cabeça?",
    "quando": "2026-12-24T13:37:31.995277-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-25T10:07:12.607778-04:00",
+   "viral_chk": "2026-12-25T10:37:12.322542-04:00",
    "metricas": {
     "views": 34,
     "likes": 0,
@@ -1232,7 +1233,7 @@
    "texto": "DÚVIDA SINCERA: homem que sabe dançar ganha quantos pontos de 0 a 10?",
    "quando": "2026-12-24T17:37:18.065822-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T10:07:12.607778-04:00",
+   "viral_chk": "2026-12-25T10:37:12.322542-04:00",
    "metricas": {
     "views": 44,
     "likes": 0,
@@ -1250,11 +1251,10 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T10:07:12.607778-04:00"
+   "viral_chk": "2026-12-25T10:37:12.322542-04:00"
   }
  ],
  "respondidos": [
-  "18143199382590386",
   "18134740834710755",
   "18117254843013836",
   "18070757651735198",
@@ -4253,7 +4253,8 @@
   "18169430692499535",
   "17948051148397084",
   "17981439024168561",
-  "17970538242219113"
+  "17970538242219113",
+  "18064024028598194"
  ],
  "hashes": [
   "83eda32cbc6b0afc51b3739019f8c985",
@@ -4871,15 +4872,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-25",
-  "cc5b5e5263": 1
+  "cc5b5e5263": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-25",
  "ultimas_respostas": [
-  {
-   "t": "justo, tem dia que a sinceridade sem filtro fala mais alto mesmo",
-   "p": "ressalva",
-   "r": 0
-  },
   {
    "t": "quem sabe um dia quando a bateria social zerar de vez",
    "p": "neutra",
@@ -5023,6 +5020,11 @@
   {
    "t": "Amomher e Hesoyam, combo clássico 😂",
    "p": "neutra",
+   "r": 0
+  },
+  {
+   "t": "reciprocidade é tudo mesmo, o segredo é o papo fluir bem",
+   "p": "ressalva",
    "r": 0
   }
  ],
@@ -6796,9 +6798,6 @@
   }
  ],
  "aberturas_post": {
-  "17935876530163214": [
-   "investimento de longo"
-  ],
   "17957118084342609": [
    "essa tecnologia salva"
   ],
@@ -7028,6 +7027,9 @@
    "6 ou 7",
    "cinco horas seguidas",
    "perder chance por"
+  ],
+  "18436113100153938": [
+   "reciprocidade e tudo"
   ]
  },
  "shopee_checada": "2026-12-25|1",
