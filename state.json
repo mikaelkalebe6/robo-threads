@@ -19,7 +19,8 @@
    "08:52",
    "12:58",
    "14:33",
-   "17:19"
+   "17:19",
+   "18:01"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -29,29 +30,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18665278126014395",
-   "insp": "c23c34d690",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: para quem casou ou foi morar junto, qual foi o maior gasto inesperado da vida a dois que ninguém tinha avisado?",
-   "quando": "2026-12-12T16:07:09.682606-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 612,
-    "likes": 1,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   },
-   "viral_chk": "2026-12-13T07:07:11.584229-04:00",
-   "link_coment": "https://s.shopee.com.br/9V3jB3vXwR",
-   "meme_comentado": true,
-   "meme_views": 489,
-   "formato_link": "coment",
-   "produto": "21399069053"
-  },
   {
    "id": "17968328487251522",
    "insp": "5a57ea2b34",
@@ -1198,7 +1176,7 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-26T17:37:13.451190-04:00",
+   "viral_chk": "2026-12-26T18:07:15.041638-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1216,7 +1194,7 @@
    "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
    "quando": "2026-12-25T20:07:15.127657-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:37:13.451190-04:00",
+   "viral_chk": "2026-12-26T18:07:15.041638-04:00",
    "metricas": {
     "views": 35,
     "likes": 0,
@@ -1234,7 +1212,7 @@
    "texto": "DÚVIDA SINCERA: Faltam menos de três meses pro fim do ano e qual meta de 2026 vocês já abandonaram?",
    "quando": "2026-12-26T09:07:15.565606-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:37:13.451190-04:00"
+   "viral_chk": "2026-12-26T18:07:15.041638-04:00"
   },
   {
    "id": "18122611478602030",
@@ -1243,7 +1221,16 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:37:13.451190-04:00"
+   "viral_chk": "2026-12-26T18:07:15.041638-04:00"
+  },
+  {
+   "id": "18033615035697305",
+   "insp": "0de75da121",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
+   "quando": "2026-12-26T18:07:15.041638-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-26T18:07:15.041638-04:00"
   }
  ],
  "respondidos": [
@@ -4249,7 +4236,6 @@
   "18113427116196065"
  ],
  "hashes": [
-  "3df10252942ebbb7fc5a14a51fd06404",
   "f16b2a73cbbbf74d4e1e616b4a8c2a20",
   "b77c5905716c5a02190503c19b4bc768",
   "dea9d1a21c9295aa9672934464094b0f",
@@ -4448,7 +4434,8 @@
   "d15f26d106783bb9f5afd13b130bcdfe",
   "cc2e8f53bd81c9baa81cbcd093836683",
   "dca4ad262d5df1d3e1f7846d8520b545",
-  "880fc06a63ae9a69eef9d01bc558464c"
+  "880fc06a63ae9a69eef9d01bc558464c",
+  "a95b885b13fd4093d71c9fedb8bcfa9f"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4805,7 +4792,6 @@
   "9c1aee7436": 1797035863.4244685,
   "dded827567": 1797041251.8682969,
   "fb3aa2715c": 1797079055.1472785,
-  "0de75da121": 1797080881.6659002,
   "e66fb581d1": 1797089889.393243,
   "362b6ca4e3": 1797091651.1328833,
   "3ef9800d4d": 1797097063.5669842,
@@ -4859,7 +4845,8 @@
   "aa28edd6a1": 1798238286.6017733,
   "e1ce0fd268": 1798243654.3091106,
   "076d4def4f": 1798290485.8063543,
-  "3125348bad": 1798310302.4675071
+  "3125348bad": 1798310302.4675071,
+  "0de75da121": 1798322901.8124368
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
