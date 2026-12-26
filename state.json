@@ -23,12 +23,14 @@
    "20:00"
   ],
   "produtos_feitos": 0,
-  "respostas": 5,
+  "respostas": 7,
   "por_post": {
    "18175639531467087": 1,
    "18436113100153938": 1,
    "17967060338996233": 1,
-   "18085904708741490": 2
+   "18085904708741490": 2,
+   "18665796433056564": 1,
+   "17920752357512589": 1
   }
  },
  "posts": [
@@ -1221,7 +1223,7 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
+   "viral_chk": "2026-12-25T20:37:11.399957-04:00"
   },
   {
    "id": "18085904708741490",
@@ -1230,7 +1232,7 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
+   "viral_chk": "2026-12-25T20:37:11.399957-04:00"
   },
   {
    "id": "18665796433056564",
@@ -1239,12 +1241,10 @@
    "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
    "quando": "2026-12-25T20:07:15.127657-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
+   "viral_chk": "2026-12-25T20:37:11.399957-04:00"
   }
  ],
  "respondidos": [
-  "18110820377247306",
-  "18136688125641807",
   "18346913584266566",
   "18376640176210193",
   "18386385268226501",
@@ -4242,7 +4242,9 @@
   "18064024028598194",
   "18122618921003085",
   "18131929372671743",
-  "18103144181659699"
+  "18103144181659699",
+  "17959295406346880",
+  "18107263520560906"
  ],
  "hashes": [
   "0f7145ea89e10349c31acd8dbc2286b3",
@@ -4860,24 +4862,15 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-25",
-  "cc5b5e5263": 1,
+  "cc5b5e5263": 2,
   "5a4f6559c6": 1,
   "690ecd1e47": 1,
   "1f63c24baf": 1,
-  "69e076738e": 1
+  "69e076738e": 1,
+  "5900b8fed8": 1
  },
  "reservas_checadas": "2026-12-25",
  "ultimas_respostas": [
-  {
-   "t": "boa noite",
-   "p": "neutra",
-   "r": 0
-  },
-  {
-   "t": "passou a bola adiante com sucesso",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "exigência de namorada é contrato irrevogável kkkk",
    "p": "neutra",
@@ -5015,6 +5008,16 @@
   },
   {
    "t": "quem escolhe os dois nunca erra a festa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "passou por todas as fases junto com ele praticamente",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "nota máxima sem pensar duas vezes",
    "p": "concorda",
    "r": 0
   }
@@ -6789,18 +6792,6 @@
   }
  ],
  "aberturas_post": {
-  "18121793719811368": [
-   "pelo menos a",
-   "justo o boleto",
-   "primeiro a gente",
-   "entao vc ja",
-   "segue o link",
-   "justo o limite",
-   "quando o boleto",
-   "vergonha sem cobrar",
-   "exato quem nunca",
-   "o valor da"
-  ],
   "17953182351365562": [
    "as duas opcoes",
    "pura loucura e"
@@ -7015,7 +7006,8 @@
   "17920752357512589": [
    "6 ou 7",
    "cinco horas seguidas",
-   "perder chance por"
+   "perder chance por",
+   "nota maxima sem"
   ],
   "18436113100153938": [
    "reciprocidade e tudo"
@@ -7023,6 +7015,9 @@
   "18085904708741490": [
    "fazer o que",
    "quem escolhe os"
+  ],
+  "18665796433056564": [
+   "passou por todas"
   ]
  },
  "shopee_checada": "2026-12-25|1",
