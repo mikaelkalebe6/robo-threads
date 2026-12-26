@@ -19,8 +19,10 @@
    "08:52"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "17963159028309660": 1
+  }
  },
  "posts": [
   {
@@ -1212,7 +1214,7 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-26T10:07:12.324040-04:00",
+   "viral_chk": "2026-12-26T10:37:12.845217-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1230,7 +1232,7 @@
    "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
    "quando": "2026-12-25T20:07:15.127657-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T10:07:12.324040-04:00",
+   "viral_chk": "2026-12-26T10:37:12.845217-04:00",
    "metricas": {
     "views": 35,
     "likes": 0,
@@ -1248,11 +1250,10 @@
    "texto": "DÚVIDA SINCERA: Faltam menos de três meses pro fim do ano e qual meta de 2026 vocês já abandonaram?",
    "quando": "2026-12-26T09:07:15.565606-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T10:07:12.324040-04:00"
+   "viral_chk": "2026-12-26T10:37:12.845217-04:00"
   }
  ],
  "respondidos": [
-  "18346913584266566",
   "18376640176210193",
   "18386385268226501",
   "18092783384677134",
@@ -4251,7 +4252,8 @@
   "18131929372671743",
   "18103144181659699",
   "17959295406346880",
-  "18107263520560906"
+  "18107263520560906",
+  "18128017649069957"
  ],
  "hashes": [
   "86ed6b7ea933c73f7a5d6fb16abde6b6",
@@ -4868,15 +4870,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-26"
+  "_data": "2026-12-26",
+  "69e076738e": 1
  },
  "reservas_checadas": "2026-12-26",
  "ultimas_respostas": [
-  {
-   "t": "exigência de namorada é contrato irrevogável kkkk",
-   "p": "neutra",
-   "r": 1
-  },
   {
    "t": "quatro horas passa rápido quando a companhia é boa",
    "p": "neutra",
@@ -5019,6 +5017,11 @@
   },
   {
    "t": "nota máxima sem pensar duas vezes",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa é pesada mas confesso que é bem tentadora",
    "p": "concorda",
    "r": 0
   }
@@ -6798,10 +6801,6 @@
   }
  ],
  "aberturas_post": {
-  "17953182351365562": [
-   "as duas opcoes",
-   "pura loucura e"
-  ],
   "18080769413760226": [
    "verdade nada como"
   ],
@@ -7024,6 +7023,9 @@
   ],
   "18665796433056564": [
    "passou por todas"
+  ],
+  "17963159028309660": [
+   "essa e pesada"
   ]
  },
  "shopee_checada": "2026-12-26|1",
