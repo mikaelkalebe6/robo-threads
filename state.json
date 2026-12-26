@@ -18,12 +18,14 @@
   "feitos": [
    "08:52",
    "12:58",
-   "14:33"
+   "14:33",
+   "17:19"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "17963159028309660": 1
+   "17963159028309660": 1,
+   "18122611478602030": 1
   }
  },
  "posts": [
@@ -1196,7 +1198,7 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-26T17:07:11.346394-04:00",
+   "viral_chk": "2026-12-26T17:37:13.451190-04:00",
    "metricas": {
     "views": 24,
     "likes": 0,
@@ -1214,7 +1216,7 @@
    "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
    "quando": "2026-12-25T20:07:15.127657-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:07:11.346394-04:00",
+   "viral_chk": "2026-12-26T17:37:13.451190-04:00",
    "metricas": {
     "views": 35,
     "likes": 0,
@@ -1232,7 +1234,7 @@
    "texto": "DÚVIDA SINCERA: Faltam menos de três meses pro fim do ano e qual meta de 2026 vocês já abandonaram?",
    "quando": "2026-12-26T09:07:15.565606-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:07:11.346394-04:00"
+   "viral_chk": "2026-12-26T17:37:13.451190-04:00"
   },
   {
    "id": "18122611478602030",
@@ -1241,11 +1243,10 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T17:07:11.346394-04:00"
+   "viral_chk": "2026-12-26T17:37:13.451190-04:00"
   }
  ],
  "respondidos": [
-  "18376640176210193",
   "18386385268226501",
   "18092783384677134",
   "17954427204269184",
@@ -4244,7 +4245,8 @@
   "18103144181659699",
   "17959295406346880",
   "18107263520560906",
-  "18128017649069957"
+  "18128017649069957",
+  "18113427116196065"
  ],
  "hashes": [
   "3df10252942ebbb7fc5a14a51fd06404",
@@ -4862,15 +4864,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-26",
-  "69e076738e": 1
+  "69e076738e": 1,
+  "9587d4288b": 1
  },
  "reservas_checadas": "2026-12-26",
  "ultimas_respostas": [
-  {
-   "t": "quatro horas passa rápido quando a companhia é boa",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "essa viagem para minas gerais teve de tudo um pouco",
    "p": "neutra",
@@ -5013,6 +5011,11 @@
   },
   {
    "t": "essa é pesada mas confesso que é bem tentadora",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "essa deveria vir logo no primeiro ano do ensino fundamental",
    "p": "concorda",
    "r": 0
   }
@@ -6792,9 +6795,6 @@
   }
  ],
  "aberturas_post": {
-  "18080769413760226": [
-   "verdade nada como"
-  ],
   "17982995019151771": [
    "conselho de mae",
    "entendo as vezes",
@@ -7017,6 +7017,9 @@
   ],
   "17963159028309660": [
    "essa e pesada"
+  ],
+  "18122611478602030": [
+   "essa deveria vir"
   ]
  },
  "shopee_checada": "2026-12-26|1",
