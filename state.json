@@ -19,7 +19,8 @@
    "08:28",
    "15:02",
    "18:33",
-   "19:16"
+   "19:16",
+   "20:00"
   ],
   "produtos_feitos": 0,
   "respostas": 5,
@@ -31,24 +32,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18018923871003835",
-   "insp": "362b6ca4e3",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: churrasco sem farofa é só carne grelhada ou perdeu a graça antes de começar?",
-   "quando": "2026-12-12T12:07:09.645662-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 37,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   },
-   "viral_chk": "2026-12-13T07:07:11.584229-04:00"
-  },
   {
    "id": "18177758320457157",
    "insp": "3ef9800d4d",
@@ -1238,7 +1221,7 @@
    "texto": "DÚVIDA SINCERA: no primeiro encontro, quem paga a conta pra vocês?",
    "quando": "2026-12-25T08:37:10.694108-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-25T19:37:14.075576-04:00"
+   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
   },
   {
    "id": "18085904708741490",
@@ -1247,7 +1230,16 @@
    "texto": "Passar a tarde montando fantasia e ninguém entender na festa é um caminho sem volta. O que vale mais a pena no Halloween: fantasia super elaborada que você passa a noite explicando ou o básico clichê que todo mundo reconhece de cara?",
    "quando": "2026-12-25T18:37:14.804499-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-25T19:37:14.075576-04:00"
+   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
+  },
+  {
+   "id": "18665796433056564",
+   "insp": "e1ce0fd268",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
+   "quando": "2026-12-25T20:07:15.127657-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-25T20:07:15.127657-04:00"
   }
  ],
  "respondidos": [
@@ -4253,7 +4245,6 @@
   "18103144181659699"
  ],
  "hashes": [
-  "5670738954a3e6f256146cee13086af5",
   "0f7145ea89e10349c31acd8dbc2286b3",
   "86ed6b7ea933c73f7a5d6fb16abde6b6",
   "3df10252942ebbb7fc5a14a51fd06404",
@@ -4452,7 +4443,8 @@
   "d9cd5b3743c188a489413a25bc413311",
   "dda65f389c95ec7ec1bc244a9f7f93ae",
   "506a1cd85ae8abbf46e21aa733134703",
-  "d15f26d106783bb9f5afd13b130bcdfe"
+  "d15f26d106783bb9f5afd13b130bcdfe",
+  "cc2e8f53bd81c9baa81cbcd093836683"
  ],
  "uso": {
   "d12059d204": 1790636883.6793935,
@@ -4622,7 +4614,6 @@
   "c97ba72637": 1795178291.0253613,
   "bd449a65bb": 1795189088.2188303,
   "7f395074e1": 1795199869.4321249,
-  "e1ce0fd268": 1795203488.3438969,
   "8b38fc3868": 1795205278.885947,
   "962dfe5354": 1795219701.7446613,
   "31ea134865": 1795271891.685933,
@@ -4863,7 +4854,8 @@
   "6c95b06784": 1798133895.1244202,
   "017f3ae860": 1798148256.2846937,
   "1025b0cd16": 1798202287.8223126,
-  "aa28edd6a1": 1798238286.6017733
+  "aa28edd6a1": 1798238286.6017733,
+  "e1ce0fd268": 1798243654.3091106
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
