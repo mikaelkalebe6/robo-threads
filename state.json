@@ -23,11 +23,11 @@
    "18:01"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "17963159028309660": 1,
    "18122611478602030": 1,
-   "18033615035697305": 1
+   "18033615035697305": 2
   }
  },
  "posts": [
@@ -1195,7 +1195,7 @@
    "texto": "DÚVIDA SINCERA: Homens, qual a pira real de vocês com o Relâmpago McQueen? Vocês gostam tanto assim mesmo ou é meme?",
    "quando": "2026-12-25T20:07:15.127657-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T19:07:11.404777-04:00",
+   "viral_chk": "2026-12-26T19:37:13.816393-04:00",
    "metricas": {
     "views": 35,
     "likes": 0,
@@ -1213,7 +1213,7 @@
    "texto": "DÚVIDA SINCERA: Faltam menos de três meses pro fim do ano e qual meta de 2026 vocês já abandonaram?",
    "quando": "2026-12-26T09:07:15.565606-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T19:07:11.404777-04:00"
+   "viral_chk": "2026-12-26T19:37:13.816393-04:00"
   },
   {
    "id": "18122611478602030",
@@ -1222,7 +1222,7 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T19:07:11.404777-04:00"
+   "viral_chk": "2026-12-26T19:37:13.816393-04:00"
   },
   {
    "id": "18033615035697305",
@@ -1231,11 +1231,10 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
    "quando": "2026-12-26T18:07:15.041638-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-26T19:07:11.404777-04:00"
+   "viral_chk": "2026-12-26T19:37:13.816393-04:00"
   }
  ],
  "respondidos": [
-  "18092783384677134",
   "17954427204269184",
   "18110703296173778",
   "17916179559268707",
@@ -4234,7 +4233,8 @@
   "18107263520560906",
   "18128017649069957",
   "18113427116196065",
-  "17959168431317435"
+  "17959168431317435",
+  "18081891986474660"
  ],
  "hashes": [
   "f16b2a73cbbbf74d4e1e616b4a8c2a20",
@@ -4853,15 +4853,11 @@
  "por_pessoa": {
   "_data": "2026-12-26",
   "69e076738e": 1,
-  "9587d4288b": 2
+  "9587d4288b": 2,
+  "2d6a32e716": 1
  },
  "reservas_checadas": "2026-12-26",
  "ultimas_respostas": [
-  {
-   "t": "4h na estrada? quase um filme, mas a paisagem vale kkk",
-   "p": "neutra",
-   "r": 2
-  },
   {
    "t": "filtro de som passou longe por lá kkkk",
    "p": "concorda",
@@ -5004,6 +5000,11 @@
   },
   {
    "t": "churras em casa não tem erro, conforto total",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "fim de semana clássico garantido então ⚽️",
    "p": "concorda",
    "r": 0
   }
@@ -7005,7 +7006,8 @@
    "essa deveria vir"
   ],
   "18033615035697305": [
-   "churras em casa"
+   "churras em casa",
+   "fim de semana"
   ]
  },
  "shopee_checada": "2026-12-26|1",
