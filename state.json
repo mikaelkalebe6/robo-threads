@@ -20,9 +20,9 @@
    "09:32"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "17879907837596919": 1
+   "17879907837596919": 2
   }
  },
  "posts": [
@@ -1209,7 +1209,7 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:07:12.126137-04:00",
+   "viral_chk": "2026-12-27T10:37:12.181184-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1227,7 +1227,7 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
    "quando": "2026-12-26T18:07:15.041638-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:07:12.126137-04:00",
+   "viral_chk": "2026-12-27T10:37:12.181184-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1245,11 +1245,10 @@
    "texto": "DÚVIDA SINCERA: quem mais tem 47 abas abertas no celular e não fecha nenhuma por medo de perder alguma coisa importante?",
    "quando": "2026-12-27T08:07:25.805545-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:07:12.126137-04:00"
+   "viral_chk": "2026-12-27T10:37:12.181184-04:00"
   }
  ],
  "respondidos": [
-  "18110703296173778",
   "17916179559268707",
   "18184866478418530",
   "18113929985519672",
@@ -4248,7 +4247,8 @@
   "18113427116196065",
   "17959168431317435",
   "18081891986474660",
-  "18124035191131939"
+  "18124035191131939",
+  "17919008127283302"
  ],
  "hashes": [
   "b77c5905716c5a02190503c19b4bc768",
@@ -4866,15 +4866,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-27",
-  "e8d929b9fc": 1
+  "e8d929b9fc": 1,
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-27",
  "ultimas_respostas": [
-  {
-   "t": "Poxa, que pena não ter curtido Balneário! De ônibus costuma ser mais em conta, mas às vezes o avião sai barato se reservar antes 😅",
-   "p": "neutra",
-   "r": 0
-  },
   {
    "t": "estratégia de marketing bem duvidosa por sinal",
    "p": "concorda",
@@ -5019,6 +5015,11 @@
    "t": "criar grupo só com vc mesma é nível avançado de sobrevivência digital kkkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "a lei de Murphy digital nunca falha 😭",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -7024,7 +7025,8 @@
    "fim de semana"
   ],
   "17879907837596919": [
-   "criar grupo so"
+   "criar grupo so",
+   "a lei de"
   ]
  },
  "shopee_checada": "2026-12-27|1",
