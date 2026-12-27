@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "08:02",
-   "09:32"
+   "09:32",
+   "10:59"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -26,23 +27,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18417874663093945",
-   "insp": "5215f6a807",
-   "link": "",
-   "texto": "Às 9 da manhã meu cérebro opera em modo economia de energia, mas meia-noite eu quero resolver toda a minha vida e trabalhar. Você rende mais de dia ou de madrugada?",
-   "quando": "2026-12-12T18:37:08.603473-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 18,
-    "likes": 0,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   }
-  },
   {
    "id": "18657919186036663",
    "insp": "048fecc76e",
@@ -1209,7 +1193,7 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:37:12.181184-04:00",
+   "viral_chk": "2026-12-27T11:07:12.336570-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1227,7 +1211,7 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
    "quando": "2026-12-26T18:07:15.041638-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:37:12.181184-04:00",
+   "viral_chk": "2026-12-27T11:07:12.336570-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1245,7 +1229,16 @@
    "texto": "DÚVIDA SINCERA: quem mais tem 47 abas abertas no celular e não fecha nenhuma por medo de perder alguma coisa importante?",
    "quando": "2026-12-27T08:07:25.805545-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T10:37:12.181184-04:00"
+   "viral_chk": "2026-12-27T11:07:12.336570-04:00"
+  },
+  {
+   "id": "18205382287383417",
+   "insp": "ff36dce57b",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi o primeiro sinal de que vocês estavam ficando velhos?",
+   "quando": "2026-12-27T11:07:12.336570-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-27T11:07:12.336570-04:00"
   }
  ],
  "respondidos": [
@@ -4251,7 +4244,6 @@
   "17919008127283302"
  ],
  "hashes": [
-  "b77c5905716c5a02190503c19b4bc768",
   "dea9d1a21c9295aa9672934464094b0f",
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
   "3477a33f3ab04d5f3b88ccadb12ca651",
@@ -4450,7 +4442,8 @@
   "dca4ad262d5df1d3e1f7846d8520b545",
   "880fc06a63ae9a69eef9d01bc558464c",
   "a95b885b13fd4093d71c9fedb8bcfa9f",
-  "8fcdbc63c003fa6fec3d3a4ec2b92205"
+  "8fcdbc63c003fa6fec3d3a4ec2b92205",
+  "ab6f292e6bd19aa19625018f83aa0e3b"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4469,7 +4462,6 @@
   "3f6e169db2": 1791556688.1126475,
   "f8cf963815": 1791644893.9161525,
   "eb9c03e299": 1791670089.8466873,
-  "ff36dce57b": 1791812301.1103742,
   "c256239fef": 1791853676.4890728,
   "1ad1290613": 1791914896.075832,
   "c192019942": 1791943733.6456878,
@@ -4861,7 +4853,8 @@
   "076d4def4f": 1798290485.8063543,
   "3125348bad": 1798310302.4675071,
   "0de75da121": 1798322901.8124368,
-  "d12059d204": 1798373266.6236858
+  "d12059d204": 1798373266.6236858,
+  "ff36dce57b": 1798384056.1222105
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7468,7 +7461,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "relacionamento",
- "tendencia_data": "2026-12-25",
+ "tendencia_data": "2026-12-27",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
