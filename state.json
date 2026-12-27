@@ -15,29 +15,14 @@
    "12:18",
    "21:17"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:02"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "17968328487251522",
-   "insp": "5a57ea2b34",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual hábito vocês largaram e a vida melhorou na hora?",
-   "quando": "2026-12-12T17:37:10.631556-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 37,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 1,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   }
-  },
   {
    "id": "18417874663093945",
    "insp": "5215f6a807",
@@ -1203,7 +1188,7 @@
    "texto": "DÚVIDA SINCERA: Faltam menos de três meses pro fim do ano e qual meta de 2026 vocês já abandonaram?",
    "quando": "2026-12-26T09:07:15.565606-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T07:37:11.764250-04:00",
+   "viral_chk": "2026-12-27T08:07:25.805545-04:00",
    "metricas": {
     "views": 21,
     "likes": 0,
@@ -1221,7 +1206,7 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T07:37:11.764250-04:00",
+   "viral_chk": "2026-12-27T08:07:25.805545-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1239,7 +1224,7 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
    "quando": "2026-12-26T18:07:15.041638-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T07:37:11.764250-04:00",
+   "viral_chk": "2026-12-27T08:07:25.805545-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1249,6 +1234,15 @@
     "shares": 0,
     "em": "2026-12-27"
    }
+  },
+  {
+   "id": "17879907837596919",
+   "insp": "d12059d204",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: quem mais tem 47 abas abertas no celular e não fecha nenhuma por medo de perder alguma coisa importante?",
+   "quando": "2026-12-27T08:07:25.805545-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-27T08:07:25.805545-04:00"
   }
  ],
  "respondidos": [
@@ -4254,7 +4248,6 @@
   "18081891986474660"
  ],
  "hashes": [
-  "f16b2a73cbbbf74d4e1e616b4a8c2a20",
   "b77c5905716c5a02190503c19b4bc768",
   "dea9d1a21c9295aa9672934464094b0f",
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
@@ -4453,10 +4446,10 @@
   "cc2e8f53bd81c9baa81cbcd093836683",
   "dca4ad262d5df1d3e1f7846d8520b545",
   "880fc06a63ae9a69eef9d01bc558464c",
-  "a95b885b13fd4093d71c9fedb8bcfa9f"
+  "a95b885b13fd4093d71c9fedb8bcfa9f",
+  "8fcdbc63c003fa6fec3d3a4ec2b92205"
  ],
  "uso": {
-  "d12059d204": 1790636883.6793935,
   "4c34f415ce": 1790690916.9672582,
   "018fcf3621": 1790782693.9690814,
   "559f0792a7": 1790820449.309396,
@@ -4864,7 +4857,8 @@
   "e1ce0fd268": 1798243654.3091106,
   "076d4def4f": 1798290485.8063543,
   "3125348bad": 1798310302.4675071,
-  "0de75da121": 1798322901.8124368
+  "0de75da121": 1798322901.8124368,
+  "d12059d204": 1798373266.6236858
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
