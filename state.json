@@ -21,9 +21,10 @@
    "10:59"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
-   "17879907837596919": 2
+   "17879907837596919": 2,
+   "18205382287383417": 1
   }
  },
  "posts": [
@@ -1193,7 +1194,7 @@
    "texto": "DÚVIDA SINCERA: qual habilidade prática você gostaria de ter aprendido muito mais cedo na vida, daquelas que a escola não ensina?",
    "quando": "2026-12-26T14:37:25.518390-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T11:07:12.336570-04:00",
+   "viral_chk": "2026-12-27T11:37:13.894256-04:00",
    "metricas": {
     "views": 22,
     "likes": 0,
@@ -1211,7 +1212,7 @@
    "texto": "DÚVIDA SINCERA: futebol de domingo com os amigos ou churrasco em casa? só vale um.",
    "quando": "2026-12-26T18:07:15.041638-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T11:07:12.336570-04:00",
+   "viral_chk": "2026-12-27T11:37:13.894256-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1229,7 +1230,7 @@
    "texto": "DÚVIDA SINCERA: quem mais tem 47 abas abertas no celular e não fecha nenhuma por medo de perder alguma coisa importante?",
    "quando": "2026-12-27T08:07:25.805545-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T11:07:12.336570-04:00"
+   "viral_chk": "2026-12-27T11:37:13.894256-04:00"
   },
   {
    "id": "18205382287383417",
@@ -1238,11 +1239,10 @@
    "texto": "DÚVIDA SINCERA: qual foi o primeiro sinal de que vocês estavam ficando velhos?",
    "quando": "2026-12-27T11:07:12.336570-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T11:07:12.336570-04:00"
+   "viral_chk": "2026-12-27T11:37:13.894256-04:00"
   }
  ],
  "respondidos": [
-  "17916179559268707",
   "18184866478418530",
   "18113929985519672",
   "18060755903797562",
@@ -4241,7 +4241,8 @@
   "17959168431317435",
   "18081891986474660",
   "18124035191131939",
-  "17919008127283302"
+  "17919008127283302",
+  "18475967338142733"
  ],
  "hashes": [
   "dea9d1a21c9295aa9672934464094b0f",
@@ -4860,15 +4861,11 @@
  "por_pessoa": {
   "_data": "2026-12-27",
   "e8d929b9fc": 1,
-  "5a4f6559c6": 1
+  "5a4f6559c6": 1,
+  "69e076738e": 1
  },
  "reservas_checadas": "2026-12-27",
  "ultimas_respostas": [
-  {
-   "t": "estratégia de marketing bem duvidosa por sinal",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "3 dias? já sinto o cansaço só de imaginar kkk",
    "p": "concorda",
@@ -5013,6 +5010,11 @@
    "t": "a lei de Murphy digital nunca falha 😭",
    "p": "concorda",
    "r": 0
+  },
+  {
+   "t": "já larga na frente na economia de tempo kkkkk",
+   "p": "concorda",
+   "r": 2
   }
  ],
  "minhas_respostas": {
@@ -6795,11 +6797,6 @@
   }
  ],
  "aberturas_post": {
-  "18226492999349558": [
-   "unico jeito possivel",
-   "parece que o",
-   "verdade agenda salva"
-  ],
   "18119009828126704": [
    "base de tudo",
    "economia de tempo",
@@ -7020,6 +7017,9 @@
   "17879907837596919": [
    "criar grupo so",
    "a lei de"
+  ],
+  "18205382287383417": [
+   "ja larga na"
   ]
  },
  "shopee_checada": "2026-12-27|1",
