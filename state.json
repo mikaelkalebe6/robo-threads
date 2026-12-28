@@ -17,30 +17,14 @@
   ],
   "feitos": [
    "09:14",
-   "10:51"
+   "10:51",
+   "14:06"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "17969989917250682",
-   "insp": "30e1771c4d",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: se alguém te chamasse agora pra tomar um café e desabafar sobre trabalho, boletos e a vida, você aceitaria ou tá na fase de só querer se isolar?",
-   "quando": "2026-12-12T22:07:10.774150-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 129,
-    "likes": 2,
-    "replies": 9,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   }
-  },
   {
    "id": "18124477363988086",
    "insp": "574b51f445",
@@ -1228,7 +1212,7 @@
    "texto": "DUVIDA SINCERA: qual gasto com criança ninguém te avisou que ia ter?",
    "quando": "2026-12-27T20:07:12.989623-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-28T13:37:26.883913-04:00",
+   "viral_chk": "2026-12-28T14:07:12.932033-04:00",
    "metricas": {
     "views": 8,
     "likes": 0,
@@ -1246,7 +1230,16 @@
    "texto": "PESSOAS QUE TRABALHAM COM ATENDIMENTO: depois do Natal, qual foi a troca de presente ou o cliente mais sem noção que apareceu?",
    "quando": "2026-12-28T09:37:13.261763-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T13:37:26.883913-04:00"
+   "viral_chk": "2026-12-28T14:07:12.932033-04:00"
+  },
+  {
+   "id": "18399160858234281",
+   "insp": "b19c32d8ed",
+   "link": "",
+   "texto": "Confesso: passou o Natal e eu tô contando quem não mandou nem um feliz Natal. Vocês também contam quem lembrou ou fingem que não ligam?",
+   "quando": "2026-12-28T14:07:12.932033-04:00",
+   "ia": "literal",
+   "viral_chk": "2026-12-28T14:07:12.932033-04:00"
   }
  ],
  "respondidos": [
@@ -4252,7 +4245,6 @@
   "18293822173293236"
  ],
  "hashes": [
-  "3477a33f3ab04d5f3b88ccadb12ca651",
   "ad089710b046edab57a14eb5bc0eab77",
   "d9b16024a04353824d12b41e7ccbf808",
   "09c158fcc4be6cdedcbe4e6b239866b3",
@@ -4451,7 +4443,8 @@
   "8fcdbc63c003fa6fec3d3a4ec2b92205",
   "ab6f292e6bd19aa19625018f83aa0e3b",
   "db9953408a5d91e6e8d8498245cd2cc0",
-  "978138e53f5fcc544481cc54df950dfa"
+  "978138e53f5fcc544481cc54df950dfa",
+  "96bfa33783ab59a5752d278686fcb9c6"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4863,7 +4856,8 @@
   "d12059d204": 1798373266.6236858,
   "ff36dce57b": 1798384056.1222105,
   "20b4497ce2": 1798416454.4657528,
-  "5dc593ffa1": 1798465045.5978832
+  "5dc593ffa1": 1798465045.5978832,
+  "b19c32d8ed": 1798481243.3479767
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
