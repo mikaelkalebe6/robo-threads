@@ -19,33 +19,17 @@
    "08:02",
    "09:32",
    "10:59",
-   "12:18"
+   "12:18",
+   "19:44"
   ],
   "produtos_feitos": 0,
-  "respostas": 3,
+  "respostas": 4,
   "por_post": {
    "17879907837596919": 2,
-   "18205382287383417": 1
+   "18205382287383417": 2
   }
  },
  "posts": [
-  {
-   "id": "18657919186036663",
-   "insp": "048fecc76e",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual comida você odiava com todas as forças quando era criança e hoje paga caro no mercado só pra ter em casa?",
-   "quando": "2026-12-12T19:37:08.710191-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 80,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-19"
-   }
-  },
   {
    "id": "17914626600656342",
    "insp": "e287619658",
@@ -1231,7 +1215,7 @@
    "texto": "DÚVIDA SINCERA: quem mais tem 47 abas abertas no celular e não fecha nenhuma por medo de perder alguma coisa importante?",
    "quando": "2026-12-27T08:07:25.805545-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T19:37:12.733447-04:00"
+   "viral_chk": "2026-12-27T20:07:12.989623-04:00"
   },
   {
    "id": "18205382287383417",
@@ -1240,11 +1224,19 @@
    "texto": "DÚVIDA SINCERA: qual foi o primeiro sinal de que vocês estavam ficando velhos?",
    "quando": "2026-12-27T11:07:12.336570-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-27T19:37:12.733447-04:00"
+   "viral_chk": "2026-12-27T20:07:12.989623-04:00"
+  },
+  {
+   "id": "18004628156822860",
+   "insp": "20b4497ce2",
+   "link": "",
+   "texto": "DUVIDA SINCERA: qual gasto com criança ninguém te avisou que ia ter?",
+   "quando": "2026-12-27T20:07:12.989623-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-27T20:07:12.989623-04:00"
   }
  ],
  "respondidos": [
-  "18184866478418530",
   "18113929985519672",
   "18060755903797562",
   "18161733745450882",
@@ -4243,10 +4235,10 @@
   "18081891986474660",
   "18124035191131939",
   "17919008127283302",
-  "18475967338142733"
+  "18475967338142733",
+  "18293822173293236"
  ],
  "hashes": [
-  "dea9d1a21c9295aa9672934464094b0f",
   "9b412c9942d9b2b0bfb9f9192ec4d44d",
   "3477a33f3ab04d5f3b88ccadb12ca651",
   "ad089710b046edab57a14eb5bc0eab77",
@@ -4445,7 +4437,8 @@
   "880fc06a63ae9a69eef9d01bc558464c",
   "a95b885b13fd4093d71c9fedb8bcfa9f",
   "8fcdbc63c003fa6fec3d3a4ec2b92205",
-  "ab6f292e6bd19aa19625018f83aa0e3b"
+  "ab6f292e6bd19aa19625018f83aa0e3b",
+  "db9953408a5d91e6e8d8498245cd2cc0"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4555,7 +4548,6 @@
   "f505b6ba89": 1794494262.6792433,
   "5dc520f8de": 1794499654.676071,
   "9c5110941a": 1794503271.9047754,
-  "20b4497ce2": 1794505074.5405226,
   "e38b1c2eb7": 1794508701.7960765,
   "c422eac36b": 1794512293.0169692,
   "68d405bd4e": 1794528492.656194,
@@ -4856,22 +4848,18 @@
   "3125348bad": 1798310302.4675071,
   "0de75da121": 1798322901.8124368,
   "d12059d204": 1798373266.6236858,
-  "ff36dce57b": 1798384056.1222105
+  "ff36dce57b": 1798384056.1222105,
+  "20b4497ce2": 1798416454.4657528
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-27",
   "e8d929b9fc": 1,
-  "5a4f6559c6": 1,
+  "5a4f6559c6": 2,
   "69e076738e": 1
  },
  "reservas_checadas": "2026-12-27",
  "ultimas_respostas": [
-  {
-   "t": "3 dias? já sinto o cansaço só de imaginar kkk",
-   "p": "concorda",
-   "r": 1
-  },
   {
    "t": "esse é o verdadeiro sinal de que deu bom",
    "p": "concorda",
@@ -5014,6 +5002,11 @@
   },
   {
    "t": "já larga na frente na economia de tempo kkkkk",
+   "p": "concorda",
+   "r": 2
+  },
+  {
+   "t": "evolução perfeita em três etapas kkkkk",
    "p": "concorda",
    "r": 2
   }
@@ -7020,7 +7013,8 @@
    "a lei de"
   ],
   "18205382287383417": [
-   "ja larga na"
+   "ja larga na",
+   "evolucao perfeita em"
   ]
  },
  "shopee_checada": "2026-12-27|1",
