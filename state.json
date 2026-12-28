@@ -23,8 +23,10 @@
    "17:18"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "18399160858234281": 1
+  }
  },
  "posts": [
   {
@@ -1197,7 +1199,7 @@
    "texto": "DUVIDA SINCERA: qual gasto com criança ninguém te avisou que ia ter?",
    "quando": "2026-12-27T20:07:12.989623-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-28T18:37:18.311218-04:00",
+   "viral_chk": "2026-12-28T19:07:12.032914-04:00",
    "metricas": {
     "views": 8,
     "likes": 0,
@@ -1215,7 +1217,7 @@
    "texto": "PESSOAS QUE TRABALHAM COM ATENDIMENTO: depois do Natal, qual foi a troca de presente ou o cliente mais sem noção que apareceu?",
    "quando": "2026-12-28T09:37:13.261763-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T18:37:18.311218-04:00"
+   "viral_chk": "2026-12-28T19:07:12.032914-04:00"
   },
   {
    "id": "18399160858234281",
@@ -1224,7 +1226,7 @@
    "texto": "Confesso: passou o Natal e eu tô contando quem não mandou nem um feliz Natal. Vocês também contam quem lembrou ou fingem que não ligam?",
    "quando": "2026-12-28T14:07:12.932033-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T18:37:18.311218-04:00"
+   "viral_chk": "2026-12-28T19:07:12.032914-04:00"
   },
   {
    "id": "17975789862208438",
@@ -1233,11 +1235,10 @@
    "texto": "DÚVIDA SINCERA: promessa de ano novo vocês fazem de verdade ou só falam na hora do brinde e esquecem no dia 2?",
    "quando": "2026-12-28T17:37:13.025427-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T18:37:18.311218-04:00"
+   "viral_chk": "2026-12-28T19:07:12.032914-04:00"
   }
  ],
  "respondidos": [
-  "18113929985519672",
   "18060755903797562",
   "18161733745450882",
   "17910811920309501",
@@ -4236,7 +4237,8 @@
   "18124035191131939",
   "17919008127283302",
   "18475967338142733",
-  "18293822173293236"
+  "18293822173293236",
+  "18143201716629818"
  ],
  "hashes": [
   "d9b16024a04353824d12b41e7ccbf808",
@@ -4856,15 +4858,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-28"
+  "_data": "2026-12-28",
+  "5a4f6559c6": 1
  },
  "reservas_checadas": "2026-12-28",
  "ultimas_respostas": [
-  {
-   "t": "esse é o verdadeiro sinal de que deu bom",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "quem arrisca assim ganha na loteria da vida kkk",
    "p": "concorda",
@@ -5009,6 +5007,11 @@
    "t": "evolução perfeita em três etapas kkkkk",
    "p": "concorda",
    "r": 2
+  },
+  {
+   "t": "as empresas são as únicas que realmente se importam com a gente nessa data",
+   "p": "concorda",
+   "r": 0
   }
  ],
  "minhas_respostas": {
@@ -6796,79 +6799,6 @@
   }
  ],
  "aberturas_post": {
-  "18119009828126704": [
-   "base de tudo",
-   "economia de tempo",
-   "costume antigo que",
-   "teoria cientifica que",
-   "rito secreto que",
-   "com esse nivel",
-   "justo cada um",
-   "entendo dividir cuia",
-   "verdade ja esta",
-   "ai ja entra",
-   "respeitada a regra",
-   "pensando por esse",
-   "os tres beijinhos",
-   "agregar e a",
-   "fe ciega e",
-   "filtro de amizade",
-   "essa rodinha ai",
-   "questao de respeito",
-   "agua pelando e",
-   "imunidade alta ou",
-   "verdade la o",
-   "com o tempo",
-   "imaginar o resto",
-   "para quem e",
-   "costume forte que",
-   "quimica e tradicao",
-   "ate quem e",
-   "pesquisa de campo",
-   "tradicao que nao",
-   "linda demais essa",
-   "sem pressao familia",
-   "imunidade testada ao",
-   "perigo real e",
-   "cada um tem",
-   "filtro seguro que",
-   "em festa o",
-   "esse convite pra",
-   "entendo tambem fico",
-   "e a gente",
-   "essa comparacao do",
-   "sim mas chimarrao",
-   "entendi cada um",
-   "saude em primeiro",
-   "jeito raiz de",
-   "justo demais respeito",
-   "privacidade e limite",
-   "aqui a gente",
-   "a estrela da",
-   "entendo a preocupacao",
-   "respeito tem gente",
-   "e sul mesmo",
-   "essa estrategia de",
-   "exclusividade total a",
-   "caipirinha rodando em",
-   "verdade o mate",
-   "ah essa comparacao",
-   "verdade tradicao que",
-   "e isso a",
-   "pelo menos a",
-   "aqui o mate",
-   "cada um com",
-   "entao ja ta",
-   "so quem tem",
-   "concordo agua quente",
-   "filtro de exclusividade",
-   "comparando por esse",
-   "bomba de ouro",
-   "tradicao forte e",
-   "filtro seletivo ativado",
-   "medo justo a",
-   "bacterias com afeto"
-  ],
   "18020068532756283": [
    "essa doeu na",
    "precisa de uma",
@@ -7020,6 +6950,9 @@
   "18205382287383417": [
    "ja larga na",
    "evolucao perfeita em"
+  ],
+  "18399160858234281": [
+   "as empresas sao"
   ]
  },
  "shopee_checada": "2026-12-28|1",
