@@ -19,30 +19,14 @@
    "09:14",
    "10:51",
    "14:06",
-   "14:50"
+   "14:50",
+   "17:18"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18124477363988086",
-   "insp": "574b51f445",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: passei em matemática por pura caridade do professor e hoje só uso número pra calcular juros de cartão. O que da escola você realmente usa no dia a dia?",
-   "quando": "2026-12-13T09:37:08.596531-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 99,
-    "likes": 2,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   }
-  },
   {
    "id": "18001678395056641",
    "insp": "prod_23998110265",
@@ -1213,7 +1197,7 @@
    "texto": "DUVIDA SINCERA: qual gasto com criança ninguém te avisou que ia ter?",
    "quando": "2026-12-27T20:07:12.989623-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-28T17:07:27.635628-04:00",
+   "viral_chk": "2026-12-28T17:37:13.025427-04:00",
    "metricas": {
     "views": 8,
     "likes": 0,
@@ -1231,7 +1215,7 @@
    "texto": "PESSOAS QUE TRABALHAM COM ATENDIMENTO: depois do Natal, qual foi a troca de presente ou o cliente mais sem noção que apareceu?",
    "quando": "2026-12-28T09:37:13.261763-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T17:07:27.635628-04:00"
+   "viral_chk": "2026-12-28T17:37:13.025427-04:00"
   },
   {
    "id": "18399160858234281",
@@ -1240,7 +1224,16 @@
    "texto": "Confesso: passou o Natal e eu tô contando quem não mandou nem um feliz Natal. Vocês também contam quem lembrou ou fingem que não ligam?",
    "quando": "2026-12-28T14:07:12.932033-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-28T17:07:27.635628-04:00"
+   "viral_chk": "2026-12-28T17:37:13.025427-04:00"
+  },
+  {
+   "id": "17975789862208438",
+   "insp": "5bcb632572",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: promessa de ano novo vocês fazem de verdade ou só falam na hora do brinde e esquecem no dia 2?",
+   "quando": "2026-12-28T17:37:13.025427-04:00",
+   "ia": "literal",
+   "viral_chk": "2026-12-28T17:37:13.025427-04:00"
   }
  ],
  "respondidos": [
@@ -4246,7 +4239,6 @@
   "18293822173293236"
  ],
  "hashes": [
-  "ad089710b046edab57a14eb5bc0eab77",
   "d9b16024a04353824d12b41e7ccbf808",
   "09c158fcc4be6cdedcbe4e6b239866b3",
   "3d4d6fec32e708cb716f2255ae086d12",
@@ -4445,7 +4437,8 @@
   "ab6f292e6bd19aa19625018f83aa0e3b",
   "db9953408a5d91e6e8d8498245cd2cc0",
   "978138e53f5fcc544481cc54df950dfa",
-  "96bfa33783ab59a5752d278686fcb9c6"
+  "96bfa33783ab59a5752d278686fcb9c6",
+  "fda7d8568f305c1d4aeeac232820c8a3"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4858,7 +4851,8 @@
   "ff36dce57b": 1798384056.1222105,
   "20b4497ce2": 1798416454.4657528,
   "5dc593ffa1": 1798465045.5978832,
-  "b19c32d8ed": 1798481243.3479767
+  "b19c32d8ed": 1798481243.3479767,
+  "5bcb632572": 1798493849.2369084
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
