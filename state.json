@@ -19,7 +19,8 @@
    "08:52",
    "11:00",
    "12:05",
-   "17:07"
+   "17:07",
+   "18:34"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -29,24 +30,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18118473989157880",
-   "insp": "4fcfb095d4",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: vocês já fingiram que não viram um conhecido na rua pra não ter que conversar?",
-   "quando": "2026-12-13T13:07:10.825543-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "metricas": {
-    "views": 139,
-    "likes": 5,
-    "replies": 10,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   },
-   "viral_chk": "2026-12-14T12:37:09.758020-04:00"
-  },
   {
    "id": "17935876530163214",
    "insp": "828a5aba09",
@@ -1221,7 +1204,7 @@
    "texto": "Confesso: todo ano eu falo que no réveillon vou dormir cedo e acordo no dia 1 arrependida de não ter ido. Vocês são time festa ou time pijama?",
    "quando": "2026-12-29T09:07:12.419651-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-29T18:07:11.601516-04:00"
+   "viral_chk": "2026-12-29T18:37:12.770762-04:00"
   },
   {
    "id": "18065380583581513",
@@ -1230,7 +1213,16 @@
    "texto": "Pessoal que não trabalha no comércio, um recado: quem tá atendendo vocês entre o Natal e o Ano Novo tá cansado, sem folga e dormindo mal. Sejam educados, não custa nada. Quem aí tá nessa escala?",
    "quando": "2026-12-29T12:07:23.158954-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-29T18:07:11.601516-04:00"
+   "viral_chk": "2026-12-29T18:37:12.770762-04:00"
+  },
+  {
+   "id": "17911147428350554",
+   "insp": "e6f48eb7ec",
+   "link": "",
+   "texto": "Quem vai trabalhar dia 31, vocês ganham folga depois ou só um obrigado e tchau?",
+   "quando": "2026-12-29T18:37:12.770762-04:00",
+   "ia": "literal",
+   "viral_chk": "2026-12-29T18:37:12.770762-04:00"
   }
  ],
  "respondidos": [
@@ -4236,7 +4228,6 @@
   "18134933797877579"
  ],
  "hashes": [
-  "3d4d6fec32e708cb716f2255ae086d12",
   "94aa8b87f0edd87603b554659c58f53f",
   "acba927986319277db67b8827af1a2f8",
   "37821643f45c8cf5ad2adf2083754f36",
@@ -4435,7 +4426,8 @@
   "96bfa33783ab59a5752d278686fcb9c6",
   "fda7d8568f305c1d4aeeac232820c8a3",
   "489ba5d5517aa4d7943e90156e81f4cc",
-  "60e6e2985cba054407c7024501e5fff9"
+  "60e6e2985cba054407c7024501e5fff9",
+  "ec6b8a96853a3ee09944cd60050be3fd"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4851,7 +4843,8 @@
   "b19c32d8ed": 1798481243.3479767,
   "5bcb632572": 1798493849.2369084,
   "eea2443b68": 1798549650.5403645,
-  "9fe4fd5f0f": 1798560455.6541555
+  "9fe4fd5f0f": 1798560455.6541555,
+  "e6f48eb7ec": 1798583854.34957
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
