@@ -15,7 +15,9 @@
    "17:07",
    "19:30"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:52"
+  ],
   "produtos_feitos": 0,
   "respostas": 2,
   "por_post": {
@@ -24,38 +26,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18001678395056641",
-   "insp": "prod_23998110265",
-   "link": "",
-   "texto": "#publi\nDÚVIDA SINCERA: quem aí também quase tem um mini infarto quando vai mudar de faixa e brota uma moto do nada no ponto cego?",
-   "quando": "2026-12-13T10:37:08.045080-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "estrategia": "produto_foto",
-   "formato": "postfoto",
-   "formato_link": "resp",
-   "produto": "23998110265",
-   "link_pendente": false,
-   "prod_dados": {
-    "itemId": "23998110265",
-    "nome": "1 Par de Espelho Retrovisor Carro Moto Convexo Fixo ou Móvel Auxiliar Externo Para Pontos Cegos 5cm Universal",
-    "offerLink": "https://s.shopee.com.br/AKcqAasNFc",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra3x-m4urcba52h5a70",
-    "campanha": ""
-   },
-   "link_coment": "https://s.shopee.com.br/AKcqAasNFc",
-   "link_em": "2026-12-13T16:37:08.421921-04:00",
-   "link_views": 0,
-   "metricas": {
-    "views": 51,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   }
-  },
   {
    "id": "17953182351365562",
    "insp": "da8ab25023",
@@ -1212,7 +1182,7 @@
    "texto": "PESSOAS QUE TRABALHAM COM ATENDIMENTO: depois do Natal, qual foi a troca de presente ou o cliente mais sem noção que apareceu?",
    "quando": "2026-12-28T09:37:13.261763-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-29T08:37:15.108543-04:00",
+   "viral_chk": "2026-12-29T09:07:12.419651-04:00",
    "metricas": {
     "views": 9,
     "likes": 0,
@@ -1230,7 +1200,7 @@
    "texto": "Confesso: passou o Natal e eu tô contando quem não mandou nem um feliz Natal. Vocês também contam quem lembrou ou fingem que não ligam?",
    "quando": "2026-12-28T14:07:12.932033-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-29T08:37:15.108543-04:00",
+   "viral_chk": "2026-12-29T09:07:12.419651-04:00",
    "metricas": {
     "views": 21,
     "likes": 0,
@@ -1248,7 +1218,7 @@
    "texto": "DÚVIDA SINCERA: promessa de ano novo vocês fazem de verdade ou só falam na hora do brinde e esquecem no dia 2?",
    "quando": "2026-12-28T17:37:13.025427-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-29T08:37:15.108543-04:00",
+   "viral_chk": "2026-12-29T09:07:12.419651-04:00",
    "metricas": {
     "views": 19,
     "likes": 0,
@@ -1258,6 +1228,15 @@
     "shares": 0,
     "em": "2026-12-29"
    }
+  },
+  {
+   "id": "18140086648874813",
+   "insp": "eea2443b68",
+   "link": "",
+   "texto": "Confesso: todo ano eu falo que no réveillon vou dormir cedo e acordo no dia 1 arrependida de não ter ido. Vocês são time festa ou time pijama?",
+   "quando": "2026-12-29T09:07:12.419651-04:00",
+   "ia": "literal",
+   "viral_chk": "2026-12-29T09:07:12.419651-04:00"
   }
  ],
  "respondidos": [
@@ -4263,7 +4242,6 @@
   "18134933797877579"
  ],
  "hashes": [
-  "d9b16024a04353824d12b41e7ccbf808",
   "09c158fcc4be6cdedcbe4e6b239866b3",
   "3d4d6fec32e708cb716f2255ae086d12",
   "94aa8b87f0edd87603b554659c58f53f",
@@ -4462,7 +4440,8 @@
   "db9953408a5d91e6e8d8498245cd2cc0",
   "978138e53f5fcc544481cc54df950dfa",
   "96bfa33783ab59a5752d278686fcb9c6",
-  "fda7d8568f305c1d4aeeac232820c8a3"
+  "fda7d8568f305c1d4aeeac232820c8a3",
+  "489ba5d5517aa4d7943e90156e81f4cc"
  ],
  "uso": {
   "4c34f415ce": 1790690916.9672582,
@@ -4876,7 +4855,8 @@
   "20b4497ce2": 1798416454.4657528,
   "5dc593ffa1": 1798465045.5978832,
   "b19c32d8ed": 1798481243.3479767,
-  "5bcb632572": 1798493849.2369084
+  "5bcb632572": 1798493849.2369084,
+  "eea2443b68": 1798549650.5403645
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
