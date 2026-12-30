@@ -17,7 +17,8 @@
   ],
   "feitos": [
    "08:51",
-   "12:02"
+   "12:02",
+   "14:25"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -26,26 +27,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17957118084342609",
-   "insp": "fio_afiliado_23193620740",
-   "link": "",
-   "texto": "Eu abri a porta do carro depois de horas no sol e o bafo quente me acertou na cara, e o volante tava tao quente que eu nao consegui segurar.",
-   "quando": "2026-12-13T16:37:08.421921-04:00",
-   "ia": "fio_afiliado",
-   "estrategia": "fio",
-   "formato": "fio_complexo",
-   "produto": "23193620740",
-   "metricas": {
-    "views": 23,
-    "likes": 0,
-    "replies": 9,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   }
-  },
   {
    "id": "18121793719811368",
    "insp": "0c1b7902c1",
@@ -1218,7 +1199,7 @@
    "texto": "Quem vai trabalhar dia 31, vocês ganham folga depois ou só um obrigado e tchau?",
    "quando": "2026-12-29T18:37:12.770762-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-30T14:07:21.593082-04:00",
+   "viral_chk": "2026-12-30T14:37:11.937127-04:00",
    "metricas": {
     "views": 21,
     "likes": 1,
@@ -1236,7 +1217,16 @@
    "texto": "DÚVIDA SINCERA: pagar mais caro pra não pegar fila vale cada centavo ou é desperdício de dinheiro?",
    "quando": "2026-12-30T09:07:15.824893-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-30T14:07:21.593082-04:00"
+   "viral_chk": "2026-12-30T14:37:11.937127-04:00"
+  },
+  {
+   "id": "18032045381937083",
+   "insp": "e6b297b654",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual cantor ou banda meio vergonhosa você ouve escondido no carro?",
+   "quando": "2026-12-30T14:37:11.937127-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-30T14:37:11.937127-04:00"
   }
  ],
  "respondidos": [
@@ -4242,7 +4232,6 @@
   "18143484007656899"
  ],
  "hashes": [
-  "acba927986319277db67b8827af1a2f8",
   "37821643f45c8cf5ad2adf2083754f36",
   "8ec596fa2c6713855d2efcf0693302c2",
   "c4dafcfafbe48665710fc89764907c56",
@@ -4441,7 +4430,8 @@
   "489ba5d5517aa4d7943e90156e81f4cc",
   "60e6e2985cba054407c7024501e5fff9",
   "ec6b8a96853a3ee09944cd60050be3fd",
-  "d8a52a9533903da74ae7a9dcd2591118"
+  "d8a52a9533903da74ae7a9dcd2591118",
+  "3214f155e401631e74fd0a38552d7ca8"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4587,7 +4577,6 @@
   "039df70d88": 1794865100.0168946,
   "20c7cdebe0": 1794872252.8591666,
   "8bcb7cd8a4": 1794874093.9189005,
-  "e6b297b654": 1794879495.3674445,
   "53abd8941d": 1794883050.7321832,
   "f9bb6059fa": 1794920899.4919643,
   "7733a769d4": 1794938847.3666458,
@@ -4858,7 +4847,8 @@
   "eea2443b68": 1798549650.5403645,
   "9fe4fd5f0f": 1798560455.6541555,
   "e6f48eb7ec": 1798583854.34957,
-  "4c34f415ce": 1798636054.9184127
+  "4c34f415ce": 1798636054.9184127,
+  "e6b297b654": 1798655861.3311365
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
