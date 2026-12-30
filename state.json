@@ -19,9 +19,9 @@
    "08:51"
   ],
   "produtos_feitos": 0,
-  "respostas": 1,
+  "respostas": 2,
   "por_post": {
-   "18086438978733256": 1
+   "18086438978733256": 2
   }
  },
  "posts": [
@@ -1199,7 +1199,7 @@
    "texto": "Pessoal que não trabalha no comércio, um recado: quem tá atendendo vocês entre o Natal e o Ano Novo tá cansado, sem folga e dormindo mal. Sejam educados, não custa nada. Quem aí tá nessa escala?",
    "quando": "2026-12-29T12:07:23.158954-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-30T09:37:11.167254-04:00",
+   "viral_chk": "2026-12-30T10:07:16.403699-04:00",
    "metricas": {
     "views": 20,
     "likes": 1,
@@ -1217,7 +1217,7 @@
    "texto": "Quem vai trabalhar dia 31, vocês ganham folga depois ou só um obrigado e tchau?",
    "quando": "2026-12-29T18:37:12.770762-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-30T09:37:11.167254-04:00",
+   "viral_chk": "2026-12-30T10:07:16.403699-04:00",
    "metricas": {
     "views": 21,
     "likes": 1,
@@ -1235,11 +1235,10 @@
    "texto": "DÚVIDA SINCERA: pagar mais caro pra não pegar fila vale cada centavo ou é desperdício de dinheiro?",
    "quando": "2026-12-30T09:07:15.824893-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-30T09:37:11.167254-04:00"
+   "viral_chk": "2026-12-30T10:07:16.403699-04:00"
   }
  ],
  "respondidos": [
-  "18113241665180624",
   "18103397075208125",
   "18105159677255687",
   "18124694615292505",
@@ -4238,7 +4237,8 @@
   "18143201716629818",
   "17926367154496976",
   "18134933797877579",
-  "18111006803347699"
+  "18111006803347699",
+  "18143484007656899"
  ],
  "hashes": [
   "acba927986319277db67b8827af1a2f8",
@@ -4862,15 +4862,11 @@
  "eu": "lorenafleck_",
  "por_pessoa": {
   "_data": "2026-12-30",
-  "9587d4288b": 1
+  "9587d4288b": 1,
+  "c238d9a142": 1
  },
  "reservas_checadas": "2026-12-30",
  "ultimas_respostas": [
-  {
-   "t": "quatro e meia da manhã nem o sol acordou ainda",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa máquina aí deixou saudade em muita gente",
    "p": "concorda",
@@ -5013,6 +5009,11 @@
   },
   {
    "t": "paz de espírito tem preço sim",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "saúde mental não tem preço mesmo",
    "p": "concorda",
    "r": 0
   }
@@ -6954,7 +6955,8 @@
    "estrategia muito boa"
   ],
   "18086438978733256": [
-   "paz de espirito"
+   "paz de espirito",
+   "saude mental nao"
   ]
  },
  "shopee_checada": "2026-12-30|1",
