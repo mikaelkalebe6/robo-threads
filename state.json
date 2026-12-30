@@ -21,9 +21,10 @@
    "14:25"
   ],
   "produtos_feitos": 0,
-  "respostas": 2,
+  "respostas": 3,
   "por_post": {
-   "18086438978733256": 2
+   "18086438978733256": 2,
+   "18032045381937083": 1
   }
  },
  "posts": [
@@ -1199,7 +1200,7 @@
    "texto": "Quem vai trabalhar dia 31, vocês ganham folga depois ou só um obrigado e tchau?",
    "quando": "2026-12-29T18:37:12.770762-04:00",
    "ia": "literal",
-   "viral_chk": "2026-12-30T14:37:11.937127-04:00",
+   "viral_chk": "2026-12-30T15:07:14.147325-04:00",
    "metricas": {
     "views": 21,
     "likes": 1,
@@ -1217,7 +1218,7 @@
    "texto": "DÚVIDA SINCERA: pagar mais caro pra não pegar fila vale cada centavo ou é desperdício de dinheiro?",
    "quando": "2026-12-30T09:07:15.824893-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-30T14:37:11.937127-04:00"
+   "viral_chk": "2026-12-30T15:07:14.147325-04:00"
   },
   {
    "id": "18032045381937083",
@@ -1226,11 +1227,10 @@
    "texto": "DÚVIDA SINCERA: qual cantor ou banda meio vergonhosa você ouve escondido no carro?",
    "quando": "2026-12-30T14:37:11.937127-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-30T14:37:11.937127-04:00"
+   "viral_chk": "2026-12-30T15:07:14.147325-04:00"
   }
  ],
  "respondidos": [
-  "18103397075208125",
   "18105159677255687",
   "18124694615292505",
   "18198128533386118",
@@ -4229,7 +4229,8 @@
   "17926367154496976",
   "18134933797877579",
   "18111006803347699",
-  "18143484007656899"
+  "18143484007656899",
+  "18137057860922503"
  ],
  "hashes": [
   "37821643f45c8cf5ad2adf2083754f36",
@@ -4854,15 +4855,11 @@
  "por_pessoa": {
   "_data": "2026-12-30",
   "9587d4288b": 1,
-  "c238d9a142": 1
+  "c238d9a142": 1,
+  "cc5b5e5263": 1
  },
  "reservas_checadas": "2026-12-30",
  "ultimas_respostas": [
-  {
-   "t": "essa máquina aí deixou saudade em muita gente",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "para quem tem esse superpoder o desafio do post perde o sentido",
    "p": "concorda",
@@ -5005,6 +5002,11 @@
   },
   {
    "t": "saúde mental não tem preço mesmo",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "agora preciso da prova dos nove ouvindo isso no talo na rua",
    "p": "concorda",
    "r": 0
   }
@@ -6799,24 +6801,6 @@
   }
  ],
  "aberturas_post": {
-  "18149193493513596": [
-   "chique demais vc",
-   "quase uma viagem",
-   "verdade depois que",
-   "cada um tem",
-   "legal ja ta",
-   "ter os dois",
-   "concordo automatico facilita",
-   "verdade automatico deixa",
-   "no transito pesado",
-   "morri depois que",
-   "daqui a pouco",
-   "muito obrigada pelas",
-   "cada um escolhe",
-   "com certeza voltar",
-   "verdade o manual",
-   "normal depois que"
-  ],
   "18140455954639587": [
    "com 22 anos",
    "essa ai toca"
@@ -6948,6 +6932,9 @@
   "18086438978733256": [
    "paz de espirito",
    "saude mental nao"
+  ],
+  "18032045381937083": [
+   "agora preciso da"
   ]
  },
  "shopee_checada": "2026-12-30|1",
