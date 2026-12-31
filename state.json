@@ -17,8 +17,10 @@
   ],
   "feitos": [],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 1,
+  "por_post": {
+   "18110710712002503": 1
+  }
  },
  "posts": [
   {
@@ -1188,7 +1190,7 @@
    "texto": "DÚVIDA SINCERA: pagar mais caro pra não pegar fila vale cada centavo ou é desperdício de dinheiro?",
    "quando": "2026-12-30T09:07:15.824893-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-31T07:37:12.742367-04:00",
+   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
    "metricas": {
     "views": 26,
     "likes": 1,
@@ -1206,7 +1208,7 @@
    "texto": "DÚVIDA SINCERA: qual cantor ou banda meio vergonhosa você ouve escondido no carro?",
    "quando": "2026-12-30T14:37:11.937127-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-31T07:37:12.742367-04:00",
+   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
    "metricas": {
     "views": 36,
     "likes": 1,
@@ -1224,7 +1226,7 @@
    "texto": "DÚVIDA SINCERA: homens 40+, vocês ainda têm paciência de ficar trocando mensagem o dia todo ou depois da rotina de trabalho a meta é só ir direto ao ponto?",
    "quando": "2026-12-30T17:37:13.906918-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-31T07:37:12.742367-04:00",
+   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
    "metricas": {
     "views": 25,
     "likes": 0,
@@ -1237,7 +1239,6 @@
   }
  ],
  "respondidos": [
-  "18105159677255687",
   "18124694615292505",
   "18198128533386118",
   "18108837104267616",
@@ -4236,7 +4237,8 @@
   "18134933797877579",
   "18111006803347699",
   "18143484007656899",
-  "18137057860922503"
+  "18137057860922503",
+  "18513161434099880"
  ],
  "hashes": [
   "8ec596fa2c6713855d2efcf0693302c2",
@@ -4859,15 +4861,11 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2026-12-31"
+  "_data": "2026-12-31",
+  "a47fe1a1f0": 1
  },
  "reservas_checadas": "2026-12-31",
  "ultimas_respostas": [
-  {
-   "t": "para quem tem esse superpoder o desafio do post perde o sentido",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "zerou o desafio antes mesmo de começar kkkk",
    "p": "concorda",
@@ -5010,6 +5008,11 @@
   },
   {
    "t": "agora preciso da prova dos nove ouvindo isso no talo na rua",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo demais, o meio termo evita o tédio e a pressa",
    "p": "concorda",
    "r": 0
   }
@@ -6804,10 +6807,6 @@
   }
  ],
  "aberturas_post": {
-  "18140455954639587": [
-   "com 22 anos",
-   "essa ai toca"
-  ],
   "18025938134953617": [
    "vontade de mandar",
    "exato amigo que",
@@ -6938,6 +6937,9 @@
   ],
   "18032045381937083": [
    "agora preciso da"
+  ],
+  "18110710712002503": [
+   "justo demais o"
   ]
  },
  "shopee_checada": "2026-12-31|1",
