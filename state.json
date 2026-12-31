@@ -15,7 +15,9 @@
    "12:55",
    "19:54"
   ],
-  "feitos": [],
+  "feitos": [
+   "08:37"
+  ],
   "produtos_feitos": 0,
   "respostas": 1,
   "por_post": {
@@ -23,24 +25,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18294003649289900",
-   "insp": "35da8217ed",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: qual é a primeira coisa que você procura quando vai stalkear o perfil de alguém antes do primeiro encontro?",
-   "quando": "2026-12-13T19:37:08.297044-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 77,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   },
-   "viral_chk": "2026-12-14T19:07:09.379291-04:00"
-  },
   {
    "id": "18215106253365073",
    "insp": "prod_22694227037",
@@ -1190,7 +1174,7 @@
    "texto": "DÚVIDA SINCERA: pagar mais caro pra não pegar fila vale cada centavo ou é desperdício de dinheiro?",
    "quando": "2026-12-30T09:07:15.824893-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
+   "viral_chk": "2026-12-31T08:37:14.257642-04:00",
    "metricas": {
     "views": 26,
     "likes": 1,
@@ -1208,7 +1192,7 @@
    "texto": "DÚVIDA SINCERA: qual cantor ou banda meio vergonhosa você ouve escondido no carro?",
    "quando": "2026-12-30T14:37:11.937127-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
+   "viral_chk": "2026-12-31T08:37:14.257642-04:00",
    "metricas": {
     "views": 36,
     "likes": 1,
@@ -1226,7 +1210,7 @@
    "texto": "DÚVIDA SINCERA: homens 40+, vocês ainda têm paciência de ficar trocando mensagem o dia todo ou depois da rotina de trabalho a meta é só ir direto ao ponto?",
    "quando": "2026-12-30T17:37:13.906918-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-31T08:07:12.240803-04:00",
+   "viral_chk": "2026-12-31T08:37:14.257642-04:00",
    "metricas": {
     "views": 25,
     "likes": 0,
@@ -1236,6 +1220,15 @@
     "shares": 0,
     "em": "2026-12-31"
    }
+  },
+  {
+   "id": "17874742737663000",
+   "insp": "07943be66b",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: a gente envelhece de verdade no dia em que troca a cor do carro pela tabela de consumo ou vocês ainda conseguem comprar carro achando ele bonitinho?",
+   "quando": "2026-12-31T08:37:14.257642-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-31T08:37:14.257642-04:00"
   }
  ],
  "respondidos": [
@@ -4241,7 +4234,6 @@
   "18513161434099880"
  ],
  "hashes": [
-  "8ec596fa2c6713855d2efcf0693302c2",
   "c4dafcfafbe48665710fc89764907c56",
   "eb0bcebda60edc5bfde91e10bc6ba0dc",
   "45d120f94ca170fa6ec58882af1923a2",
@@ -4440,7 +4432,8 @@
   "ec6b8a96853a3ee09944cd60050be3fd",
   "d8a52a9533903da74ae7a9dcd2591118",
   "3214f155e401631e74fd0a38552d7ca8",
-  "0c517065dbdf717dfb748f4148983475"
+  "0c517065dbdf717dfb748f4148983475",
+  "165e43b1985cde7c2f45cd9e29233328"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4766,7 +4759,6 @@
   "feb6e197f0": 1796836056.144461,
   "d256f4ea39": 1796837855.0347424,
   "6e719f8d0f": 1796845090.1707218,
-  "07943be66b": 1796846895.1035278,
   "c0031ddd0f": 1796850494.49916,
   "24564d0f1b": 1796861290.6110833,
   "6d05f48de0": 1796864854.2418215,
@@ -4857,7 +4849,8 @@
   "e6f48eb7ec": 1798583854.34957,
   "4c34f415ce": 1798636054.9184127,
   "e6b297b654": 1798655861.3311365,
-  "6e31bac1d7": 1798666655.2618947
+  "6e31bac1d7": 1798666655.2618947,
+  "07943be66b": 1798720653.8054152
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
@@ -7861,7 +7854,7 @@
   "44aaab40de": "2026-12-16T21:07:09.324458-04:00"
  },
  "tema_hoje": "casa",
- "tendencia_data": "2026-12-30",
+ "tendencia_data": "2026-12-31",
  "tendencia_texto": "",
  "fio_formato_idx": 3,
  "serie_fio": {
