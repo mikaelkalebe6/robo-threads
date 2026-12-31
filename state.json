@@ -19,7 +19,8 @@
    "08:37",
    "09:24",
    "11:29",
-   "12:55"
+   "12:55",
+   "15:01"
   ],
   "produtos_feitos": 0,
   "respostas": 1,
@@ -28,24 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "18080769413760226",
-   "insp": "a5b40d343a",
-   "link": "",
-   "texto": "Quem mais tem mãe que jura que chá resolve absolutamente tudo, de cansaço do trabalho a coração partido? Qual é o remédio universal da sua?",
-   "quando": "2026-12-13T21:37:10.986582-04:00",
-   "ia": "Gemini gemini-flash-latest",
-   "metricas": {
-    "views": 115,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-20"
-   },
-   "viral_chk": "2026-12-14T21:37:08.768175-04:00"
-  },
   {
    "id": "18125871721987493",
    "insp": "6868d7247a",
@@ -1181,7 +1164,7 @@
    "texto": "DÚVIDA SINCERA: homens 40+, vocês ainda têm paciência de ficar trocando mensagem o dia todo ou depois da rotina de trabalho a meta é só ir direto ao ponto?",
    "quando": "2026-12-30T17:37:13.906918-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-31T14:37:11.847844-04:00",
+   "viral_chk": "2026-12-31T15:07:08.294960-04:00",
    "metricas": {
     "views": 25,
     "likes": 0,
@@ -1199,7 +1182,7 @@
    "texto": "DÚVIDA SINCERA: a gente envelhece de verdade no dia em que troca a cor do carro pela tabela de consumo ou vocês ainda conseguem comprar carro achando ele bonitinho?",
    "quando": "2026-12-31T08:37:14.257642-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-31T14:37:11.847844-04:00"
+   "viral_chk": "2026-12-31T15:07:08.294960-04:00"
   },
   {
    "id": "18225287926350487",
@@ -1208,7 +1191,16 @@
    "texto": "SEJAM SINCEROS: fui só mudar a música no som do carro dele outro dia e quase travei com medo de parecer que tava fiscalizando a tela. Vocês olham o celular do parceiro no dia a dia ou acham isso invasão total?",
    "quando": "2026-12-31T11:37:08.694795-04:00",
    "ia": "Gemini gemini-flash-latest",
-   "viral_chk": "2026-12-31T14:37:11.847844-04:00"
+   "viral_chk": "2026-12-31T15:07:08.294960-04:00"
+  },
+  {
+   "id": "18104587931441878",
+   "insp": "1fa67b78db",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: o jogo que te fazia faltar na aula na adolescência é o mesmo que hoje rouba suas horas de sono depois de um dia inteiro de trabalho?",
+   "quando": "2026-12-31T15:07:08.294960-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2026-12-31T15:07:08.294960-04:00"
   }
  ],
  "respondidos": [
@@ -4214,7 +4206,6 @@
   "18513161434099880"
  ],
  "hashes": [
-  "eb0bcebda60edc5bfde91e10bc6ba0dc",
   "45d120f94ca170fa6ec58882af1923a2",
   "43bbcdb44f7381384ad165db2e93040b",
   "3f0298a8726f940ff729714060808af2",
@@ -4413,7 +4404,8 @@
   "3214f155e401631e74fd0a38552d7ca8",
   "0c517065dbdf717dfb748f4148983475",
   "165e43b1985cde7c2f45cd9e29233328",
-  "ecb20784ac937196df5115c34ad09d17"
+  "ecb20784ac937196df5115c34ad09d17",
+  "8ab28accbb7a9b7183a6e4540be984ed"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4668,7 +4660,6 @@
   "f29b190cb8": 1796231264.885214,
   "bcc0c20424": 1796240288.9648256,
   "880c48c090": 1796242093.462295,
-  "1fa67b78db": 1796243876.4962466,
   "6d7d2f32e2": 1796247492.0678916,
   "30cb84bf04": 1796251050.0782018,
   "09e842892c": 1796252860.2942176,
@@ -4830,7 +4821,8 @@
   "e6b297b654": 1798655861.3311365,
   "6e31bac1d7": 1798666655.2618947,
   "07943be66b": 1798720653.8054152,
-  "91a0024949": 1798731478.345289
+  "91a0024949": 1798731478.345289,
+  "1fa67b78db": 1798744049.0963988
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
