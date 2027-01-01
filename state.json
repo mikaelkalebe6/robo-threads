@@ -17,40 +17,14 @@
   ],
   "feitos": [
    "12:35",
-   "14:23"
+   "14:23",
+   "15:58"
   ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "17915787222577375",
-   "insp": "video_d49236a8d5",
-   "link": "",
-   "texto": "Comenta QUERO que eu te conto. Espera o final. Cansada de comer em cima do teclado e deixar tudo cheio de migalha, descobri esse mini aspirador que resolve o meu problema em segundos 🧹✨",
-   "quando": "2026-12-14T12:37:09.758020-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "formato": "videofoto",
-   "estrategia": "produto_video",
-   "formato_link": "resp",
-   "produto": "23392997431",
-   "link_pendente": false,
-   "modo_produto": "mesmo",
-   "prod_dados": {
-    "itemId": "23392997431",
-    "nome": "Aspirador De Po Vertical Portatil Sem Fio Recarregavel Casa Carro 2 Em 1 Potente",
-    "preco": 79.89,
-    "nota": 4.5,
-    "vendas": 2172,
-    "comissao": 0.03,
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-mv9bo0ev277ode",
-    "offerLink": "https://s.shopee.com.br/2LadnCXMp2",
-    "campanha": "",
-    "modo": "mesmo"
-   },
-   "apagado": true
-  },
   {
    "id": "17982995019151771",
    "insp": "23a8ecfd7a",
@@ -1208,7 +1182,16 @@
    "texto": "DÚVIDA SINCERA: por que quem compra SUV gigante na cidade nunca aprende a usar a vaga de baliza de primeira?",
    "quando": "2027-01-01T12:37:07.663224-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T15:37:08.225955-04:00"
+   "viral_chk": "2027-01-01T16:07:08.118061-04:00"
+  },
+  {
+   "id": "18088348961757530",
+   "insp": "0c1b7902c1",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: vocês teriam coragem de andar na rua gravando vídeo com um suporte na cabeça só pra ganhar uma grana extra na internet ou acham vergonha demais?",
+   "quando": "2027-01-01T16:07:08.118061-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2027-01-01T16:07:08.118061-04:00"
   }
  ],
  "respondidos": [
@@ -4214,7 +4197,6 @@
   "18513161434099880"
  ],
  "hashes": [
-  "43bbcdb44f7381384ad165db2e93040b",
   "3f0298a8726f940ff729714060808af2",
   "2e871691e9ccdaed561c37c1d0b41f49",
   "9a92cbf3c29a21f2dc04665a7d8682bd",
@@ -4413,7 +4395,8 @@
   "165e43b1985cde7c2f45cd9e29233328",
   "ecb20784ac937196df5115c34ad09d17",
   "8ab28accbb7a9b7183a6e4540be984ed",
-  "65fd144b2143f30485896bc0ceaac133"
+  "65fd144b2143f30485896bc0ceaac133",
+  "be2fddddcfa6437dc4fe5d03334733ca"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4773,7 +4756,6 @@
   "da8ab25023": 1797178092.2214246,
   "4fcfb095d4": 1797181697.8726513,
   "828a5aba09": 1797187091.3735917,
-  "0c1b7902c1": 1797201465.8340507,
   "35da8217ed": 1797205067.9286845,
   "a5b40d343a": 1797212273.1303487,
   "6868d7247a": 1797255494.8948734,
@@ -4830,7 +4812,8 @@
   "07943be66b": 1798720653.8054152,
   "91a0024949": 1798731478.345289,
   "1fa67b78db": 1798744049.0963988,
-  "6fb64f3b74": 1798821491.611425
+  "6fb64f3b74": 1798821491.611425,
+  "0c1b7902c1": 1798834095.0380623
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
