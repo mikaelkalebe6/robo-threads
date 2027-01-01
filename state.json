@@ -15,35 +15,14 @@
    "18:21",
    "21:54"
   ],
-  "feitos": [],
+  "feitos": [
+   "12:35"
+  ],
   "produtos_feitos": 0,
   "respostas": 0,
   "por_post": {}
  },
  "posts": [
-  {
-   "id": "18125871721987493",
-   "insp": "6868d7247a",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: meu gato dorme 18 horas por dia e quem tá exausta sou eu trabalhando sentada na cadeira, mais alguém aqui sente inveja da rotina boa de vagabundo que o próprio bicho tem?",
-   "quando": "2026-12-14T09:37:10.215798-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T07:37:08.714258-04:00",
-   "metricas": {
-    "views": 166,
-    "likes": 10,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-21"
-   },
-   "link_coment": "https://s.shopee.com.br/3g61LbZ7Bh",
-   "meme_comentado": true,
-   "meme_views": 151,
-   "formato_link": "coment",
-   "produto": "29588922747"
-  },
   {
    "id": "17915787222577375",
    "insp": "video_d49236a8d5",
@@ -1210,7 +1189,7 @@
    "texto": "DÚVIDA SINCERA: o jogo que te fazia faltar na aula na adolescência é o mesmo que hoje rouba suas horas de sono depois de um dia inteiro de trabalho?",
    "quando": "2026-12-31T15:07:08.294960-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T12:07:23.078275-04:00",
+   "viral_chk": "2027-01-01T12:37:07.663224-04:00",
    "metricas": {
     "views": 14,
     "likes": 1,
@@ -1220,6 +1199,15 @@
     "shares": 0,
     "em": "2027-01-01"
    }
+  },
+  {
+   "id": "18660336310030923",
+   "insp": "6fb64f3b74",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: por que quem compra SUV gigante na cidade nunca aprende a usar a vaga de baliza de primeira?",
+   "quando": "2027-01-01T12:37:07.663224-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2027-01-01T12:37:07.663224-04:00"
   }
  ],
  "respondidos": [
@@ -4225,7 +4213,6 @@
   "18513161434099880"
  ],
  "hashes": [
-  "45d120f94ca170fa6ec58882af1923a2",
   "43bbcdb44f7381384ad165db2e93040b",
   "3f0298a8726f940ff729714060808af2",
   "2e871691e9ccdaed561c37c1d0b41f49",
@@ -4424,7 +4411,8 @@
   "0c517065dbdf717dfb748f4148983475",
   "165e43b1985cde7c2f45cd9e29233328",
   "ecb20784ac937196df5115c34ad09d17",
-  "8ab28accbb7a9b7183a6e4540be984ed"
+  "8ab28accbb7a9b7183a6e4540be984ed",
+  "65fd144b2143f30485896bc0ceaac133"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4501,7 +4489,6 @@
   "1414707c5c": 1793970458.87282,
   "2ff9f40b12": 1793983094.37553,
   "74e3ec90e5": 1793990289.2466378,
-  "6fb64f3b74": 1794010070.2160158,
   "fc00b47dce": 1794011894.5493534,
   "e6849630fe": 1794056839.9159582,
   "a6bd76aea8": 1794092891.9429147,
@@ -4841,7 +4828,8 @@
   "6e31bac1d7": 1798666655.2618947,
   "07943be66b": 1798720653.8054152,
   "91a0024949": 1798731478.345289,
-  "1fa67b78db": 1798744049.0963988
+  "1fa67b78db": 1798744049.0963988,
+  "6fb64f3b74": 1798821491.611425
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
