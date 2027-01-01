@@ -21,8 +21,10 @@
    "15:58"
   ],
   "produtos_feitos": 0,
-  "respostas": 0,
-  "por_post": {}
+  "respostas": 2,
+  "por_post": {
+   "18088348961757530": 2
+  }
  },
  "posts": [
   {
@@ -1182,7 +1184,7 @@
    "texto": "DÚVIDA SINCERA: por que quem compra SUV gigante na cidade nunca aprende a usar a vaga de baliza de primeira?",
    "quando": "2027-01-01T12:37:07.663224-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T16:07:08.118061-04:00"
+   "viral_chk": "2027-01-01T16:37:08.545137-04:00"
   },
   {
    "id": "18088348961757530",
@@ -1191,12 +1193,10 @@
    "texto": "DÚVIDA SINCERA: vocês teriam coragem de andar na rua gravando vídeo com um suporte na cabeça só pra ganhar uma grana extra na internet ou acham vergonha demais?",
    "quando": "2027-01-01T16:07:08.118061-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T16:07:08.118061-04:00"
+   "viral_chk": "2027-01-01T16:37:08.545137-04:00"
   }
  ],
  "respondidos": [
-  "18124694615292505",
-  "18198128533386118",
   "18108837104267616",
   "18146933353533005",
   "18091987745668781",
@@ -4194,7 +4194,9 @@
   "18111006803347699",
   "18143484007656899",
   "18137057860922503",
-  "18513161434099880"
+  "18513161434099880",
+  "18040494890891326",
+  "17986842960139051"
  ],
  "hashes": [
   "3f0298a8726f940ff729714060808af2",
@@ -4817,20 +4819,12 @@
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
-  "_data": "2027-01-01"
+  "_data": "2027-01-01",
+  "a8030f9fb1": 1,
+  "9587d4288b": 1
  },
  "reservas_checadas": "2027-01-01",
  "ultimas_respostas": [
-  {
-   "t": "zerou o desafio antes mesmo de começar kkkk",
-   "p": "concorda",
-   "r": 1
-  },
-  {
-   "t": "justo, a vida sem açúcar perde a graça muito rápido",
-   "p": "concorda",
-   "r": 0
-  },
   {
    "t": "essa escolha aí exige uma força de vontade que eu com certeza não tenho",
    "p": "concorda",
@@ -4968,6 +4962,16 @@
   },
   {
    "t": "justo demais, o meio termo evita o tédio e a pressa",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "sensata, a dignidade agradece a escolha",
+   "p": "concorda",
+   "r": 0
+  },
+  {
+   "t": "justo, a vergonha alheia bate forte só de olhar pra cena",
    "p": "concorda",
    "r": 0
   }
@@ -6762,12 +6766,6 @@
   }
  ],
  "aberturas_post": {
-  "18025938134953617": [
-   "vontade de mandar",
-   "exato amigo que",
-   "certissima nessa hora",
-   "pagar direto e"
-  ],
   "18373560847247078": [
    "boa estrategia vou"
   ],
@@ -6895,6 +6893,10 @@
   ],
   "18110710712002503": [
    "justo demais o"
+  ],
+  "18088348961757530": [
+   "sensata a dignidade",
+   "justo a vergonha"
   ]
  },
  "shopee_checada": "2027-01-01|1",
