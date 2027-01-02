@@ -19,7 +19,8 @@
    "12:35",
    "14:23",
    "15:58",
-   "18:21"
+   "18:21",
+   "20:03"
   ],
   "produtos_feitos": 0,
   "respostas": 2,
@@ -28,24 +29,6 @@
   }
  },
  "posts": [
-  {
-   "id": "17982995019151771",
-   "insp": "23a8ecfd7a",
-   "link": "",
-   "texto": "DÚVIDA SINCERA: ontem a vizinha bateu aqui pedindo sal e ficou duas horas contando a vida dela. Vocês deixariam entrar ou fingiriam que não estão em casa?",
-   "quando": "2026-12-14T15:07:12.470415-04:00",
-   "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2026-12-15T12:07:10.924595-04:00",
-   "metricas": {
-    "views": 117,
-    "likes": 2,
-    "replies": 8,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0,
-    "em": "2026-12-21"
-   }
-  },
   {
    "id": "18504270043110993",
    "insp": "video_9e0b0176a9",
@@ -1185,7 +1168,7 @@
    "texto": "DÚVIDA SINCERA: por que quem compra SUV gigante na cidade nunca aprende a usar a vaga de baliza de primeira?",
    "quando": "2027-01-01T12:37:07.663224-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T19:37:08.304855-04:00"
+   "viral_chk": "2027-01-01T20:07:09.835582-04:00"
   },
   {
    "id": "18088348961757530",
@@ -1194,7 +1177,16 @@
    "texto": "DÚVIDA SINCERA: vocês teriam coragem de andar na rua gravando vídeo com um suporte na cabeça só pra ganhar uma grana extra na internet ou acham vergonha demais?",
    "quando": "2027-01-01T16:07:08.118061-04:00",
    "ia": "Gemini gemini-flash-lite-latest",
-   "viral_chk": "2027-01-01T19:37:08.304855-04:00"
+   "viral_chk": "2027-01-01T20:07:09.835582-04:00"
+  },
+  {
+   "id": "18125301398470158",
+   "insp": "e1d097044c",
+   "link": "",
+   "texto": "DÚVIDA SINCERA: qual foi a maior vergonha que você já mandou no grupo da família sem querer?",
+   "quando": "2027-01-01T20:07:09.835582-04:00",
+   "ia": "Gemini gemini-flash-lite-latest",
+   "viral_chk": "2027-01-01T20:07:09.835582-04:00"
   }
  ],
  "respondidos": [
@@ -4200,7 +4192,6 @@
   "17986842960139051"
  ],
  "hashes": [
-  "3f0298a8726f940ff729714060808af2",
   "2e871691e9ccdaed561c37c1d0b41f49",
   "9a92cbf3c29a21f2dc04665a7d8682bd",
   "4b3ad024d77036debbc9f4de90688ad2",
@@ -4399,7 +4390,8 @@
   "ecb20784ac937196df5115c34ad09d17",
   "8ab28accbb7a9b7183a6e4540be984ed",
   "65fd144b2143f30485896bc0ceaac133",
-  "be2fddddcfa6437dc4fe5d03334733ca"
+  "be2fddddcfa6437dc4fe5d03334733ca",
+  "ea9d4f38fc6574708b162d5ad523915a"
  ],
  "uso": {
   "018fcf3621": 1790782693.9690814,
@@ -4553,7 +4545,6 @@
   "2f5da7a997": 1795025289.3249052,
   "4fb1c220f3": 1795036047.963534,
   "6112a4e17f": 1795050453.3074417,
-  "e1d097044c": 1795093658.1640792,
   "fa26296fcf": 1795113454.666821,
   "379a8ce6b4": 1795127847.6952102,
   "38ecc56e84": 1795133298.029101,
@@ -4816,7 +4807,8 @@
   "91a0024949": 1798731478.345289,
   "1fa67b78db": 1798744049.0963988,
   "6fb64f3b74": 1798821491.611425,
-  "0c1b7902c1": 1798834095.0380623
+  "0c1b7902c1": 1798834095.0380623,
+  "e1d097044c": 1798848489.9789197
  },
  "eu": "lorenafleck_",
  "por_pessoa": {
